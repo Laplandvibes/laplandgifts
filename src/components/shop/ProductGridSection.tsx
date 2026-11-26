@@ -1,6 +1,7 @@
 import type { Product } from '../../data/types'
 import type { Lang } from '../../i18n/useLang'
 import ProductCard from './ProductCard'
+import { loppuViimeiseksi } from '../../lib/saatavuus'
 
 /**
  * Responsiivinen tuotegrid. Tyhjä tila on kutsujan vastuulla, koska syitä on
@@ -34,7 +35,8 @@ export default function ProductGridSection({
      venytetä. Puhelin ja tietokone (≥ 1024 px) ennallaan. */
   return (
     <div className="grid grid-cols-2 gap-3 sm:gap-5 md:grid-cols-3 xl:grid-cols-4 md:max-lg:[&>*:last-child:nth-child(3n+1)]:col-start-2 sm:max-md:[&>*:last-child:nth-child(odd)]:col-span-2 sm:max-md:[&>*:last-child:nth-child(odd)]:justify-self-center sm:max-md:[&>*:last-child:nth-child(odd)]:w-[calc(50%_-_0.625rem)]">
-      {products.map((p) => (
+      {/* Loppunut kaupasta jää ruudukkoon viimeiseksi merkillä (lib/saatavuus): rivit pysyvät täysinä. */}
+      {loppuViimeiseksi(products).map((p) => (
         <ProductCard key={p.slug} product={p} lang={lang} />
       ))}
     </div>

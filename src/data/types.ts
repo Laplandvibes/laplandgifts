@@ -130,6 +130,12 @@ export interface Product {
   currency: 'EUR' | 'GBP' | 'USD'
   /** ISO-päivä jona hinta luettiin kumppanin sivulta. */
   priceCheckedAt: string
+  /**
+   * Ensimmäinen viikkoajo, jossa tuote oli loppu kumppanin kaupasta (kaikki koot ja värit), ISO-päivä.
+   * Lukija (scripts/lue-hinnat.mjs) kirjoittaa kentän, kun loppu vahvistuu uusintaluvussa, ja poistaa sen,
+   * kun tuote on taas saatavilla. Puuttuu = saatavilla.
+   */
+  outOfStockSince?: string
   /** Tiedostonimen runko ilman päätettä, esim. "prod-kuksa-cup". */
   image: string
   /**

@@ -16,8 +16,13 @@
  *   - hinta = NORMAALIHINTA (Vesan päätös 19.11.: "Normaalihinta, julkaise"): alessa olevasta otetaan
  *     compare_at / yliviivattu hinta, ei alennushintaa. Useasta saatavilla olevasta variantista halvin.
  *   - --kirjoita: päivittää src/data/products.ts:n priceFrom + priceCheckedAt tuotteille, joiden luku onnistui.
- *     Loppu / 404 / lukematon / epäilyttävä (hinta muuttui yli 60 %) jää ennalleen ⇒ hinta katoaa sivulta
- *     10 päivän kuluttua itsestään, ja raportti listaa ne Vesan päätettäviksi (korvaaja vaatii hänen hyväksyntänsä).
+ *     Lukematon / epäilyttävä (hinta muuttui yli 60 %) jää ennalleen ⇒ hinta katoaa sivulta 10 päivän kuluttua itsestään.
+ *   - Loppunut kaupasta (Vesa 26.11.2026, malli A; scripts/loppu-merkinta.mjs, src/lib/saatavuus.ts): palanneelta
+ *     tuotteelta poistetaan `outOfStockSince` heti. Uusi loppu (tai 404) EI merkitse aamulla, vaan raportoi ehdokkaan
+ *     (`uusi`): neljä aamun yhdestätoista palasi 26.11. saman päivän aikana. --merkitse-uudet (iltapäivän vahvistusluku,
+ *     yleensä --slug=<ehdokkaat>) merkitsee ne, jotka ovat yhä loppu. Sivu näyttää merkityn kortin hyllyn lopussa
+ *     merkillä "Tilapäisesti loppu" ja tuotesivulla saman hyllyn vaihtoehdot. Raportin `korvattava` = loppu kahdessa
+ *     peräkkäisessä viikkoajossa tai tuotesivu poistettu: korvaaja vaatii Vesan hyväksynnän.
  *
  * Käyttö:
  *   node scripts/lue-hinnat.mjs [--repo <laplandgifts-työkopio>] [--kirjoita] [--vain=suomikauppa,halti]
@@ -29,6 +34,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { pathToFileURL, fileURLToPath } from 'node:url'
+import { merkinnanMuutos, asetaLoppu, poistaLoppu } from './loppu-merkinta.mjs'
 
 const args = process.argv.slice(2)
 const arvo = (n) => (args.find((a) => a.startsWith(`--${n}=`)) || '').split('=').slice(1).join('=') || (args.includes(`--${n}`) ? (args[args.indexOf(`--${n}`) + 1] || '') : '')
@@ -39,6 +45,8 @@ const vain = arvo('vain') ? arvo('vain').split(',') : null
 const raja = Number(arvo('raja') || 0)
 // --hyvaksy=slug,slug: yli 60 %:n muutos on tarkistettu kaupan sivulta käsin ja saa mennä luetteloon.
 const hyvaksy = new Set(arvo('hyvaksy') ? arvo('hyvaksy').split(',') : [])
+// --merkitse-uudet: iltapäivän vahvistusluku merkitsee yhä loppuneet (aamun luku vain raportoi ne ehdokkaiksi).
+const merkitseUudet = args.includes('--merkitse-uudet')
 if (!repo || !fs.existsSync(path.join(repo, 'src/data/products.ts'))) {
   console.error('käyttö: --repo <laplandgifts-työkopio> [--kirjoita]')
   process.exit(2)
@@ -210,7 +218,8 @@ await Promise.all(
         const muutos = Math.abs(r.hinta - p.priceFrom) / p.priceFrom
         if (muutos > 0.6 && !hyvaksy.has(p.slug)) r = { ...r, tila: 'tarkista', syy: `hinta ${p.priceFrom} → ${r.hinta} (yli 60 %)` }
       }
-      tulokset[p.slug] = { kauppa, vanha: p.priceFrom, vanhaPaiva: p.priceCheckedAt, ...r }
+      const merkinta = merkinnanMuutos({ tila: r.tila, nykyinen: p.outOfStockSince || null, tanaan, merkitseUudet })
+      tulokset[p.slug] = { kauppa, vanha: p.priceFrom, vanhaPaiva: p.priceCheckedAt, ...r, loppuAlkaen: p.outOfStockSince || null, merkinta: merkinta.toimi, uusi: merkinta.uusi, korvattava: merkinta.korvattava }
       process.stdout.write(`${r.tila === 'ok' ? '.' : r.tila[0]}`)
       if (r.lahde !== 'syöte') await sleep(10_000)
     }
@@ -220,19 +229,26 @@ await Promise.all(
 await browser.close()
 console.log('')
 
-// Kirjoitus products.ts:iin: vain priceFrom + priceCheckedAt onnistuneille.
-let muutettu = 0, paivitetty = 0
+// Kirjoitus products.ts:iin: priceFrom + priceCheckedAt onnistuneille, loppumerkinnän poisto palanneilta ja
+// (--merkitse-uudet) lisäys yhä loppuneille.
+let muutettu = 0, paivitetty = 0, palasi = 0, merkitty = 0
 if (kirjoita) {
   let t = fs.readFileSync(productsFile, 'utf8')
   const crlf = t.includes('\r\n')
   t = t.replace(/\r\n/g, '\n')
   for (const [slug, r] of Object.entries(tulokset)) {
-    if (r.tila !== 'ok') continue
+    if (r.tila !== 'ok' && r.merkinta !== 'aseta') continue
     const a = t.indexOf(`  {\n    slug: '${slug}',`)
     if (a < 0) { r.tila = 'ei kirjoitettu'; continue }
     let b = t.indexOf('\n  {\n    slug:', a + 5)
     if (b < 0) b = t.indexOf('\n]', a)
     let blokki = t.slice(a, b)
+    if (r.merkinta === 'aseta') {
+      t = t.slice(0, a) + asetaLoppu(blokki, tanaan) + t.slice(b)
+      merkitty++
+      continue
+    }
+    if (r.merkinta === 'poista') { blokki = poistaLoppu(blokki); palasi++ }
     const vanhaHinta = blokki.match(/\n    priceFrom: ([\d.]+),/)
     const vanhaPaiva = blokki.match(/\n    priceCheckedAt: '([\d-]+)',/)
     if (!vanhaHinta || !vanhaPaiva) { r.tila = 'ei kirjoitettu'; continue }
@@ -247,10 +263,17 @@ if (kirjoita) {
 
 const lista = Object.entries(tulokset)
 const laske = (tila) => lista.filter(([, r]) => r.tila === tila).length
-const yhteenveto = { paiva: tanaan, luettu: lista.length, ok: laske('ok'), loppu: laske('loppu'), '404': laske('404'), eiLuettu: laske('ei luettu'), tarkista: laske('tarkista'), hintaMuuttui: muutettu, paivaPaivitetty: paivitetty, kirjoitettu: kirjoita }
+const yhteenveto = {
+  paiva: tanaan, luettu: lista.length, ok: laske('ok'), loppu: laske('loppu'), '404': laske('404'), eiLuettu: laske('ei luettu'), tarkista: laske('tarkista'),
+  hintaMuuttui: muutettu, paivaPaivitetty: paivitetty, kirjoitettu: kirjoita,
+  // Loppumerkinnät (scripts/loppu-merkinta.mjs): palasi = merkintä poistettu, merkitty = uusi merkintä (vahvistusluku),
+  // ehdokkaat = uusi loppu odottaa iltapäivän vahvistusta, korvattavia = loppu kaksi viikkoajoa tai tuotesivu poistettu.
+  palasi, merkitty, ehdokkaat: lista.filter(([, r]) => r.uusi).map(([s]) => s), korvattavia: lista.filter(([, r]) => r.korvattava).map(([s]) => s),
+}
 fs.writeFileSync(raportti, JSON.stringify({ yhteenveto, tulokset }, null, 1))
 console.log(JSON.stringify(yhteenveto))
-for (const [slug, r] of lista.filter(([, r]) => r.tila !== 'ok' || r.muuttui)) console.log(`${r.tila.padEnd(10)} ${r.kauppa.padEnd(20)} ${slug}  ${r.vanha} → ${r.hinta ?? '-'}${r.ale === 'hävikki' ? ' (hävikkierä: myyntihinta)' : r.ale ? ' (ale: normaalihinta)' : ''}${r.syy ? '  ' + r.syy : ''}`)
+const merkintaTeksti = (r) => r.merkinta === 'poista' ? '  palasi: merkintä poistettu' : r.merkinta === 'aseta' ? '  merkitty loppuneeksi' : r.uusi ? '  uusi: vahvistetaan iltapäivällä' : r.loppuAlkaen ? `  merkitty ${r.loppuAlkaen}${r.korvattava ? ', KORVATTAVA' : ''}` : r.korvattava ? '  KORVATTAVA' : ''
+for (const [slug, r] of lista.filter(([, r]) => r.tila !== 'ok' || r.muuttui || r.merkinta)) console.log(`${r.tila.padEnd(10)} ${r.kauppa.padEnd(20)} ${slug}  ${r.vanha} → ${r.hinta ?? '-'}${r.ale === 'hävikki' ? ' (hävikkierä: myyntihinta)' : r.ale ? ' (ale: normaalihinta)' : ''}${r.syy ? '  ' + r.syy : ''}${merkintaTeksti(r)}`)
 console.log('raportti:', raportti)
 const epaonnistui = laske('ei luettu') / Math.max(1, lista.length)
 process.exit(epaonnistui > 0.2 ? 3 : 0)

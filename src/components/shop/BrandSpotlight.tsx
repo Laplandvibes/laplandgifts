@@ -12,7 +12,7 @@ import { SHOP_COPY } from '../../locales/shopCopy'
 import { THEME_COPY } from '../../locales/themeCopy'
 import { productName, productDescription } from '../../locales/productCopy'
 import { sidoYhdysmerkki } from '../../lib/nimiRivitys'
-import { hintaTuore } from '../../lib/hinnanTuoreus'
+import { hintaNakyy } from '../../lib/saatavuus'
 
 /** Nostokuva on puolet leveydestä työpöydällä, koko leveys kapealla. */
 const SHOT_SIZES = '(min-width: 768px) 380px, 88vw'
@@ -78,7 +78,7 @@ export default function BrandSpotlight({
           </Link>
           {blurb && <p className="text-sm leading-relaxed text-muted">{blurb}</p>}
           <div className="flex flex-wrap items-center gap-3">
-            {hintaTuore(product.priceCheckedAt) ? (
+            {hintaNakyy(product) ? (
               <span className="font-heading text-2xl text-gray">
                 {t.product.priceFrom(product.priceFrom, product.currency)}
               </span>
