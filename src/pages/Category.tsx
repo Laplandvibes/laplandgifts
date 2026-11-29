@@ -7,7 +7,7 @@ import Footer from '../components/Footer'
 import ProductGridSection from '../components/shop/ProductGridSection'
 import ExperienceCard from '../components/shop/ExperienceCard'
 import { categoryBySlug } from '../data/categories'
-import { productsByCategory } from '../data/products'
+import { categoryPageProducts } from '../data/gear'
 import { GIFT_EXPERIENCES, EXPERIENCE_GROUPS, experiencesByGroup, TOP_RATED_TOUR_IDS } from '../data/experiences'
 import GygTopRated from '../components/shop/GygTopRated'
 import { GYG_PRICE_AS_OF, gygFreshPrice } from '../shared/gyg/picks'
@@ -140,7 +140,8 @@ export default function Category() {
   // niitä. Rivit tulevat verkoston verifioidusta GYG-katalogista.
   const isExperiences = category.id === 'experiences'
 
-  const all = productsByCategory(category.id)
+  // Varusteissa mukana myös toisten kategorioiden tuotteet käyttöhyllyillään (data/gear.ts).
+  const all = categoryPageProducts(category.id)
   // 🔴 Suodatin katsoo sekä kaupan että tuotteen maapoikkeuksia. Ilman
   // tuotteen omaa listaa Moomin Shopin elintarvikkeet näkyisivät
   // yhdysvaltalaiselle ostajalle, vaikka niitä ei saa lähettää sinne: kauppa
@@ -333,13 +334,13 @@ export default function Category() {
                 }
                 return groups.map((g) => {
                   const label = subgroupLabel(g.id, lang)
-                  // Hyllyn otsake vain herkuilla: mikä hylly on ja miksi.
-                  const note = category.id === 'treats' ? subgroupNote(g.id, lang) : undefined
+                  // Hyllyn otsake herkuilla ja varusteissa: mikä hylly on ja miksi (varusteissa: mitä ei saa lainaksi).
+                  const note = category.id === 'treats' || category.id === 'gear' ? subgroupNote(g.id, lang) : undefined
                   // Teeman oma hylly (Joulukoristeet, Joulun herkut) vie teemasivulle,
                   // koska sivun kärjen teemanosto jätetään silloin pois (themesForCategory).
                   const shelfTheme = SUBGROUP_THEME[g.id]
                   return (
-                    <section key={g.id} className="mb-12 last:mb-0">
+                    <section key={g.id} id={g.id} className="mb-12 scroll-mt-28 last:mb-0">
                       {label && (
                         <h2 className={`${note ? 'mb-2' : 'mb-5'} font-heading text-3xl tracking-wide text-gray text-center lg:text-left`}>
                           {label}

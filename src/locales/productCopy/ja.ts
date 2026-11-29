@@ -2756,4 +2756,298 @@ export const PRODUCT_COPY_JA: ProductCopyMap = {
     ],
     specLabels: [undefined, 'デザイン', 'EAN'],
   },
+  // ── Varusteet Lappiin (gear), 29.11.2026 ──
+  'salomon-sentry-pro-otg-goggles': {
+    name: 'Salomon Sentry Pro OTG スキーゴーグル',
+    description:
+      '度付きのメガネの上から着けられる設計なので、ゲレンデでも自分のメガネをかけたまま滑れます。Sigma Green レンズはカテゴリー 2 で、ショップはこれを晴れ時々曇りの日向けとしています。',
+    specs: [
+      '135 g',
+      'Sigma Green レンズ',
+      '2、晴れ時々曇りの日向け',
+      '可能（OTG）',
+    ],
+    specLabels: [undefined, undefined, 'レンズカテゴリー', 'メガネの上から'],
+  },
+  'smith-blazer-ski-goggles': {
+    name: 'Smith Blazer スキーゴーグル',
+    description:
+      'カテゴリー 1 と 2 のあいだで濃さが変わる調光レンズです。同じ滑走のなかで、薄暗い午後にも、ふと明るくなった時間にも、一つのゴーグルで対応できます。',
+    specs: [
+      'ブラック',
+      '1〜2、調光',
+    ],
+    specLabels: [undefined, 'レンズカテゴリー'],
+  },
+  'salomon-pioneer-3-ski-helmet': {
+    name: 'Salomon Pioneer 3 スキーヘルメット',
+    description:
+      'フィット感を細かく調整できるダイヤルが付いた、Salomon のスキーヘルメットです。重さは 430 グラム。ヘルメットはスキー場でも借りられますが、自分のものなら最初から自分の頭に合わせて調整してあります。',
+    specs: [
+      '430 g',
+    ],
+  },
+  'smith-rodeo-mips-ski-helmet': {
+    name: 'Smith Rodeo MIPS スキーヘルメット',
+    description:
+      '大人用のヘルメットで、MIPS の層が斜めからの衝撃で生じる回転方向の力を軽減します。ゲレンデでベンチレーションを調整する必要はなく、ショップによれば 1 シーズン使っただけで古びて見えることもありません。',
+    specs: [
+      'MIPS で回転方向の力を軽減',
+    ],
+    specLabels: ['保護'],
+  },
+  'devold-expedition-zip-neck-men': {
+    name: 'Devold Expedition Merino 235 ジップネック メンズ',
+    description:
+      '本格的な寒さに向けた厚手の 235 g/m² のメリノです。内側は 18.7 ミクロンの細いメリノ、外側はメリノにポリアミド 10 % を混ぜた生地。肌に直接着るこの層こそ、ツアー会社が貸してくれない一枚です。',
+    specs: [
+      '内側 メリノウール 100 %、18.7 ミクロン。外側 メリノウール 90 %、20.5 ミクロン、ポリアミド 10 %',
+      '生地 235 g/m²',
+    ],
+  },
+  'devold-expedition-zip-neck-women': {
+    name: 'Devold Expedition Merino 235 ジップネック 女性用',
+    description:
+      'Devold の厚手の Expedition ジップネックの女性向けモデルです。235 g/m² のメリノで、肌に触れる側は 18.7 ミクロンの細い繊維。ハスキー飼育場が貸してくれる防寒つなぎの代わりではなく、その下に着るものです。',
+    specs: [
+      '内側 メリノウール 100 %、18.7 ミクロン。外側 メリノウール 90 %、20.5 ミクロン、ポリアミド 10 %',
+      '生地 235 g/m²',
+    ],
+  },
+  'stanley-classic-bottle-094': {
+    name: 'Stanley Legendary Classic 真空ボトル 0.94 l',
+    description:
+      '9.4 dl 入るステンレス製の真空ボトル。長いオーロラ待ちの夜にも、スキーの一日にも足りるだけの温かい飲み物が入ります。重さは 693 グラムで、ぶつけても平気な作りです。',
+    specs: [
+      '9.4 dl',
+      '30.8 x 9.2 cm',
+      '693 g',
+      'ステンレス鋼',
+    ],
+  },
+  'petzl-tikka-core-headlamp': {
+    name: 'Petzl Tikka Core ヘッドランプ 450 lm',
+    description:
+      '450 ルーメンで、明るさは 3 段階。赤色灯なら、空を見上げているあいだも暗さに慣れた目がそのまま保たれます。充電式で、寒さでバッテリーが弱ったときは AAA（単4）電池でも使えます。',
+    specs: [
+      '84 g',
+      '最大 450 lm',
+      '最大 75 m',
+      '充電式バッテリーまたは AAA（単4）電池',
+    ],
+    specLabels: [undefined, '明るさ', '照射距離', '電源'],
+  },
+  'black-diamond-storm-headlamp': {
+    name: 'Black Diamond Storm ヘッドランプ',
+    description:
+      '550 ルーメン、光は 137 メートル先まで届き、光の色は 4 色から選べます。充電式で重さは 102 グラム。極夜の晩、コテージからサウナまで歩くときのために。',
+    specs: [
+      '102 g',
+      '最大 550 lm',
+      '最大 137 m',
+      'モードにより 4〜70 h',
+    ],
+    specLabels: [undefined, '明るさ', '照射距離', '点灯時間'],
+  },
+  'thaw-rc-handwarmer-10k': {
+    name: 'Thaw 充電式ハンドウォーマー＆ライト 10000 mAh',
+    description:
+      '両面が 45、50、60 °C のいずれかに温まるので、両手のひらで挟んで持てます。本体は懐中電灯にもなり、10000 mAh のバッテリーはスマートフォン用のモバイルバッテリーとしても使えます。',
+    specs: [
+      '45、50、60 °C',
+      '10000 mAh、モバイルバッテリーとしても使用可',
+    ],
+    specLabels: ['温度設定', 'バッテリー'],
+  },
+  'kaps-alu-super-insoles': {
+    name: 'Kaps Alu Super 保温インソール',
+    description:
+      '表地の下に断熱性のあるポリエチレンフォーム、いちばん下に熱を足へ反射して戻すアルミの層を重ねた冬用インソールです。厚さは標準なので、靴がきつくなりません。',
+    specs: [
+      '保温性のある表地、断熱性のあるポリエチレンフォーム、熱を反射するアルミ層',
+    ],
+  },
+  'fjallraven-nordic-heater-hat': {
+    name: 'Fjällräven Nordic Heater トラッパーハット',
+    description:
+      '本格的な冷え込みに向けたトラッパーハットです。つば、耳当て、内側の縁にフェイクファーを使い、風が強まったら大きな耳当てをあごの下で留められます。耳の位置に小さな穴があるので、ガイドの声も聞こえます。',
+    specs: [
+      '防風・防水の表地、裏地はアクリル 100 % の Arctic Fur フェイクファー',
+      'ブラック',
+    ],
+  },
+  'halti-kenai-mid-2-spike-women': {
+    name: 'Halti Kenai Mid 2 DX Spike スパイク付きウィンターシューズ 女性用',
+    description:
+      'くるぶしまでの高さの防水ウィンターシューズで、スチールスパイクが凍った村の道や踏み固められた雪の上でしっかり効きます。DrymaxX メンブレン、暖かいテキスタイルの裏地、長く歩くためのクッション性を備えています。',
+    specs: [
+      'リサイクルのソフトシェルのアッパー、防水 DrymaxX メンブレン、暖かいテキスタイル裏地',
+      'GripmaxX Spike、スチールスパイク付き',
+      '幅広',
+    ],
+    specLabels: [undefined, 'ソール', '足型'],
+  },
+  'icebug-moen-bugrip': {
+    name: 'Icebug Moen BUGrip スパイク付きウィンターシューズ',
+    description:
+      'フリース裏地の暖かいウィンターシューズです。超硬チップ付きのスチールスパイク BUGrip は、硬い路面では一部がソールに沈み込みます。リサイクルのリップストップのアッパーは撥水ですが、防水メンブレンは入っていません。',
+    specs: [
+      'アッパー リサイクルのリップストップポリエステル 100 %、撥水、防水メンブレンなし。フリース裏地',
+      'BUGrip、路面に合わせて動く超硬チップ付きスチールスパイク',
+    ],
+    specLabels: [undefined, 'スパイク'],
+  },
+  'devisys-studded-ice-grips': {
+    name: 'Devisys スパイク付き滑り止め',
+    description:
+      '今履いている靴のかかとにストラップで留める、スパイク付きの滑り止めです。新しい靴を買わなくても、凍った道でグリップが得られます。',
+    specs: [
+      'かかとに回すストラップ',
+    ],
+    specLabels: ['固定方法'],
+  },
+  'clr-sports-reflective-bands': {
+    name: 'CLR Sports 反射バンド 2 本組',
+    description:
+      '純正の 3M Scotchlite の反射面を持つ、伸縮性のあるバンドが 2 本。腕や足首に巻いて使います。村は町より街灯が少なく、反射材があればドライバーは遠くからでも気づきます。',
+    specs: [
+      'バンド 2 本',
+      '広げた状態で 35 x 5 cm',
+      '3M Scotchlite の反射面、面ファスナー留め',
+    ],
+  },
+  'savotta-kahakka-15': {
+    name: 'Savotta Kahakka 15 デイパック',
+    description:
+      'Savotta の 15 リットルのデイパックで、丈夫な 1000D Cordura 製、口はロールトップで閉じます。機内持ち込みサイズなので飛行機にそのまま持ち込め、現地では日帰りの外出で保温ボトルを運べます。',
+    specs: [
+      '15 l',
+      '42.5 x 25 x 15 cm',
+      '1000 g',
+      '1000D と 500D の Cordura',
+    ],
+  },
+  'fjallraven-kanken-16': {
+    name: 'Fjällräven Kånken バックパック 16 l',
+    description:
+      '1978 年から作られているスウェーデンの定番です。16 リットル、300 グラム、機内持ち込みサイズ。雪の中で過ごす一日に、予備の一枚とミトンと軽食を入れておけます。',
+    specs: [
+      '16 l',
+      '38 x 27 x 13 cm',
+      '300 g',
+    ],
+  },
+  'gv-nyflex-expedition-snowshoes': {
+    name: 'GV Nyflex Expedition Spin スノーシュー',
+    description:
+      'カナダのメーカー GV の大人用スノーシューで、同社が初めてヨーロッパ市場向けに設計したモデルです。フレームはコンポジット製、靴のサイズ 37〜46 に対応し、締まった雪の上では 27〜105 kg を支えます。',
+    specs: [
+      '71 x 20 cm',
+      '1.93 kg',
+      'コンポジットフレーム',
+      'EU 37〜46',
+      '締まった雪で 27〜105 kg、深い雪で 27〜68 kg',
+    ],
+    specLabels: [undefined, undefined, undefined, '靴のサイズ', '耐荷重'],
+  },
+  'julbo-shield-m-sunglasses': {
+    name: 'Julbo Shield M サングラス カテゴリー 3',
+    description:
+      '冬の終わりの強い日差しに向けたカテゴリー 3 のサングラス。3 月と 4 月の光が雪に反射する時期のためのものです。フレームは小さめのサイズで、重さは 42 グラムです。',
+    specs: [
+      '42 g',
+      'グレーのフレーム、ピンクの Spectron 3CF レンズ',
+      '3、晴天用',
+    ],
+    specLabels: [undefined, undefined, 'レンズカテゴリー'],
+  },
+  'marttiini-fire-steel': {
+    name: 'マルッティーニ ファイヤースターター',
+    description:
+      'ロヴァニエミのマルッティーニのファイヤースターターです。ロッドもストライカーもしっかり握れる形で、ラーヴ（差し掛け小屋）の焚き火場で白樺の樹皮や火口に火花を飛ばせます。',
+    specs: [
+      'ファイヤースターターのロッドとストライカー',
+    ],
+  },
+  'thermos-king-food-jar-710': {
+    name: 'Thermos Stainless King フードジャー 710 ml',
+    description:
+      '日帰りの外出にスープや温かいポリッジを持っていくための、ステンレス製のフードジャーです。容量 7.1 dl、重さ 470 グラム。ラーヴ（差し掛け小屋）に着いても、お昼はまだ温かいままです。',
+    specs: [
+      '7.1 dl',
+      '188 x 96 mm',
+      '470 g',
+      'ステンレス鋼',
+    ],
+  },
+  'reima-stavanger-overall': {
+    name: 'Reima Stavanger 中綿スノースーツ キッズ',
+    description:
+      'フィンランドのブランド Reima の中綿入りスノースーツです。表地は一部にリサイクル素材を使ったポリアミドにラミネート加工、中綿はリサイクルポリエステル。上下がつながっているので、外で過ごす一日のあいだ、すき間から雪が入りません。',
+    specs: [
+      '表地 リサイクルポリアミド 59 %、ポリアミド 41 %、ポリウレタンラミネート。裏地 リサイクルポリエステル 55 %、ポリエステル 45 %。中綿 リサイクル Repreve ポリエステル 90 %、リサイクルポリエステル 10 %',
+    ],
+  },
+  'reima-kumpula-winter-jacket': {
+    name: 'Reima Kumpula ウィンタージャケット キッズ',
+    description:
+      'とても暖かい子ども用のロング丈ウィンタージャケットで、表地はリサイクルポリエステル 100 % にラミネート加工。冬用パンツと合わせれば、もうスノースーツを着なくなった年長の子どもに向いています。',
+    specs: [
+      '表地 リサイクルポリエステル 100 %、ポリウレタンラミネート。裏地 ポリエステル',
+    ],
+  },
+  'halti-tornio-jr-dx-boots': {
+    name: 'Halti Tornio Jr DX スノーブーツ キッズ',
+    description:
+      'Thinsulate の保温材と防水の DrymaxX メンブレンを備えた子ども用スノーブーツ。遊びにも、ちょっとした用事にも、ハイキングにも使えます。多くの登山靴のソールと違い、寒さで硬くなって滑りやすくなることがありません。',
+    specs: [
+      'Thinsulate 保温材、防水 DrymaxX メンブレン',
+      '幅広',
+    ],
+    specLabels: [undefined, '足型'],
+  },
+  'atomic-four-jr-ski-helmet': {
+    name: 'Atomic Four Jr スキーヘルメット キッズ',
+    description:
+      'ショップによると、Atomic の Holo Core 構造は、スキーヘルメットの規格が求める水準より約 30 % 高い衝撃吸収性があります。取り外せるライナーのおかげでニット帽の上からかぶれ、ライナーは洗濯機で洗えます。',
+    specs: [
+      'In-Mold、Holo Core',
+      '取り外し可能なライナー、洗濯機洗い可',
+    ],
+    specLabels: ['構造', undefined],
+  },
+  'reima-lapanen-wool-mittens': {
+    name: 'Reima Lapanen ウールミトン キッズ',
+    description:
+      'ウール 70 % の子ども用ミトンで、内側はリサイクルポリエステルのフリース裏地です。ウールは湿っても暖かいままです。そしてミトンには、どうしても雪が入るものです。',
+    specs: [
+      '表地 ウール 70 %、ポリアミド 30 %。裏地 リサイクルポリエステルのフリース',
+    ],
+  },
+  'reima-starrie-balaclava': {
+    name: 'Reima Starrie バラクラバ 幼児用',
+    description:
+      '幼児用のメリノウールのバラクラバで、裏地はコットン、耳の部分には防風カバーが付いています。風のある日、スノースーツのフードの下で頬と首を覆います。',
+    specs: [
+      'メリノウール、コットン裏地、防風イヤーカバー',
+    ],
+  },
+  'north-outdoor-sensitive-jr-overall': {
+    name: 'ノースアウトドア Sensitive 225 メリノ ベースレイヤー オールインワン キッズ',
+    description:
+      'オウルのノースアウトドアが作る、上下一体のベースレイヤーです。外側は暖かいメリノ、肌側は柔らかい竹由来のビスコースなので、チクチクしません。フラットな縫い目とあご下のファスナーガードで、ほかの服の下に一日中着ていても快適です。',
+    specs: [
+      'メリノウール、ビスコース、ポリアミド、肌側は竹由来のビスコース',
+      'ブラック',
+    ],
+  },
+  'north-outdoor-all-day-socks-jr': {
+    name: 'ノースアウトドア All Day ボーダー メリノソックス キッズ',
+    description:
+      'ミュールシングフリーのメリノを使った、ボーダー柄の子ども用ソックスで、ブーツの中でずれません。2 足あると安心です。1 足を履いているあいだに、もう 1 足を乾かしておけます。',
+    specs: [
+      'ミュールシングフリーのメリノウール、ポリアミド、ポリエステル',
+      'ブラックとオフホワイト',
+    ],
+  },
 }

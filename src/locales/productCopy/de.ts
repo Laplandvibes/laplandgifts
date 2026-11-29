@@ -2789,4 +2789,298 @@ export const PRODUCT_COPY_DE: ProductCopyMap = {
     ],
     specLabels: [undefined, 'Motiv', 'EAN'],
   },
+  // ── Varusteet Lappiin (gear), 29.11.2026 ──
+  'salomon-sentry-pro-otg-goggles': {
+    name: 'Salomon Sentry Pro OTG Skibrille',
+    description:
+      'Gebaut für das Tragen über einer Korrekturbrille, sodass Sie auf der Piste Ihre eigene Brille darunter aufbehalten können. Die Scheibe Sigma Green hat Filterkategorie 2, die der Shop für leicht bewölkte Tage angibt.',
+    specs: [
+      '135 g',
+      'Scheibe Sigma Green',
+      '2, leicht bewölkt',
+      'Ja (OTG)',
+    ],
+    specLabels: [undefined, undefined, 'Filterkategorie', 'Für Brillenträger'],
+  },
+  'smith-blazer-ski-goggles': {
+    name: 'Smith Blazer Skibrille',
+    description:
+      'Eine selbsttönende Scheibe, die zwischen Kategorie 1 und Kategorie 2 wechselt. So reicht eine einzige Brille für einen trüben Nachmittag und eine hellere Phase auf derselben Abfahrt.',
+    specs: [
+      'Schwarz',
+      '1 bis 2, selbsttönend',
+    ],
+    specLabels: [undefined, 'Filterkategorie'],
+  },
+  'salomon-pioneer-3-ski-helmet': {
+    name: 'Salomon Pioneer 3 Skihelm',
+    description:
+      'Ein Skihelm von Salomon mit Einstellrad für die Feinanpassung der Passform, 430 Gramm. Einen Helm können Sie auch im Skigebiet leihen, aber Ihr eigener ist schon auf Ihren Kopf eingestellt.',
+    specs: [
+      '430 g',
+    ],
+  },
+  'smith-rodeo-mips-ski-helmet': {
+    name: 'Smith Rodeo MIPS Skihelm',
+    description:
+      'Ein Helm für Erwachsene mit MIPS-Schicht, die bei einem schrägen Aufprall die Rotationskräfte verringert. Auf der Piste gibt es keine Belüftung zu verstellen, und laut Shop sieht er auch nach einer Saison noch nicht abgenutzt aus.',
+    specs: [
+      'MIPS gegen Rotationskräfte',
+    ],
+    specLabels: ['Schutz'],
+  },
+  'devold-expedition-zip-neck-men': {
+    name: 'Devold Expedition Merino 235 Zip-Neck-Shirt, Herren',
+    description:
+      'Eine dicke Merinoschicht mit 235 g/m² für richtige Kälte: innen feine Merinowolle mit 18,7 Mikron, außen Merino mit 10 % Polyamid. Das ist die Schicht direkt auf der Haut, die Safarianbieter nicht verleihen.',
+    specs: [
+      'Innen 100 % Merinowolle, 18,7 Mikron. Außen 90 % Merinowolle, 20,5 Mikron, und 10 % Polyamid',
+      'Stoff 235 g/m²',
+    ],
+  },
+  'devold-expedition-zip-neck-women': {
+    name: 'Devold Expedition Merino 235 Zip-Neck-Shirt, Damen',
+    description:
+      'Der Damenschnitt von Devolds dickem Expedition-Zip-Neck-Shirt: 235 g/m² Merino mit feiner Faser von 18,7 Mikron auf der Haut. Tragen Sie es unter dem Overall, den Ihnen die Huskyfarm leiht, nicht anstelle davon.',
+    specs: [
+      'Innen 100 % Merinowolle, 18,7 Mikron. Außen 90 % Merinowolle, 20,5 Mikron, und 10 % Polyamid',
+      'Stoff 235 g/m²',
+    ],
+  },
+  'stanley-classic-bottle-094': {
+    name: 'Stanley Legendary Classic Isolierflasche 0,94 l',
+    description:
+      'Eine Isolierflasche aus Edelstahl mit 0,94 Liter Inhalt: genug Heißes zum Trinken für ein langes Warten auf Polarlichter oder einen Tag auf Skiern. Sie wiegt 693 Gramm und ist gebaut, um Stöße wegzustecken.',
+    specs: [
+      '9,4 dl',
+      '30,8 x 9,2 cm',
+      '693 g',
+      'Edelstahl',
+    ],
+  },
+  'petzl-tikka-core-headlamp': {
+    name: 'Petzl Tikka Core Stirnlampe 450 lm',
+    description:
+      '450 Lumen, drei Helligkeitsstufen und ein Rotlicht, das Ihre Nachtsicht erhält, während Sie den Himmel beobachten. Wiederaufladbar, und sie läuft auch mit AAA-Batterien, falls der Akku in der Kälte schwächelt.',
+    specs: [
+      '84 g',
+      'Bis zu 450 lm',
+      'Bis zu 75 m',
+      'Akku oder AAA-Batterien',
+    ],
+    specLabels: [undefined, 'Leuchtkraft', 'Leuchtweite', 'Stromversorgung'],
+  },
+  'black-diamond-storm-headlamp': {
+    name: 'Black Diamond Storm Stirnlampe',
+    description:
+      '550 Lumen und ein Lichtkegel, der 137 Meter weit reicht, dazu vier Lichtfarben. Wiederaufladbar und 102 Gramm leicht, für den Weg von der Hütte zur Sauna an einem Abend in der Polarnacht.',
+    specs: [
+      '102 g',
+      'Bis zu 550 lm',
+      'Bis zu 137 m',
+      '4 bis 70 h je nach Modus',
+    ],
+    specLabels: [undefined, 'Leuchtkraft', 'Leuchtweite', 'Leuchtdauer'],
+  },
+  'thaw-rc-handwarmer-10k': {
+    name: 'Thaw wiederaufladbarer Handwärmer mit Licht, 10.000 mAh',
+    description:
+      'Heizt auf beiden Seiten auf 45, 50 oder 60 °C, sodass Sie ihn zwischen den Handflächen halten können. Er dient auch als Taschenlampe, und sein Akku mit 10.000 mAh als Powerbank für das Handy.',
+    specs: [
+      '45, 50 und 60 °C',
+      '10000 mAh, auch als Powerbank',
+    ],
+    specLabels: ['Heizstufen', 'Akku'],
+  },
+  'kaps-alu-super-insoles': {
+    name: 'Kaps Alu Super Thermo-Einlegesohlen',
+    description:
+      'Wintereinlegesohlen mit isolierendem Polyethylenschaum unter dem Oberstoff und einer Aluminiumschicht ganz unten, die die Wärme zum Fuß zurückwirft. Sie sind normal dick, die Stiefel werden also nicht enger.',
+    specs: [
+      'Wärmespeichernder Oberstoff, isolierender Polyethylenschaum, wärmereflektierende Aluminiumschicht',
+    ],
+  },
+  'fjallraven-nordic-heater-hat': {
+    name: 'Fjällräven Nordic Heater Trappermütze',
+    description:
+      'Eine Trappermütze für richtigen Frost: Kunstfell am Schirm, an den Ohrenklappen und am Innenrand, dazu große Klappen, die sich unter dem Kinn schließen lassen, wenn der Wind auffrischt. Kleine Öffnungen über den Ohren sorgen dafür, dass Sie den Guide hören.',
+    specs: [
+      'Wind- und wasserdichter Oberstoff, gefüttert mit Kunstfell Arctic Fur aus 100 % Acryl',
+      'Schwarz',
+    ],
+  },
+  'halti-kenai-mid-2-spike-women': {
+    name: 'Halti Kenai Mid 2 DX Spike Winterschuhe, Damen',
+    description:
+      'Knöchelhohe, wasserdichte Winterschuhe mit Stahlspikes für vereiste Dorfstraßen und festgetretenen Schnee. DrymaxX-Membran, warmes Textilfutter und eine Dämpfung für lange Spaziergänge.',
+    specs: [
+      'Obermaterial aus recyceltem Softshell mit wasserdichter DrymaxX-Membran, warmes Textilfutter',
+      'GripmaxX Spike mit Stahlspikes',
+      'Breit',
+    ],
+    specLabels: [undefined, 'Sohle', 'Leisten'],
+  },
+  'icebug-moen-bugrip': {
+    name: 'Icebug Moen BUGrip Winterschuhe mit Spikes',
+    description:
+      'Warme, mit Fleece gefütterte Winterschuhe mit BUGrip-Stahlspikes mit Hartmetallspitze, die sich auf hartem Untergrund teilweise in die Sohle zurückdrücken. Das Obermaterial aus recyceltem Ripstop ist wasserabweisend, hat aber keine wasserdichte Membran.',
+    specs: [
+      'Obermaterial 100 % recyceltes Ripstop-Polyester, wasserabweisend, keine wasserdichte Membran. Fleecefutter',
+      'BUGrip, Stahlspikes mit Hartmetallspitze, die sich dem Untergrund anpassen',
+    ],
+    specLabels: [undefined, 'Spikes'],
+  },
+  'devisys-studded-ice-grips': {
+    name: 'Devisys Schuhspikes',
+    description:
+      'Spikes zum Umschnallen: Ein Riemen hält sie am Absatz der Schuhe, die Sie ohnehin tragen. So haben Sie Halt auf vereisten Straßen, ohne neue Schuhe zu kaufen.',
+    specs: [
+      'Riemen um den Absatz',
+    ],
+    specLabels: ['Befestigung'],
+  },
+  'clr-sports-reflective-bands': {
+    name: 'CLR Sports Reflektorbänder, 2 Stück',
+    description:
+      'Zwei elastische Bänder mit reflektierender Oberfläche aus echtem 3M Scotchlite, für Arm oder Knöchel. In Dörfern gibt es weniger Straßenlaternen als in der Stadt, und einen Reflektor sieht ein Autofahrer schon von Weitem.',
+    specs: [
+      '2 Bänder',
+      '35 x 5 cm geöffnet',
+      'Reflektierende Oberfläche aus 3M Scotchlite, Klettverschluss',
+    ],
+  },
+  'savotta-kahakka-15': {
+    name: 'Savotta Kahakka 15 Tagesrucksack',
+    description:
+      'Ein 15-Liter-Tagesrucksack von Savotta aus robustem Cordura 1000D mit Rollverschluss. Er hat Handgepäckgröße, fliegt also mit und trägt dann beim Tagesausflug die Isolierflasche.',
+    specs: [
+      '15 l',
+      '42,5 x 25 x 15 cm',
+      '1000 g',
+      'Cordura 1000D und 500D',
+    ],
+  },
+  'fjallraven-kanken-16': {
+    name: 'Fjällräven Kånken Rucksack 16 l',
+    description:
+      'Der schwedische Klassiker, gefertigt seit 1978: 16 Liter, 300 Gramm und Handgepäckgröße. Platz für eine zusätzliche Schicht, Fäustlinge und einen Snack an einem Tag im Schnee.',
+    specs: [
+      '16 l',
+      '38 x 27 x 13 cm',
+      '300 g',
+    ],
+  },
+  'gv-nyflex-expedition-snowshoes': {
+    name: 'GV Nyflex Expedition Spin Schneeschuhe',
+    description:
+      'Schneeschuhe für Erwachsene vom kanadischen Hersteller GV, dessen erstes für den europäischen Markt entwickeltes Modell. Sie haben einen Rahmen aus Verbundwerkstoff, passen für Schuhgröße 37 bis 46 und tragen 27 bis 105 kg auf festem Schnee.',
+    specs: [
+      '71 x 20 cm',
+      '1,93 kg',
+      'Rahmen aus Verbundwerkstoff',
+      'EU 37 bis 46',
+      '27 bis 105 kg auf festem Schnee, 27 bis 68 kg im Tiefschnee',
+    ],
+    specLabels: [undefined, undefined, undefined, 'Schuhgröße', 'Tragfähigkeit'],
+  },
+  'julbo-shield-m-sunglasses': {
+    name: 'Julbo Shield M Sonnenbrille, Kategorie 3',
+    description:
+      'Eine Brille der Kategorie 3 für die helle Sonne des Spätwinters, wenn das Licht im März und April vom Schnee zurückstrahlt. Kleinere Rahmengröße, 42 Gramm.',
+    specs: [
+      '42 g',
+      'Grauer Rahmen, pinkfarbenes Glas Spectron 3CF',
+      '3, sonniges Wetter',
+    ],
+    specLabels: [undefined, undefined, 'Filterkategorie'],
+  },
+  'marttiini-fire-steel': {
+    name: 'Marttiini Feuerstahl',
+    description:
+      'Ein Feuerstahl von Marttiini aus Rovaniemi: Sie nehmen Stab und Schaber fest in die Hand und schlagen an der Feuerstelle am Unterstand einen Funkenregen auf Birkenrinde oder Zunder.',
+    specs: [
+      'Feuerstahlstab und Schaber',
+    ],
+  },
+  'thermos-king-food-jar-710': {
+    name: 'Thermos Stainless King Speisegefäß 710 ml',
+    description:
+      'Ein Speisegefäß aus Edelstahl für Suppe oder heißen Porridge auf dem Tagesausflug: 710 ml und 470 Gramm. Am Unterstand ist das Mittagessen noch warm.',
+    specs: [
+      '7,1 dl',
+      '188 x 96 mm',
+      '470 g',
+      'Edelstahl',
+    ],
+  },
+  'reima-stavanger-overall': {
+    name: 'Reima Stavanger Winteroverall, Kinder',
+    description:
+      'Ein wattierter Winteroverall der finnischen Marke Reima, mit laminiertem Obermaterial aus teilweise recyceltem Polyamid und einer Füllung aus recyceltem Polyester. Weil er ganz aus einem Stück ist, findet der Schnee den ganzen Tag draußen keine Lücke, um hineinzukommen.',
+    specs: [
+      'Obermaterial 59 % recyceltes Polyamid, 41 % Polyamid, Polyurethan-Laminat. Futter 55 % recyceltes Polyester, 45 % Polyester. Füllung 90 % recyceltes Repreve-Polyester, 10 % recyceltes Polyester',
+    ],
+  },
+  'reima-kumpula-winter-jacket': {
+    name: 'Reima Kumpula Winterjacke, Kinder',
+    description:
+      'Eine sehr warme, lange Winterjacke für Kinder mit laminiertem Obermaterial aus 100 % recyceltem Polyester. Zusammen mit einer Winterhose passt sie zu einem älteren Kind, das keinen Overall mehr trägt.',
+    specs: [
+      'Obermaterial 100 % recyceltes Polyester mit Polyurethan-Laminat. Futter Polyester',
+    ],
+  },
+  'halti-tornio-jr-dx-boots': {
+    name: 'Halti Tornio Jr DX Winterstiefel, Kinder',
+    description:
+      'Winterstiefel für Kinder mit Thinsulate-Isolierung und wasserdichter DrymaxX-Membran, zum Spielen, für Besorgungen und Wanderungen. Anders als viele Wandersohlen wird diese Sohle bei Kälte nicht hart und rutschig.',
+    specs: [
+      'Thinsulate-Isolierung, wasserdichte DrymaxX-Membran',
+      'Breit',
+    ],
+    specLabels: [undefined, 'Leisten'],
+  },
+  'atomic-four-jr-ski-helmet': {
+    name: 'Atomic Four Jr Skihelm, Kinder',
+    description:
+      'Die Bauweise Holo Core von Atomic dämpft Stöße laut Shop etwa 30 % besser, als es die Normen für Skihelme verlangen. Das Innenfutter lässt sich herausnehmen, damit der Helm über eine Mütze passt, und es ist maschinenwaschbar.',
+    specs: [
+      'In-Mold, Holo Core',
+      'Herausnehmbares Innenfutter, maschinenwaschbar',
+    ],
+    specLabels: ['Bauweise', undefined],
+  },
+  'reima-lapanen-wool-mittens': {
+    name: 'Reima Lapanen Wollfäustlinge, Kinder',
+    description:
+      'Fäustlinge für Kinder aus 70 % Wolle mit Fleecefutter aus recyceltem Polyester. Wolle wärmt auch dann noch, wenn sie feucht wird, und Schnee gerät früher oder später in jeden Fäustling.',
+    specs: [
+      'Obermaterial 70 % Wolle, 30 % Polyamid. Futter Fleece aus recyceltem Polyester',
+    ],
+  },
+  'reima-starrie-balaclava': {
+    name: 'Reima Starrie Schlupfmütze, Kleinkinder',
+    description:
+      'Eine Schlupfmütze aus Merinowolle für Kleinkinder, mit Baumwollfutter und winddichtem Ohrenschutz. Sie hält Wangen und Hals unter der Kapuze des Overalls bedeckt, wenn der Wind auffrischt.',
+    specs: [
+      'Merinowolle, Baumwollfutter, winddichter Ohrenschutz',
+    ],
+  },
+  'north-outdoor-sensitive-jr-overall': {
+    name: 'North Outdoor Sensitive 225 Merino-Unterziehoverall, Kinder',
+    description:
+      'Eine einteilige Basisschicht von North Outdoor aus Oulu: außen wärmende Merinowolle, auf der Haut weiche Bambusviskose, damit nichts kratzt. Flache Nähte und eine Reißverschlussgarage unter dem Kinn sorgen dafür, dass sie sich den ganzen Tag unter weiteren Schichten angenehm trägt.',
+    specs: [
+      'Merinowolle, Viskose und Polyamid, Bambusviskose auf der Haut',
+      'Schwarz',
+    ],
+  },
+  'north-outdoor-all-day-socks-jr': {
+    name: 'North Outdoor All Day gestreifte Merinosocken, Kinder',
+    description:
+      'Gestreifte Kindersocken aus mulesingfreier Merinowolle, die im Stiefel nicht verrutschen. Zwei Paar sind eine gute Idee: eines an den Füßen, eines zum Trocknen.',
+    specs: [
+      'Mulesingfreie Merinowolle, Polyamid, Polyester',
+      'Schwarz und Naturweiß',
+    ],
+  },
 }

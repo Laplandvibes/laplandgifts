@@ -193,6 +193,21 @@ export const PARTNERS: Record<string, Partner> = {
     shipsTo: 'worldwide',
     verifiedAt: '2026-08-01',
   },
+  // Sama kauppa, EU-toimitus (29.11.2026). Osa merkeistä (Salomon, Stanley, Petzl, Black Diamond, Thaw, Kaps)
+  // toimitetaan kaupan omalla tuotesivulla vain EU:hun ja lähimaihin: JSON-LD:n "does_not_ship"-lista sulkee pois
+  // 57–61 maata, Britannia ja Yhdysvallat mukaan lukien. Worldwide + 60 poikkeusta näkyisi kortissa muodossa
+  // "maailmanlaajuisesti, 60 poikkeusta", joten nämä tuotteet ovat tällä EU-rivillä. Salomon ja Stanley menevät
+  // myös Norjaan (Salomon lisäksi Britanniaan ja Sveitsiin): vyöhyke 'eu' aliarvioi niiden toimituksen, ei liioittele.
+  // Sama Worker-reitti ja sama Adtraction-ohjelma kuin yllä; hintaluku lukee sivun JSON-LD:n kuten yllä.
+  scandinavianoutdooreu: {
+    id: 'scandinavianoutdooreu',
+    name: 'Scandinavian Outdoor',
+    network: 'adtraction',
+    baseUrl: 'https://scandinavianoutdoor.fi',
+    workerRoute: 'scandinavianoutdoor',
+    shipsTo: 'eu',
+    verifiedAt: '2026-11-29',
+  },
   pentik: {
     id: 'pentik',
     name: 'Pentik',

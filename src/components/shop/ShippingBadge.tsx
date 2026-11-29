@@ -37,19 +37,33 @@ export default function ShippingBadge({
   // "Toimitus maailmanlaajuisesti, pl. 3 maata" on itsensä kanssa ristiriidassa,
   // "Koko maailma, pl. 3 maata" ei ole. Maiden nimet tulevat merkinnän alle.
   const base = size === 'sm' || exceptCount > 0 ? short : long
-  const label = exceptCount > 0 ? t.exceptShort(base, exceptCount) : base
+  // Luku ja sana pysyvät yhdessä ("pl. 1 maa", ei "pl. 1 / maa"): viimeinen väli on sitova.
+  // Ranskan "UE uniquement, 2 exceptions" on korttikoossa 3 px liian pitkä myös 10 px:llä; kortissa
+  // pelkkä "UE" (tuotesivulla koko teksti). Muut kielet mahtuvat sellaisinaan.
+  const cardBase = size === 'sm' && exceptCount > 0 && lang === 'fr' && zone === 'eu' ? 'UE' : base
+  const raw = exceptCount > 0 ? t.exceptShort(cardBase, exceptCount) : base
+  const cut = exceptCount > 0 ? raw.lastIndexOf(' ') : -1
+  const label = cut > 0 ? `${raw.slice(0, cut)}\u00a0${raw.slice(cut + 1)}` : raw
   const Icon = zone === 'worldwide' && exceptCount === 0 ? Globe : Truck
+  // 🔴 Korttikoon poikkeusmerkki yhdelle riville (29.11.2026, Varusteet Lappiin): 390 px:n kahden palstan
+  // kortissa merkille on 147 px, ja "Koko maailma, pl. 1 maa" + kuvake + reunat vei 154 px, joten merkki
+  // rivittyi kahdelle riville ("pl. 1 / maa"). Kuvake pois ja 10 px: mitattu yhdelle riville kaikilla
+  // 12 kielellä 390 px:stä ylöspäin (pisin es "Todo el mundo, 1 excepción" 129/135 px). Huomioväri kertoo rajauksen.
+  const compact = size === 'sm' && exceptCount > 0
   const tone =
     zone === 'worldwide' && exceptCount === 0
       ? 'bg-card text-muted border-line'
       : 'bg-amber/10 text-gray border-amber/40'
-  const scale =
-    size === 'sm' ? 'gap-1 px-2 py-0.5 text-[11px]' : 'gap-1.5 px-2.5 py-1 text-xs'
+  const scale = compact
+    ? 'px-1.5 py-0.5 text-[10px]'
+    : size === 'sm'
+      ? 'gap-1 px-2 py-0.5 text-[11px]'
+      : 'gap-1.5 px-2.5 py-1 text-xs'
   return (
     <span
       className={`inline-flex max-w-full items-center rounded-full border font-medium [overflow-wrap:anywhere] ${scale} ${tone}`}
     >
-      <Icon className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+      {!compact && <Icon className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />}
       {label}
     </span>
   )

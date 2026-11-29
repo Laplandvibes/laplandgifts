@@ -346,5 +346,92 @@
         "samaKuinKesa": true
       }
     }
+  },
+  "gear": {
+    "route": "/gear",
+    "line": "Clothing and gear for a Lapland trip",
+    "kaudet": {
+      "summer": {
+        "hero": "/images/cat-gear.webp",
+        "bytes": 144869,
+        "sha256": "b49cf9877d656642df04e38a2c19152e21763c54411a46a4ea2fda2d1c500dff",
+        "heroSha": "836c725d8e4ed6c0",
+        "bandH": 168,
+        "photoPct": 73.3,
+        "ink": 18519,
+        "inkBox": [
+          354,
+          28,
+          845,
+          132
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 5.06,
+        "accentMed": 5.06,
+        "whiteP10": 17.08,
+        "whiteMed": 17.08,
+        "mean": 104.2,
+        "centerSq": 122.1,
+        "photoRegion": 127.8,
+        "photoRegionRef": 127.8,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "size": 74,
+          "lines": 1,
+          "ts": 30,
+          "tagW": 493,
+          "fits": true,
+          "bandH": 168
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": []
+      },
+      "winter": {
+        "hero": "/images/cat-gear.webp",
+        "bytes": 144869,
+        "sha256": "b49cf9877d656642df04e38a2c19152e21763c54411a46a4ea2fda2d1c500dff",
+        "heroSha": "836c725d8e4ed6c0",
+        "bandH": 168,
+        "photoPct": 73.3,
+        "ink": 18519,
+        "inkBox": [
+          354,
+          28,
+          845,
+          132
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 5.06,
+        "accentMed": 5.06,
+        "whiteP10": 17.08,
+        "whiteMed": 17.08,
+        "mean": 104.2,
+        "centerSq": 122.1,
+        "photoRegion": 127.8,
+        "photoRegionRef": 127.8,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "size": 74,
+          "lines": 1,
+          "ts": 30,
+          "tagW": 493,
+          "fits": true,
+          "bandH": 168
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": [],
+        "samaKuinKesa": true
+      }
+    }
   }
 }

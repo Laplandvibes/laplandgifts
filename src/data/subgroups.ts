@@ -3,6 +3,7 @@ import type { Lang } from '../i18n/useLang'
 import type { ThemeId } from './themes'
 import { PRODUCTS } from './products'
 import type { Product } from './types'
+import { GEAR_CROSS } from './gear'
 
 /**
  * Kategorian sisäinen ryhmittely.
@@ -52,6 +53,9 @@ export const SUBGROUP_ORDER: Record<CategoryId, SubgroupId[]> = {
   // yhden ryhmän otsikkoa ei koskaan näytetä; rivi on olemassa jotta
   // subgroups.test.ts:n kartta- ja nimivahdit kattavat myös nämä tuotteet.
   experiences: ['vouchers'],
+  // Varusteet Lappiin (29.11.2026): hyllyt käytön mukaan, järjestys = mitä retkiyritykset eivät lainaa ensin.
+  // Toisten kategorioiden tuotteet näillä hyllyillä tulevat gear.ts:n GEAR_CROSSista.
+  gear: ['layers', 'cold', 'slopes', 'town', 'trail', 'kids'],
 }
 
 /**
@@ -94,6 +98,13 @@ const LABELS: Record<Lang, Record<SubgroupId, string>> = {
     herbal: 'Herbs and mushrooms',
     oils: 'Oils and elixirs',
     vouchers: 'Experience gift cards',
+    // Varusteet Lappiin (29.11.2026)
+    layers: 'Next to the skin',
+    cold: 'For cold nights',
+    slopes: 'For the slopes',
+    town: 'Village and town',
+    trail: 'On the trail',
+    kids: 'For kids',
   },
   fi: {
     tableware: 'Astiat ja lasi',
@@ -125,6 +136,13 @@ const LABELS: Record<Lang, Record<SubgroupId, string>> = {
     herbal: 'Yrtit ja sienet',
     oils: 'Öljyt ja eliksiirit',
     vouchers: 'Elämyslahjakortit',
+    // Varusteet Lappiin (29.11.2026)
+    layers: 'Ihoa vasten',
+    cold: 'Pakkasyöhön',
+    slopes: 'Rinteeseen',
+    town: 'Kylille ja kaupunkiin',
+    trail: 'Retkelle',
+    kids: 'Lapsille',
   },
   sv: {
     tableware: 'Porslin och glas',
@@ -156,6 +174,13 @@ const LABELS: Record<Lang, Record<SubgroupId, string>> = {
     herbal: 'Örter och svamp',
     oils: 'Oljor och elixir',
     vouchers: 'Presentkort på upplevelser',
+    // Varusteet Lappiin (29.11.2026)
+    layers: 'Närmast huden',
+    cold: 'För kalla nätter',
+    slopes: 'I backen',
+    town: 'I byn och stan',
+    trail: 'På tur',
+    kids: 'För barn',
   },
   de: {
     tableware: 'Geschirr und Glas',
@@ -187,6 +212,13 @@ const LABELS: Record<Lang, Record<SubgroupId, string>> = {
     herbal: 'Kräuter und Pilze',
     oils: 'Öle und Elixiere',
     vouchers: 'Erlebnisgutscheine',
+    // Varusteet Lappiin (29.11.2026)
+    layers: 'Direkt auf der Haut',
+    cold: 'Für kalte Nächte',
+    slopes: 'Für die Piste',
+    town: 'Für Dorf und Stadt',
+    trail: 'Für den Ausflug',
+    kids: 'Für Kinder',
   },
   fr: {
     tableware: 'Vaisselle et verrerie',
@@ -218,6 +250,13 @@ const LABELS: Record<Lang, Record<SubgroupId, string>> = {
     herbal: 'Plantes et champignons',
     oils: 'Huiles et élixirs',
     vouchers: 'Cartes cadeaux d’expériences',
+    // Varusteet Lappiin (29.11.2026)
+    layers: 'À même la peau',
+    cold: 'Pour les nuits glaciales',
+    slopes: 'Pour les pistes',
+    town: 'Au village et en ville',
+    trail: 'En randonnée',
+    kids: 'Pour les enfants',
   },
   es: {
     tableware: 'Vajilla y cristalería',
@@ -249,6 +288,13 @@ const LABELS: Record<Lang, Record<SubgroupId, string>> = {
     herbal: 'Hierbas y hongos',
     oils: 'Aceites y elíxires',
     vouchers: 'Tarjetas de regalo para experiencias',
+    // Varusteet Lappiin (29.11.2026)
+    layers: 'Junto a la piel',
+    cold: 'Para las noches heladas',
+    slopes: 'Para las pistas',
+    town: 'Para el pueblo y la ciudad',
+    trail: 'De excursión',
+    kids: 'Para niños',
   },
   it: {
     tableware: 'Stoviglie e vetro',
@@ -280,6 +326,13 @@ const LABELS: Record<Lang, Record<SubgroupId, string>> = {
     herbal: 'Erbe e funghi',
     oils: 'Oli ed elisir',
     vouchers: 'Buoni regalo per esperienze',
+    // Varusteet Lappiin (29.11.2026)
+    layers: 'A contatto con la pelle',
+    cold: 'Per le notti di gelo',
+    slopes: 'Per le piste',
+    town: 'In paese e in città',
+    trail: 'In escursione',
+    kids: 'Per i bambini',
   },
   'pt-BR': {
     tableware: 'Louças e vidros',
@@ -311,6 +364,13 @@ const LABELS: Record<Lang, Record<SubgroupId, string>> = {
     herbal: 'Ervas e cogumelos',
     oils: 'Óleos e elixires',
     vouchers: 'Vales-presente de experiências',
+    // Varusteet Lappiin (29.11.2026)
+    layers: 'Junto à pele',
+    cold: 'Para as noites geladas',
+    slopes: 'Para as pistas',
+    town: 'Para o vilarejo e a cidade',
+    trail: 'Na trilha',
+    kids: 'Para crianças',
   },
   nl: {
     tableware: 'Servies en glas',
@@ -342,6 +402,13 @@ const LABELS: Record<Lang, Record<SubgroupId, string>> = {
     herbal: 'Kruiden en paddenstoelen',
     oils: 'Oliën en elixers',
     vouchers: 'Belevenisbonnen',
+    // Varusteet Lappiin (29.11.2026)
+    layers: 'Op de huid',
+    cold: 'Voor koude nachten',
+    slopes: 'Voor de piste',
+    town: 'In dorp en stad',
+    trail: 'Op pad',
+    kids: 'Voor kinderen',
   },
   ja: {
     tableware: '食器とガラス',
@@ -373,6 +440,13 @@ const LABELS: Record<Lang, Record<SubgroupId, string>> = {
     herbal: 'ハーブときのこ',
     oils: 'オイルとエリキシル',
     vouchers: '体験ギフトカード',
+    // Varusteet Lappiin (29.11.2026)
+    layers: '肌に近い層',
+    cold: '凍える夜に',
+    slopes: 'ゲレンデに',
+    town: '村と町に',
+    trail: 'トレイルに',
+    kids: '子どもに',
   },
   ko: {
     tableware: '식기와 유리 제품',
@@ -404,6 +478,13 @@ const LABELS: Record<Lang, Record<SubgroupId, string>> = {
     herbal: '허브와 버섯',
     oils: '오일과 엘릭서',
     vouchers: '체험 기프트 카드',
+    // Varusteet Lappiin (29.11.2026)
+    layers: '피부 가까이',
+    cold: '영하의 밤에',
+    slopes: '스키장에서',
+    town: '마을과 시내에서',
+    trail: '트레일에서',
+    kids: '아이들에게',
   },
   'zh-CN': {
     tableware: '餐具与玻璃器皿',
@@ -435,6 +516,13 @@ const LABELS: Record<Lang, Record<SubgroupId, string>> = {
     herbal: '草本与菌菇',
     oils: '油类与草本精华',
     vouchers: '体验礼品卡',
+    // Varusteet Lappiin (29.11.2026)
+    layers: '贴身穿着',
+    cold: '寒冷的夜里',
+    slopes: '滑雪场上',
+    town: '村里和城里',
+    trail: '步道上',
+    kids: '给孩子',
   },
 }
 
@@ -701,6 +789,37 @@ const MAP: Record<string, SubgroupId> = {
   'sk-suomi-drawstring-bag': 'finlandtheme',
   'sk-suomi-braces': 'finlandtheme',
   'sk-suomi-spiky-wig': 'finlandtheme',
+  // gear (Varusteet Lappiin 29.11.2026). Muiden kategorioiden tuotteet näillä hyllyillä: gear.ts GEAR_CROSS.
+  'salomon-sentry-pro-otg-goggles': 'slopes',
+  'smith-blazer-ski-goggles': 'slopes',
+  'salomon-pioneer-3-ski-helmet': 'slopes',
+  'smith-rodeo-mips-ski-helmet': 'slopes',
+  'devold-expedition-zip-neck-men': 'layers',
+  'devold-expedition-zip-neck-women': 'layers',
+  'stanley-classic-bottle-094': 'cold',
+  'petzl-tikka-core-headlamp': 'cold',
+  'black-diamond-storm-headlamp': 'cold',
+  'thaw-rc-handwarmer-10k': 'cold',
+  'kaps-alu-super-insoles': 'cold',
+  'fjallraven-nordic-heater-hat': 'cold',
+  'halti-kenai-mid-2-spike-women': 'town',
+  'icebug-moen-bugrip': 'town',
+  'devisys-studded-ice-grips': 'town',
+  'clr-sports-reflective-bands': 'town',
+  'savotta-kahakka-15': 'trail',
+  'fjallraven-kanken-16': 'trail',
+  'gv-nyflex-expedition-snowshoes': 'trail',
+  'julbo-shield-m-sunglasses': 'trail',
+  'marttiini-fire-steel': 'trail',
+  'thermos-king-food-jar-710': 'trail',
+  'reima-stavanger-overall': 'kids',
+  'reima-kumpula-winter-jacket': 'kids',
+  'halti-tornio-jr-dx-boots': 'kids',
+  'atomic-four-jr-ski-helmet': 'kids',
+  'reima-lapanen-wool-mittens': 'kids',
+  'reima-starrie-balaclava': 'kids',
+  'north-outdoor-sensitive-jr-overall': 'kids',
+  'north-outdoor-all-day-socks-jr': 'kids',
 }
 
 export function subgroupOf(slug: string): SubgroupId {
@@ -737,7 +856,9 @@ export function groupProducts(
   const order = SUBGROUP_ORDER[category] ?? []
   const buckets = new Map<SubgroupId, Product[]>()
   for (const p of products) {
-    const g = subgroupOf(p.slug)
+    // Varusteiden sivulla toisen kategorian tuote (Haltin laskettelutakki, kuksa) menee käyttöhyllyyn,
+    // ei brändihyllyynsä: sama tuote, eri sivu, eri kysymys.
+    const g = category === 'gear' && p.category !== 'gear' ? GEAR_CROSS[p.slug] ?? subgroupOf(p.slug) : subgroupOf(p.slug)
     if (!buckets.has(g)) buckets.set(g, [])
     buckets.get(g)!.push(p)
   }
@@ -775,6 +896,12 @@ const NOTES: Record<Lang, Partial<Record<SubgroupId, string>>> = {
     novelties: 'New at Suomikauppa in August 2026: Fazer\'s latest, taken from the shop\'s own new arrivals list.',
     savoury: 'Reindeer jerky and preserves. Meat cannot be posted outside the EU, so delivery stops at the EU border.',
     drinks: 'Nordqvist teas blended in Nurmijärvi, a Moomin tea among them, and Paulig coffee.',
+    layers: 'A tour company usually lends the overall, boots and mittens for the tour, and often wool socks too. You bring the base layer under them yourself, and the wool socks and thin gloves for the rest of the trip.',
+    cold: 'Waiting for the northern lights means standing still. Warm hands, a hot drink and a headlamp with a red light make the wait easier.',
+    slopes: 'Skis and helmets can be rented at the resort. Goggles that fit your own face, or go over your glasses, are worth bringing.',
+    town: 'Village roads get icy, and villages have fewer street lights than towns. Put studs or grips on your shoes, and carry a reflector for the walk back in the dark.',
+    trail: 'A day pack, soup in a food jar and a kuksa for coffee at the lean-to. Snowshoes take you into the forest off the packed trail.',
+    kids: 'Children get cold faster than adults and stay out in the snow longer. A one-piece overall, a merino layer under it and mittens that stay warm when damp.',
   },
   fi: {
     specialties: 'Makuja, joita ulkosuomalaiset kaipaavat: lakkahillo, metsämarjat, oikea ruisleipä.',
@@ -783,6 +910,12 @@ const NOTES: Record<Lang, Partial<Record<SubgroupId, string>>> = {
     novelties: 'Suomikaupan elokuun 2026 uutuudet: Fazerin tuoreimmat, poimittu kaupan omasta uutuuslistasta.',
     savoury: 'Poron kuivalihaa ja säilykkeitä. Lihaa ei saa postittaa EU:n ulkopuolelle, joten toimitus päättyy EU:n rajalle.',
     drinks: 'Nordqvistin Nurmijärvellä sekoitetut teet, joukossa Muumi-tee, sekä Pauligin kahvi.',
+    layers: 'Safariyritys lainaa yleensä haalarin, talvikengät ja lapaset retken ajaksi, usein myös villasukat. Kerraston niiden alle tuot itse, samoin villasukat ja ohuet sormikkaat muille matkapäiville.',
+    cold: 'Revontulten odotus on paikallaan seisomista. Odotusta helpottavat lämpimät kädet, kuuma juoma ja punavaloinen otsalamppu.',
+    slopes: 'Sukset ja kypärän voi vuokrata hiihtokeskuksesta. Omiin kasvoihin tai silmälasien päälle sopivat laskettelulasit kannattaa tuoda itse.',
+    town: 'Kylissä tiet ovat usein jäisiä, ja katuvaloja on vähemmän kuin kaupungissa. Kenkiin nastat tai liukuesteet ja mukaan heijastin pimeälle paluumatkalle.',
+    trail: 'Päiväreppu, keittoa ruokatermoksessa ja kuksa laavukahville. Lumikengillä pääsee tampatulta polulta metsään.',
+    kids: 'Lapsi palelee aikuista nopeammin ja viihtyy lumessa pidempään. Toppahaalari, merinokerros sen alle ja lapaset, jotka lämmittävät kostuneinakin.',
   },
   sv: {
     specialties: 'Smaker som utlandsfinländare saknar: hjortronsylt, skogsbär, finskt rågbröd.',
@@ -791,6 +924,12 @@ const NOTES: Record<Lang, Partial<Record<SubgroupId, string>>> = {
     novelties: 'Nytt hos Suomikauppa i augusti 2026: Fazers senaste, hämtade från butikens egen nyhetslista.',
     savoury: 'Torkat renkött och sylt. Kött får inte skickas utanför EU, så leveransen stannar vid EU:s gräns.',
     drinks: 'Nordqvists teer, blandade i Nurmijärvi, bland dem ett Moomin-te, och kaffe från Paulig.',
+    layers: 'Safariföretaget lånar i regel ut overall, kängor och tumvantar för turen, ofta även ullsockor. Underställ att ha under dem tar du med själv, liksom ullsockor och tunna handskar för resans övriga dagar.',
+    cold: 'Att vänta på norrsken är att stå still. Varma händer, något varmt att dricka och en pannlampa med rött ljus gör väntan lättare.',
+    slopes: 'Skidor och hjälmar går att hyra på skidorten. Skidglasögon som passar ditt eget ansikte, eller går att ha utanpå glasögonen, är värda att ta med.',
+    town: 'Byvägarna blir isiga, och i byarna finns färre gatlyktor än i stan. Ha dubbar eller halkskydd på skorna och en reflex med dig för promenaden tillbaka i mörkret.',
+    trail: 'En dagsryggsäck, soppa i en mattermos och en kåsa för kaffet vid vindskyddet. Med snöskor kommer du in i skogen, bort från den upptrampade stigen.',
+    kids: 'Barn fryser fortare än vuxna och trivs längre ute i snön. En heloverall, ett merinolager under den och vantar som håller värmen även när de har blivit fuktiga.',
   },
   de: {
     specialties: 'Was Finnen im Ausland vermissen: Moltebeerenkonfitüre, Waldbeeren, finnisches Roggenbrot.',
@@ -799,6 +938,12 @@ const NOTES: Record<Lang, Partial<Record<SubgroupId, string>>> = {
     novelties: 'Neu bei Suomikauppa im August 2026: die neuesten Produkte von Fazer, aus der Neuheitenliste des Shops.',
     savoury: 'Rentier-Trockenfleisch und Marmelade. Fleisch darf nicht aus der EU hinaus verschickt werden, deshalb endet die Lieferung an der EU-Grenze.',
     drinks: 'Tees von Nordqvist, gemischt in Nurmijärvi, darunter ein Moomin-Tee, und Kaffee von Paulig.',
+    layers: 'Safarianbieter verleihen für die Tour meist Overall, Stiefel und Fäustlinge, oft auch Wollsocken. Die Funktionsunterwäsche darunter bringen Sie selbst mit, ebenso Wollsocken und dünne Handschuhe für die übrigen Reisetage.',
+    cold: 'Wer auf Polarlichter wartet, steht still. Warme Hände, ein heißes Getränk und eine Stirnlampe mit Rotlicht machen das Warten leichter.',
+    slopes: 'Ski und Helm können Sie im Skigebiet leihen. Eine Skibrille, die zu Ihrem Gesicht passt oder über die eigene Brille geht, bringen Sie am besten selbst mit.',
+    town: 'Dorfstraßen vereisen, und in Dörfern gibt es weniger Straßenlaternen als in der Stadt. Sorgen Sie für Spikes oder Gleitschutz an den Schuhen und nehmen Sie einen Reflektor für den Rückweg im Dunkeln mit.',
+    trail: 'Ein Tagesrucksack, Suppe im Speisegefäß und eine Kuksa für den Kaffee am Unterstand. Mit Schneeschuhen geht es abseits des festgetretenen Pfads in den Wald.',
+    kids: 'Kinder frieren schneller als Erwachsene und bleiben gern länger im Schnee. Ein einteiliger Overall, eine Merinoschicht darunter und Fäustlinge, die auch feucht warm bleiben.',
   },
   fr: {
     specialties: 'Les saveurs qui manquent aux Finlandais à l’étranger : confiture de plaquebière, baies des bois, pain de seigle finlandais.',
@@ -807,6 +952,12 @@ const NOTES: Record<Lang, Partial<Record<SubgroupId, string>>> = {
     novelties: 'Nouveautés chez Suomikauppa en août 2026 : les dernières créations de Fazer, tirées de la liste de nouveautés de la boutique.',
     savoury: 'Viande de renne séchée et confiture. La viande ne peut pas être expédiée hors de l’UE : la livraison s’arrête donc à la frontière de l’UE.',
     drinks: 'Les thés Nordqvist, mélangés à Nurmijärvi, dont un thé Moomin, et le café Paulig.',
+    layers: 'Un prestataire de safaris prête en général la combinaison, les bottes et les moufles pour la sortie, et souvent aussi des chaussettes en laine. La première couche à porter dessous, c’est à vous de l’apporter, tout comme les chaussettes en laine et les gants fins pour le reste du séjour.',
+    cold: 'Attendre les aurores boréales, c’est rester immobile. Des mains réchauffées, une boisson chaude et une lampe frontale à lumière rouge rendent l’attente plus facile.',
+    slopes: 'Skis et casques se louent à la station. Un masque adapté à votre visage, ou qui se porte par-dessus vos lunettes, vaut la peine d’être emporté.',
+    town: 'Les routes de village se couvrent de verglas, et les villages ont moins d’éclairage public que les villes. Équipez vos chaussures de crampons ou d’antidérapants, et prenez un réflecteur pour le retour à pied dans le noir.',
+    trail: 'Un sac à dos de journée, de la soupe dans un porte-aliments isotherme et une kuksa pour le café à l’abri ouvert. Avec des raquettes à neige, vous quittez le sentier damé pour entrer dans la forêt.',
+    kids: 'Les enfants ont froid plus vite que les adultes et restent plus longtemps dans la neige. Une combinaison d’une seule pièce, une couche de mérinos dessous et des moufles qui restent chaudes même humides.',
   },
   es: {
     specialties: 'Sabores que los finlandeses extrañan en el extranjero: mermelada de mora ártica, bayas del bosque, pan de centeno finlandés.',
@@ -815,6 +966,12 @@ const NOTES: Record<Lang, Partial<Record<SubgroupId, string>>> = {
     novelties: 'Novedades de Suomikauppa en agosto de 2026: lo último de Fazer, tomado de la lista de novedades de la propia tienda.',
     savoury: 'Carne seca de reno y mermelada. La carne no puede enviarse fuera de la UE, así que el envío llega solo hasta la frontera de la UE.',
     drinks: 'Tés de Nordqvist, mezclados en Nurmijärvi, entre ellos un té Moomin, y café Paulig.',
+    layers: 'Una empresa de excursiones suele prestar el mono, las botas y las manoplas para la salida, y a menudo también calcetines de lana. La primera capa que va debajo tiene que llevarla usted, igual que los calcetines de lana y los guantes finos para el resto del viaje.',
+    cold: 'Esperar la aurora boreal significa quedarse quieto. Unas manos abrigadas, una bebida caliente y una linterna frontal con luz roja hacen más llevadera la espera.',
+    slopes: 'Los esquís y el casco se pueden alquilar en el centro de esquí. Vale la pena llevar unas gafas de esquí que se ajusten a su cara o que quepan sobre sus lentes.',
+    town: 'Los caminos de pueblo se cubren de hielo, y allí hay menos alumbrado público que en las ciudades. Ponga clavos o antideslizantes en el calzado y lleve algo reflectante para volver a pie en la oscuridad.',
+    trail: 'Una mochila de día, sopa en un termo para comida y una kuksa para el café en el refugio laavu. Con raquetas de nieve puede adentrarse en el bosque, fuera del sendero compactado.',
+    kids: 'Los niños pasan frío antes que los adultos y se quedan más tiempo en la nieve. Un mono de una sola pieza, una capa de merino debajo y manoplas que siguen abrigando aunque estén húmedas.',
   },
   it: {
     specialties: 'I sapori che mancano ai finlandesi all’estero: confettura di mora artica, frutti di bosco, pane di segale finlandese.',
@@ -823,6 +980,12 @@ const NOTES: Record<Lang, Partial<Record<SubgroupId, string>>> = {
     novelties: 'Novità da Suomikauppa ad agosto 2026: le ultime uscite di Fazer, prese dall’elenco delle novità del negozio.',
     savoury: 'Carne di renna essiccata e marmellata. La carne non può essere spedita fuori dall’UE, quindi la consegna si ferma al confine dell’UE.',
     drinks: 'Tè Nordqvist, miscelati a Nurmijärvi, tra cui un tè Moomin, e caffè Paulig.',
+    layers: 'Chi organizza i safari di solito presta tuta, stivali e muffole per l’escursione, e spesso anche calze di lana. Il primo strato da mettere sotto lo porta Lei, come anche le calze di lana e i guanti sottili per il resto del viaggio.',
+    cold: 'Aspettare l’aurora boreale significa stare fermi. Mani riscaldate, una bevanda calda e una lampada frontale con luce rossa rendono l’attesa più facile.',
+    slopes: 'Sci e caschi si noleggiano nella stazione sciistica. Vale invece la pena di portare una maschera adatta al Suo viso, o da indossare sopra gli occhiali.',
+    town: 'Le strade di paese si ghiacciano, e nei paesi ci sono meno lampioni che in città. Metta alle scarpe chiodi o ramponcini e porti un catarifrangente per il ritorno a piedi al buio.',
+    trail: 'Uno zaino da giornata, una zuppa nel portavivande termico e una kuksa per il caffè al riparo aperto. Con le ciaspole si entra nel bosco, fuori dal sentiero battuto.',
+    kids: 'I bambini sentono freddo prima degli adulti e restano più a lungo nella neve. Una tuta intera, uno strato di merino sotto e muffole che restano calde anche da umide.',
   },
   'pt-BR': {
     specialties: 'Sabores de que os finlandeses sentem falta no exterior: geleia de amora-ártica, frutas do bosque, pão de centeio finlandês.',
@@ -831,6 +994,12 @@ const NOTES: Record<Lang, Partial<Record<SubgroupId, string>>> = {
     novelties: 'Novidades da Suomikauppa em agosto de 2026: os lançamentos mais recentes da Fazer, tirados da lista de novidades da própria loja.',
     savoury: 'Carne seca de rena e geleia. Carne não pode ser enviada para fora da UE, então a entrega para na fronteira da UE.',
     drinks: 'Chás da Nordqvist, misturados em Nurmijärvi, entre eles um chá Moomin, e café Paulig.',
+    layers: 'A empresa de passeios costuma emprestar o macacão, as botas e as mitenes para o passeio, e muitas vezes também meias de lã. A segunda pele por baixo você leva por conta própria, assim como as meias de lã e as luvas finas para o resto da viagem.',
+    cold: 'Esperar a aurora boreal é ficar parado. Mãos aquecidas, uma bebida quente e uma lanterna de cabeça com luz vermelha deixam a espera mais fácil.',
+    slopes: 'Esquis e capacetes podem ser alugados na estação de esqui. Vale a pena levar óculos de esqui que se ajustem ao seu rosto ou que caibam por cima dos seus óculos de grau.',
+    town: 'As estradas dos vilarejos ficam cobertas de gelo, e lá há menos iluminação pública do que nas cidades. Coloque cravos ou antiderrapantes no calçado e leve algo refletivo para a volta a pé no escuro.',
+    trail: 'Uma mochila de passeio, sopa no pote térmico e uma kuksa para o café no abrigo laavu. Com raquetes de neve, dá para entrar na floresta, fora da trilha compactada.',
+    kids: 'As crianças sentem frio mais rápido que os adultos e ficam mais tempo na neve. Um macacão inteiriço, uma camada de merino por baixo e mitenes que continuam aquecendo mesmo úmidas.',
   },
   nl: {
     specialties: 'Smaken die Finnen in het buitenland missen: kruipbramenjam, bosvruchten, Fins roggebrood.',
@@ -839,6 +1008,12 @@ const NOTES: Record<Lang, Partial<Record<SubgroupId, string>>> = {
     novelties: 'Nieuw bij Suomikauppa in augustus 2026: het nieuwste van Fazer, uit de lijst met nieuwe producten van de winkel zelf.',
     savoury: 'Gedroogd rendiervlees en jam. Vlees mag niet buiten de EU worden verzonden, dus de levering stopt bij de EU-grens.',
     drinks: 'Thee van Nordqvist, gemengd in Nurmijärvi, waaronder een Moomin-thee, en koffie van Paulig.',
+    layers: 'Een safaribedrijf leent voor de tocht meestal het thermopak, de laarzen en de wanten uit, en vaak ook wollen sokken. De onderkleding daaronder neemt u zelf mee, net als wollen sokken en dunne handschoenen voor de rest van de reis.',
+    cold: 'Wachten op het noorderlicht betekent stilstaan. Warme handen, iets warms te drinken en een hoofdlamp met rood licht maken het wachten makkelijker.',
+    slopes: 'Ski’s en een helm huurt u in het skigebied. Een skibril die goed op uw gezicht aansluit of over uw bril past, is het meenemen waard.',
+    town: 'Dorpswegen worden ijzig, en in dorpen staan minder straatlantaarns dan in de stad. Zorg voor spikes onder uw schoenen, ingebouwd of los, en neem een reflector mee voor de terugweg in het donker.',
+    trail: 'Een dagrugzak, soep in een voedselthermos en een kuksa voor de koffie bij de schuilhut. Met sneeuwschoenen gaat u het bos in, weg van het aangestampte pad.',
+    kids: 'Kinderen krijgen het sneller koud dan volwassenen en blijven langer in de sneeuw. Een overall uit één stuk, een merinolaag eronder en wanten die ook vochtig warm blijven.',
   },
   ja: {
     specialties: '海外に住むフィンランド人が恋しがる味。クラウドベリーのジャム、森のベリー、フィンランドのライ麦パン。',
@@ -847,6 +1022,12 @@ const NOTES: Record<Lang, Partial<Record<SubgroupId, string>>> = {
     novelties: 'Suomikauppa の2026年8月の新商品。ショップの新着リストから選んだ、Fazer の最新作です。',
     savoury: 'トナカイの干し肉とジャム。肉類はEU域外へ発送できないため、お届けはEU域内に限られます。',
     drinks: 'ヌルミヤルヴィでブレンドされるノルドクヴィストのお茶（ムーミンのお茶も）と、Paulig のコーヒー。',
+    layers: 'ツアー会社はたいてい、ツアーのあいだ防寒つなぎ、ブーツ、ミトンを貸してくれます。ウールの靴下まで貸してくれることもよくあります。その下に着るベースレイヤーは自分で用意し、ツアー以外の日のためにウールの靴下と薄手の手袋も持っていきましょう。',
+    cold: 'オーロラを待つ時間は、じっと立っている時間です。温かい手、熱い飲み物、赤色灯の付いたヘッドランプがあれば、待つのが楽になります。',
+    slopes: 'スキー板とヘルメットはスキー場で借りられます。自分の顔に合うゴーグルや、メガネの上から着けられるゴーグルは、持っていく価値があります。',
+    town: '村の道は凍結していることが多く、街灯も町ほど多くありません。靴にはスパイクか滑り止めを付け、暗い帰り道に備えて反射材も持ち歩きましょう。',
+    trail: 'デイパック、フードジャーに入れたスープ、そしてラーヴ（差し掛け小屋）でコーヒーを飲むためのククサ。スノーシューがあれば、踏み固められた道を外れて森の中へ入れます。',
+    kids: '子どもは大人より早く体が冷えるうえに、雪の中に長くいたがります。上下一体のスノースーツ、その下にメリノの層、そして湿っても暖かいままのミトンを。',
   },
   ko: {
     specialties: '해외에 사는 핀란드 사람들이 그리워하는 맛: 클라우드베리 잼, 숲 베리, 핀란드 호밀빵.',
@@ -855,6 +1036,12 @@ const NOTES: Record<Lang, Partial<Record<SubgroupId, string>>> = {
     novelties: 'Suomikauppa의 2026년 8월 신상품. 상점이 직접 올린 신상품 목록에서 고른 Fazer의 최신 제품입니다.',
     savoury: '순록 육포와 잼. 육류는 EU 밖으로 보낼 수 없어 EU 역내로만 배송합니다.',
     drinks: '누르미야르비에서 블렌딩한 노르드크비스트 차(무민 차 포함)와 Paulig 커피.',
+    layers: '투어 업체는 보통 투어하는 동안 쓸 방한복과 부츠, 벙어리장갑을 빌려주고, 울 양말까지 빌려줄 때도 많습니다. 그 안에 입을 베이스레이어는 직접 챙기고, 나머지 여행 일정에 쓸 울 양말과 얇은 장갑도 가져오세요.',
+    cold: '오로라를 기다리는 일은 가만히 서 있는 일입니다. 손을 따뜻하게 하고 뜨거운 음료와 붉은빛 모드가 있는 헤드램프를 챙기면 기다리기가 한결 편합니다.',
+    slopes: '스키와 헬멧은 스키장에서 빌릴 수 있습니다. 얼굴에 잘 맞거나 안경 위에 쓸 수 있는 고글은 직접 챙겨 올 만합니다.',
+    town: '마을 길은 자주 얼어 미끄럽고, 마을에는 시내보다 가로등이 적습니다. 신발에 스파이크나 아이젠을 달고, 어두운 밤길을 돌아올 때 쓸 반사판을 챙기세요.',
+    trail: '데이팩 하나, 보온죽통에 담은 수프, 그리고 간이 대피소에서 커피를 마실 쿡사가 있으면 됩니다. 스노슈를 신으면 다져진 길을 벗어나 숲으로 들어갈 수 있습니다.',
+    kids: '아이들은 어른보다 빨리 추위를 느끼고, 눈밭에서는 더 오래 놉니다. 일체형 방한복과 그 안에 입을 메리노 레이어, 축축해져도 따뜻한 벙어리장갑을 챙기세요.',
   },
   'zh-CN': {
     specialties: '旅居海外的芬兰人想念的家乡味：云莓果酱、森林浆果、芬兰黑麦面包。',
@@ -863,6 +1050,12 @@ const NOTES: Record<Lang, Partial<Record<SubgroupId, string>>> = {
     novelties: 'Suomikauppa 2026 年 8 月的新品：Fazer 的最新产品，选自该店自己的新品列表。',
     savoury: '驯鹿肉干与果酱。肉类不能寄往欧盟以外，因此只配送到欧盟境内。',
     drinks: '在努尔米耶尔维调配的 Nordqvist 茶（其中有一款姆明茶），以及 Paulig 咖啡。',
+    layers: '旅游公司通常会在行程期间借给你连体服、靴子和连指手套，很多时候还有羊毛袜。穿在里面的内层衣要自己带，行程以外的日子要用的羊毛袜和薄手套也一样。',
+    cold: '等北极光，就是站着不动地等。暖和的双手、一杯热饮，再加一盏有红光模式的头灯，等待就会轻松一些。',
+    slopes: '雪板和头盔在滑雪场就能租到。贴合自己脸型、或者能套在眼镜外面的滑雪镜，值得自己带来。',
+    town: '村里的路常常结冰，路灯也比城里少。鞋上装钉或套上防滑套，再随身带一个反光件，天黑走回去时用得上。',
+    trail: '一个日用背包，保温食物罐里装上汤，再带一只库克萨，在避风棚边喝咖啡。穿上雪鞋，就能离开压实的步道，走进森林。',
+    kids: '孩子比大人冷得快，在雪里又待得更久。一件式连体服，里面加一层美利奴，再配一副受潮后仍然保暖的连指手套。',
   },
 }
 

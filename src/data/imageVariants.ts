@@ -35,6 +35,15 @@ export const IMAGE_VARIANTS: Record<string, ImageVariant> = {
       1920
     ]
   },
+  "cat-gear": {
+    "full": 2560,
+    "w": [
+      480,
+      800,
+      1200,
+      1920
+    ]
+  },
   "cat-gift-experiences": {
     "full": 2560,
     "w": [
@@ -363,6 +372,14 @@ export const IMAGE_VARIANTS: Record<string, ImageVariant> = {
       640
     ]
   },
+  "prod-atomic-four-jr-ski-helmet": {
+    "full": 800,
+    "w": [
+      320,
+      480,
+      640
+    ]
+  },
   "prod-aurora-mini-kuksa": {
     "full": 800,
     "w": [
@@ -372,6 +389,46 @@ export const IMAGE_VARIANTS: Record<string, ImageVariant> = {
     ]
   },
   "prod-aurora-tour-kilpisjarvi": {
+    "full": 800,
+    "w": [
+      320,
+      480,
+      640
+    ]
+  },
+  "prod-black-diamond-storm-headlamp": {
+    "full": 800,
+    "w": [
+      320,
+      480,
+      640
+    ]
+  },
+  "prod-clr-sports-reflective-bands": {
+    "full": 800,
+    "w": [
+      320,
+      480,
+      640
+    ]
+  },
+  "prod-devisys-studded-ice-grips": {
+    "full": 800,
+    "w": [
+      320,
+      480,
+      640
+    ]
+  },
+  "prod-devold-expedition-zip-neck-men": {
+    "full": 800,
+    "w": [
+      320,
+      480,
+      640
+    ]
+  },
+  "prod-devold-expedition-zip-neck-women": {
     "full": 800,
     "w": [
       320,
@@ -442,6 +499,21 @@ export const IMAGE_VARIANTS: Record<string, ImageVariant> = {
       640
     ]
   },
+  "prod-fjallraven-kanken-16": {
+    "full": 800,
+    "w": [
+      320,
+      480,
+      640
+    ]
+  },
+  "prod-fjallraven-nordic-heater-hat": {
+    "full": 600,
+    "w": [
+      320,
+      480
+    ]
+  },
   "prod-fl-elefantti-duvet-set": {
     "full": 900,
     "w": [
@@ -506,6 +578,14 @@ export const IMAGE_VARIANTS: Record<string, ImageVariant> = {
       640
     ]
   },
+  "prod-gv-nyflex-expedition-snowshoes": {
+    "full": 800,
+    "w": [
+      320,
+      480,
+      640
+    ]
+  },
   "prod-halti-ascale-ii-ski-jacket-men": {
     "full": 800,
     "w": [
@@ -563,6 +643,14 @@ export const IMAGE_VARIANTS: Record<string, ImageVariant> = {
     ]
   },
   "prod-halti-hossa-baselayer-women": {
+    "full": 800,
+    "w": [
+      320,
+      480,
+      640
+    ]
+  },
+  "prod-halti-kenai-mid-2-spike-women": {
     "full": 800,
     "w": [
       320,
@@ -674,6 +762,14 @@ export const IMAGE_VARIANTS: Record<string, ImageVariant> = {
       640
     ]
   },
+  "prod-halti-tornio-jr-dx-boots": {
+    "full": 800,
+    "w": [
+      320,
+      480,
+      640
+    ]
+  },
   "prod-halti-tunturit-ski-socks": {
     "full": 800,
     "w": [
@@ -722,6 +818,13 @@ export const IMAGE_VARIANTS: Record<string, ImageVariant> = {
       640
     ]
   },
+  "prod-icebug-moen-bugrip": {
+    "full": 600,
+    "w": [
+      320,
+      480
+    ]
+  },
   "prod-iittala-aalto-vase-160": {
     "full": 800,
     "w": [
@@ -762,6 +865,14 @@ export const IMAGE_VARIANTS: Record<string, ImageVariant> = {
       640
     ]
   },
+  "prod-julbo-shield-m-sunglasses": {
+    "full": 800,
+    "w": [
+      320,
+      480,
+      640
+    ]
+  },
   "prod-kaapa-mushrooms-pakuri-powder": {
     "full": 512,
     "w": [
@@ -778,6 +889,14 @@ export const IMAGE_VARIANTS: Record<string, ImageVariant> = {
     ]
   },
   "prod-kaino-spruce-sprout-sparkling": {
+    "full": 800,
+    "w": [
+      320,
+      480,
+      640
+    ]
+  },
+  "prod-kaps-alu-super-insoles": {
     "full": 800,
     "w": [
       320,
@@ -1047,6 +1166,14 @@ export const IMAGE_VARIANTS: Record<string, ImageVariant> = {
       640
     ]
   },
+  "prod-marttiini-fire-steel": {
+    "full": 800,
+    "w": [
+      320,
+      480,
+      640
+    ]
+  },
   "prod-marttiini-ilves-131": {
     "full": 800,
     "w": [
@@ -1279,6 +1406,14 @@ export const IMAGE_VARIANTS: Record<string, ImageVariant> = {
       640
     ]
   },
+  "prod-north-outdoor-all-day-socks-jr": {
+    "full": 800,
+    "w": [
+      320,
+      480,
+      640
+    ]
+  },
   "prod-north-outdoor-arctic-250-balaclava": {
     "full": 800,
     "w": [
@@ -1367,6 +1502,14 @@ export const IMAGE_VARIANTS: Record<string, ImageVariant> = {
       640
     ]
   },
+  "prod-north-outdoor-sensitive-jr-overall": {
+    "full": 800,
+    "w": [
+      320,
+      480,
+      640
+    ]
+  },
   "prod-north-outdoor-sointu-cardigan": {
     "full": 800,
     "w": [
@@ -1408,6 +1551,46 @@ export const IMAGE_VARIANTS: Record<string, ImageVariant> = {
     ]
   },
   "prod-pentik-tunturiretki-studio-dish": {
+    "full": 800,
+    "w": [
+      320,
+      480,
+      640
+    ]
+  },
+  "prod-petzl-tikka-core-headlamp": {
+    "full": 800,
+    "w": [
+      320,
+      480,
+      640
+    ]
+  },
+  "prod-reima-kumpula-winter-jacket": {
+    "full": 800,
+    "w": [
+      320,
+      480,
+      640
+    ]
+  },
+  "prod-reima-lapanen-wool-mittens": {
+    "full": 800,
+    "w": [
+      320,
+      480,
+      640
+    ]
+  },
+  "prod-reima-starrie-balaclava": {
+    "full": 800,
+    "w": [
+      320,
+      480,
+      640
+    ]
+  },
+  "prod-reima-stavanger-overall": {
     "full": 800,
     "w": [
       320,
@@ -1583,6 +1766,30 @@ export const IMAGE_VARIANTS: Record<string, ImageVariant> = {
     ]
   },
   "prod-rj-yrttipaja-chaga-powder": {
+    "full": 800,
+    "w": [
+      320,
+      480,
+      640
+    ]
+  },
+  "prod-salomon-pioneer-3-ski-helmet": {
+    "full": 800,
+    "w": [
+      320,
+      480,
+      640
+    ]
+  },
+  "prod-salomon-sentry-pro-otg-goggles": {
+    "full": 800,
+    "w": [
+      320,
+      480,
+      640
+    ]
+  },
+  "prod-savotta-kahakka-15": {
     "full": 800,
     "w": [
       320,
@@ -2169,6 +2376,46 @@ export const IMAGE_VARIANTS: Record<string, ImageVariant> = {
     ]
   },
   "prod-sk-vaasan-ruispalat-5pack": {
+    "full": 800,
+    "w": [
+      320,
+      480,
+      640
+    ]
+  },
+  "prod-smith-blazer-ski-goggles": {
+    "full": 800,
+    "w": [
+      320,
+      480,
+      640
+    ]
+  },
+  "prod-smith-rodeo-mips-ski-helmet": {
+    "full": 800,
+    "w": [
+      320,
+      480,
+      640
+    ]
+  },
+  "prod-stanley-classic-bottle-094": {
+    "full": 800,
+    "w": [
+      320,
+      480,
+      640
+    ]
+  },
+  "prod-thaw-rc-handwarmer-10k": {
+    "full": 800,
+    "w": [
+      320,
+      480,
+      640
+    ]
+  },
+  "prod-thermos-king-food-jar-710": {
     "full": 800,
     "w": [
       320,

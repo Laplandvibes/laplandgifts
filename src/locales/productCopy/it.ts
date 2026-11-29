@@ -2754,4 +2754,298 @@ export const PRODUCT_COPY_IT: ProductCopyMap = {
     ],
     specLabels: [undefined, 'Motivo', 'EAN'],
   },
+  // ── Varusteet Lappiin (gear), 29.11.2026 ──
+  'salomon-sentry-pro-otg-goggles': {
+    name: 'Maschera da sci Salomon Sentry Pro OTG',
+    description:
+      'Pensata per stare sopra gli occhiali da vista, così può tenere i Suoi occhiali anche sulle piste. La lente Sigma Green è di categoria 2, indicata dal negozio per le giornate parzialmente nuvolose.',
+    specs: [
+      '135 g',
+      'Lente Sigma Green',
+      '2, tempo parzialmente nuvoloso',
+      'Sì (OTG)',
+    ],
+    specLabels: [undefined, undefined, 'Categoria della lente', 'Compatibile con occhiali'],
+  },
+  'smith-blazer-ski-goggles': {
+    name: 'Maschera da sci Smith Blazer',
+    description:
+      'Una lente fotocromatica che passa dalla categoria 1 alla 2 e viceversa, così la stessa maschera va bene per un pomeriggio di luce scarsa e per una schiarita nella stessa discesa.',
+    specs: [
+      'Nero',
+      'Da 1 a 2, fotocromatica',
+    ],
+    specLabels: [undefined, 'Categoria della lente'],
+  },
+  'salomon-pioneer-3-ski-helmet': {
+    name: 'Casco da sci Salomon Pioneer 3',
+    description:
+      'Un casco da sci Salomon da 430 grammi, con una rotella per perfezionare la calzata. Il casco si può noleggiare anche nella stazione sciistica, ma quello personale è già regolato sulla Sua testa.',
+    specs: [
+      '430 g',
+    ],
+  },
+  'smith-rodeo-mips-ski-helmet': {
+    name: 'Casco da sci Smith Rodeo MIPS',
+    description:
+      'Un casco per adulti con uno strato MIPS che riduce le forze rotazionali in un urto obliquo. Non ci sono prese d’aria da regolare sulle piste e, secondo il negozio, non sembra usurato già dopo una stagione.',
+    specs: [
+      'MIPS contro le forze rotazionali',
+    ],
+    specLabels: ['Protezione'],
+  },
+  'devold-expedition-zip-neck-men': {
+    name: 'Maglia con zip Devold Expedition Merino 235, uomo',
+    description:
+      'Uno strato spesso di merino da 235 g/m² per il freddo vero: all’interno merino fine da 18,7 micron, all’esterno merino con il 10 % di poliammide. È lo strato a contatto con la pelle, quello che chi organizza i safari non presta.',
+    specs: [
+      'Interno 100 % lana merino, 18,7 micron. Esterno 90 % lana merino, 20,5 micron, e 10 % poliammide',
+      'Tessuto 235 g/m²',
+    ],
+  },
+  'devold-expedition-zip-neck-women': {
+    name: 'Maglia con zip Devold Expedition Merino 235, donna',
+    description:
+      'Il taglio da donna della spessa maglia con zip Expedition di Devold: merino da 235 g/m² con fibra fine da 18,7 micron a contatto con la pelle. Va indossata sotto la tuta che Le presta la fattoria di husky, non al suo posto.',
+    specs: [
+      'Interno 100 % lana merino, 18,7 micron. Esterno 90 % lana merino, 20,5 micron, e 10 % poliammide',
+      'Tessuto 235 g/m²',
+    ],
+  },
+  'stanley-classic-bottle-094': {
+    name: 'Bottiglia termica Stanley Legendary Classic 0,94 l',
+    description:
+      'Una bottiglia termica in acciaio inossidabile da 9,4 dl: bevanda calda a sufficienza per una lunga attesa dell’aurora boreale o una giornata sugli sci. Pesa 693 grammi ed è fatta per resistere agli urti.',
+    specs: [
+      '9,4 dl',
+      '30,8 x 9,2 cm',
+      '693 g',
+      'Acciaio inossidabile',
+    ],
+  },
+  'petzl-tikka-core-headlamp': {
+    name: 'Lampada frontale Petzl Tikka Core 450 lm',
+    description:
+      '450 lumen, tre livelli di luminosità e una luce rossa che preserva la visione notturna mentre osserva il cielo. È ricaricabile e funziona anche con pile AAA, se la batteria cala al freddo.',
+    specs: [
+      '84 g',
+      'Fino a 450 lm',
+      'Fino a 75 m',
+      'Batteria ricaricabile o pile AAA',
+    ],
+    specLabels: [undefined, 'Luminosità', 'Portata', 'Alimentazione'],
+  },
+  'black-diamond-storm-headlamp': {
+    name: 'Lampada frontale Black Diamond Storm',
+    description:
+      '550 lumen, un fascio che arriva a 137 metri e quattro colori di luce. Ricaricabile e da 102 grammi, accompagna il tragitto a piedi dalla baita alla sauna durante la notte polare.',
+    specs: [
+      '102 g',
+      'Fino a 550 lm',
+      'Fino a 137 m',
+      'Da 4 a 70 h a seconda della modalità',
+    ],
+    specLabels: [undefined, 'Luminosità', 'Portata', 'Autonomia'],
+  },
+  'thaw-rc-handwarmer-10k': {
+    name: 'Scaldamani ricaricabile Thaw con luce, 10.000 mAh',
+    description:
+      'Si scalda su entrambi i lati a 45, 50 o 60 °C, quindi si può tenere tra i palmi. Fa anche da torcia, e con la sua batteria da 10.000 mAh si può ricaricare il telefono.',
+    specs: [
+      '45, 50 e 60 °C',
+      '10000 mAh, funziona anche da power bank',
+    ],
+    specLabels: ['Livelli di calore', 'Batteria'],
+  },
+  'kaps-alu-super-insoles': {
+    name: 'Solette termiche Kaps Alu Super',
+    description:
+      'Solette invernali con una schiuma isolante in polietilene sotto il tessuto superiore e, sul fondo, uno strato di alluminio che rimanda il calore verso il piede. Hanno uno spessore normale, quindi le scarpe non diventano più strette.',
+    specs: [
+      'Tessuto superiore che trattiene il calore, schiuma isolante in polietilene, strato di alluminio che riflette il calore',
+    ],
+  },
+  'fjallraven-nordic-heater-hat': {
+    name: 'Cappello trapper Fjällräven Nordic Heater',
+    description:
+      'Un cappello trapper per il gelo vero: pelliccia sintetica sulla visiera, sui paraorecchie e sul bordo interno, e ampi paraorecchie che si allacciano sotto il mento quando il vento rinforza. Piccole aperture all’altezza delle orecchie Le permettono di sentire la guida.',
+    specs: [
+      'Tessuto esterno antivento e impermeabile, foderato con pelliccia sintetica Arctic Fur 100 % acrilica',
+      'Nero',
+    ],
+  },
+  'halti-kenai-mid-2-spike-women': {
+    name: 'Scarpe invernali chiodate Halti Kenai Mid 2 DX Spike, donna',
+    description:
+      'Scarpe invernali impermeabili alte alla caviglia, con chiodi in acciaio per le strade di paese ghiacciate e la neve battuta. Membrana DrymaxX, calda fodera tessile e ammortizzazione pensata per le lunghe camminate.',
+    specs: [
+      'Tomaia in softshell riciclato con membrana impermeabile DrymaxX, calda fodera tessile',
+      'GripmaxX Spike con chiodi in acciaio',
+      'Larga',
+    ],
+    specLabels: [undefined, 'Suola', 'Calzata'],
+  },
+  'icebug-moen-bugrip': {
+    name: 'Scarpe invernali chiodate Icebug Moen BUGrip',
+    description:
+      'Scarpe invernali calde foderate in pile, con chiodi BUGrip in acciaio con punta in carburo che sul terreno duro rientrano in parte nella suola. La tomaia in ripstop riciclato respinge l’acqua, ma non ha una membrana impermeabile.',
+    specs: [
+      'Tomaia 100 % poliestere ripstop riciclato, idrorepellente, senza membrana impermeabile. Fodera in pile',
+      'BUGrip, chiodi in acciaio con punta in carburo che si adattano al fondo',
+    ],
+    specLabels: [undefined, 'Chiodi'],
+  },
+  'devisys-studded-ice-grips': {
+    name: 'Ramponcini antiscivolo Devisys',
+    description:
+      'Ramponcini chiodati che si fissano con un cinturino al tacco delle scarpe che già indossa: aderenza su una strada ghiacciata senza comprare scarpe nuove.',
+    specs: [
+      'Cinturino intorno al tacco',
+    ],
+    specLabels: ['Fissaggio'],
+  },
+  'clr-sports-reflective-bands': {
+    name: 'Fasce riflettenti CLR Sports, 2 pezzi',
+    description:
+      'Due fasce elastiche con vera superficie 3M Scotchlite, per il braccio o la caviglia. Nei paesi ci sono meno lampioni che in città, e chi guida vede un catarifrangente da lontano.',
+    specs: [
+      '2 fasce',
+      '35 x 5 cm aperta',
+      'Superficie riflettente 3M Scotchlite, chiusura a strappo',
+    ],
+  },
+  'savotta-kahakka-15': {
+    name: 'Zaino da giornata Savotta Kahakka 15',
+    description:
+      'Uno zaino da giornata Savotta da 15 litri in robusto Cordura 1000D, con apertura roll-top. Ha le dimensioni di un bagaglio a mano: viaggia con Lei in aereo e poi porta il thermos il giorno dell’escursione.',
+    specs: [
+      '15 l',
+      '42,5 x 25 x 15 cm',
+      '1000 g',
+      'Cordura 1000D e 500D',
+    ],
+  },
+  'fjallraven-kanken-16': {
+    name: 'Zaino Fjällräven Kånken 16 l',
+    description:
+      'Il classico svedese prodotto dal 1978: 16 litri, 300 grammi e dimensioni da bagaglio a mano. C’è posto per uno strato di ricambio, le muffole e uno spuntino per una giornata sulla neve.',
+    specs: [
+      '16 l',
+      '38 x 27 x 13 cm',
+      '300 g',
+    ],
+  },
+  'gv-nyflex-expedition-snowshoes': {
+    name: 'Ciaspole GV Nyflex Expedition Spin',
+    description:
+      'Ciaspole per adulti del produttore canadese GV, il suo primo modello progettato per il mercato europeo. Hanno il telaio in composito, sono adatte ai numeri di scarpa da 37 a 46 e reggono da 27 a 105 kg su neve compatta.',
+    specs: [
+      '71 x 20 cm',
+      '1,93 kg',
+      'Telaio in composito',
+      'EU da 37 a 46',
+      'Da 27 a 105 kg su neve compatta, da 27 a 68 kg su neve profonda',
+    ],
+    specLabels: [undefined, undefined, undefined, 'Numero di scarpa', 'Carico'],
+  },
+  'julbo-shield-m-sunglasses': {
+    name: 'Occhiali da sole Julbo Shield M, categoria 3',
+    description:
+      'Occhiali di categoria 3 per il sole intenso di fine inverno, quando la luce di marzo e aprile si riflette sulla neve. Montatura di taglia più piccola, 42 grammi.',
+    specs: [
+      '42 g',
+      'Montatura grigia, lenti Spectron 3CF rosa',
+      '3, tempo soleggiato',
+    ],
+    specLabels: [undefined, undefined, 'Categoria della lente'],
+  },
+  'marttiini-fire-steel': {
+    name: 'Acciarino Marttiini',
+    description:
+      'Un acciarino firmato Marttiini, di Rovaniemi: impugni bene la barretta e il raschietto e lanci una pioggia di scintille sulla corteccia di betulla o sull’esca, al punto fuoco del riparo aperto.',
+    specs: [
+      'Barretta dell’acciarino e raschietto',
+    ],
+  },
+  'thermos-king-food-jar-710': {
+    name: 'Portavivande termico Thermos Stainless King 710 ml',
+    description:
+      'Un portavivande in acciaio inossidabile per zuppa o porridge caldo nella giornata di escursione: 7,1 dl e 470 grammi. Al riparo aperto il pranzo è ancora caldo.',
+    specs: [
+      '7,1 dl',
+      '188 x 96 mm',
+      '470 g',
+      'Acciaio inossidabile',
+    ],
+  },
+  'reima-stavanger-overall': {
+    name: 'Tuta da neve Reima Stavanger, bambini',
+    description:
+      'Una tuta invernale imbottita del marchio finlandese Reima, con tessuto esterno laminato in poliammide in parte riciclata e imbottitura in poliestere riciclato. Poiché è in un unico pezzo, durante una giornata all’aperto la neve non trova fessure da cui entrare.',
+    specs: [
+      'Esterno 59 % poliammide riciclata, 41 % poliammide, laminazione in poliuretano. Fodera 55 % poliestere riciclato, 45 % poliestere. Imbottitura 90 % poliestere riciclato Repreve, 10 % poliestere riciclato',
+    ],
+  },
+  'reima-kumpula-winter-jacket': {
+    name: 'Giacca invernale Reima Kumpula, bambini',
+    description:
+      'Una giacca invernale lunga e molto calda per bambini, con tessuto esterno laminato in poliestere riciclato al 100 %. Con i pantaloni invernali è adatta a un bambino più grande che non porta più la tuta.',
+    specs: [
+      'Esterno 100 % poliestere riciclato con laminazione in poliuretano. Fodera in poliestere',
+    ],
+  },
+  'halti-tornio-jr-dx-boots': {
+    name: 'Scarponcini invernali Halti Tornio Jr DX, bambini',
+    description:
+      'Scarponcini invernali per bambini con isolamento Thinsulate e membrana impermeabile DrymaxX, per giocare, fare commissioni ed escursioni. A differenza di molte suole da trekking, questa non si indurisce e non diventa scivolosa al freddo.',
+    specs: [
+      'Isolamento Thinsulate, membrana impermeabile DrymaxX',
+      'Larga',
+    ],
+    specLabels: [undefined, 'Calzata'],
+  },
+  'atomic-four-jr-ski-helmet': {
+    name: 'Casco da sci Atomic Four Jr, bambini',
+    description:
+      'Secondo il negozio, la struttura Holo Core di Atomic assorbe gli urti circa il 30 % meglio di quanto richiedano le norme per i caschi da sci. L’imbottitura removibile permette di indossare il casco sopra un berretto e si lava in lavatrice.',
+    specs: [
+      'In-Mold, Holo Core',
+      'Imbottitura removibile, lavabile in lavatrice',
+    ],
+    specLabels: ['Struttura', undefined],
+  },
+  'reima-lapanen-wool-mittens': {
+    name: 'Muffole di lana Reima Lapanen, bambini',
+    description:
+      'Muffole per bambini al 70 % di lana, con fodera in pile di poliestere riciclato. La lana continua a scaldare anche quando si inumidisce, e nelle muffole la neve entra comunque.',
+    specs: [
+      'Esterno 70 % lana, 30 % poliammide. Fodera in pile di poliestere riciclato',
+    ],
+  },
+  'reima-starrie-balaclava': {
+    name: 'Passamontagna Reima Starrie, prima infanzia',
+    description:
+      'Un passamontagna in lana merino per i più piccoli, con fodera in cotone e protezioni antivento sulle orecchie. Tiene guance e collo coperti sotto il cappuccio della tuta quando tira vento.',
+    specs: [
+      'Lana merino, fodera in cotone, paraorecchie antivento',
+    ],
+  },
+  'north-outdoor-sensitive-jr-overall': {
+    name: 'Tuta intima in merino North Outdoor Sensitive 225, bambini',
+    description:
+      'Un primo strato intero di North Outdoor, da Oulu: merino caldo all’esterno e morbida viscosa di bambù a contatto con la pelle, così non pizzica. Le cuciture piatte e il copri-zip sotto il mento lo rendono comodo sotto il resto dell’abbigliamento per tutto il giorno.',
+    specs: [
+      'Lana merino, viscosa e poliammide, viscosa di bambù a contatto con la pelle',
+      'Nero',
+    ],
+  },
+  'north-outdoor-all-day-socks-jr': {
+    name: 'Calze in merino a righe North Outdoor All Day, bambini',
+    description:
+      'Calze a righe per bambini in merino senza mulesing, che restano al loro posto dentro lo scarpone. Due paia sono una buona idea: uno ai piedi, l’altro ad asciugare.',
+    specs: [
+      'Lana merino senza mulesing, poliammide, poliestere',
+      'Nero e bianco naturale',
+    ],
+  },
 }

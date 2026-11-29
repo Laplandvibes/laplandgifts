@@ -2756,4 +2756,298 @@ export const PRODUCT_COPY_ZH_CN: ProductCopyMap = {
     ],
     specLabels: [undefined, '图案', 'EAN'],
   },
+  // ── Varusteet Lappiin (gear), 29.11.2026 ──
+  'salomon-sentry-pro-otg-goggles': {
+    name: 'Salomon Sentry Pro OTG 滑雪镜',
+    description:
+      '专为套在框架眼镜外面而设计，在雪道上也可以照常戴着自己的眼镜。Sigma Green 镜片为 2 级，商店将其归为适合晴间多云天气的镜片。',
+    specs: [
+      '135 g',
+      'Sigma Green 镜片',
+      '2，晴间多云天气',
+      '可以（OTG）',
+    ],
+    specLabels: [undefined, undefined, '镜片类别', '可套戴眼镜'],
+  },
+  'smith-blazer-ski-goggles': {
+    name: 'Smith Blazer 滑雪镜',
+    description:
+      '镜片会自动变色，在 1 级与 2 级之间切换。同一趟滑行里，从昏暗的午后到短暂转亮的时候，一副就能应付。',
+    specs: [
+      '黑色',
+      '1～2，自动变色',
+    ],
+    specLabels: [undefined, '镜片类别'],
+  },
+  'salomon-pioneer-3-ski-helmet': {
+    name: 'Salomon Pioneer 3 滑雪头盔',
+    description:
+      'Salomon 滑雪头盔，带可以微调贴合度的旋钮，重 430 克。滑雪场也能租到头盔，但自己的那顶早已按你的头调好。',
+    specs: [
+      '430 g',
+    ],
+  },
+  'smith-rodeo-mips-ski-helmet': {
+    name: 'Smith Rodeo MIPS 滑雪头盔',
+    description:
+      '成人头盔，MIPS 层可以减少斜向撞击时产生的旋转力。在雪道上不需要调节通风，而且据商店介绍，用过一个雪季也不会显旧。',
+    specs: [
+      'MIPS，减少旋转力',
+    ],
+    specLabels: ['防护'],
+  },
+  'devold-expedition-zip-neck-men': {
+    name: 'Devold Expedition Merino 235 拉链高领衫，男款',
+    description:
+      '厚实的 235 g/m² 美利奴，用来应对真正的严寒：内侧是 18.7 微米的细美利奴，外侧是美利奴混纺 10 % 锦纶。这就是贴身穿的那一层，也正是旅游公司不会借给你的那一层。',
+    specs: [
+      '内侧 100 % 美利奴羊毛，18.7 微米。外侧 90 % 美利奴羊毛，20.5 微米，10 % 锦纶',
+      '面料 235 g/m²',
+    ],
+  },
+  'devold-expedition-zip-neck-women': {
+    name: 'Devold Expedition Merino 235 拉链高领衫，女款',
+    description:
+      'Devold 厚实的 Expedition 拉链高领衫的女款版型：235 g/m² 美利奴，贴肤一侧是 18.7 微米的细纤维。把它穿在哈士奇农场借给你的连体服里面，而不是用它代替连体服。',
+    specs: [
+      '内侧 100 % 美利奴羊毛，18.7 微米。外侧 90 % 美利奴羊毛，20.5 微米，10 % 锦纶',
+      '面料 235 g/m²',
+    ],
+  },
+  'stanley-classic-bottle-094': {
+    name: 'Stanley Legendary Classic 真空保温瓶 0.94 l',
+    description:
+      '不锈钢真空保温瓶，容量 9.4 dl，装的热饮足够撑过漫长的北极光守候，或者一整天的滑雪。重 693 克，经得起磕碰。',
+    specs: [
+      '9.4 dl',
+      '30.8 x 9.2 cm',
+      '693 g',
+      '不锈钢',
+    ],
+  },
+  'petzl-tikka-core-headlamp': {
+    name: 'Petzl Tikka Core 头灯 450 lm',
+    description:
+      '450 流明，三档亮度，还有红光模式，仰望夜空时不会破坏你已经适应黑暗的视力。可以充电，严寒中电池电量不足时，也能换用 AAA 电池。',
+    specs: [
+      '84 g',
+      '最高 450 lm',
+      '最远 75 m',
+      '充电电池或 AAA（7 号）电池',
+    ],
+    specLabels: [undefined, '亮度', '照射距离', '电源'],
+  },
+  'black-diamond-storm-headlamp': {
+    name: 'Black Diamond Storm 头灯',
+    description:
+      '550 流明，光束可达 137 米，有四种光色。可以充电，重 102 克，适合极夜的晚上从木屋走去桑拿房。',
+    specs: [
+      '102 g',
+      '最高 550 lm',
+      '最远 137 m',
+      '4～70 h，视模式而定',
+    ],
+    specLabels: [undefined, '亮度', '照射距离', '续航时间'],
+  },
+  'thaw-rc-handwarmer-10k': {
+    name: 'Thaw 充电暖手宝兼照明灯 10000 mAh',
+    description:
+      '两面都会发热，可选 45、50 或 60 °C，所以可以夹在两只手掌之间。它还能当手电筒用，10000 mAh 的电池也能当充电宝给手机充电。',
+    specs: [
+      '45、50 和 60 °C',
+      '10000 mAh，也可当充电宝',
+    ],
+    specLabels: ['温度档位', '电池'],
+  },
+  'kaps-alu-super-insoles': {
+    name: 'Kaps Alu Super 保暖鞋垫',
+    description:
+      '冬季鞋垫，面料下面是隔热的聚乙烯泡棉，最底层是铝层，把热量反射回脚上。厚度和普通鞋垫一样，鞋子不会因此变紧。',
+    specs: [
+      '保温面料，隔热聚乙烯泡棉，反射热辐射的铝层',
+    ],
+  },
+  'fjallraven-nordic-heater-hat': {
+    name: 'Fjällräven Nordic Heater 护耳帽',
+    description:
+      '应对严寒的护耳帽：帽檐、护耳和内沿都是人造毛，起风时可以把宽大的护耳扣在下巴下面。耳朵位置留有小孔，听得见向导说话。',
+    specs: [
+      '防风防水外层面料，内衬为 100 % 腈纶 Arctic Fur 人造毛',
+      '黑色',
+    ],
+  },
+  'halti-kenai-mid-2-spike-women': {
+    name: 'Halti Kenai Mid 2 DX Spike 女款防滑钉冬鞋',
+    description:
+      '及踝的防水冬鞋，钢钉让你在结冰的村道和压实的雪面上站得稳。配有 DrymaxX 膜、保暖织物内衬，以及适合长距离步行的缓震。',
+    specs: [
+      '再生软壳鞋面，防水 DrymaxX 膜，保暖织物内衬',
+      'GripmaxX Spike，带钢钉',
+      '宽楦',
+    ],
+    specLabels: [undefined, '鞋底', '鞋楦'],
+  },
+  'icebug-moen-bugrip': {
+    name: 'Icebug Moen BUGrip 防滑钉冬鞋',
+    description:
+      '保暖的抓绒内衬冬鞋，BUGrip 硬质合金尖钢钉在坚硬路面上会部分缩进鞋底。再生防撕裂面料的鞋面防泼水，但没有防水膜。',
+    specs: [
+      '鞋面 100 % 再生防撕裂涤纶，防泼水，无防水膜。抓绒内衬',
+      'BUGrip，能适应路面的硬质合金尖钢钉',
+    ],
+    specLabels: [undefined, '鞋钉'],
+  },
+  'devisys-studded-ice-grips': {
+    name: 'Devisys 带钉防滑鞋套',
+    description:
+      '用绑带固定在你现有鞋子后跟上的带钉防滑套：不用买新鞋，在结冰的街道上也有抓地力。',
+    specs: [
+      '绑带绕过鞋跟固定',
+    ],
+    specLabels: ['固定方式'],
+  },
+  'clr-sports-reflective-bands': {
+    name: 'CLR Sports 反光带，2 条装',
+    description:
+      '两条弹力带，表面是正品 3M Scotchlite 反光材料，可以绑在手臂或脚踝上。村里的路灯比城里少，司机老远就能看到反光。',
+    specs: [
+      '2 条',
+      '展开 35 x 5 cm',
+      '3M Scotchlite 反光面，魔术贴固定',
+    ],
+  },
+  'savotta-kahakka-15': {
+    name: 'Savotta Kahakka 15 日用背包',
+    description:
+      'Savotta 的 15 升日用背包，采用坚韧的 1000D Cordura，开口为卷口式。符合登机行李尺寸，可以随你上飞机，到了出游那天再用它背保温瓶。',
+    specs: [
+      '15 l',
+      '42.5 x 25 x 15 cm',
+      '1000 g',
+      '1000D 和 500D Cordura',
+    ],
+  },
+  'fjallraven-kanken-16': {
+    name: 'Fjällräven Kånken 背包 16 l',
+    description:
+      '自 1978 年生产至今的瑞典经典款：16 升，300 克，符合登机行李尺寸。在雪地里过一天，装得下一件备用衣物、连指手套和零食。',
+    specs: [
+      '16 l',
+      '38 x 27 x 13 cm',
+      '300 g',
+    ],
+  },
+  'gv-nyflex-expedition-snowshoes': {
+    name: 'GV Nyflex Expedition Spin 雪鞋',
+    description:
+      '来自加拿大厂商 GV 的成人雪鞋，也是该品牌第一款为欧洲市场设计的型号。复合材料框架，适合 37 至 46 码的鞋，在结实的雪面上承重 27 至 105 kg。',
+    specs: [
+      '71 x 20 cm',
+      '1.93 kg',
+      '复合材料框架',
+      '欧码 37～46',
+      '结实雪面 27～105 kg，深雪 27～68 kg',
+    ],
+    specLabels: [undefined, undefined, undefined, '鞋码', '承重'],
+  },
+  'julbo-shield-m-sunglasses': {
+    name: 'Julbo Shield M 太阳镜，3 级',
+    description:
+      '3 级镜片，应对冬末明亮的阳光，也就是 3 月和 4 月阳光从雪地反射上来的时候。镜框尺寸偏小，重 42 克。',
+    specs: [
+      '42 g',
+      '灰色镜框，粉色 Spectron 3CF 镜片',
+      '3，晴天',
+    ],
+    specLabels: [undefined, undefined, '镜片类别'],
+  },
+  'marttiini-fire-steel': {
+    name: 'Marttiini 打火棒',
+    description:
+      '罗瓦涅米 Marttiini 的打火棒：棒身和刮片都握得稳，在避风棚的篝火点，把一簇火花打到桦树皮或火绒上。',
+    specs: [
+      '打火棒和刮片',
+    ],
+  },
+  'thermos-king-food-jar-710': {
+    name: 'Thermos Stainless King 保温食物罐 710 ml',
+    description:
+      '不锈钢保温食物罐，出游一天时用来装汤或热粥：容量 7.1 dl，重 470 克。到了避风棚，午饭还是热的。',
+    specs: [
+      '7.1 dl',
+      '188 x 96 mm',
+      '470 g',
+      '不锈钢',
+    ],
+  },
+  'reima-stavanger-overall': {
+    name: 'Reima Stavanger 儿童连体棉服',
+    description:
+      '芬兰品牌 Reima 的连体棉服：覆膜面料采用部分再生的锦纶，填充物为再生涤纶。因为是一件式，在户外待一整天，雪也不会从缝隙钻进去。',
+    specs: [
+      '面料 59 % 再生锦纶，41 % 锦纶，聚氨酯覆膜。里料 55 % 再生涤纶，45 % 涤纶。填充物 90 % 再生 Repreve 涤纶，10 % 再生涤纶',
+    ],
+  },
+  'reima-kumpula-winter-jacket': {
+    name: 'Reima Kumpula 儿童冬季外套',
+    description:
+      '非常保暖的儿童长款冬季外套，面料为 100 % 再生涤纶加聚氨酯覆膜。搭配冬季长裤，适合已经不穿连体服的大一些的孩子。',
+    specs: [
+      '面料 100 % 再生涤纶，聚氨酯覆膜。里料为涤纶',
+    ],
+  },
+  'halti-tornio-jr-dx-boots': {
+    name: 'Halti Tornio Jr DX 儿童冬靴',
+    description:
+      '儿童冬靴，采用 Thinsulate 保暖层和防水 DrymaxX 膜，适合玩耍、外出办事和徒步。和许多徒步鞋的鞋底不同，它在严寒中不会变硬打滑。',
+    specs: [
+      'Thinsulate 保暖层，防水 DrymaxX 膜',
+      '宽楦',
+    ],
+    specLabels: [undefined, '鞋楦'],
+  },
+  'atomic-four-jr-ski-helmet': {
+    name: 'Atomic Four Jr 儿童滑雪头盔',
+    description:
+      '据商店介绍，Atomic 的 Holo Core 结构吸收冲击的能力比滑雪头盔标准的要求高出约 30 %。内衬可以取出，这样头盔就能戴在毛线帽外面，内衬还可以机洗。',
+    specs: [
+      'In-Mold，Holo Core',
+      '内衬可拆卸，可机洗',
+    ],
+    specLabels: ['结构', undefined],
+  },
+  'reima-lapanen-wool-mittens': {
+    name: 'Reima Lapanen 儿童羊毛连指手套',
+    description:
+      '儿童连指手套，70 % 羊毛，内有再生涤纶抓绒衬里。羊毛受潮后依然保暖，而雪总会钻进手套里。',
+    specs: [
+      '面料 70 % 羊毛，30 % 锦纶。里料为再生涤纶抓绒',
+    ],
+  },
+  'reima-starrie-balaclava': {
+    name: 'Reima Starrie 幼儿头套',
+    description:
+      '幼儿美利奴羊毛头套，内衬为棉，耳部有防风护片。起风时，它在连体服的帽子下面护住脸颊和脖子。',
+    specs: [
+      '美利奴羊毛，棉质内衬，防风护耳片',
+    ],
+  },
+  'north-outdoor-sensitive-jr-overall': {
+    name: 'North Outdoor Sensitive 225 儿童美利奴连体内衣',
+    description:
+      '奥卢的 North Outdoor 出品的一件式内层：外侧是保暖的美利奴，贴肤一侧是柔软的竹浆粘胶纤维，所以不扎人。平整的接缝和下巴下方的拉链护套，让它整天穿在其他衣物里面也很舒服。',
+    specs: [
+      '美利奴羊毛、粘胶纤维和锦纶，贴肤面为竹浆粘胶纤维',
+      '黑色',
+    ],
+  },
+  'north-outdoor-all-day-socks-jr': {
+    name: 'North Outdoor All Day 儿童美利奴条纹袜',
+    description:
+      '条纹儿童袜，采用不使用剪皮法的美利奴，在靴子里不会往下滑。最好备两双：一双穿着，一双晾干。',
+    specs: [
+      '不使用剪皮法的美利奴羊毛，锦纶，涤纶',
+      '黑色与米白色',
+    ],
+  },
 }

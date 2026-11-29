@@ -2755,4 +2755,298 @@ export const PRODUCT_COPY_FR: ProductCopyMap = {
     ],
     specLabels: [undefined, 'Motif', 'EAN'],
   },
+  // ── Varusteet Lappiin (gear), 29.11.2026 ──
+  'salomon-sentry-pro-otg-goggles': {
+    name: 'Masque de ski Salomon Sentry Pro OTG',
+    description:
+      'Conçu pour se porter par-dessus des lunettes de vue : vous gardez les vôtres sur le nez, même sur les pistes. L’écran Sigma Green est de catégorie 2, une catégorie que la boutique recommande pour les journées partiellement nuageuses.',
+    specs: [
+      '135 g',
+      'Écran Sigma Green',
+      '2, temps partiellement nuageux',
+      'Oui (OTG)',
+    ],
+    specLabels: [undefined, undefined, 'Catégorie de filtre', 'Compatible lunettes'],
+  },
+  'smith-blazer-ski-goggles': {
+    name: 'Masque de ski Smith Blazer',
+    description:
+      'Un écran photochromique qui passe de la catégorie 1 à la catégorie 2 et inversement : le même masque convient à un après-midi sombre comme à une éclaircie, au cours de la même descente.',
+    specs: [
+      'Noir',
+      '1 à 2, photochromique',
+    ],
+    specLabels: [undefined, 'Catégorie de filtre'],
+  },
+  'salomon-pioneer-3-ski-helmet': {
+    name: 'Casque de ski Salomon Pioneer 3',
+    description:
+      'Un casque de ski Salomon de 430 grammes, avec une molette pour affiner l’ajustement. Vous pouvez aussi louer un casque à la station, mais le vôtre est déjà réglé à votre tête.',
+    specs: [
+      '430 g',
+    ],
+  },
+  'smith-rodeo-mips-ski-helmet': {
+    name: 'Casque de ski Smith Rodeo MIPS',
+    description:
+      'Un casque adulte doté d’une couche MIPS qui réduit les forces de rotation lors d’un choc oblique. Pas d’aérations à régler sur les pistes, et, selon la boutique, il ne paraît pas usé au bout d’une seule saison.',
+    specs: [
+      'MIPS contre les forces de rotation',
+    ],
+    specLabels: ['Protection'],
+  },
+  'devold-expedition-zip-neck-men': {
+    name: 'Haut zippé Devold Expedition Merino 235, homme',
+    description:
+      'Une couche épaisse en mérinos 235 g/m² pour le vrai froid : du mérinos fin de 18,7 microns à l’intérieur, et du mérinos avec 10 % de polyamide à l’extérieur. C’est la couche portée à même la peau, celle que les prestataires de safaris ne prêtent pas.',
+    specs: [
+      'Intérieur 100 % laine mérinos, 18,7 microns. Extérieur 90 % laine mérinos, 20,5 microns, et 10 % polyamide',
+      'Tissu 235 g/m²',
+    ],
+  },
+  'devold-expedition-zip-neck-women': {
+    name: 'Haut zippé Devold Expedition Merino 235, femme',
+    description:
+      'La coupe femme du haut zippé Expedition de Devold, un modèle épais : mérinos 235 g/m² avec une fibre fine de 18,7 microns contre la peau. Il se porte sous la combinaison que vous prête la ferme de huskies, pas à sa place.',
+    specs: [
+      'Intérieur 100 % laine mérinos, 18,7 microns. Extérieur 90 % laine mérinos, 20,5 microns, et 10 % polyamide',
+      'Tissu 235 g/m²',
+    ],
+  },
+  'stanley-classic-bottle-094': {
+    name: 'Bouteille isotherme Stanley Legendary Classic 0,94 l',
+    description:
+      'Une bouteille isotherme en acier inoxydable de 9,4 dl : assez de boisson chaude pour une longue attente des aurores boréales ou une journée à ski. Elle pèse 693 grammes et encaisse les chocs.',
+    specs: [
+      '9,4 dl',
+      '30,8 x 9,2 cm',
+      '693 g',
+      'Acier inoxydable',
+    ],
+  },
+  'petzl-tikka-core-headlamp': {
+    name: 'Lampe frontale Petzl Tikka Core 450 lm',
+    description:
+      '450 lumens, trois niveaux d’éclairage et une lumière rouge qui préserve votre vision nocturne pendant que vous observez le ciel. Rechargeable, elle fonctionne aussi avec des piles AAA si la batterie faiblit dans le froid.',
+    specs: [
+      '84 g',
+      'Jusqu’à 450 lm',
+      'Jusqu’à 75 m',
+      'Batterie rechargeable ou piles AAA',
+    ],
+    specLabels: [undefined, 'Puissance lumineuse', 'Portée', 'Alimentation'],
+  },
+  'black-diamond-storm-headlamp': {
+    name: 'Lampe frontale Black Diamond Storm',
+    description:
+      '550 lumens, un faisceau qui porte à 137 mètres et quatre couleurs de lumière. Rechargeable, elle pèse 102 grammes : de quoi faire à pied le trajet du chalet au sauna pendant la nuit polaire.',
+    specs: [
+      '102 g',
+      'Jusqu’à 550 lm',
+      'Jusqu’à 137 m',
+      '4 à 70 h selon le mode',
+    ],
+    specLabels: [undefined, 'Puissance lumineuse', 'Portée', 'Autonomie'],
+  },
+  'thaw-rc-handwarmer-10k': {
+    name: 'Chauffe-mains rechargeable Thaw avec lampe, 10 000 mAh',
+    description:
+      'Il chauffe sur ses deux faces à 45, 50 ou 60 °C : vous pouvez donc le tenir entre vos paumes. Il sert aussi de lampe de poche, et sa batterie de 10 000 mAh peut recharger votre téléphone.',
+    specs: [
+      '45, 50 et 60 °C',
+      '10000 mAh, sert aussi de batterie externe',
+    ],
+    specLabels: ['Niveaux de chaleur', 'Batterie'],
+  },
+  'kaps-alu-super-insoles': {
+    name: 'Semelles thermiques Kaps Alu Super',
+    description:
+      'Des semelles d’hiver avec une mousse isolante en polyéthylène sous le tissu de surface et, en dessous, une couche d’aluminium qui renvoie la chaleur vers le pied. D’épaisseur normale, elles ne rendent pas vos chaussures plus étroites.',
+    specs: [
+      'Tissu de surface qui retient la chaleur, mousse de polyéthylène isolante, couche d’aluminium qui réfléchit la chaleur',
+    ],
+  },
+  'fjallraven-nordic-heater-hat': {
+    name: 'Chapka Fjällräven Nordic Heater',
+    description:
+      'Une chapka pour le vrai grand froid : fourrure synthétique sur la visière, sur les oreillettes et à l’intérieur du bord, et de larges oreillettes qui s’attachent sous le menton quand le vent se lève. De petites ouvertures au niveau des oreilles vous permettent d’entendre le guide.',
+    specs: [
+      'Tissu extérieur coupe-vent et imperméable, doublé de fourrure synthétique Arctic Fur 100 % acrylique',
+      'Noir',
+    ],
+  },
+  'halti-kenai-mid-2-spike-women': {
+    name: 'Chaussures d’hiver à crampons Halti Kenai Mid 2 DX Spike, femme',
+    description:
+      'Des chaussures d’hiver imperméables, montant jusqu’à la cheville, avec des crampons en acier pour les routes de village verglacées et la neige tassée. Membrane DrymaxX, doublure textile chaude et amorti pensé pour les longues marches.',
+    specs: [
+      'Tige en softshell recyclé avec membrane imperméable DrymaxX, doublure textile chaude',
+      'GripmaxX Spike à crampons en acier',
+      'Large',
+    ],
+    specLabels: [undefined, 'Semelle', 'Chaussant'],
+  },
+  'icebug-moen-bugrip': {
+    name: 'Chaussures d’hiver à crampons Icebug Moen BUGrip',
+    description:
+      'Des chaussures d’hiver chaudes doublées de polaire, avec des crampons BUGrip en acier à pointe en carbure qui s’enfoncent en partie dans la semelle sur sol dur. La tige en ripstop recyclé déperle l’eau mais n’a pas de membrane imperméable.',
+    specs: [
+      'Tige 100 % polyester ripstop recyclé, déperlante, sans membrane imperméable. Doublure polaire',
+      'BUGrip, crampons en acier à pointe en carbure qui s’adaptent au sol',
+    ],
+    specLabels: [undefined, 'Crampons'],
+  },
+  'devisys-studded-ice-grips': {
+    name: 'Antidérapants à crampons Devisys',
+    description:
+      'Des antidérapants à crampons qui se fixent par une sangle au talon des chaussures que vous portez déjà : de l’adhérence sur une rue verglacée sans acheter de nouvelles chaussures.',
+    specs: [
+      'Sangle autour du talon',
+    ],
+    specLabels: ['Fixation'],
+  },
+  'clr-sports-reflective-bands': {
+    name: 'Bandes réfléchissantes CLR Sports, lot de 2',
+    description:
+      'Deux bandes élastiques à surface 3M Scotchlite d’origine, pour le bras ou la cheville. Les villages ont moins d’éclairage public que les villes, et un automobiliste voit un réflecteur de loin.',
+    specs: [
+      '2 bandes',
+      '35 x 5 cm à plat',
+      'Surface réfléchissante 3M Scotchlite, fermeture auto-agrippante',
+    ],
+  },
+  'savotta-kahakka-15': {
+    name: 'Sac à dos de journée Savotta Kahakka 15',
+    description:
+      'Un sac à dos de journée Savotta de 15 litres, en Cordura 1000D résistant, avec une ouverture à enroulement. Au format bagage cabine, il voyage avec vous en avion, puis porte le thermos le jour de l’excursion.',
+    specs: [
+      '15 l',
+      '42,5 x 25 x 15 cm',
+      '1000 g',
+      'Cordura 1000D et 500D',
+    ],
+  },
+  'fjallraven-kanken-16': {
+    name: 'Sac à dos Fjällräven Kånken 16 l',
+    description:
+      'Le classique suédois fabriqué depuis 1978 : 16 litres, 300 grammes et un format bagage cabine. De la place pour une couche de rechange, des moufles et un en-cas pour une journée dans la neige.',
+    specs: [
+      '16 l',
+      '38 x 27 x 13 cm',
+      '300 g',
+    ],
+  },
+  'gv-nyflex-expedition-snowshoes': {
+    name: 'Raquettes à neige GV Nyflex Expedition Spin',
+    description:
+      'Des raquettes à neige pour adulte du fabricant canadien GV, son premier modèle conçu pour le marché européen. Avec leur cadre en composite, elles conviennent aux pointures 37 à 46 et supportent de 27 à 105 kg sur neige dure.',
+    specs: [
+      '71 x 20 cm',
+      '1,93 kg',
+      'Cadre en composite',
+      'EU 37 à 46',
+      '27 à 105 kg sur neige dure, 27 à 68 kg en neige profonde',
+    ],
+    specLabels: [undefined, undefined, undefined, 'Pointure', 'Charge'],
+  },
+  'julbo-shield-m-sunglasses': {
+    name: 'Lunettes de soleil Julbo Shield M, catégorie 3',
+    description:
+      'Des lunettes de catégorie 3 pour le soleil éclatant de la fin de l’hiver, quand la lumière de mars et d’avril se réverbère sur la neige. Une taille de monture plus petite, 42 grammes.',
+    specs: [
+      '42 g',
+      'Monture grise, verres Spectron 3CF roses',
+      '3, temps ensoleillé',
+    ],
+    specLabels: [undefined, undefined, 'Catégorie de filtre'],
+  },
+  'marttiini-fire-steel': {
+    name: 'Pierre à feu Marttiini',
+    description:
+      'Une pierre à feu signée Marttiini, de Rovaniemi : prenez bien en main la tige et le grattoir, puis projetez une gerbe d’étincelles sur l’écorce de bouleau ou l’amadou, au foyer de l’abri ouvert.',
+    specs: [
+      'Tige de pierre à feu et grattoir',
+    ],
+  },
+  'thermos-king-food-jar-710': {
+    name: 'Porte-aliments isotherme Thermos Stainless King 710 ml',
+    description:
+      'Un porte-aliments isotherme en acier inoxydable pour une soupe ou un porridge chaud pendant l’excursion : 7,1 dl et 470 grammes. Au déjeuner, à l’abri ouvert, le repas est encore chaud.',
+    specs: [
+      '7,1 dl',
+      '188 x 96 mm',
+      '470 g',
+      'Acier inoxydable',
+    ],
+  },
+  'reima-stavanger-overall': {
+    name: 'Combinaison d’hiver Reima Stavanger, enfant',
+    description:
+      'Une combinaison d’hiver rembourrée de la marque finlandaise Reima, avec un tissu extérieur laminé en polyamide en partie recyclé et un garnissage en polyester recyclé. Comme elle est d’une seule pièce, la neige ne trouve aucun passage pendant toute une journée dehors.',
+    specs: [
+      'Tissu extérieur 59 % polyamide recyclé, 41 % polyamide, laminage polyuréthane. Doublure 55 % polyester recyclé, 45 % polyester. Garnissage 90 % polyester recyclé Repreve, 10 % polyester recyclé',
+    ],
+  },
+  'reima-kumpula-winter-jacket': {
+    name: 'Veste d’hiver Reima Kumpula, enfant',
+    description:
+      'Une veste d’hiver longue et très chaude pour enfant, avec un tissu extérieur laminé en polyester 100 % recyclé. Avec un pantalon d’hiver, elle convient à un enfant plus grand qui ne porte plus de combinaison.',
+    specs: [
+      'Tissu extérieur 100 % polyester recyclé, laminage polyuréthane. Doublure polyester',
+    ],
+  },
+  'halti-tornio-jr-dx-boots': {
+    name: 'Chaussures d’hiver Halti Tornio Jr DX, enfant',
+    description:
+      'Des chaussures d’hiver pour enfant avec isolation Thinsulate et membrane imperméable DrymaxX, pour jouer, faire les courses et partir en randonnée. Contrairement à beaucoup de semelles de randonnée, celle-ci ne durcit pas et ne devient pas glissante dans le froid.',
+    specs: [
+      'Isolation Thinsulate, membrane imperméable DrymaxX',
+      'Large',
+    ],
+    specLabels: [undefined, 'Chaussant'],
+  },
+  'atomic-four-jr-ski-helmet': {
+    name: 'Casque de ski Atomic Four Jr, enfant',
+    description:
+      'D’après la boutique, la construction Holo Core d’Atomic absorbe les chocs environ 30 % mieux que ne l’exigent les normes des casques de ski. La doublure amovible permet de porter le casque par-dessus un bonnet et passe en machine.',
+    specs: [
+      'In-Mold, Holo Core',
+      'Doublure amovible, lavable en machine',
+    ],
+    specLabels: ['Construction', undefined],
+  },
+  'reima-lapanen-wool-mittens': {
+    name: 'Moufles en laine Reima Lapanen, enfant',
+    description:
+      'Des moufles pour enfant à 70 % de laine, avec une doublure polaire en polyester recyclé. La laine continue de tenir chaud même humide, et la neige finit toujours par entrer dans les moufles.',
+    specs: [
+      'Extérieur 70 % laine, 30 % polyamide. Doublure polaire en polyester recyclé',
+    ],
+  },
+  'reima-starrie-balaclava': {
+    name: 'Cagoule Reima Starrie, tout-petit',
+    description:
+      'Une cagoule en laine mérinos pour tout-petits, doublée de coton, avec des protège-oreilles coupe-vent. Elle garde les joues et le cou couverts sous la capuche de la combinaison quand il y a du vent.',
+    specs: [
+      'Laine mérinos, doublure en coton, protège-oreilles coupe-vent',
+    ],
+  },
+  'north-outdoor-sensitive-jr-overall': {
+    name: 'Sous-combinaison mérinos North Outdoor Sensitive 225, enfant',
+    description:
+      'Une première couche d’une seule pièce signée North Outdoor, à Oulu : du mérinos chaud à l’extérieur et de la viscose de bambou douce contre la peau, si bien qu’elle ne gratte pas. Les coutures plates et le protège-menton de la fermeture éclair la rendent confortable sous les autres couches toute la journée.',
+    specs: [
+      'Laine mérinos, viscose et polyamide, viscose de bambou contre la peau',
+      'Noir',
+    ],
+  },
+  'north-outdoor-all-day-socks-jr': {
+    name: 'Chaussettes mérinos rayées North Outdoor All Day, enfant',
+    description:
+      'Des chaussettes rayées pour enfant en mérinos sans mulesing, qui restent en place dans la chaussure. Deux paires, c’est une bonne idée : l’une aux pieds, l’autre en train de sécher.',
+    specs: [
+      'Laine mérinos sans mulesing, polyamide, polyester',
+      'Noir et blanc cassé',
+    ],
+  },
 }

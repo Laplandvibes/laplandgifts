@@ -436,6 +436,37 @@ const JOBS = [
   ['nb-little-my-party-poster', 'https://cdn.shopify.com/s/files/1/0532/9843/0106/files/LMY61B_1.png?v=1784032368'], // nordicbuddies.com/products/little-my-party-poster
   ['sk-sisu-kide-menthol-salmiakki', 'https://cdn.shopify.com/s/files/1/0608/9123/4523/files/06420256016848_H1N1.jpg?v=1790749428'], // suomikauppa.fi/products/sisu-kide-menthol-salmiakki-pastilli-80g
   ['sk-arabia-moomin-pitcher-adventure-move', 'https://cdn.shopify.com/s/files/1/0608/9123/4523/files/6411800188180.jpg?v=1738138502'], // suomikauppa.fi/products/arabia-muumi-kaadin-1-0l-seikkailu-muutto
+  // Varusteet Lappiin (gear) 29.11.2026: kauppojen omat tuotekuvat (Scandinavian Outdoor, Partioaitta, North Outdoor).
+  ['salomon-sentry-pro-otg-goggles', 'https://scandinavianoutdoor.imgix.net/dynamic/productimages/sizes/full/salomon-centry-p-otg-sigma-green-27-m58029.jpeg?w=1200&auto=format'],
+  ['smith-blazer-ski-goggles', 'https://scandinavianoutdoor.imgix.net/dynamic/productimages/sizes/full/smith-blazer-black-27-m58203.jpeg?w=1200&auto=format'],
+  ['salomon-pioneer-3-ski-helmet', 'https://scandinavianoutdoor.imgix.net/dynamic/productimages/sizes/full/salomon-pioneer-3-27-kypara-m58017-22.jpeg?w=1200&auto=format'],
+  ['smith-rodeo-mips-ski-helmet', 'https://scandinavianoutdoor.imgix.net/dynamic/productimages/sizes/full/49c063f6-28a4-48e7-9077-85222a0af80b.jpeg?w=1200&auto=format'],
+  ['devold-expedition-zip-neck-men', 'https://scandinavianoutdoor.imgix.net/dynamic/productimages/sizes/full/aa106199-79ea-45f1-9131-ec053d4b8e3b.jpeg?w=1200&auto=format'],
+  ['devold-expedition-zip-neck-women', 'https://scandinavianoutdoor.imgix.net/dynamic/productimages/sizes/full/f24f1b63-da85-4e59-9ef8-7f891d7fcbe5.jpeg?w=1200&auto=format'],
+  ['stanley-classic-bottle-094', 'https://scandinavianoutdoor.imgix.net/dynamic/productimages/sizes/full/487a5b0c-c10d-47ee-94da-958dfe69e02b.jpeg?w=1200&auto=format'],
+  ['petzl-tikka-core-headlamp', 'https://scandinavianoutdoor.imgix.net/dynamic/productimages/sizes/full/d17c87d7-cfd7-493b-bb2b-5b669c3f61a1.jpeg?w=1200&auto=format'],
+  ['black-diamond-storm-headlamp', 'https://scandinavianoutdoor.imgix.net/dynamic/productimages/sizes/full/6949342a-8d5f-4240-9a41-8d78fda21a3e.jpeg?w=1200&auto=format'],
+  ['thaw-rc-handwarmer-10k', 'https://scandinavianoutdoor.imgix.net/dynamic/productimages/sizes/full/9f357664-2101-4eae-9209-668161ff6eb6.jpeg?w=1200&auto=format'],
+  ['kaps-alu-super-insoles', 'https://scandinavianoutdoor.imgix.net/dynamic/productimages/sizes/full/0e6d1429-929e-44b6-8379-00e7570e9485.jpeg?w=1200&auto=format'],
+  ['fjallraven-nordic-heater-hat', 'https://media.partioaitta.fi/detail/5637522265_a_nordic_heater_fjaellraeven_24.jpg'],
+  ['halti-kenai-mid-2-spike-women', 'https://scandinavianoutdoor.imgix.net/dynamic/productimages/sizes/full/0b6b5971-a657-46e6-8b33-fac7b3f62d3d.jpeg?w=1200&auto=format'],
+  ['icebug-moen-bugrip', 'https://media.partioaitta.fi/detail/400004694509_a_icebug_1.png'],
+  ['devisys-studded-ice-grips', 'https://scandinavianoutdoor.imgix.net/dynamic/productimages/sizes/full/52a53568-702a-4ae0-b4c4-6d76f5a699e2.jpeg?w=1200&auto=format'],
+  ['clr-sports-reflective-bands', 'https://scandinavianoutdoor.imgix.net/dynamic/productimages/sizes/full/fed2ecec-5acd-4f4d-97f5-ab4605f9300a.jpeg?w=1200&auto=format'],
+  ['savotta-kahakka-15', 'https://scandinavianoutdoor.imgix.net/dynamic/productimages/sizes/full/c5ea9c06-a052-4ddf-aa1c-d8712bdc9d7c.jpeg?w=1200&auto=format'],
+  ['fjallraven-kanken-16', 'https://scandinavianoutdoor.imgix.net/dynamic/productimages/sizes/full/ec80814f-3751-4dc9-9c7c-d109953a991d.jpeg?w=1200&auto=format'],
+  ['gv-nyflex-expedition-snowshoes', 'https://scandinavianoutdoor.imgix.net/dynamic/productimages/sizes/full/d7647e8f-c5e8-4cb3-a0a6-415cf7a48f95.jpeg?w=1200&auto=format'],
+  ['julbo-shield-m-sunglasses', 'https://scandinavianoutdoor.imgix.net/dynamic/productimages/sizes/full/afc14eba-fb3c-4a6d-bd96-57892e4f9be4.jpeg?w=1200&auto=format'],
+  ['marttiini-fire-steel', 'https://scandinavianoutdoor.imgix.net/dynamic/productimages/sizes/full/90916dcb-6f10-4e13-9115-c28dab4e125e.jpeg?w=1200&auto=format'],
+  ['thermos-king-food-jar-710', 'https://scandinavianoutdoor.imgix.net/dynamic/productimages/sizes/full/0d01732b-8b78-43a0-abe1-c2ffa5dacbba.jpeg?w=1200&auto=format'],
+  ['reima-stavanger-overall', 'https://scandinavianoutdoor.imgix.net/dynamic/productimages/sizes/full/1ba71f50-4149-4067-af69-bba247e0a3c5.jpeg?w=1200&auto=format'],
+  ['reima-kumpula-winter-jacket', 'https://scandinavianoutdoor.imgix.net/dynamic/productimages/sizes/full/38325681-27dc-4dcf-9edf-f64268d98258.jpeg?w=1200&auto=format'],
+  ['halti-tornio-jr-dx-boots', 'https://scandinavianoutdoor.imgix.net/dynamic/productimages/sizes/full/halti-tornio-jr-dx-boot-m57547.jpeg?w=1200&auto=format'],
+  ['atomic-four-jr-ski-helmet', 'https://scandinavianoutdoor.imgix.net/dynamic/productimages/sizes/full/9e9d0999-c87e-4088-a36b-c1a2cc2fe31a.jpeg?w=1200&auto=format'],
+  ['reima-lapanen-wool-mittens', 'https://scandinavianoutdoor.imgix.net/dynamic/productimages/sizes/full/43b7d499-44e7-4bd0-9b53-5f765e5fc543.jpeg?w=1200&auto=format'],
+  ['reima-starrie-balaclava', 'https://scandinavianoutdoor.imgix.net/dynamic/productimages/sizes/full/a577d15f-a801-4061-8e35-3cbfa926bd52.jpeg?w=1200&auto=format'],
+  ['north-outdoor-sensitive-jr-overall', 'https://cdn.shopify.com/s/files/1/0619/0933/6273/files/N46504A11_northoutdoor-merino-wool-clothing_1.png?v=1754414049'],
+  ['north-outdoor-all-day-socks-jr', 'https://cdn.shopify.com/s/files/1/0619/0933/6273/files/N43603AW2_northoutdoor-merino-wool-clothing_1.png?v=1785166842'],
 ]
 
 const only = new Set(process.argv.slice(2))

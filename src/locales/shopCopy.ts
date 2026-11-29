@@ -59,11 +59,11 @@ export interface ShopCopy {
   category: {
     /** Kategorian nimi navissa ja otsikoissa. */
     names: Record<
-      'design' | 'clothing' | 'handicrafts' | 'treats' | 'superfoods' | 'merch' | 'experiences',
+      'design' | 'clothing' | 'handicrafts' | 'treats' | 'superfoods' | 'merch' | 'experiences' | 'gear',
       string
     >
     intro: Record<
-      'design' | 'clothing' | 'handicrafts' | 'treats' | 'superfoods' | 'merch' | 'experiences',
+      'design' | 'clothing' | 'handicrafts' | 'treats' | 'superfoods' | 'merch' | 'experiences' | 'gear',
       string
     >
     productCount: (n: number) => string
@@ -344,6 +344,7 @@ const en: ShopCopy = {
       superfoods: 'Arctic berry powders and superfoods',
       merch: 'Lapland T-shirts and merch',
       experiences: 'Lapland experience gifts',
+      gear: 'Lapland clothing and gear',
     },
     intro: {
       design: 'Moomin mugs, Iittala glass, Marimekko and Aarikka wooden jewellery: the Finnish design that actually travels home. Every item ships from the Finnish or Nordic shop that sells it.',
@@ -353,6 +354,7 @@ const en: ShopCopy = {
       superfoods: 'Arctic berry powders, chaga and Arctic Warriors herbal products made in Rovaniemi, from Finnish producers.',
       merch: 'Our own #LAPLANDVIBES print on T-shirts, hoodies and caps. The print shop is not open yet, so there is nothing to buy here today. The newsletter says when it is.',
       experiences: 'Northern lights tours, husky sledding and Santa Claus Village, bought as a gift now and booked when the recipient picks a date.',
+      gear: 'What you need besides the overall and boots a safari company lends: merino base layers, goggles, headlamps, studded shoes and kids’ winter wear.',
     },
     productCount: (n) => (n === 1 ? '1 product' : `${n} products`),
     filteredCount: (shown, total, country) => `${shown} of ${total} products ship to ${country}`,
@@ -539,6 +541,7 @@ const fi: ShopCopy = {
       superfoods: 'Marjajauheet ja superfoodit',
       merch: 'Lapland-paidat ja merch',
       experiences: 'Lapin elämyslahjat',
+      gear: 'Varusteet Lappiin',
     },
     intro: {
       design: 'Muumimukeja, Iittalan lasia, Marimekkoa ja Aarikan puukoruja: sitä suomalaista designia, joka oikeasti lähtee matkaan. Jokainen tuote lähtee siitä kaupasta, joka sen myy.',
@@ -548,6 +551,7 @@ const fi: ShopCopy = {
       superfoods: 'Arktista marjajauhetta, pakuria ja Rovaniemellä valmistettuja Arctic Warriorsin yrttivalmisteita suomalaisilta tuottajilta.',
       merch: 'Oma #LAPLANDVIBES-painatuksemme t-paidoissa, huppareissa ja lippiksissä. Painokauppa ei ole vielä auki, joten täältä ei voi tänään ostaa mitään. Uutiskirje kertoo, kun se avautuu.',
       experiences: 'Revontuliretkiä, huskysafareita ja Joulupukin Pajakylää lahjaksi ostettuna, varattavaksi silloin, kun saaja itse valitsee päivän.',
+      gear: 'Mitä tarvitset safariyrityksen lainahaalarin ja -\u2060kenkien lisäksi: merinokerrastot, laskettelulasit, otsalamput, nastakengät ja lasten talvivarusteet.',
     },
     productCount: (n) => (n === 1 ? '1 tuote' : `${n} tuotetta`),
     filteredCount: (shown, total, country) => `${shown} / ${total} tuotetta toimitetaan maahan ${country}`,
@@ -767,6 +771,7 @@ const de: ShopCopy = over({
       superfoods: 'Arktische Beerenpulver',
       merch: 'Lappland-Shirts und Merch',
       experiences: 'Erlebnisgeschenke aus Lappland',
+      gear: 'Kleidung und Ausrüstung für Lappland',
     },
     intro: {
       design: 'Moomin-Becher, Glas von Iittala, Marimekko und Holzschmuck von Aarikka: das finnische Design, das wirklich mit nach Hause reist. Jedes Stück verschickt der finnische oder nordische Shop, der es verkauft.',
@@ -776,6 +781,7 @@ const de: ShopCopy = over({
       superfoods: 'Arktische Beerenpulver, Chaga und die in Rovaniemi hergestellten Kräuterprodukte von Arctic Warriors, von finnischen Erzeugern.',
       merch: 'Unser eigener #LAPLANDVIBES-Druck auf T-Shirts, Hoodies und Caps. Der Druckshop ist noch nicht offen, hier gibt es heute also nichts zu kaufen. Der Newsletter sagt Bescheid, wenn es so weit ist.',
       experiences: 'Nordlichttouren, Huskyschlitten und das Dorf des Weihnachtsmanns, jetzt als Geschenk gekauft und dann gebucht, wenn die beschenkte Person ein Datum wählt.',
+      gear: 'Was Sie außer Overall und Stiefeln vom Safarianbieter brauchen: Merino-Unterwäsche, Skibrillen, Stirnlampen, Spikeschuhe und Kinder-Winterkleidung aus finnischen Outdoor-Shops.',
     },
     productCount: (n) => (n === 1 ? '1 Produkt' : `${n} Produkte`),
     filteredCount: (shown, total, country) => `${shown} von ${total} Produkten liefern nach ${country}`,
@@ -962,6 +968,7 @@ const sv: ShopCopy = over({
       superfoods: 'Arktiska bärpulver',
       merch: 'Lapplandströjor och merch',
       experiences: 'Upplevelsepresenter från Lappland',
+      gear: 'Kläder och utrustning för finska Lappland',
     },
     intro: {
       design: 'Moominmuggar, glas från Iittala, Marimekko och träsmycken från Aarikka: den finska design som faktiskt följer med hem. Varje sak skickas av den finska eller nordiska butik som säljer den.',
@@ -971,6 +978,7 @@ const sv: ShopCopy = over({
       superfoods: 'Arktiska bärpulver, chaga och Arctic Warriors örtprodukter tillverkade i Rovaniemi, från finska producenter.',
       merch: 'Vårt eget #LAPLANDVIBES-tryck på t-shirtar, hoodies och kepsar. Tryckbutiken är ännu inte öppen, så här finns inget att köpa i dag. Nyhetsbrevet berättar när den öppnar.',
       experiences: 'Norrskensturer, hundspann och Jultomtens by, köpta som present nu och bokade när mottagaren väljer ett datum.',
+      gear: 'Utöver overall och kängor från safariföretaget i finska Lappland: merinounderställ, skidglasögon, pannlampor, dubbskor och barnens vinterkläder, från finska friluftsbutiker.',
     },
     productCount: (n) => (n === 1 ? '1 produkt' : `${n} produkter`),
     filteredCount: (shown, total, country) => `${shown} av ${total} produkter levereras till ${country}`,
@@ -1158,6 +1166,7 @@ const fr: ShopCopy = over({
       superfoods: 'Poudres de baies arctiques',
       merch: 'T-shirts et souvenirs de Laponie',
       experiences: 'Expériences à offrir en Laponie',
+      gear: 'Vêtements et équipement pour la Laponie',
     },
     intro: {
       design: 'Mugs Moomin, verre Iittala, Marimekko et bijoux en bois Aarikka : le design finlandais qui rentre vraiment à la maison. Chaque pièce part de la boutique finlandaise ou nordique qui la vend.',
@@ -1167,6 +1176,7 @@ const fr: ShopCopy = over({
       superfoods: 'Poudres de baies arctiques, chaga et produits à base de plantes Arctic Warriors fabriqués à Rovaniemi, chez des producteurs finlandais.',
       merch: 'Notre propre impression #LAPLANDVIBES sur t-shirts, sweats et casquettes. L’atelier d’impression n’est pas encore ouvert, il n’y a donc rien à acheter ici aujourd’hui. La newsletter préviendra.',
       experiences: 'Sorties aurores boréales, traîneaux à chiens et village du père Noël, achetés en cadeau maintenant et réservés quand la personne choisit sa date.',
+      gear: 'Outre la combinaison et les bottes du safari : sous-couches mérinos, masques de ski, frontales, chaussures à crampons et tenues enfant, de boutiques finlandaises.',
     },
     productCount: (n) => (n === 1 ? '1 produit' : `${n} produits`),
     filteredCount: (shown, total, country) => `${shown} produits sur ${total} sont livrés en ${country}`,
@@ -1353,6 +1363,7 @@ const es: ShopCopy = over({
       superfoods: 'Polvos de bayas árticas',
       merch: 'Camisetas y souvenirs de Laponia',
       experiences: 'Experiencias de Laponia para regalar',
+      gear: 'Ropa y equipo para Laponia',
     },
     intro: {
       design: 'Tazas Moomin, vidrio de Iittala, Marimekko y joyas de madera de Aarikka: el diseño finlandés que de verdad tiene un lugar en su casa. Cada pieza sale de la tienda finlandesa o nórdica que la vende.',
@@ -1362,6 +1373,7 @@ const es: ShopCopy = over({
       superfoods: 'Polvos de bayas árticas, chaga y productos de hierbas de Arctic Warriors hechos en Rovaniemi, de productores finlandeses.',
       merch: 'Nuestra propia estampación #LAPLANDVIBES en camisetas, sudaderas y gorras. El taller de impresión aún no está abierto, así que hoy no hay nada que comprar aquí. El boletín avisará cuando lo esté.',
       experiences: 'Salidas a ver auroras boreales, trineos de huskies y el pueblo de Papá Noel, comprados como regalo ahora y reservados cuando la persona elija la fecha.',
+      gear: 'Además del mono y las botas prestados: capas de merino, gafas de esquí, linternas frontales, calzado con clavos y ropa infantil, de tiendas finlandesas.',
     },
     productCount: (n) => (n === 1 ? '1 producto' : `${n} productos`),
     filteredCount: (shown, total, country) => `${shown} de ${total} productos se envían a ${country}`,
@@ -1548,6 +1560,7 @@ const it: ShopCopy = over({
       superfoods: 'Polveri di bacche artiche',
       merch: 'T-shirt e souvenir della Lapponia',
       experiences: 'Esperienze in Lapponia da regalare',
+      gear: 'Abbigliamento e attrezzatura per la Lapponia',
     },
     intro: {
       design: 'Tazze Moomin, vetro Iittala, Marimekko e gioielli in legno Aarikka: il design finlandese che torna davvero a casa con Lei. Ogni pezzo parte dal negozio finlandese o nordico che lo vende.',
@@ -1557,6 +1570,7 @@ const it: ShopCopy = over({
       superfoods: 'Polveri di bacche artiche, chaga e prodotti alle erbe Arctic Warriors realizzati a Rovaniemi, da produttori finlandesi.',
       merch: 'La nostra stampa #LAPLANDVIBES su t-shirt, felpe e cappellini. La stamperia non è ancora aperta, quindi oggi qui non c’è nulla da comprare. La newsletter avvisa quando lo sarà.',
       experiences: 'Escursioni per l’aurora boreale, slitte trainate dagli husky e il villaggio di Babbo Natale, comprati come regalo ora e prenotati quando chi li riceve sceglie la data.',
+      gear: 'Oltre a tuta e stivali prestati dal safari: intimo in merino, maschere da sci, frontali, scarpe chiodate e capi per bambini, da negozi outdoor finlandesi.',
     },
     productCount: (n) => (n === 1 ? '1 prodotto' : `${n} prodotti`),
     filteredCount: (shown, total, country) => `${shown} prodotti su ${total} spediscono in ${country}`,
@@ -1743,6 +1757,7 @@ const nl: ShopCopy = over({
       superfoods: 'Arctische bessenpoeders',
       merch: 'Lapland-shirts en merch',
       experiences: 'Beleveniscadeaus uit Lapland',
+      gear: 'Kleding en uitrusting voor Lapland',
     },
     intro: {
       design: 'Moomin-mokken, glas van Iittala, Marimekko en houten sieraden van Aarikka: het Finse design dat echt mee naar huis gaat. Elk stuk vertrekt bij de Finse of Noordse winkel die het verkoopt.',
@@ -1752,6 +1767,7 @@ const nl: ShopCopy = over({
       superfoods: 'Arctische bessenpoeders, chaga en kruidenproducten van Arctic Warriors, gemaakt in Rovaniemi bij Finse producenten.',
       merch: 'Onze eigen #LAPLANDVIBES-print op T-shirts, hoodies en petten. De drukkerij is nog niet open, dus hier valt vandaag nog niets te kopen. De nieuwsbrief zegt wanneer het zover is.',
       experiences: 'Noorderlichttochten, huskysleeën en het dorp van de Kerstman, nu als cadeau gekocht en geboekt wanneer de ontvanger een datum kiest.',
+      gear: 'Naast het geleende thermopak en de laarzen: merino-onderkleding, skibrillen, hoofdlampen, spikes en kinderwinterkleding, van Finse outdoorwinkels.',
     },
     productCount: (n) => (n === 1 ? '1 product' : `${n} producten`),
     filteredCount: (shown, total, country) => `${shown} van ${total} producten leveren aan ${country}`,
@@ -1938,6 +1954,7 @@ const ptBR: ShopCopy = over({
       superfoods: 'Pós de frutas árticas',
       merch: 'Camisetas e souvenirs da Lapônia',
       experiences: 'Experiências da Lapônia para presentear',
+      gear: 'Roupas e equipamentos para a Lapônia',
     },
     intro: {
       design: 'Canecas Moomin, vidro da Iittala, Marimekko e joias de madeira da Aarikka: o design finlandês que realmente vai para casa com você. Cada peça sai da loja finlandesa ou nórdica que a vende.',
@@ -1947,6 +1964,7 @@ const ptBR: ShopCopy = over({
       superfoods: 'Pós de frutas árticas, chaga e produtos de ervas da Arctic Warriors feitos em Rovaniemi, de produtores finlandeses.',
       merch: 'Nossa própria estampa #LAPLANDVIBES em camisetas, moletons e bonés. A loja de estampas ainda não abriu, então hoje não há nada para comprar aqui. A newsletter avisa quando abrir.',
       experiences: 'Passeios para ver a aurora boreal, trenós puxados por huskies e a aldeia do Papai Noel, comprados como presente agora e reservados quando quem recebe escolher a data.',
+      gear: 'Além de macacão e botas emprestados: segunda pele merino, óculos de esqui, lanternas de cabeça, calçado com cravos e roupa infantil, de lojas finlandesas.',
     },
     productCount: (n) => (n === 1 ? '1 produto' : `${n} produtos`),
     filteredCount: (shown, total, country) => `${shown} de ${total} produtos enviam para ${country}`,
@@ -2133,6 +2151,7 @@ const ja: ShopCopy = over({
       superfoods: '北極圏のベリーパウダー',
       merch: 'ラップランドのTシャツとグッズ',
       experiences: 'ラップランドの体験ギフト',
+      gear: 'フィンランドの冬の服装と装備',
     },
     intro: {
       design: 'ムーミンのマグ、イッタラのガラス、マリメッコ、アアリッカの木のアクセサリー。本当に持ち帰りたくなるフィンランドデザインです。どの品も、それを販売するフィンランドまたは北欧のショップから発送されます。',
@@ -2142,6 +2161,7 @@ const ja: ShopCopy = over({
       superfoods: '北極圏のベリーパウダー、チャーガ、そしてロヴァニエミで作られるアークティック・ウォリアーズのハーブ製品。いずれもフィンランドの生産者によるものです。',
       merch: '当サイトの #LAPLANDVIBES プリントを入れたTシャツ、パーカー、キャップ。プリントショップはまだ開いていないため、現在ここで購入できる商品はありません。開店時はニュースレターでお知らせします。',
       experiences: 'オーロラツアー、ハスキーぞり、サンタクロース村。今は贈り物として購入し、受け取った方が日付を選んでから予約します。',
+      gear: 'ラップランドのツアー会社で借りる防寒つなぎとブーツのほかに必要な物を、フィンランドのアウトドアショップで。メリノのベースレイヤー、ゴーグル、ヘッドランプ、スパイク付きの靴、子どもの防寒着。',
     },
     productCount: (n) => `商品 ${n} 点`,
     filteredCount: (shown, total, country) => `${total}点中${shown}点が${country}へ配送可能`,
@@ -2328,6 +2348,7 @@ const zhCN: ShopCopy = over({
       superfoods: '北极浆果粉',
       merch: '拉普兰T恤与周边',
       experiences: '拉普兰体验礼物',
+      gear: '芬兰冬天穿搭与装备',
     },
     intro: {
       design: '姆明马克杯、Iittala 玻璃、Marimekko 和 Aarikka 木饰品：真正会被带回家的芬兰设计。每件商品都由销售它的芬兰或北欧商店寄出。',
@@ -2337,6 +2358,7 @@ const zhCN: ShopCopy = over({
       superfoods: '北极浆果粉、桦褐孔菌，以及在罗瓦涅米生产的 Arctic Warriors 草本产品，均来自芬兰生产者。',
       merch: '我们自己的 #LAPLANDVIBES 印花，用在T恤、连帽衫和帽子上。印制商店尚未开张，所以今天这里还没有可买的东西。开张时会在电子报中通知。',
       experiences: '极光之旅、哈士奇雪橇和圣诞老人村：现在作为礼物买下，等收礼的人选好日期再预订。',
+      gear: '去拉普兰，除了当地旅游公司借给你的连体服和靴子，你还需要这些：美利奴内层衣、滑雪镜、头灯、防滑钉鞋和儿童冬装，都可以在芬兰户外用品店买到。',
     },
     productCount: (n) => `${n} 件商品`,
     filteredCount: (shown, total, country) => `${total} 件中 ${shown} 件可配送至${country}`,
@@ -2523,6 +2545,7 @@ const ko: ShopCopy = over({
       superfoods: '북극 베리 파우더',
       merch: '라플란드 티셔츠와 굿즈',
       experiences: '라플란드 체험 선물',
+      gear: '핀란드 라플란드 옷차림과 준비물',
     },
     intro: {
       design: '무민 머그, 이딸라 유리, 마리메꼬, 아리카의 나무 장신구까지. 실제로 집까지 따라오는 핀란드 디자인입니다. 모든 상품은 판매하는 핀란드 또는 북유럽 상점에서 발송됩니다.',
@@ -2532,6 +2555,7 @@ const ko: ShopCopy = over({
       superfoods: '북극 베리 파우더와 차가버섯, 그리고 로바니에미에서 만드는 아크틱 워리어스의 허브 제품. 모두 핀란드 생산자의 것입니다.',
       merch: '저희 #LAPLANDVIBES 프린트를 넣은 티셔츠와 후디, 모자입니다. 프린트 상점이 아직 열지 않아 오늘은 여기서 살 수 있는 것이 없습니다. 문을 열면 뉴스레터로 알려드립니다.',
       experiences: '오로라 투어, 허스키 썰매, 산타클로스 마을. 지금은 선물로 구매하고, 받는 사람이 날짜를 고르면 예약합니다.',
+      gear: '투어 업체가 빌려주는 방한복과 부츠 외에 따로 챙겨야 할 준비물입니다. 메리노 베이스레이어, 스키 고글, 헤드램프, 스파이크 신발, 어린이 겨울옷까지 핀란드 아웃도어 상점의 제품을 모았습니다.',
     },
     productCount: (n) => `상품 ${n}개`,
     filteredCount: (shown, total, country) => `상품 ${total}개 중 ${shown}개를 ${country}(으)로 배송`,

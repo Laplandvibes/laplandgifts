@@ -176,9 +176,9 @@ describe('katalogin eheys', () => {
     expect(f.every((p) => p.featured)).toBe(true)
   })
 
-  it('kategorioita on seitsemän ja slugit ovat uniikkeja', () => {
-    expect(CATEGORIES.length).toBe(7)
-    expect(new Set(CATEGORIES.map((c) => c.slug)).size).toBe(7)
+  it('kategorioita on kahdeksan ja slugit ovat uniikkeja', () => {
+    expect(CATEGORIES.length).toBe(8)
+    expect(new Set(CATEGORIES.map((c) => c.slug)).size).toBe(8)
   })
 })
 

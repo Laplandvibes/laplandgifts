@@ -2754,4 +2754,298 @@ export const PRODUCT_COPY_NL: ProductCopyMap = {
     ],
     specLabels: [undefined, 'Motief', 'EAN'],
   },
+  // ── Varusteet Lappiin (gear), 29.11.2026 ──
+  'salomon-sentry-pro-otg-goggles': {
+    name: 'Salomon Sentry Pro OTG skibril',
+    description:
+      'Gemaakt om over een bril op sterkte te passen, zodat u op de piste gewoon uw eigen bril op kunt houden. De Sigma Green-lens heeft categorie 2, volgens de winkel geschikt voor half bewolkte dagen.',
+    specs: [
+      '135 g',
+      'Sigma Green-lens',
+      '2, half bewolkt weer',
+      'Ja (OTG)',
+    ],
+    specLabels: [undefined, undefined, 'Lenscategorie', 'Over een bril'],
+  },
+  'smith-blazer-ski-goggles': {
+    name: 'Smith Blazer skibril',
+    description:
+      'Een zelfkleurende lens die tussen categorie 1 en categorie 2 wisselt, zodat één skibril volstaat voor een schemerige middag en een helderder moment in dezelfde afdaling.',
+    specs: [
+      'Zwart',
+      '1 tot 2, zelfkleurend',
+    ],
+    specLabels: [undefined, 'Lenscategorie'],
+  },
+  'salomon-pioneer-3-ski-helmet': {
+    name: 'Salomon Pioneer 3 skihelm',
+    description:
+      'Een skihelm van Salomon van 430 gram, met een draaiknop waarmee u de pasvorm fijn instelt. U kunt in het skigebied ook een helm huren, maar uw eigen helm is al op uw hoofd afgesteld.',
+    specs: [
+      '430 g',
+    ],
+  },
+  'smith-rodeo-mips-ski-helmet': {
+    name: 'Smith Rodeo MIPS skihelm',
+    description:
+      'Een helm voor volwassenen met een MIPS-laag die de rotatiekrachten bij een schuine klap vermindert. Op de piste zijn er geen ventilatieopeningen om bij te stellen, en volgens de winkel ziet hij er na één seizoen nog niet versleten uit.',
+    specs: [
+      'MIPS tegen rotatiekrachten',
+    ],
+    specLabels: ['Bescherming'],
+  },
+  'devold-expedition-zip-neck-men': {
+    name: 'Devold Expedition Merino 235 thermoshirt met rits, heren',
+    description:
+      'Een dikke merinolaag van 235 g/m² voor echte kou: aan de binnenkant fijne merino van 18,7 micron, aan de buitenkant merino met 10 % polyamide. Dit is de laag op de huid, de laag die safaribedrijven niet uitlenen.',
+    specs: [
+      'Binnenkant 100 % merinowol, 18,7 micron. Buitenkant 90 % merinowol, 20,5 micron, en 10 % polyamide',
+      'Stof 235 g/m²',
+    ],
+  },
+  'devold-expedition-zip-neck-women': {
+    name: 'Devold Expedition Merino 235 thermoshirt met rits, dames',
+    description:
+      'Het damesmodel van Devolds dikke Expedition-shirt met rits: 235 g/m² merino met fijne vezels van 18,7 micron op de huid. U draagt het onder het thermopak dat een huskyfarm u leent, niet in plaats daarvan.',
+    specs: [
+      'Binnenkant 100 % merinowol, 18,7 micron. Buitenkant 90 % merinowol, 20,5 micron, en 10 % polyamide',
+      'Stof 235 g/m²',
+    ],
+  },
+  'stanley-classic-bottle-094': {
+    name: 'Stanley Legendary Classic thermosfles 0,94 l',
+    description:
+      'Een thermosfles van roestvrij staal met een inhoud van 9,4 dl: genoeg warme drank voor lang wachten op het noorderlicht of een dag op de ski’s. Hij weegt 693 gram en kan tegen een stootje.',
+    specs: [
+      '9,4 dl',
+      '30,8 x 9,2 cm',
+      '693 g',
+      'Roestvrij staal',
+    ],
+  },
+  'petzl-tikka-core-headlamp': {
+    name: 'Petzl Tikka Core hoofdlamp 450 lm',
+    description:
+      '450 lumen, drie lichtstanden en rood licht dat uw nachtzicht spaart terwijl u naar de hemel kijkt. Oplaadbaar, en hij werkt ook op AAA-batterijen als de accu in de kou opraakt.',
+    specs: [
+      '84 g',
+      'Tot 450 lm',
+      'Tot 75 m',
+      'Oplaadbare accu of AAA-batterijen',
+    ],
+    specLabels: [undefined, 'Lichtsterkte', 'Reikwijdte', 'Stroombron'],
+  },
+  'black-diamond-storm-headlamp': {
+    name: 'Black Diamond Storm hoofdlamp',
+    description:
+      '550 lumen en een lichtbundel die tot 137 meter ver reikt, met vier lichtkleuren. Oplaadbaar en 102 gram, voor de avondwandeling van de hut naar de sauna in de poolnacht.',
+    specs: [
+      '102 g',
+      'Tot 550 lm',
+      'Tot 137 m',
+      '4 tot 70 uur, afhankelijk van de stand',
+    ],
+    specLabels: [undefined, 'Lichtsterkte', 'Reikwijdte', 'Brandduur'],
+  },
+  'thaw-rc-handwarmer-10k': {
+    name: 'Thaw oplaadbare handwarmer en lamp, 10.000 mAh',
+    description:
+      'Wordt aan beide kanten warm tot 45, 50 of 60 °C, zodat u hem tussen uw handpalmen kunt houden. Hij werkt ook als zaklamp, en de accu van 10.000 mAh als powerbank voor uw telefoon.',
+    specs: [
+      '45, 50 en 60 °C',
+      '10000 mAh, ook te gebruiken als powerbank',
+    ],
+    specLabels: ['Warmtestanden', 'Accu'],
+  },
+  'kaps-alu-super-insoles': {
+    name: 'Kaps Alu Super thermische inlegzolen',
+    description:
+      'Winterinlegzolen met isolerend polyethyleenschuim onder de bovenstof en onderaan een aluminiumlaag die de warmte terugkaatst naar uw voet. Ze hebben een normale dikte, dus uw schoenen gaan niet knellen.',
+    specs: [
+      'Warmtevasthoudende bovenstof, isolerend polyethyleenschuim, warmtereflecterende aluminiumlaag',
+    ],
+  },
+  'fjallraven-nordic-heater-hat': {
+    name: 'Fjällräven Nordic Heater trappermuts',
+    description:
+      'Een trappermuts voor flinke vorst: imitatiebont op de klep, de oorflappen en de binnenrand, en grote flappen die u onder de kin vastmaakt als de wind aantrekt. Door kleine openingen ter hoogte van de oren blijft u de gids horen.',
+    specs: [
+      'Wind- en waterdichte buitenstof, gevoerd met Arctic Fur-imitatiebont van 100 % acryl',
+      'Zwart',
+    ],
+  },
+  'halti-kenai-mid-2-spike-women': {
+    name: 'Halti Kenai Mid 2 DX Spike winterschoenen met spikes, dames',
+    description:
+      'Enkelhoge, waterdichte winterschoenen met stalen spikes voor ijzige dorpswegen en aangestampte sneeuw. Een DrymaxX-membraan, een warme textielvoering en demping voor lange wandelingen.',
+    specs: [
+      'Bovenwerk van gerecycled softshell met een waterdicht DrymaxX-membraan, warme textielvoering',
+      'GripmaxX Spike met stalen spikes',
+      'Breed',
+    ],
+    specLabels: [undefined, 'Zool', 'Leest'],
+  },
+  'icebug-moen-bugrip': {
+    name: 'Icebug Moen BUGrip winterschoenen met spikes',
+    description:
+      'Warme winterschoenen met fleecevoering en BUGrip-spikes: stalen spikes met een hardmetalen punt die op harde ondergrond deels in de zool wegzakken. Het bovenwerk van gerecycled ripstop is waterafstotend, maar heeft geen waterdicht membraan.',
+    specs: [
+      'Bovenwerk 100 % gerecycled ripstop-polyester, waterafstotend, geen waterdicht membraan. Fleecevoering',
+      'BUGrip, stalen spikes met hardmetalen punt die zich aan de ondergrond aanpassen',
+    ],
+    specLabels: [undefined, 'Spikes'],
+  },
+  'devisys-studded-ice-grips': {
+    name: 'Devisys antislipspikes voor schoenen',
+    description:
+      'Spikes die u met een band om de hak van uw eigen schoenen vastmaakt: grip op een ijzige straat zonder nieuwe schoenen te kopen.',
+    specs: [
+      'Band om de hak',
+    ],
+    specLabels: ['Bevestiging'],
+  },
+  'clr-sports-reflective-bands': {
+    name: 'CLR Sports reflecterende banden, 2 stuks',
+    description:
+      'Twee elastische banden met een echt 3M Scotchlite-oppervlak, voor om de arm of de enkel. In dorpen staan minder straatlantaarns dan in de stad, en een automobilist ziet een reflector al van ver.',
+    specs: [
+      '2 banden',
+      '35 x 5 cm uitgevouwen',
+      'Reflecterend oppervlak van 3M Scotchlite, klittenbandsluiting',
+    ],
+  },
+  'savotta-kahakka-15': {
+    name: 'Savotta Kahakka 15 dagrugzak',
+    description:
+      'Savotta’s dagrugzak van 15 liter is gemaakt van sterk 1000D-Cordura en heeft een rolsluiting. Handbagageformaat, dus hij vliegt met u mee en draagt daarna de thermosfles op de dagtocht.',
+    specs: [
+      '15 l',
+      '42,5 x 25 x 15 cm',
+      '1000 g',
+      '1000D- en 500D-Cordura',
+    ],
+  },
+  'fjallraven-kanken-16': {
+    name: 'Fjällräven Kånken rugzak 16 l',
+    description:
+      'De Zweedse klassieker die al sinds 1978 wordt gemaakt: 16 liter, 300 gram en handbagageformaat. Ruimte voor een extra laag, wanten en iets te eten op een dag in de sneeuw.',
+    specs: [
+      '16 l',
+      '38 x 27 x 13 cm',
+      '300 g',
+    ],
+  },
+  'gv-nyflex-expedition-snowshoes': {
+    name: 'GV Nyflex Expedition Spin sneeuwschoenen',
+    description:
+      'Sneeuwschoenen voor volwassenen van de Canadese fabrikant GV, het eerste model dat het merk voor de Europese markt ontwierp. Ze hebben een composietframe, passen bij schoenmaat 37 tot 46 en dragen op vaste sneeuw 27 tot 105 kg.',
+    specs: [
+      '71 x 20 cm',
+      '1,93 kg',
+      'Composietframe',
+      'EU 37 tot 46',
+      '27 tot 105 kg op vaste sneeuw, 27 tot 68 kg in diepe sneeuw',
+    ],
+    specLabels: [undefined, undefined, undefined, 'Schoenmaat', 'Draagvermogen'],
+  },
+  'julbo-shield-m-sunglasses': {
+    name: 'Julbo Shield M zonnebril, categorie 3',
+    description:
+      'Een bril van categorie 3 voor de felle zon aan het eind van de winter, als het licht van maart en april van de sneeuw terugkaatst. Een kleinere montuurmaat, 42 gram.',
+    specs: [
+      '42 g',
+      'Grijs montuur, roze Spectron 3CF-lens',
+      '3, zonnig weer',
+    ],
+    specLabels: [undefined, undefined, 'Lenscategorie'],
+  },
+  'marttiini-fire-steel': {
+    name: 'Marttiini vuurstaal',
+    description:
+      'Een vuurstaal van Marttiini uit Rovaniemi: u houdt de staaf en de schraper stevig vast en slaat een regen van vonken op berkenschors of tondel bij de vuurplaats van de schuilhut.',
+    specs: [
+      'Vuurstaaf en schraper',
+    ],
+  },
+  'thermos-king-food-jar-710': {
+    name: 'Thermos Stainless King voedselthermos 710 ml',
+    description:
+      'Een voedselthermos van roestvrij staal voor soep of warme pap op een dagtocht: 7,1 dl en 470 gram. Bij de schuilhut is de lunch nog warm.',
+    specs: [
+      '7,1 dl',
+      '188 x 96 mm',
+      '470 g',
+      'Roestvrij staal',
+    ],
+  },
+  'reima-stavanger-overall': {
+    name: 'Reima Stavanger winteroverall, kinderen',
+    description:
+      'Een gevoerde winteroverall van het Finse merk Reima, met een gelamineerde buitenstof van deels gerecycled polyamide en een vulling van gerecycled polyester. Omdat hij helemaal uit één stuk bestaat, vindt de sneeuw de hele dag buiten geen kier om naar binnen te komen.',
+    specs: [
+      'Buitenstof 59 % gerecycled polyamide, 41 % polyamide, polyurethaanlaminaat. Voering 55 % gerecycled polyester, 45 % polyester. Vulling 90 % gerecycled Repreve-polyester, 10 % gerecycled polyester',
+    ],
+  },
+  'reima-kumpula-winter-jacket': {
+    name: 'Reima Kumpula winterjas, kinderen',
+    description:
+      'Een zeer warme, lange winterjas voor kinderen met een gelamineerde buitenstof van 100 % gerecycled polyester. Met een winterbroek erbij is hij geschikt voor een ouder kind dat geen overall meer draagt.',
+    specs: [
+      'Buitenstof 100 % gerecycled polyester met polyurethaanlaminaat. Voering polyester',
+    ],
+  },
+  'halti-tornio-jr-dx-boots': {
+    name: 'Halti Tornio Jr DX winterschoenen, kinderen',
+    description:
+      'Winterschoenen voor kinderen met Thinsulate-isolatie en een waterdicht DrymaxX-membraan, voor spelen, boodschappen en wandeltochten. Anders dan veel zolen van wandelschoenen wordt deze zool in de kou niet hard en glad.',
+    specs: [
+      'Thinsulate-isolatie, waterdicht DrymaxX-membraan',
+      'Breed',
+    ],
+    specLabels: [undefined, 'Leest'],
+  },
+  'atomic-four-jr-ski-helmet': {
+    name: 'Atomic Four Jr skihelm, kinderen',
+    description:
+      'Volgens de winkel vangt de Holo Core-constructie van Atomic klappen ongeveer 30 % beter op dan de normen voor skihelmen vereisen. Dankzij de uitneembare voering past de helm over een muts, en de voering kan in de wasmachine.',
+    specs: [
+      'In-Mold, Holo Core',
+      'Uitneembare voering, wasbaar in de machine',
+    ],
+    specLabels: ['Constructie', undefined],
+  },
+  'reima-lapanen-wool-mittens': {
+    name: 'Reima Lapanen wollen wanten, kinderen',
+    description:
+      'Wanten voor kinderen van 70 % wol met een fleecevoering van gerecycled polyester. Wol blijft warm, ook als hij vochtig wordt, en sneeuw komt hoe dan ook in de wanten terecht.',
+    specs: [
+      'Buitenkant 70 % wol, 30 % polyamide. Voering fleece van gerecycled polyester',
+    ],
+  },
+  'reima-starrie-balaclava': {
+    name: 'Reima Starrie bivakmuts, peuters',
+    description:
+      'Een bivakmuts van merinowol voor peuters, met een katoenen voering en winddichte oorbeschermers. Hij houdt wangen en hals bedekt onder de capuchon van de overall als het gaat waaien.',
+    specs: [
+      'Merinowol, katoenen voering, winddichte oorbeschermers',
+    ],
+  },
+  'north-outdoor-sensitive-jr-overall': {
+    name: 'North Outdoor Sensitive 225 merino onderlaag uit één stuk, kinderen',
+    description:
+      'Een onderlaag uit één stuk van North Outdoor uit Oulu: warme merino aan de buitenkant en zachte bamboeviscose op de huid, zodat hij niet kriebelt. Platte naden en een ritsgarage onder de kin houden hem de hele dag comfortabel onder andere lagen.',
+    specs: [
+      'Merinowol, viscose en polyamide, bamboeviscose op de huid',
+      'Zwart',
+    ],
+  },
+  'north-outdoor-all-day-socks-jr': {
+    name: 'North Outdoor All Day gestreepte merinosokken, kinderen',
+    description:
+      'Gestreepte kindersokken van mulesingvrije merino die op hun plek blijven in de schoen. Twee paar is een goed idee: één aan de voeten, één aan het drogen.',
+    specs: [
+      'Mulesingvrije merinowol, polyamide, polyester',
+      'Zwart en gebroken wit',
+    ],
+  },
 }

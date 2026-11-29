@@ -8842,6 +8842,936 @@ export const PRODUCTS: Product[] = [
       fetchedAt: '2026-11-07',
     },
   },
+  // ── Varusteet Lappiin (gear), 29.11.2026 ───────────────────────────────────
+  // Hinta = kaupan tuotesivun normaalihinta (JSON-LD) 29.11.2026, ei Black Fridayn alehinta. Toimitus-
+  // rajaus (shipsExcept) = kaupan tuotesivun "does_not_ship"-lista. EU:hun rajatut merkit (Salomon, Stanley,
+  // Petzl, Black Diamond, Thaw, Kaps) ovat kumppanirivillä scandinavianoutdooreu, ja niille tässä vain EU:n
+  // sisältä puuttuvat maat (Petzl ja Black Diamond eivät mene Saksaan). Listat suoraan riville: hintaluku
+  // (scripts/lue-hinnat.mjs) lataa tämän tiedoston Nodella, joka ei ratkaise päätteettömiä importteja.
+  {
+    slug: 'salomon-sentry-pro-otg-goggles',
+    category: 'gear',
+    brand: 'Salomon',
+    name: {
+      en: 'Salomon Sentry Pro OTG ski goggles',
+      fi: 'Salomon Sentry Pro OTG -laskettelulasit',
+    },
+    description: {
+      en: 'Built to fit over prescription glasses, so you can keep your own glasses on under them on the slope. The Sigma Green lens is category 2, which the shop rates for partly cloudy days.',
+      fi: 'Mahtuvat silmälasien päälle, joten omat silmälasit saa pitää päässä rinteessäkin. Sigma Green -linssi kuuluu kategoriaan 2, ja kauppa suosittelee sitä puolipilviselle säälle.',
+    },
+    priceFrom: 124.9,
+    currency: 'EUR',
+    priceCheckedAt: '2026-11-29',
+    image: 'prod-salomon-sentry-pro-otg-goggles',
+    imageIsPartner: true,
+    partnerId: 'scandinavianoutdooreu',
+    partnerProductUrl:
+      'https://scandinavianoutdoor.fi/salomon/talvilajit/laskettelu/laskettelulasit/centry-p-otg-sigma-green-27/',
+    details: {
+      specs: [
+        { key: 'weight', value: { en: '135 g', fi: '135 g' } },
+        { key: 'color', value: { en: 'Sigma Green lens', fi: 'Sigma Green -linssi' } },
+        { key: 'other', label: { en: 'Lens category', fi: 'Linssin kategoria' }, value: { en: '2, partly cloudy weather', fi: '2, puolipilvinen sää' } },
+        { key: 'other', label: { en: 'Over glasses', fi: 'Silmälasien päälle' }, value: { en: 'Yes (OTG)', fi: 'Kyllä (OTG)' } },
+      ],
+      sourceUrl:
+        'https://scandinavianoutdoor.fi/salomon/talvilajit/laskettelu/laskettelulasit/centry-p-otg-sigma-green-27/',
+      fetchedAt: '2026-11-29',
+    },
+  },
+  {
+    slug: 'smith-blazer-ski-goggles',
+    category: 'gear',
+    brand: 'Smith',
+    name: {
+      en: 'Smith Blazer ski goggles',
+      fi: 'Smith Blazer -laskettelulasit',
+    },
+    description: {
+      en: 'A self-tinting lens that moves between category 1 and category 2, so one pair covers a dim afternoon and a brighter spell on the same run.',
+      fi: 'Itsetummuva linssi vaihtaa sävyään kategorioiden 1 ja 2 välillä, joten samat lasit sopivat sekä hämärään iltapäivään että kirkkaampaan hetkeen saman laskun aikana.',
+    },
+    priceFrom: 109.9,
+    currency: 'EUR',
+    priceCheckedAt: '2026-11-29',
+    image: 'prod-smith-blazer-ski-goggles',
+    imageIsPartner: true,
+    partnerId: 'scandinavianoutdoor',
+    partnerProductUrl:
+      'https://scandinavianoutdoor.fi/smith/talvilajit/laskettelu/laskettelulasit/blazer-black-27/',
+    details: {
+      specs: [
+        { key: 'color', value: { en: 'Black', fi: 'Musta' } },
+        { key: 'other', label: { en: 'Lens category', fi: 'Linssin kategoria' }, value: { en: '1 to 2, self-tinting', fi: '1–2, itsetummuva' } },
+      ],
+      sourceUrl:
+        'https://scandinavianoutdoor.fi/smith/talvilajit/laskettelu/laskettelulasit/blazer-black-27/',
+      fetchedAt: '2026-11-29',
+    },
+  },
+  {
+    slug: 'salomon-pioneer-3-ski-helmet',
+    category: 'gear',
+    brand: 'Salomon',
+    name: {
+      en: 'Salomon Pioneer 3 ski helmet',
+      fi: 'Salomon Pioneer 3 -laskettelukypärä',
+    },
+    description: {
+      en: 'A Salomon ski helmet with a dial for fine-tuning the fit, 430 grams. You can rent a helmet at the resort too, but your own is already adjusted to your head.',
+      fi: 'Salomonin laskettelukypärä, jonka istuvuuden hienosäädät säätökiekolla. Painaa 430 grammaa. Kypärän voi vuokrata hiihtokeskuksestakin, mutta oma kypärä on valmiiksi säädetty omaan päähän.',
+    },
+    priceFrom: 119.9,
+    currency: 'EUR',
+    priceCheckedAt: '2026-11-29',
+    image: 'prod-salomon-pioneer-3-ski-helmet',
+    imageIsPartner: true,
+    partnerId: 'scandinavianoutdooreu',
+    partnerProductUrl:
+      'https://scandinavianoutdoor.fi/salomon/talvilajit/laskettelu/laskettelukyparat/pioneer-3-27-kypara/',
+    details: {
+      specs: [
+        { key: 'weight', value: { en: '430 g', fi: '430 g' } },
+      ],
+      sourceUrl:
+        'https://scandinavianoutdoor.fi/salomon/talvilajit/laskettelu/laskettelukyparat/pioneer-3-27-kypara/',
+      fetchedAt: '2026-11-29',
+    },
+  },
+  {
+    slug: 'smith-rodeo-mips-ski-helmet',
+    category: 'gear',
+    brand: 'Smith',
+    name: {
+      en: 'Smith Rodeo MIPS ski helmet',
+      fi: 'Smith Rodeo MIPS -laskettelukypärä',
+    },
+    description: {
+      en: 'An adult helmet with a MIPS layer that reduces rotational forces in an angled impact. There are no vents to adjust on the slope, and the shop says it will not look worn after a single season.',
+      fi: 'Aikuisten kypärä, jonka MIPS-kerros vähentää vinossa iskussa syntyviä kiertovoimia. Rinteessä ei tarvitse säätää tuuletusta, eikä kypärä kaupan mukaan näytä kuluneelta jo yhden kauden jälkeen.',
+    },
+    priceFrom: 99.9,
+    currency: 'EUR',
+    priceCheckedAt: '2026-11-29',
+    image: 'prod-smith-rodeo-mips-ski-helmet',
+    imageIsPartner: true,
+    partnerId: 'scandinavianoutdoor',
+    shipsExcept: ['US'],
+    partnerProductUrl:
+      'https://scandinavianoutdoor.fi/smith/talvilajit/laskettelu/laskettelukyparat/rodeo-mips-26/',
+    details: {
+      specs: [
+        { key: 'other', label: { en: 'Protection', fi: 'Suojaus' }, value: { en: 'MIPS against rotational forces', fi: 'MIPS kiertovoimia vastaan' } },
+      ],
+      sourceUrl:
+        'https://scandinavianoutdoor.fi/smith/talvilajit/laskettelu/laskettelukyparat/rodeo-mips-26/',
+      fetchedAt: '2026-11-29',
+    },
+  },
+  {
+    slug: 'devold-expedition-zip-neck-men',
+    category: 'gear',
+    brand: 'Devold',
+    name: {
+      en: "Devold Expedition Merino 235 zip neck, men's",
+      fi: 'Devold Expedition Merino 235 -vetoketjupoolo, miesten',
+    },
+    description: {
+      en: 'A thick 235 g/m² merino layer for proper cold: fine 18.7 micron merino on the inside, and merino with 10 % polyamide on the outside. This is the layer next to the skin, the one tour companies do not lend.',
+      fi: 'Paksu 235 g/m² merinokerros kunnon pakkaseen: sisäpuolella hienoa 18,7 mikronin merinoa, ulkopuolella merinoa ja 10 % polyamidia. Tämä on se ihoa vasten tuleva kerros, jota safariyritykset eivät lainaa.',
+    },
+    priceFrom: 139,
+    currency: 'EUR',
+    priceCheckedAt: '2026-11-29',
+    image: 'prod-devold-expedition-zip-neck-men',
+    imageIsPartner: true,
+    partnerId: 'scandinavianoutdoor',
+    partnerProductUrl:
+      'https://scandinavianoutdoor.fi/devold/vaatteet/alus-ja-valiasut/merinovilla-alusasut/expedition-poolo/',
+    details: {
+      specs: [
+        { key: 'material', value: { en: 'Inside 100 % merino wool, 18.7 micron. Outside 90 % merino wool, 20.5 micron, and 10 % polyamide', fi: 'Sisäpuoli 100 % merinovillaa, 18,7 mikronia. Ulkopuoli 90 % merinovillaa, 20,5 mikronia, ja 10 % polyamidia' } },
+        { key: 'weight', value: { en: 'Fabric 235 g/m²', fi: 'Kangas 235 g/m²' } },
+      ],
+      sourceUrl:
+        'https://scandinavianoutdoor.fi/devold/vaatteet/alus-ja-valiasut/merinovilla-alusasut/expedition-poolo/',
+      fetchedAt: '2026-11-29',
+    },
+  },
+  {
+    slug: 'devold-expedition-zip-neck-women',
+    category: 'gear',
+    brand: 'Devold',
+    name: {
+      en: "Devold Expedition Merino 235 zip neck, women's",
+      fi: 'Devold Expedition Merino 235 -vetoketjupoolo, naisten',
+    },
+    description: {
+      en: 'The women’s cut of Devold’s thick Expedition zip neck: 235 g/m² merino with fine 18.7 micron fibre against the skin. Wear it under the overall a husky farm lends you, not instead of it.',
+      fi: 'Devoldin paksun Expedition-vetoketjupoolon naisten malli: 235 g/m² merinoa, ihoa vasten hienoa 18,7 mikronin kuitua. Se puetaan huskytilan lainaaman haalarin alle, ei sen tilalle.',
+    },
+    priceFrom: 139,
+    currency: 'EUR',
+    priceCheckedAt: '2026-11-29',
+    image: 'prod-devold-expedition-zip-neck-women',
+    imageIsPartner: true,
+    partnerId: 'scandinavianoutdoor',
+    partnerProductUrl:
+      'https://scandinavianoutdoor.fi/devold/vaatteet/alus-ja-valiasut/merinovilla-alusasut/expedition-poolo-lady/',
+    details: {
+      specs: [
+        { key: 'material', value: { en: 'Inside 100 % merino wool, 18.7 micron. Outside 90 % merino wool, 20.5 micron, and 10 % polyamide', fi: 'Sisäpuoli 100 % merinovillaa, 18,7 mikronia. Ulkopuoli 90 % merinovillaa, 20,5 mikronia, ja 10 % polyamidia' } },
+        { key: 'weight', value: { en: 'Fabric 235 g/m²', fi: 'Kangas 235 g/m²' } },
+      ],
+      sourceUrl:
+        'https://scandinavianoutdoor.fi/devold/vaatteet/alus-ja-valiasut/merinovilla-alusasut/expedition-poolo-lady/',
+      fetchedAt: '2026-11-29',
+    },
+  },
+  {
+    slug: 'stanley-classic-bottle-094',
+    category: 'gear',
+    brand: 'Stanley',
+    name: {
+      en: 'Stanley Legendary Classic vacuum bottle 0.94 l',
+      fi: 'Stanley Legendary Classic -termospullo 0,94 l',
+    },
+    description: {
+      en: 'A stainless steel vacuum bottle that holds 9.4 dl, enough hot drink for a long northern lights wait or a day on skis. It weighs 693 grams and is built to take knocks.',
+      fi: 'Ruostumattomasta teräksestä tehty termospullo, johon mahtuu 9,4 desiä: kuumaa juotavaa pitkään revontulten odotukseen tai hiihtopäivään. Painaa 693 grammaa ja kestää kolhuja.',
+    },
+    priceFrom: 64.9,
+    currency: 'EUR',
+    priceCheckedAt: '2026-11-29',
+    image: 'prod-stanley-classic-bottle-094',
+    imageIsPartner: true,
+    partnerId: 'scandinavianoutdooreu',
+    partnerProductUrl:
+      'https://scandinavianoutdoor.fi/stanley/varusteet/ruokailu-ja-astiat/termospullot-ruokatermokset/094-legend-cl-bottle/',
+    details: {
+      specs: [
+        { key: 'volume', value: { en: '9.4 dl', fi: '9,4 dl' } },
+        { key: 'size', value: { en: '30.8 x 9.2 cm', fi: '30,8 x 9,2 cm' } },
+        { key: 'weight', value: { en: '693 g', fi: '693 g' } },
+        { key: 'material', value: { en: 'Stainless steel', fi: 'Ruostumaton teräs' } },
+      ],
+      sourceUrl:
+        'https://scandinavianoutdoor.fi/stanley/varusteet/ruokailu-ja-astiat/termospullot-ruokatermokset/094-legend-cl-bottle/',
+      fetchedAt: '2026-11-29',
+    },
+  },
+  {
+    slug: 'petzl-tikka-core-headlamp',
+    category: 'gear',
+    brand: 'Petzl',
+    name: {
+      en: 'Petzl Tikka Core headlamp 450 lm',
+      fi: 'Petzl Tikka Core -otsalamppu 450 lm',
+    },
+    description: {
+      en: '450 lumens, three brightness levels and a red light that keeps your night vision while you watch the sky. Rechargeable, and it also takes AAA batteries if the battery runs low in the cold.',
+      fi: '450 luumenia, kolme tehotasoa ja punavalo, joka ei vie pimeänäköä taivasta katsellessa. Ladattava, ja käy myös AAA-paristoilla, jos akku hiipuu pakkasessa.',
+    },
+    priceFrom: 49.95,
+    currency: 'EUR',
+    priceCheckedAt: '2026-11-29',
+    image: 'prod-petzl-tikka-core-headlamp',
+    imageIsPartner: true,
+    partnerId: 'scandinavianoutdooreu',
+    shipsExcept: ['DE', 'MT'],
+    partnerProductUrl:
+      'https://scandinavianoutdoor.fi/petzl/varusteet/valaisimet/otsalamput/tikka-core/',
+    details: {
+      specs: [
+        { key: 'weight', value: { en: '84 g', fi: '84 g' } },
+        { key: 'other', label: { en: 'Brightness', fi: 'Valoteho' }, value: { en: 'Up to 450 lm', fi: 'Enintään 450 lm' } },
+        { key: 'other', label: { en: 'Beam distance', fi: 'Kantama' }, value: { en: 'Up to 75 m', fi: 'Enintään 75 m' } },
+        { key: 'other', label: { en: 'Power', fi: 'Virta' }, value: { en: 'Rechargeable battery or AAA batteries', fi: 'Ladattava akku tai AAA-paristot' } },
+      ],
+      sourceUrl:
+        'https://scandinavianoutdoor.fi/petzl/varusteet/valaisimet/otsalamput/tikka-core/',
+      fetchedAt: '2026-11-29',
+    },
+  },
+  {
+    slug: 'black-diamond-storm-headlamp',
+    category: 'gear',
+    brand: 'Black Diamond',
+    name: {
+      en: 'Black Diamond Storm headlamp',
+      fi: 'Black Diamond Storm -otsalamppu',
+    },
+    description: {
+      en: '550 lumens and a beam that reaches 137 metres, with four light colours. Rechargeable and 102 grams, for the polar-night walk from the cabin to the sauna.',
+      fi: '550 luumenia, 137 metriin yltävä keila ja neljä valon väriä. Ladattava, painaa 102 grammaa ja valaisee kaamosillan kävelyn mökiltä saunalle.',
+    },
+    priceFrom: 69.9,
+    currency: 'EUR',
+    priceCheckedAt: '2026-11-29',
+    image: 'prod-black-diamond-storm-headlamp',
+    imageIsPartner: true,
+    partnerId: 'scandinavianoutdooreu',
+    shipsExcept: ['DE', 'MT'],
+    partnerProductUrl:
+      'https://scandinavianoutdoor.fi/black-diamond/varusteet/valaisimet/otsalamput/storm-3854/',
+    details: {
+      specs: [
+        { key: 'weight', value: { en: '102 g', fi: '102 g' } },
+        { key: 'other', label: { en: 'Brightness', fi: 'Valoteho' }, value: { en: 'Up to 550 lm', fi: 'Enintään 550 lm' } },
+        { key: 'other', label: { en: 'Beam distance', fi: 'Kantama' }, value: { en: 'Up to 137 m', fi: 'Enintään 137 m' } },
+        { key: 'other', label: { en: 'Burn time', fi: 'Paloaika' }, value: { en: '4 to 70 h depending on mode', fi: '4–70 h tilasta riippuen' } },
+      ],
+      sourceUrl:
+        'https://scandinavianoutdoor.fi/black-diamond/varusteet/valaisimet/otsalamput/storm-3854/',
+      fetchedAt: '2026-11-29',
+    },
+  },
+  {
+    slug: 'thaw-rc-handwarmer-10k',
+    category: 'gear',
+    brand: 'Thaw',
+    name: {
+      en: 'Thaw rechargeable hand warmer and light, 10,000 mAh',
+      fi: 'Thaw ladattava käsienlämmitin ja valo, 10 000 mAh',
+    },
+    description: {
+      en: 'Heats on both sides to 45, 50 or 60 °C, so you can hold it between your palms. It also works as a torch, and its 10,000 mAh battery as a power bank for your phone.',
+      fi: 'Lämpenee molemmilta puolilta 45, 50 tai 60 asteeseen, joten sitä voi pitää kämmenten välissä. Laite toimii myös taskulamppuna, ja sen 10 000 mAh:n akku puhelimen varavirtana.',
+    },
+    priceFrom: 44.9,
+    currency: 'EUR',
+    priceCheckedAt: '2026-11-29',
+    image: 'prod-thaw-rc-handwarmer-10k',
+    imageIsPartner: true,
+    partnerId: 'scandinavianoutdooreu',
+    shipsExcept: ['MT'],
+    partnerProductUrl:
+      'https://scandinavianoutdoor.fi/thaw/kengat/jalkinetarvikkeet/lampopohjalliset/thaw-rc-handwarmerlight-10k/',
+    details: {
+      specs: [
+        { key: 'other', label: { en: 'Heat settings', fi: 'Lämpötasot' }, value: { en: '45, 50 and 60 °C', fi: '45, 50 ja 60 °C' } },
+        { key: 'other', label: { en: 'Battery', fi: 'Akku' }, value: { en: '10000 mAh, also a power bank', fi: '10000 mAh, toimii myös varavirtalähteenä' } },
+      ],
+      sourceUrl:
+        'https://scandinavianoutdoor.fi/thaw/kengat/jalkinetarvikkeet/lampopohjalliset/thaw-rc-handwarmerlight-10k/',
+      fetchedAt: '2026-11-29',
+    },
+  },
+  {
+    slug: 'kaps-alu-super-insoles',
+    category: 'gear',
+    brand: 'Kaps',
+    name: {
+      en: 'Kaps Alu Super thermal insoles',
+      fi: 'Kaps Alu Super -lämpöpohjalliset',
+    },
+    description: {
+      en: 'Winter insoles with insulating polyethylene foam under the top fabric and an aluminium layer at the bottom that reflects heat back to your foot. Normal thickness, so your boots do not get tighter.',
+      fi: 'Talvipohjalliset, joiden pintakankaan alla on eristävä polyeteenivaahto ja pohjassa alumiinikerros, joka heijastaa lämpöä takaisin jalkaan. Normaalipaksuiset, joten kengät eivät käy ahtaiksi.',
+    },
+    priceFrom: 7.9,
+    currency: 'EUR',
+    priceCheckedAt: '2026-11-29',
+    image: 'prod-kaps-alu-super-insoles',
+    imageIsPartner: true,
+    partnerId: 'scandinavianoutdooreu',
+    shipsExcept: ['MT'],
+    partnerProductUrl:
+      'https://scandinavianoutdoor.fi/kaps/kengat/jalkinetarvikkeet/lampopohjalliset/alu-super/',
+    details: {
+      specs: [
+        { key: 'material', value: { en: 'Heat-retaining top fabric, insulating polyethylene foam, heat-reflecting aluminium layer', fi: 'Lämpöä sitova pintakangas, eristävä polyeteenivaahto, lämpösäteilyä heijastava alumiinikerros' } },
+      ],
+      sourceUrl:
+        'https://scandinavianoutdoor.fi/kaps/kengat/jalkinetarvikkeet/lampopohjalliset/alu-super/',
+      fetchedAt: '2026-11-29',
+    },
+  },
+  {
+    slug: 'fjallraven-nordic-heater-hat',
+    category: 'gear',
+    brand: 'Fjällräven',
+    name: {
+      en: 'Fjällräven Nordic Heater trapper hat',
+      fi: 'Fjällräven Nordic Heater -karvalakki',
+    },
+    description: {
+      en: 'A trapper hat for proper frost: synthetic fur on the peak, the ear flaps and the inner edge, and big flaps that fasten under the chin when the wind picks up. Small openings over the ears let you hear the guide.',
+      fi: 'Karvalakki kunnon pakkaseen: tekoturkista lipassa, korvaläpissä ja sisäreunassa, ja isot läpät, jotka saa kiinni leuan alle, kun tuuli yltyy. Korvien kohdalla on kuuntelureiät, jotta oppaan ohjeet kuuluvat.',
+    },
+    priceFrom: 84.95,
+    currency: 'EUR',
+    priceCheckedAt: '2026-11-29',
+    image: 'prod-fjallraven-nordic-heater-hat',
+    imageIsPartner: true,
+    partnerId: 'partioaitta',
+    partnerProductUrl:
+      'https://www.partioaitta.fi/fjallraven-talvihattu-unisex-nordic-heater-black-f78210/',
+    details: {
+      specs: [
+        { key: 'material', value: { en: 'Wind- and waterproof outer fabric, lined with 100 % acrylic Arctic Fur synthetic fur', fi: 'Tuulen- ja vedenpitävä päällyskangas, vuorena 100 % akryylia oleva Arctic Fur -tekoturkis' } },
+        { key: 'color', value: { en: 'Black', fi: 'Musta' } },
+      ],
+      sourceUrl:
+        'https://www.partioaitta.fi/fjallraven-talvihattu-unisex-nordic-heater-black-f78210/',
+      fetchedAt: '2026-11-29',
+    },
+  },
+  {
+    slug: 'halti-kenai-mid-2-spike-women',
+    category: 'gear',
+    brand: 'Halti',
+    name: {
+      en: "Halti Kenai Mid 2 DX Spike studded winter shoes, women's",
+      fi: 'Halti Kenai Mid 2 DX Spike -nastakengät, naisten',
+    },
+    description: {
+      en: 'Ankle-high, waterproof winter shoes with steel studs for icy village roads and packed snow. DrymaxX membrane, a warm textile lining and cushioning made for long walks.',
+      fi: 'Nilkkaan ulottuvat vedenpitävät talvikengät, joiden teräsnastat pitävät jäisellä kylätiellä ja polanteella. DrymaxX-kalvo, lämmin tekstiilivuori ja iskunvaimennus pitkille kävelyille.',
+    },
+    priceFrom: 149.9,
+    currency: 'EUR',
+    priceCheckedAt: '2026-11-29',
+    image: 'prod-halti-kenai-mid-2-spike-women',
+    imageIsPartner: true,
+    partnerId: 'scandinavianoutdoor',
+    shipsExcept: ['US'],
+    partnerProductUrl:
+      'https://scandinavianoutdoor.fi/halti/kengat/talvikengat/kenai-mid-2-dx-w-spike/',
+    details: {
+      specs: [
+        { key: 'material', value: { en: 'Recycled softshell upper with a waterproof DrymaxX membrane, warm textile lining', fi: 'Kierrätetty softshell-päällinen ja vedenpitävä DrymaxX-kalvo, lämmin tekstiilivuori' } },
+        { key: 'other', label: { en: 'Sole', fi: 'Pohja' }, value: { en: 'GripmaxX Spike with steel studs', fi: 'GripmaxX Spike, teräsnastat' } },
+        { key: 'other', label: { en: 'Last', fi: 'Lesti' }, value: { en: 'Wide', fi: 'Leveä' } },
+      ],
+      sourceUrl:
+        'https://scandinavianoutdoor.fi/halti/kengat/talvikengat/kenai-mid-2-dx-w-spike/',
+      fetchedAt: '2026-11-29',
+    },
+  },
+  {
+    slug: 'icebug-moen-bugrip',
+    category: 'gear',
+    brand: 'Icebug',
+    name: {
+      en: 'Icebug Moen BUGrip studded winter shoes',
+      fi: 'Icebug Moen BUGrip -nastakengät',
+    },
+    description: {
+      en: 'Warm, fleece-lined winter shoes with BUGrip carbide-tipped steel studs that sink partly into the sole on hard ground. The recycled ripstop upper repels water but has no waterproof membrane.',
+      fi: 'Lämpimät fleecevuoriset talvikengät, joiden BUGrip-kovametallinastat painuvat kovalla alustalla osittain pohjan sisään. Kierrätetystä ripstop-polyesteristä tehty päällinen hylkii vettä, mutta vedenpitävää kalvoa siinä ei ole.',
+    },
+    priceFrom: 169.95,
+    currency: 'EUR',
+    priceCheckedAt: '2026-11-29',
+    image: 'prod-icebug-moen-bugrip',
+    imageIsPartner: true,
+    partnerId: 'partioaitta',
+    partnerProductUrl:
+      'https://www.partioaitta.fi/icebug-nastakengat-unisex-moen-bugrip-black-3014272/',
+    details: {
+      specs: [
+        { key: 'material', value: { en: 'Upper 100 % recycled ripstop polyester, water-repellent, no waterproof membrane. Fleece lining', fi: 'Päällinen 100 % kierrätettyä ripstop-polyesteriä, vettä hylkivä, ei vedenpitävää kalvoa. Fleecevuori' } },
+        { key: 'other', label: { en: 'Studs', fi: 'Nastat' }, value: { en: 'BUGrip, carbide-tipped steel studs that adapt to the surface', fi: 'BUGrip, alustaan mukautuvat kovametallikärkiset teräsnastat' } },
+      ],
+      sourceUrl:
+        'https://www.partioaitta.fi/icebug-nastakengat-unisex-moen-bugrip-black-3014272/',
+      fetchedAt: '2026-11-29',
+    },
+  },
+  {
+    slug: 'devisys-studded-ice-grips',
+    category: 'gear',
+    brand: 'Devisys',
+    name: {
+      en: 'Devisys studded ice grips',
+      fi: 'Devisys-nastaliukuesteet',
+    },
+    description: {
+      en: 'Studded grips that strap onto the heel of the shoes you already wear: grip for an icy street without buying new shoes.',
+      fi: 'Nastalliset liukuesteet, jotka kiristetään remmillä omien kenkien kantaan: pitoa jäiselle kadulle ilman uusia kenkiä.',
+    },
+    priceFrom: 27.9,
+    currency: 'EUR',
+    priceCheckedAt: '2026-11-29',
+    image: 'prod-devisys-studded-ice-grips',
+    imageIsPartner: true,
+    partnerId: 'scandinavianoutdoor',
+    partnerProductUrl:
+      'https://scandinavianoutdoor.fi/devisys/kengat/jalkinetarvikkeet/liukuesteet/liukueste/',
+    details: {
+      specs: [
+        { key: 'other', label: { en: 'Fastening', fi: 'Kiinnitys' }, value: { en: 'Strap around the heel', fi: 'Remmi kengän kantaan' } },
+      ],
+      sourceUrl:
+        'https://scandinavianoutdoor.fi/devisys/kengat/jalkinetarvikkeet/liukuesteet/liukueste/',
+      fetchedAt: '2026-11-29',
+    },
+  },
+  {
+    slug: 'clr-sports-reflective-bands',
+    category: 'gear',
+    brand: 'CLR Sports',
+    name: {
+      en: 'CLR Sports reflective bands, 2 pcs',
+      fi: 'CLR Sports -heijastinpannat, 2 kpl',
+    },
+    description: {
+      en: 'Two elastic bands with a genuine 3M Scotchlite surface for an arm or an ankle. Villages have fewer street lights than towns, and a driver sees a reflector from far away.',
+      fi: 'Kaksi joustavaa pantaa aidolla 3M Scotchlite -heijastinpinnalla käsivarteen tai nilkkaan. Kylissä katuvaloja on vähemmän kuin kaupungissa, ja heijastimen autoilija näkee kaukaa.',
+    },
+    priceFrom: 3.9,
+    currency: 'EUR',
+    priceCheckedAt: '2026-11-29',
+    image: 'prod-clr-sports-reflective-bands',
+    imageIsPartner: true,
+    partnerId: 'scandinavianoutdoor',
+    shipsExcept: ['US'],
+    partnerProductUrl:
+      'https://scandinavianoutdoor.fi/clr-sports/varusteet/retkeily-ja-pientarvikkeet/clr-heijastinpanta/',
+    details: {
+      specs: [
+        { key: 'contents', value: { en: '2 bands', fi: '2 pantaa' } },
+        { key: 'size', value: { en: '35 x 5 cm open', fi: '35 x 5 cm avattuna' } },
+        { key: 'material', value: { en: '3M Scotchlite reflective surface, hook-and-loop fastening', fi: '3M Scotchlite -heijastinpinta, tarrakiinnitys' } },
+      ],
+      sourceUrl:
+        'https://scandinavianoutdoor.fi/clr-sports/varusteet/retkeily-ja-pientarvikkeet/clr-heijastinpanta/',
+      fetchedAt: '2026-11-29',
+    },
+  },
+  {
+    slug: 'savotta-kahakka-15',
+    category: 'gear',
+    brand: 'Savotta',
+    name: {
+      en: 'Savotta Kahakka 15 day pack',
+      fi: 'Savotta Kahakka 15 -päiväreppu',
+    },
+    description: {
+      en: 'A 15-litre day pack from Savotta in tough 1000D Cordura with a roll-top opening. Cabin-bag size, so it flies with you and then carries the thermos on the day trip.',
+      fi: 'Savotan 15 litran päiväreppu lujasta 1000D-Cordurasta, suuaukko rullataan kiinni. Mahtuu käsimatkatavaraksi, joten se kulkee mukana lennolla ja kantaa sitten termoksen retkipäivänä.',
+    },
+    priceFrom: 169.9,
+    currency: 'EUR',
+    priceCheckedAt: '2026-11-29',
+    image: 'prod-savotta-kahakka-15',
+    imageIsPartner: true,
+    partnerId: 'scandinavianoutdoor',
+    shipsExcept: ['CA'],
+    partnerProductUrl:
+      'https://scandinavianoutdoor.fi/savotta/varusteet/reput-rinkat-ja-laukut/reput/kahakka-15/',
+    details: {
+      specs: [
+        { key: 'volume', value: { en: '15 l', fi: '15 l' } },
+        { key: 'size', value: { en: '42.5 x 25 x 15 cm', fi: '42,5 x 25 x 15 cm' } },
+        { key: 'weight', value: { en: '1000 g', fi: '1000 g' } },
+        { key: 'material', value: { en: '1000D and 500D Cordura', fi: '1000D- ja 500D-Cordura' } },
+      ],
+      sourceUrl:
+        'https://scandinavianoutdoor.fi/savotta/varusteet/reput-rinkat-ja-laukut/reput/kahakka-15/',
+      fetchedAt: '2026-11-29',
+    },
+  },
+  {
+    slug: 'fjallraven-kanken-16',
+    category: 'gear',
+    brand: 'Fjällräven',
+    name: {
+      en: 'Fjällräven Kånken backpack 16 l',
+      fi: 'Fjällräven Kånken -reppu 16 l',
+    },
+    description: {
+      en: 'The Swedish classic made since 1978: 16 litres, 300 grams and cabin-bag size. Room for a spare layer, mittens and a snack on a day in the snow.',
+      fi: 'Ruotsalainen klassikko vuodesta 1978: 16 litraa, 300 grammaa ja käsimatkatavarakoko. Tilaa varakerrokselle, lapasille ja eväille talviseen ulkoilupäivään.',
+    },
+    priceFrom: 89.9,
+    currency: 'EUR',
+    priceCheckedAt: '2026-11-29',
+    image: 'prod-fjallraven-kanken-16',
+    imageIsPartner: true,
+    partnerId: 'scandinavianoutdoor',
+    partnerProductUrl:
+      'https://scandinavianoutdoor.fi/fjallraven/varusteet/reput-rinkat-ja-laukut/reput/kanken/',
+    details: {
+      specs: [
+        { key: 'volume', value: { en: '16 l', fi: '16 l' } },
+        { key: 'size', value: { en: '38 x 27 x 13 cm', fi: '38 x 27 x 13 cm' } },
+        { key: 'weight', value: { en: '300 g', fi: '300 g' } },
+      ],
+      sourceUrl:
+        'https://scandinavianoutdoor.fi/fjallraven/varusteet/reput-rinkat-ja-laukut/reput/kanken/',
+      fetchedAt: '2026-11-29',
+    },
+  },
+  {
+    slug: 'gv-nyflex-expedition-snowshoes',
+    category: 'gear',
+    brand: 'GV',
+    name: {
+      en: 'GV Nyflex Expedition Spin snowshoes',
+      fi: 'GV Nyflex Expedition Spin -lumikengät',
+    },
+    description: {
+      en: 'Adult snowshoes from the Canadian maker GV, its first model designed for the European market. It has a composite frame, fits shoe sizes 37 to 46 and carries 27 to 105 kg on firm snow.',
+      fi: 'Kanadalaisen GV:n aikuisten lumikengät, valmistajan ensimmäinen Euroopan markkinoille suunniteltu malli. Komposiittirunko, sopii kenkäkokoihin 37–46 ja kantaa kiinteässä lumessa 27–105 kg.',
+    },
+    priceFrom: 139,
+    currency: 'EUR',
+    priceCheckedAt: '2026-11-29',
+    image: 'prod-gv-nyflex-expedition-snowshoes',
+    imageIsPartner: true,
+    partnerId: 'scandinavianoutdoor',
+    partnerProductUrl:
+      'https://scandinavianoutdoor.fi/gv/talvilajit/talviretkeily/lumikengat/nyflex-exped-spin-828/',
+    details: {
+      specs: [
+        { key: 'size', value: { en: '71 x 20 cm', fi: '71 x 20 cm' } },
+        { key: 'weight', value: { en: '1.93 kg', fi: '1,93 kg' } },
+        { key: 'material', value: { en: 'Composite frame', fi: 'Komposiittirunko' } },
+        { key: 'other', label: { en: 'Shoe size', fi: 'Kenkäkoko' }, value: { en: 'EU 37 to 46', fi: 'EU 37–46' } },
+        { key: 'other', label: { en: 'Load', fi: 'Kantavuus' }, value: { en: '27 to 105 kg on firm snow, 27 to 68 kg in deep snow', fi: '27–105 kg kiinteässä lumessa, 27–68 kg upottavassa' } },
+      ],
+      sourceUrl:
+        'https://scandinavianoutdoor.fi/gv/talvilajit/talviretkeily/lumikengat/nyflex-exped-spin-828/',
+      fetchedAt: '2026-11-29',
+    },
+  },
+  {
+    slug: 'julbo-shield-m-sunglasses',
+    category: 'gear',
+    brand: 'Julbo',
+    name: {
+      en: 'Julbo Shield M sunglasses, category 3',
+      fi: 'Julbo Shield M -aurinkolasit, kategoria 3',
+    },
+    description: {
+      en: 'Category 3 glasses for the bright late-winter sun, when the light of March and April reflects off the snow. A smaller frame size, 42 grams.',
+      fi: 'Kategorian 3 lasit kevättalven kirkkaaseen aurinkoon, kun maalis- ja huhtikuun valo heijastuu hangesta. Pienempi runkokoko, painaa 42 grammaa.',
+    },
+    priceFrom: 89.9,
+    currency: 'EUR',
+    priceCheckedAt: '2026-11-29',
+    image: 'prod-julbo-shield-m-sunglasses',
+    imageIsPartner: true,
+    partnerId: 'scandinavianoutdoor',
+    shipsExcept: ['US'],
+    partnerProductUrl:
+      'https://scandinavianoutdoor.fi/julbo/varusteet/aurinkolasit/shield-m-graypink-spectron-3cf/',
+    details: {
+      specs: [
+        { key: 'weight', value: { en: '42 g', fi: '42 g' } },
+        { key: 'color', value: { en: 'Grey frame, pink Spectron 3CF lens', fi: 'Harmaa runko, pinkki Spectron 3CF -linssi' } },
+        { key: 'other', label: { en: 'Lens category', fi: 'Linssin kategoria' }, value: { en: '3, sunny weather', fi: '3, aurinkoinen sää' } },
+      ],
+      sourceUrl:
+        'https://scandinavianoutdoor.fi/julbo/varusteet/aurinkolasit/shield-m-graypink-spectron-3cf/',
+      fetchedAt: '2026-11-29',
+    },
+  },
+  {
+    slug: 'marttiini-fire-steel',
+    category: 'gear',
+    brand: 'Marttiini',
+    name: {
+      en: 'Marttiini fire steel',
+      fi: 'Marttiini-tulukset',
+    },
+    description: {
+      en: 'A fire steel from Marttiini of Rovaniemi: grip the rod and the striker and throw a shower of sparks onto birch bark or tinder at the lean-to fireplace.',
+      fi: 'Rovaniemeläisen Marttiinin tulukset: tukeva ote puikosta ja raapaisimesta, ja kipinäsuihku tuohelle tai taulalle laavun tulipaikalla.',
+    },
+    priceFrom: 12,
+    currency: 'EUR',
+    priceCheckedAt: '2026-11-29',
+    image: 'prod-marttiini-fire-steel',
+    imageIsPartner: true,
+    partnerId: 'scandinavianoutdoor',
+    shipsExcept: ['US'],
+    partnerProductUrl:
+      'https://scandinavianoutdoor.fi/marttiini/varusteet/retkeily-ja-pientarvikkeet/marttiini-tulukset/',
+    details: {
+      specs: [
+        { key: 'contents', value: { en: 'Fire steel rod and striker', fi: 'Tuluspuikko ja raapaisin' } },
+      ],
+      sourceUrl:
+        'https://scandinavianoutdoor.fi/marttiini/varusteet/retkeily-ja-pientarvikkeet/marttiini-tulukset/',
+      fetchedAt: '2026-11-29',
+    },
+  },
+  {
+    slug: 'thermos-king-food-jar-710',
+    category: 'gear',
+    brand: 'Thermos',
+    name: {
+      en: 'Thermos Stainless King food jar 710 ml',
+      fi: 'Thermos Stainless King -ruokatermos 710 ml',
+    },
+    description: {
+      en: 'A stainless steel food jar for soup or hot porridge on a day trip: 7.1 dl and 470 grams. Lunch at the lean-to stays warm.',
+      fi: 'Ruostumattomasta teräksestä tehty ruokatermos keitolle tai puurolle retkipäivään: 7,1 desiä ja 470 grammaa. Laavulla eväät ovat yhä lämpimiä.',
+    },
+    priceFrom: 49,
+    currency: 'EUR',
+    priceCheckedAt: '2026-11-29',
+    image: 'prod-thermos-king-food-jar-710',
+    imageIsPartner: true,
+    partnerId: 'scandinavianoutdoor',
+    shipsExcept: ['US'],
+    partnerProductUrl:
+      'https://scandinavianoutdoor.fi/thermos/varusteet/ruokailu-ja-astiat/termospullot-ruokatermokset/stainless-king-710-ml-ruokatermos/',
+    details: {
+      specs: [
+        { key: 'volume', value: { en: '7.1 dl', fi: '7,1 dl' } },
+        { key: 'size', value: { en: '188 x 96 mm', fi: '188 x 96 mm' } },
+        { key: 'weight', value: { en: '470 g', fi: '470 g' } },
+        { key: 'material', value: { en: 'Stainless steel', fi: 'Ruostumaton teräs' } },
+      ],
+      sourceUrl:
+        'https://scandinavianoutdoor.fi/thermos/varusteet/ruokailu-ja-astiat/termospullot-ruokatermokset/stainless-king-710-ml-ruokatermos/',
+      fetchedAt: '2026-11-29',
+    },
+  },
+  {
+    slug: 'reima-stavanger-overall',
+    category: 'gear',
+    brand: 'Reima',
+    name: {
+      en: "Reima Stavanger winter overall, kids'",
+      fi: 'Reima Stavanger -toppahaalari, lasten',
+    },
+    description: {
+      en: 'A padded winter overall from the Finnish brand Reima, with a laminated shell of partly recycled polyamide and recycled polyester filling. Because it is all one piece, snow has no gap to get in through on a day outdoors.',
+      fi: 'Suomalaisen Reiman toppahaalari: laminoitu pinta osin kierrätetystä polyamidista ja täyte kierrätettyä polyesteriä. Koska haalari on yhtä kappaletta, lunta ei pääse väleistä sisään koko ulkopäivänä.',
+    },
+    priceFrom: 189.95,
+    currency: 'EUR',
+    priceCheckedAt: '2026-11-29',
+    image: 'prod-reima-stavanger-overall',
+    imageIsPartner: true,
+    partnerId: 'scandinavianoutdoor',
+    shipsExcept: ['US'],
+    partnerProductUrl:
+      'https://scandinavianoutdoor.fi/reima/lasten/housut/haalarit/stavanger-overall/',
+    details: {
+      specs: [
+        { key: 'material', value: { en: 'Shell 59 % recycled polyamide, 41 % polyamide, polyurethane laminate. Lining 55 % recycled polyester, 45 % polyester. Filling 90 % recycled Repreve polyester, 10 % recycled polyester', fi: 'Pinta 59 % kierrätettyä polyamidia, 41 % polyamidia, polyuretaanilaminointi. Vuori 55 % kierrätettyä polyesteriä, 45 % polyesteriä. Täyte 90 % kierrätettyä Repreve-polyesteriä, 10 % kierrätettyä polyesteriä' } },
+      ],
+      sourceUrl:
+        'https://scandinavianoutdoor.fi/reima/lasten/housut/haalarit/stavanger-overall/',
+      fetchedAt: '2026-11-29',
+    },
+  },
+  {
+    slug: 'reima-kumpula-winter-jacket',
+    category: 'gear',
+    brand: 'Reima',
+    name: {
+      en: "Reima Kumpula winter jacket, kids'",
+      fi: 'Reima Kumpula -talvitakki, lasten',
+    },
+    description: {
+      en: 'A very warm, long winter jacket for children with a laminated shell of 100 % recycled polyester. With winter trousers it suits an older child who no longer wears an overall.',
+      fi: 'Todella lämmin pitkä talvitakki lapsille, pintana 100-prosenttisesti kierrätetty polyesteri ja polyuretaanilaminointi. Talvihousujen kanssa isommalle lapselle, joka ei enää käytä haalaria.',
+    },
+    priceFrom: 169.9,
+    currency: 'EUR',
+    priceCheckedAt: '2026-11-29',
+    image: 'prod-reima-kumpula-winter-jacket',
+    imageIsPartner: true,
+    partnerId: 'scandinavianoutdoor',
+    partnerProductUrl:
+      'https://scandinavianoutdoor.fi/reima/lasten/takit/talvi-ja-untuvatakit/kumpula-winter-jkt/',
+    details: {
+      specs: [
+        { key: 'material', value: { en: 'Shell 100 % recycled polyester with polyurethane laminate. Lining polyester', fi: 'Pinta 100 % kierrätettyä polyesteriä, polyuretaanilaminointi. Vuori polyesteriä' } },
+      ],
+      sourceUrl:
+        'https://scandinavianoutdoor.fi/reima/lasten/takit/talvi-ja-untuvatakit/kumpula-winter-jkt/',
+      fetchedAt: '2026-11-29',
+    },
+  },
+  {
+    slug: 'halti-tornio-jr-dx-boots',
+    category: 'gear',
+    brand: 'Halti',
+    name: {
+      en: "Halti Tornio Jr DX winter boots, kids'",
+      fi: 'Halti Tornio Jr DX -talvikengät, lasten',
+    },
+    description: {
+      en: 'Kids’ winter boots with Thinsulate insulation and a waterproof DrymaxX membrane, for play, errands and hikes. Unlike many hiking soles, this one does not go hard and slippery in the cold.',
+      fi: 'Lasten talvikengät Thinsulate-eristeellä ja vedenpitävällä DrymaxX-kalvolla leikkeihin, asiointiin ja retkille. Toisin kuin moni vaelluskengän pohja, tämä ei kovetu pakkasella liukkaaksi.',
+    },
+    priceFrom: 82.9,
+    currency: 'EUR',
+    priceCheckedAt: '2026-11-29',
+    image: 'prod-halti-tornio-jr-dx-boots',
+    imageIsPartner: true,
+    partnerId: 'scandinavianoutdoor',
+    shipsExcept: ['US'],
+    partnerProductUrl:
+      'https://scandinavianoutdoor.fi/halti/lasten/kengat/talvijalkineet/tornio-jr-dx-boot/',
+    details: {
+      specs: [
+        { key: 'material', value: { en: 'Thinsulate insulation, waterproof DrymaxX membrane', fi: 'Thinsulate-eriste, vedenpitävä DrymaxX-kalvo' } },
+        { key: 'other', label: { en: 'Last', fi: 'Lesti' }, value: { en: 'Wide', fi: 'Leveä' } },
+      ],
+      sourceUrl:
+        'https://scandinavianoutdoor.fi/halti/lasten/kengat/talvijalkineet/tornio-jr-dx-boot/',
+      fetchedAt: '2026-11-29',
+    },
+  },
+  {
+    slug: 'atomic-four-jr-ski-helmet',
+    category: 'gear',
+    brand: 'Atomic',
+    name: {
+      en: "Atomic Four Jr ski helmet, kids'",
+      fi: 'Atomic Four Jr -laskettelukypärä, lasten',
+    },
+    description: {
+      en: 'Atomic’s Holo Core build absorbs impacts about 30 % better than ski helmet standards require, according to the shop. The removable liner lets the helmet fit over a beanie and goes in the washing machine.',
+      fi: 'Atomicin Holo Core -rakenne vaimentaa kaupan mukaan iskuja noin 30 % paremmin kuin laskettelukypärien standardit vaativat. Vuori irtoaa, joten kypärää voi käyttää pipon kanssa, ja vuoren voi pestä koneessa.',
+    },
+    priceFrom: 89.9,
+    currency: 'EUR',
+    priceCheckedAt: '2026-11-29',
+    image: 'prod-atomic-four-jr-ski-helmet',
+    imageIsPartner: true,
+    partnerId: 'scandinavianoutdoor',
+    shipsExcept: ['US'],
+    partnerProductUrl:
+      'https://scandinavianoutdoor.fi/atomic/talvilajit/laskettelu/laskettelukyparat/four-jr-22-kypara/',
+    details: {
+      specs: [
+        { key: 'other', label: { en: 'Construction', fi: 'Rakenne' }, value: { en: 'In-Mold, Holo Core', fi: 'In-Mold, Holo Core' } },
+        { key: 'care', value: { en: 'Removable liner, machine washable', fi: 'Irrotettava vuori, konepesu' } },
+      ],
+      sourceUrl:
+        'https://scandinavianoutdoor.fi/atomic/talvilajit/laskettelu/laskettelukyparat/four-jr-22-kypara/',
+      fetchedAt: '2026-11-29',
+    },
+  },
+  {
+    slug: 'reima-lapanen-wool-mittens',
+    category: 'gear',
+    brand: 'Reima',
+    name: {
+      en: "Reima Lapanen wool mittens, kids'",
+      fi: 'Reima Lapanen -villalapaset, lasten',
+    },
+    description: {
+      en: 'Kids’ mittens in 70 % wool with a fleece lining of recycled polyester. Wool stays warm even when it gets damp, and snow will get into the mittens.',
+      fi: 'Lasten villalapaset: 70 % villaa ja sisällä fleecevuori kierrätetystä polyesteristä. Villa lämmittää kostuneenakin, ja lunta lapasiin kyllä tulee.',
+    },
+    priceFrom: 24.95,
+    currency: 'EUR',
+    priceCheckedAt: '2026-11-29',
+    image: 'prod-reima-lapanen-wool-mittens',
+    imageIsPartner: true,
+    partnerId: 'scandinavianoutdoor',
+    partnerProductUrl:
+      'https://scandinavianoutdoor.fi/reima/lasten/kasineet/lapanen-mitts/',
+    details: {
+      specs: [
+        { key: 'material', value: { en: 'Shell 70 % wool, 30 % polyamide. Lining recycled polyester fleece', fi: 'Pinta 70 % villaa, 30 % polyamidia. Vuori kierrätettyä polyesterifleeceä' } },
+      ],
+      sourceUrl:
+        'https://scandinavianoutdoor.fi/reima/lasten/kasineet/lapanen-mitts/',
+      fetchedAt: '2026-11-29',
+    },
+  },
+  {
+    slug: 'reima-starrie-balaclava',
+    category: 'gear',
+    brand: 'Reima',
+    name: {
+      en: "Reima Starrie balaclava, toddlers'",
+      fi: 'Reima Starrie -kypärämyssy, taaperoiden',
+    },
+    description: {
+      en: 'A merino wool balaclava for toddlers with a cotton lining and windproof ear covers. It keeps cheeks and neck covered under the overall hood when the wind picks up.',
+      fi: 'Taaperon merinovillainen kypärämyssy, sisällä puuvillavuori ja korvien kohdalla tuulenpitävät suojat. Pitää posket ja kaulan peitossa haalarin hupun alla, kun tuulee.',
+    },
+    priceFrom: 39.95,
+    currency: 'EUR',
+    priceCheckedAt: '2026-11-29',
+    image: 'prod-reima-starrie-balaclava',
+    imageIsPartner: true,
+    partnerId: 'scandinavianoutdoor',
+    partnerProductUrl:
+      'https://scandinavianoutdoor.fi/reima/lasten/paahineet/talvipipot-ja-paahineet/starrie-balaclava/',
+    details: {
+      specs: [
+        { key: 'material', value: { en: 'Merino wool, cotton lining, windproof ear covers', fi: 'Merinovilla, puuvillavuori, tuulenpitävät korvasuojat' } },
+      ],
+      sourceUrl:
+        'https://scandinavianoutdoor.fi/reima/lasten/paahineet/talvipipot-ja-paahineet/starrie-balaclava/',
+      fetchedAt: '2026-11-29',
+    },
+  },
+  {
+    slug: 'north-outdoor-sensitive-jr-overall',
+    category: 'gear',
+    brand: 'North Outdoor',
+    name: {
+      en: "North Outdoor Sensitive 225 merino base-layer overall, kids'",
+      fi: 'North Outdoor Sensitive 225 -merinoalushaalari, lasten',
+    },
+    description: {
+      en: 'A one-piece base layer from North Outdoor of Oulu: warm merino on the outside and soft bamboo viscose against the skin, so it does not itch. Flat seams and a zip guard under the chin keep it comfortable under other layers all day.',
+      fi: 'Oululaisen North Outdoorin yksiosainen aluskerros: ulkopuolella lämmintä merinoa ja ihoa vasten pehmeää bambuviskoosia, joten se ei kutita. Litteät saumat ja vetoketjun leukasuoja pitävät sen mukavana muiden kerrosten alla koko päivän.',
+    },
+    priceFrom: 74.95,
+    currency: 'EUR',
+    priceCheckedAt: '2026-11-29',
+    image: 'prod-north-outdoor-sensitive-jr-overall',
+    imageIsPartner: true,
+    partnerId: 'northoutdoor',
+    partnerProductUrl:
+      'https://northoutdoor.com/products/sensitive-225-aluskerroksen-merinohaalari-jr-musta',
+    details: {
+      specs: [
+        { key: 'material', value: { en: 'Merino wool, viscose and polyamide, bamboo viscose against the skin', fi: 'Merinovilla, viskoosi ja polyamidi, ihoa vasten bambuviskoosia' } },
+        { key: 'color', value: { en: 'Black', fi: 'Musta' } },
+      ],
+      sourceUrl:
+        'https://northoutdoor.com/products/sensitive-225-aluskerroksen-merinohaalari-jr-musta',
+      fetchedAt: '2026-11-29',
+    },
+  },
+  {
+    slug: 'north-outdoor-all-day-socks-jr',
+    category: 'gear',
+    brand: 'North Outdoor',
+    name: {
+      en: "North Outdoor All Day striped merino socks, kids'",
+      fi: 'North Outdoor All Day -raidalliset merinosukat, lasten',
+    },
+    description: {
+      en: 'Striped kids’ socks in mulesing-free merino that stay in place inside a boot. Two pairs is a good idea: one on the feet, one drying.',
+      fi: 'Raidalliset lasten merinosukat, jotka pysyvät kengässä paikallaan. Merino on mulesing-vapaata. Kannattaa ottaa kaksi paria: yhdet jalassa, toiset kuivumassa.',
+    },
+    priceFrom: 11.95,
+    currency: 'EUR',
+    priceCheckedAt: '2026-11-29',
+    image: 'prod-north-outdoor-all-day-socks-jr',
+    imageIsPartner: true,
+    partnerId: 'northoutdoor',
+    partnerProductUrl:
+      'https://northoutdoor.com/products/all-day-raidalliset-merinosukat-jr-musta-luonnonvalkoinen',
+    details: {
+      specs: [
+        { key: 'material', value: { en: 'Mulesing-free merino wool, polyamide, polyester', fi: 'Mulesing-vapaa merinovilla, polyamidi, polyesteri' } },
+        { key: 'color', value: { en: 'Black and off-white', fi: 'Musta ja luonnonvalkoinen' } },
+      ],
+      sourceUrl:
+        'https://northoutdoor.com/products/all-day-raidalliset-merinosukat-jr-musta-luonnonvalkoinen',
+      fetchedAt: '2026-11-29',
+    },
+  },
 ]
 
 export function productsByCategory(id: Product['category']): Product[] {

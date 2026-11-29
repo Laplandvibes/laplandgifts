@@ -44,7 +44,7 @@ describe('toimitusjärjestys', () => {
   })
 
   it('yhdenkään kategorian kärki ei ole Suomeen rajattu', () => {
-    for (const cat of ['design', 'clothing', 'handicrafts', 'treats', 'superfoods'] as const) {
+    for (const cat of ['design', 'clothing', 'handicrafts', 'treats', 'superfoods', 'gear'] as const) {
       const rows = byShippingBreadth(productsByCategory(cat))
       if (!rows.length) continue
       expect(zoneOf(rows[0].slug), `${cat}: kärjessä ${rows[0].slug}`).not.toBe('fi')
@@ -65,7 +65,7 @@ describe('toimitusjärjestys', () => {
 
   it('pickHighlights ei nosta samaa brändiä kahdesti, kun brändejä riittää', () => {
     // Vesa 7.11.2026: vaatesivun Talvi-nostossa oli neljä Makian tuotetta.
-    for (const cat of ['design', 'clothing', 'handicrafts', 'treats', 'superfoods'] as const) {
+    for (const cat of ['design', 'clothing', 'handicrafts', 'treats', 'superfoods', 'gear'] as const) {
       const rows = productsByCategory(cat)
       const picks = pickHighlights(rows, 4)
       const brands = new Set(rows.map((p) => p.brand))

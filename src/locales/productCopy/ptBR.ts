@@ -2754,4 +2754,298 @@ export const PRODUCT_COPY_PT_BR: ProductCopyMap = {
     ],
     specLabels: [undefined, 'Estampa', 'EAN'],
   },
+  // ── Varusteet Lappiin (gear), 29.11.2026 ──
+  'salomon-sentry-pro-otg-goggles': {
+    name: 'Óculos de esqui Salomon Sentry Pro OTG',
+    description:
+      'Cabem por cima de óculos de grau, então na pista você pode continuar usando os seus por baixo. A lente Sigma Green é de categoria 2, a que a loja indica para dias parcialmente nublados.',
+    specs: [
+      '135 g',
+      'Lente Sigma Green',
+      '2, tempo parcialmente nublado',
+      'Sim (OTG)',
+    ],
+    specLabels: [undefined, undefined, 'Categoria da lente', 'Por cima de óculos de grau'],
+  },
+  'smith-blazer-ski-goggles': {
+    name: 'Óculos de esqui Smith Blazer',
+    description:
+      'Uma lente fotocromática que varia entre a categoria 1 e a categoria 2, então o mesmo par serve para uma tarde de pouca luz e para um momento mais claro na mesma descida.',
+    specs: [
+      'Preto',
+      '1 a 2, fotocromática',
+    ],
+    specLabels: [undefined, 'Categoria da lente'],
+  },
+  'salomon-pioneer-3-ski-helmet': {
+    name: 'Capacete de esqui Salomon Pioneer 3',
+    description:
+      'Um capacete de esqui Salomon com botão giratório para o ajuste fino, de 430 gramas. Dá para alugar capacete na estação de esqui também, mas o seu já está ajustado à sua cabeça.',
+    specs: [
+      '430 g',
+    ],
+  },
+  'smith-rodeo-mips-ski-helmet': {
+    name: 'Capacete de esqui Smith Rodeo MIPS',
+    description:
+      'Um capacete adulto com camada MIPS, que reduz as forças de rotação em um impacto oblíquo. Na pista não há ventilação para regular, e segundo a loja ele não fica com cara de gasto depois de uma única temporada.',
+    specs: [
+      'MIPS contra forças de rotação',
+    ],
+    specLabels: ['Proteção'],
+  },
+  'devold-expedition-zip-neck-men': {
+    name: 'Blusa com zíper Devold Expedition Merino 235, masculina',
+    description:
+      'Uma camada grossa de merino de 235 g/m² para o frio de verdade: merino fino de 18,7 mícrons por dentro e merino com 10 % de poliamida por fora. É a camada que vai junto à pele, aquela que as empresas de passeios não emprestam.',
+    specs: [
+      'Parte interna 100 % lã merino, 18,7 mícrons. Parte externa 90 % lã merino, 20,5 mícrons, e 10 % poliamida',
+      'Tecido de 235 g/m²',
+    ],
+  },
+  'devold-expedition-zip-neck-women': {
+    name: 'Blusa com zíper Devold Expedition Merino 235, feminina',
+    description:
+      'O corte feminino da grossa blusa com zíper Expedition da Devold: merino de 235 g/m² com fibra fina de 18,7 mícrons em contato com a pele. Use por baixo do macacão que uma fazenda de huskies empresta, não no lugar dele.',
+    specs: [
+      'Parte interna 100 % lã merino, 18,7 mícrons. Parte externa 90 % lã merino, 20,5 mícrons, e 10 % poliamida',
+      'Tecido de 235 g/m²',
+    ],
+  },
+  'stanley-classic-bottle-094': {
+    name: 'Garrafa térmica Stanley Legendary Classic 0,94 l',
+    description:
+      'Uma garrafa térmica de aço inoxidável que comporta 9,4 dl, bebida quente suficiente para uma longa espera pela aurora boreal ou para um dia de esqui. Pesa 693 gramas e foi feita para aguentar pancadas.',
+    specs: [
+      '9,4 dl',
+      '30,8 x 9,2 cm',
+      '693 g',
+      'Aço inoxidável',
+    ],
+  },
+  'petzl-tikka-core-headlamp': {
+    name: 'Lanterna de cabeça Petzl Tikka Core 450 lm',
+    description:
+      '450 lúmens, três níveis de intensidade e uma luz vermelha que preserva a visão noturna enquanto você olha o céu. É recarregável e também funciona com pilhas AAA se a bateria enfraquecer no frio.',
+    specs: [
+      '84 g',
+      'Até 450 lm',
+      'Até 75 m',
+      'Bateria recarregável ou pilhas AAA',
+    ],
+    specLabels: [undefined, 'Potência luminosa', 'Alcance', 'Alimentação'],
+  },
+  'black-diamond-storm-headlamp': {
+    name: 'Lanterna de cabeça Black Diamond Storm',
+    description:
+      '550 lúmens e um facho que alcança 137 metros, com quatro cores de luz. Recarregável e com 102 gramas, para a caminhada da cabana até a sauna na noite polar.',
+    specs: [
+      '102 g',
+      'Até 550 lm',
+      'Até 137 m',
+      '4 a 70 h conforme o modo',
+    ],
+    specLabels: [undefined, 'Potência luminosa', 'Alcance', 'Autonomia'],
+  },
+  'thaw-rc-handwarmer-10k': {
+    name: 'Aquecedor de mãos recarregável e lanterna Thaw, 10 000 mAh',
+    description:
+      'Aquece dos dois lados a 45, 50 ou 60 °C, então dá para segurá-lo entre as palmas das mãos. Também funciona como lanterna, e a bateria de 10 000 mAh serve de carregador portátil para o celular.',
+    specs: [
+      '45, 50 e 60 °C',
+      '10000 mAh, também carregador portátil',
+    ],
+    specLabels: ['Níveis de calor', 'Bateria'],
+  },
+  'kaps-alu-super-insoles': {
+    name: 'Palmilhas térmicas Kaps Alu Super',
+    description:
+      'Palmilhas de inverno com espuma isolante de polietileno sob o tecido superior e, na base, uma camada de alumínio que reflete o calor de volta para o pé. Têm espessura normal, então as botas não ficam mais apertadas.',
+    specs: [
+      'Tecido superior que retém o calor, espuma isolante de polietileno, camada de alumínio que reflete o calor',
+    ],
+  },
+  'fjallraven-nordic-heater-hat': {
+    name: 'Gorro aviador Fjällräven Nordic Heater',
+    description:
+      'Um gorro aviador para o frio de verdade: pele sintética na aba frontal, nos protetores de orelha e na borda interna, e abas grandes que se fecham sob o queixo quando o vento aperta. Pequenas aberturas na altura das orelhas deixam você ouvir o guia.',
+    specs: [
+      'Tecido externo corta-vento e impermeável, forrado com pele sintética Arctic Fur 100 % acrílica',
+      'Preto',
+    ],
+  },
+  'halti-kenai-mid-2-spike-women': {
+    name: 'Calçado de inverno com cravos Halti Kenai Mid 2 DX Spike, feminino',
+    description:
+      'Calçado de inverno impermeável, de cano até o tornozelo, com cravos de aço para as estradas geladas dos vilarejos e a neve compactada. Membrana DrymaxX®, forro têxtil quente e amortecimento pensado para caminhadas longas.',
+    specs: [
+      'Cabedal de softshell reciclado com membrana impermeável DrymaxX®, forro têxtil quente',
+      'GripmaxX Spike com cravos de aço',
+      'Larga',
+    ],
+    specLabels: [undefined, 'Solado', 'Forma'],
+  },
+  'icebug-moen-bugrip': {
+    name: 'Calçado de inverno com cravos Icebug Moen BUGrip',
+    description:
+      'Calçado de inverno quente, com forro de fleece e cravos de aço BUGrip com ponta de carbeto, que em piso duro se recolhem em parte para dentro da sola. O cabedal de ripstop reciclado repele a água, mas não tem membrana impermeável.',
+    specs: [
+      'Cabedal 100 % poliéster ripstop reciclado, repelente à água, sem membrana impermeável. Forro de fleece',
+      'BUGrip, cravos de aço com ponta de carbeto que se adaptam ao piso',
+    ],
+    specLabels: [undefined, 'Cravos'],
+  },
+  'devisys-studded-ice-grips': {
+    name: 'Antiderrapantes para gelo com cravos Devisys',
+    description:
+      'Antiderrapantes com cravos que se prendem com uma tira no calcanhar do calçado que você já usa: aderência na rua congelada sem precisar comprar calçado novo.',
+    specs: [
+      'Tira em volta do calcanhar',
+    ],
+    specLabels: ['Fixação'],
+  },
+  'clr-sports-reflective-bands': {
+    name: 'Faixas refletivas CLR Sports, 2 unidades',
+    description:
+      'Duas faixas elásticas com superfície 3M Scotchlite original, para o braço ou o tornozelo. Os vilarejos têm menos iluminação pública do que as cidades, e o motorista enxerga o material refletivo de longe.',
+    specs: [
+      '2 faixas',
+      '35 x 5 cm aberta',
+      'Superfície refletiva 3M Scotchlite, fecho de velcro',
+    ],
+  },
+  'savotta-kahakka-15': {
+    name: 'Mochila de passeio Savotta Kahakka 15',
+    description:
+      'Uma mochila de 15 litros para passeios de um dia, da Savotta, em Cordura 1000D resistente e com fechamento enrolável no topo. Tem tamanho de bagagem de mão, então viaja com você na cabine do avião e depois leva a garrafa térmica no passeio.',
+    specs: [
+      '15 l',
+      '42,5 x 25 x 15 cm',
+      '1000 g',
+      'Cordura 1000D e 500D',
+    ],
+  },
+  'fjallraven-kanken-16': {
+    name: 'Mochila Fjällräven Kånken 16 l',
+    description:
+      'O clássico sueco fabricado desde 1978: 16 litros, 300 gramas e tamanho de bagagem de mão. Tem espaço para uma camada extra, as mitenes e um lanche num dia na neve.',
+    specs: [
+      '16 l',
+      '38 x 27 x 13 cm',
+      '300 g',
+    ],
+  },
+  'gv-nyflex-expedition-snowshoes': {
+    name: 'Raquetes de neve GV Nyflex Expedition Spin',
+    description:
+      'Raquetes de neve para adultos do fabricante canadense GV, o primeiro modelo da marca projetado para o mercado europeu. Têm estrutura de compósito, servem para calçados do 37 ao 46 (numeração europeia) e suportam de 27 a 105 kg em neve firme.',
+    specs: [
+      '71 x 20 cm',
+      '1,93 kg',
+      'Estrutura de compósito',
+      '37 a 46 (numeração europeia)',
+      '27 a 105 kg em neve firme, 27 a 68 kg em neve profunda',
+    ],
+    specLabels: [undefined, undefined, undefined, 'Numeração do calçado', 'Carga'],
+  },
+  'julbo-shield-m-sunglasses': {
+    name: 'Óculos de sol Julbo Shield M, categoria 3',
+    description:
+      'Óculos de categoria 3 para o sol forte do fim do inverno, quando a luz de março e abril reflete na neve. Armação em tamanho menor, 42 gramas.',
+    specs: [
+      '42 g',
+      'Armação cinza, lente rosa Spectron 3CF',
+      '3, tempo ensolarado',
+    ],
+    specLabels: [undefined, undefined, 'Categoria da lente'],
+  },
+  'marttiini-fire-steel': {
+    name: 'Pederneira Marttiini',
+    description:
+      'Uma pederneira da Marttiini, de Rovaniemi: segure firme o bastão e o raspador e solte uma chuva de faíscas sobre casca de bétula ou isca para fogo na fogueira do abrigo laavu.',
+    specs: [
+      'Bastão de pederneira e raspador',
+    ],
+  },
+  'thermos-king-food-jar-710': {
+    name: 'Pote térmico Thermos Stainless King 710 ml',
+    description:
+      'Um pote térmico de aço inoxidável para sopa ou mingau quente no passeio do dia: 7,1 dl e 470 gramas. No abrigo laavu, o almoço ainda está quente.',
+    specs: [
+      '7,1 dl',
+      '188 x 96 mm',
+      '470 g',
+      'Aço inoxidável',
+    ],
+  },
+  'reima-stavanger-overall': {
+    name: 'Macacão de inverno Reima Stavanger, infantil',
+    description:
+      'Um macacão de inverno acolchoado da marca finlandesa Reima, com tecido externo laminado de poliamida parcialmente reciclada e enchimento de poliéster reciclado. Como é de uma peça só, a neve não acha brecha para entrar durante um dia inteiro ao ar livre.',
+    specs: [
+      'Tecido externo 59 % poliamida reciclada, 41 % poliamida, laminado de poliuretano. Forro 55 % poliéster reciclado, 45 % poliéster. Enchimento 90 % poliéster reciclado Repreve, 10 % poliéster reciclado',
+    ],
+  },
+  'reima-kumpula-winter-jacket': {
+    name: 'Jaqueta de inverno Reima Kumpula, infantil',
+    description:
+      'Uma jaqueta de inverno comprida e bem quente para crianças, com tecido externo laminado de poliéster 100 % reciclado. Com uma calça de inverno, serve para a criança maior que já não usa macacão.',
+    specs: [
+      'Tecido externo 100 % poliéster reciclado com laminado de poliuretano. Forro de poliéster',
+    ],
+  },
+  'halti-tornio-jr-dx-boots': {
+    name: 'Bota de inverno Halti Tornio Jr DX, infantil',
+    description:
+      'Bota de inverno infantil com isolamento Thinsulate™ e membrana impermeável DrymaxX®, para brincar, resolver coisas na rua e fazer trilhas. Ao contrário de muitos solados de trekking, este não fica duro e escorregadio no frio.',
+    specs: [
+      'Isolamento Thinsulate™, membrana impermeável DrymaxX®',
+      'Larga',
+    ],
+    specLabels: [undefined, 'Forma'],
+  },
+  'atomic-four-jr-ski-helmet': {
+    name: 'Capacete de esqui Atomic Four Jr, infantil',
+    description:
+      'Segundo a loja, a construção Holo Core da Atomic absorve impactos cerca de 30 % melhor do que exigem as normas para capacetes de esqui. O forro removível deixa o capacete caber por cima de um gorro e pode ir à máquina de lavar.',
+    specs: [
+      'In-Mold, Holo Core',
+      'Forro removível, lavável na máquina',
+    ],
+    specLabels: ['Construção', undefined],
+  },
+  'reima-lapanen-wool-mittens': {
+    name: 'Luvas mitene de lã Reima Lapanen, infantis',
+    description:
+      'Mitenes infantis com 70 % de lã e forro de fleece de poliéster reciclado. A lã continua aquecendo mesmo úmida, e sempre acaba entrando neve nas mitenes.',
+    specs: [
+      'Tecido externo 70 % lã, 30 % poliamida. Forro de fleece de poliéster reciclado',
+    ],
+  },
+  'reima-starrie-balaclava': {
+    name: 'Balaclava Reima Starrie, para crianças pequenas',
+    description:
+      'Uma balaclava de lã merino para crianças pequenas, com forro de algodão e protetores corta-vento nas orelhas. Mantém as bochechas e o pescoço cobertos sob o capuz do macacão quando venta.',
+    specs: [
+      'Lã merino, forro de algodão, protetores de orelha corta-vento',
+    ],
+  },
+  'north-outdoor-sensitive-jr-overall': {
+    name: 'Macacão segunda pele de merino North Outdoor Sensitive 225, infantil',
+    description:
+      'Uma segunda pele inteiriça da North Outdoor, de Oulu: merino quente por fora e viscose de bambu macia em contato com a pele, então não pinica. As costuras planas e o protetor de zíper sob o queixo a deixam confortável sob outras camadas o dia todo.',
+    specs: [
+      'Lã merino, viscose e poliamida; viscose de bambu em contato com a pele',
+      'Preto',
+    ],
+  },
+  'north-outdoor-all-day-socks-jr': {
+    name: 'Meias de merino listradas North Outdoor All Day, infantis',
+    description:
+      'Meias infantis listradas de merino livre de mulesing, que ficam no lugar dentro da bota. Vale ter dois pares: um no pé e outro secando.',
+    specs: [
+      'Lã merino livre de mulesing, poliamida, poliéster',
+      'Preto e off-white',
+    ],
+  },
 }

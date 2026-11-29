@@ -2756,4 +2756,298 @@ export const PRODUCT_COPY_SV: ProductCopyMap = {
     ],
     specLabels: [undefined, 'Motiv', 'EAN'],
   },
+  // ── Varusteet Lappiin (gear), 29.11.2026 ──
+  'salomon-sentry-pro-otg-goggles': {
+    name: 'Salomon Sentry Pro OTG skidglasögon',
+    description:
+      'Gjorda för att passa utanpå glasögon med styrka, så att du kan ha kvar dina egna glasögon under dem i backen. Linsen Sigma Green har filterkategori 2, som butiken anger för halvklara dagar.',
+    specs: [
+      '135 g',
+      'Sigma Green-lins',
+      '2, halvklart väder',
+      'Ja (OTG)',
+    ],
+    specLabels: [undefined, undefined, 'Filterkategori', 'För glasögonbärare'],
+  },
+  'smith-blazer-ski-goggles': {
+    name: 'Smith Blazer skidglasögon',
+    description:
+      'En självtonande lins som växlar mellan kategori 1 och kategori 2, så att samma par klarar både en mörk eftermiddag och en ljusare stund under samma åk.',
+    specs: [
+      'Svart',
+      '1–2, självtonande',
+    ],
+    specLabels: [undefined, 'Filterkategori'],
+  },
+  'salomon-pioneer-3-ski-helmet': {
+    name: 'Salomon Pioneer 3 skidhjälm',
+    description:
+      'En skidhjälm från Salomon med justerhjul för att finjustera passformen, 430 gram. Hjälm går att hyra på skidorten också, men din egen är redan inställd efter ditt huvud.',
+    specs: [
+      '430 g',
+    ],
+  },
+  'smith-rodeo-mips-ski-helmet': {
+    name: 'Smith Rodeo MIPS skidhjälm',
+    description:
+      'En hjälm för vuxna med ett MIPS-lager som minskar rotationskrafterna vid ett snett islag. Det finns ingen ventilation att justera i backen, och enligt butiken ser den inte sliten ut redan efter en säsong.',
+    specs: [
+      'MIPS mot rotationskrafter',
+    ],
+    specLabels: ['Skydd'],
+  },
+  'devold-expedition-zip-neck-men': {
+    name: 'Devold Expedition Merino 235 tröja med halv dragkedja, herr',
+    description:
+      'Ett tjockt merinolager på 235 g/m² för riktig kyla: fin merino på 18,7 mikron på insidan och merino med 10 % polyamid på utsidan. Det här är lagret närmast huden, det som safariföretagen inte lånar ut.',
+    specs: [
+      'Insida 100 % merinoull, 18,7 mikron. Utsida 90 % merinoull, 20,5 mikron, och 10 % polyamid',
+      'Tyg 235 g/m²',
+    ],
+  },
+  'devold-expedition-zip-neck-women': {
+    name: 'Devold Expedition Merino 235 tröja med halv dragkedja, dam',
+    description:
+      'Dammodellen av Devolds tjocka Expedition-tröja med halv dragkedja: 235 g/m² merino med fin fiber på 18,7 mikron mot huden. Den bärs under overallen som huskyfarmen lånar ut, inte i stället för den.',
+    specs: [
+      'Insida 100 % merinoull, 18,7 mikron. Utsida 90 % merinoull, 20,5 mikron, och 10 % polyamid',
+      'Tyg 235 g/m²',
+    ],
+  },
+  'stanley-classic-bottle-094': {
+    name: 'Stanley Legendary Classic termos 0,94 l',
+    description:
+      'En termos i rostfritt stål som rymmer 9,4 dl, tillräckligt med varm dryck för en lång väntan på norrskenet eller en dag på skidor. Den väger 693 gram och är byggd för att tåla stötar.',
+    specs: [
+      '9,4 dl',
+      '30,8 x 9,2 cm',
+      '693 g',
+      'Rostfritt stål',
+    ],
+  },
+  'petzl-tikka-core-headlamp': {
+    name: 'Petzl Tikka Core pannlampa 450 lm',
+    description:
+      '450 lumen, tre ljuslägen och ett rött ljus som bevarar ditt mörkerseende medan du tittar på himlen. Laddningsbar, och den går även på AAA-batterier om det laddbara batteriet sinar i kylan.',
+    specs: [
+      '84 g',
+      'Upp till 450 lm',
+      'Upp till 75 m',
+      'Laddningsbart batteri eller AAA-batterier',
+    ],
+    specLabels: [undefined, 'Ljusstyrka', 'Räckvidd', 'Ström'],
+  },
+  'black-diamond-storm-headlamp': {
+    name: 'Black Diamond Storm pannlampa',
+    description:
+      '550 lumen och en ljuskägla som når 137 meter, med fyra ljusfärger. Laddningsbar och 102 gram, för promenaden från stugan till bastun en kväll under polarnatten.',
+    specs: [
+      '102 g',
+      'Upp till 550 lm',
+      'Upp till 137 m',
+      '4–70 h beroende på läge',
+    ],
+    specLabels: [undefined, 'Ljusstyrka', 'Räckvidd', 'Brinntid'],
+  },
+  'thaw-rc-handwarmer-10k': {
+    name: 'Thaw laddningsbar handvärmare och lampa, 10 000 mAh',
+    description:
+      'Värmer på båda sidorna till 45, 50 eller 60 °C, så att du kan hålla den mellan handflatorna. Den fungerar också som ficklampa, och batteriet på 10 000 mAh som powerbank för mobilen.',
+    specs: [
+      '45, 50 och 60 °C',
+      '10000 mAh, även powerbank',
+    ],
+    specLabels: ['Värmelägen', 'Batteri'],
+  },
+  'kaps-alu-super-insoles': {
+    name: 'Kaps Alu Super isolerande innersulor',
+    description:
+      'Vintersulor med isolerande polyetenskum under ovantyget och ett aluminiumlager i botten som reflekterar värmen tillbaka mot foten. Normal tjocklek, så kängorna blir inte trängre.',
+    specs: [
+      'Värmebevarande ovantyg, isolerande polyetenskum, värmereflekterande aluminiumlager',
+    ],
+  },
+  'fjallraven-nordic-heater-hat': {
+    name: 'Fjällräven Nordic Heater trappermössa',
+    description:
+      'En trappermössa för riktig kyla: fuskpäls på skärmen, öronlapparna och innerkanten, och de stora lapparna knäpps under hakan när det blåser upp. Små öppningar över öronen gör att du hör guiden.',
+    specs: [
+      'Vind- och vattentätt yttertyg, foder av Arctic Fur-fuskpäls i 100 % akryl',
+      'Svart',
+    ],
+  },
+  'halti-kenai-mid-2-spike-women': {
+    name: 'Halti Kenai Mid 2 DX Spike dubbade vinterskor, dam',
+    description:
+      'Ankelhöga, vattentäta vinterskor med ståldubbar för isiga byvägar och packad snö. DrymaxX-membran, varmt textilfoder och dämpning gjord för långa promenader.',
+    specs: [
+      'Ovandel i återvunnen softshell med vattentätt DrymaxX-membran, varmt textilfoder',
+      'GripmaxX Spike med ståldubbar',
+      'Bred',
+    ],
+    specLabels: [undefined, 'Sula', 'Läst'],
+  },
+  'icebug-moen-bugrip': {
+    name: 'Icebug Moen BUGrip dubbade vinterskor',
+    description:
+      'Varma vinterskor med fleecefoder och BUGrip-ståldubbar med hårdmetallspets, som delvis trycks in i sulan på hårt underlag. Ovandelen i återvunnen ripstop är vattenavvisande men saknar vattentätt membran.',
+    specs: [
+      'Ovandel i 100 % återvunnen ripstop-polyester, vattenavvisande, inget vattentätt membran. Fleecefoder',
+      'BUGrip, ståldubbar med hårdmetallspets som anpassar sig efter underlaget',
+    ],
+    specLabels: [undefined, 'Dubbar'],
+  },
+  'devisys-studded-ice-grips': {
+    name: 'Devisys halkskydd med dubbar',
+    description:
+      'Halkskydd med dubbar som spänns fast med en rem runt klacken på de skor du redan har: grepp på isiga gator utan att du behöver köpa nya skor.',
+    specs: [
+      'Rem runt klacken',
+    ],
+    specLabels: ['Fastsättning'],
+  },
+  'clr-sports-reflective-bands': {
+    name: 'CLR Sports reflexband, 2 st',
+    description:
+      'Två elastiska band med äkta 3M Scotchlite-yta, för armen eller fotleden. I byarna finns färre gatlyktor än i stan, och en bilist ser en reflex på långt håll.',
+    specs: [
+      '2 band',
+      '35 x 5 cm i öppet läge',
+      '3M Scotchlite-reflexyta, kardborreknäppning',
+    ],
+  },
+  'savotta-kahakka-15': {
+    name: 'Savotta Kahakka 15 dagsryggsäck',
+    description:
+      'En dagsryggsäck på 15 liter från Savotta, i slitstark 1000D Cordura med rullstängning. Den har handbagagestorlek, så den följer med på flyget och bär sedan termosen på dagsturen.',
+    specs: [
+      '15 l',
+      '42,5 x 25 x 15 cm',
+      '1000 g',
+      '1000D och 500D Cordura',
+    ],
+  },
+  'fjallraven-kanken-16': {
+    name: 'Fjällräven Kånken ryggsäck 16 l',
+    description:
+      'Den svenska klassikern, tillverkad sedan 1978: 16 liter, 300 gram och handbagagestorlek. Plats för ett extra lager, vantar och något att äta under en dag i snön.',
+    specs: [
+      '16 l',
+      '38 x 27 x 13 cm',
+      '300 g',
+    ],
+  },
+  'gv-nyflex-expedition-snowshoes': {
+    name: 'GV Nyflex Expedition Spin snöskor',
+    description:
+      'Snöskor för vuxna från den kanadensiska tillverkaren GV, märkets första modell som är utvecklad för den europeiska marknaden. De har ram i komposit, passar skostorlek 37–46 och bär 27–105 kg på fast snö.',
+    specs: [
+      '71 x 20 cm',
+      '1,93 kg',
+      'Ram i komposit',
+      'EU 37–46',
+      '27–105 kg på fast snö, 27–68 kg i djup snö',
+    ],
+    specLabels: [undefined, undefined, undefined, 'Skostorlek', 'Bärförmåga'],
+  },
+  'julbo-shield-m-sunglasses': {
+    name: 'Julbo Shield M solglasögon, kategori 3',
+    description:
+      'Glasögon i kategori 3 för den starka vårvintersolen, när ljuset i mars och april reflekteras från snön. En mindre bågstorlek, 42 gram.',
+    specs: [
+      '42 g',
+      'Grå båge, rosa Spectron 3CF-lins',
+      '3, soligt väder',
+    ],
+    specLabels: [undefined, undefined, 'Filterkategori'],
+  },
+  'marttiini-fire-steel': {
+    name: 'Marttiini eldstål',
+    description:
+      'Ett eldstål från Marttiini i Rovaniemi: ta ett stadigt tag om staven och skrapan och låt gnistorna regna över näver eller fnöske vid vindskyddets eldplats.',
+    specs: [
+      'Eldstålsstav och skrapa',
+    ],
+  },
+  'thermos-king-food-jar-710': {
+    name: 'Thermos Stainless King mattermos 710 ml',
+    description:
+      'En mattermos i rostfritt stål för soppa eller varm gröt på dagsturen: 7,1 dl och 470 gram. Vid vindskyddet är matsäcken fortfarande varm.',
+    specs: [
+      '7,1 dl',
+      '188 x 96 mm',
+      '470 g',
+      'Rostfritt stål',
+    ],
+  },
+  'reima-stavanger-overall': {
+    name: 'Reima Stavanger vinteroverall, barn',
+    description:
+      'En vadderad vinteroverall från det finska märket Reima, med laminerat ytmaterial av delvis återvunnen polyamid och fyllning av återvunnen polyester. Eftersom den är i ett enda stycke hittar snön ingen glipa att ta sig in genom under en hel dag ute.',
+    specs: [
+      'Ytmaterial 59 % återvunnen polyamid, 41 % polyamid, polyuretanlaminat. Foder 55 % återvunnen polyester, 45 % polyester. Fyllning 90 % återvunnen Repreve-polyester, 10 % återvunnen polyester',
+    ],
+  },
+  'reima-kumpula-winter-jacket': {
+    name: 'Reima Kumpula vinterjacka, barn',
+    description:
+      'En mycket varm och lång vinterjacka för barn med laminerat ytmaterial av 100 % återvunnen polyester. Tillsammans med vinterbyxor passar den ett större barn som inte längre har overall.',
+    specs: [
+      'Ytmaterial 100 % återvunnen polyester med polyuretanlaminat. Foder polyester',
+    ],
+  },
+  'halti-tornio-jr-dx-boots': {
+    name: 'Halti Tornio Jr DX vinterkängor, barn',
+    description:
+      'Vinterkängor för barn med Thinsulate-isolering och vattentätt DrymaxX-membran, för lek, ärenden och utflykter. Till skillnad från många vandringssulor blir den här inte hård och hal i kylan.',
+    specs: [
+      'Thinsulate-isolering, vattentätt DrymaxX-membran',
+      'Bred',
+    ],
+    specLabels: [undefined, 'Läst'],
+  },
+  'atomic-four-jr-ski-helmet': {
+    name: 'Atomic Four Jr skidhjälm, barn',
+    description:
+      'Atomics Holo Core-konstruktion dämpar enligt butiken stötar ungefär 30 % bättre än vad standarderna för skidhjälmar kräver. Med fodret uttaget passar hjälmen över en mössa, och fodret kan tvättas i maskin.',
+    specs: [
+      'In-Mold, Holo Core',
+      'Uttagbart foder, tål maskintvätt',
+    ],
+    specLabels: ['Konstruktion', undefined],
+  },
+  'reima-lapanen-wool-mittens': {
+    name: 'Reima Lapanen ullvantar, barn',
+    description:
+      'Vantar för barn i 70 % ull med fleecefoder av återvunnen polyester. Ull värmer även när den blir fuktig, och snö hamnar i vantarna förr eller senare.',
+    specs: [
+      'Ytmaterial 70 % ull, 30 % polyamid. Foder av återvunnen polyesterfleece',
+    ],
+  },
+  'reima-starrie-balaclava': {
+    name: 'Reima Starrie hjälmmössa, småbarn',
+    description:
+      'En hjälmmössa i merinoull för småbarn, med bomullsfoder och vindtäta skydd över öronen. Den håller kinder och hals täckta under overallens huva när det blåser.',
+    specs: [
+      'Merinoull, bomullsfoder, vindtäta öronskydd',
+    ],
+  },
+  'north-outdoor-sensitive-jr-overall': {
+    name: 'North Outdoor Sensitive 225 underställsoverall i merino, barn',
+    description:
+      'Ett underställ i ett stycke från North Outdoor i Uleåborg: varm merino på utsidan och mjuk bambuviskos mot huden, så det kliar inte. Platta sömmar och ett dragkedjegarage under hakan gör att det känns bekvämt under andra lager hela dagen.',
+    specs: [
+      'Merinoull, viskos och polyamid, bambuviskos mot huden',
+      'Svart',
+    ],
+  },
+  'north-outdoor-all-day-socks-jr': {
+    name: 'North Outdoor All Day randiga merinostrumpor, barn',
+    description:
+      'Randiga barnstrumpor i mulesingfri merino som sitter kvar i kängan. Två par är en bra idé: ett på fötterna och ett på tork.',
+    specs: [
+      'Mulesingfri merinoull, polyamid, polyester',
+      'Svart och naturvit',
+    ],
+  },
 }

@@ -8,6 +8,8 @@ import PhotoMark from '../PhotoMark'
 
 /** 1 palsta < 640 px, 2 palstaa 640–1023 px, 3 palstaa 1024 px:stä ylöspäin. */
 const CATEGORY_SIZES = '(min-width: 1024px) 420px, 46vw'
+/** Puolikas tietokonerivi (pair): 1,5 kertaa tavallinen kortti. */
+const PAIR_SIZES = '(min-width: 1024px) 630px, 46vw'
 
 /**
  * Kategoriakortti etusivun gridiin.
@@ -18,26 +20,38 @@ const CATEGORY_SIZES = '(min-width: 1024px) 420px, 46vw'
  * Otsikko istuu kuvan päällä omassa tummennuksessaan, joten se on luettava
  * riippumatta siitä latautuiko kuva.
  */
-export default function CategoryCard({ category, lang, wide = false }: { category: Category; lang: Lang; wide?: boolean }) {
+export default function CategoryCard({
+  category,
+  lang,
+  wide = false,
+  pair = false,
+}: {
+  category: Category
+  lang: Lang
+  /** Viimeinen kortti koko rivin levyisenä (rivin jakojäännös 1). */
+  wide?: boolean
+  /** Kaksi viimeistä puoliksi tietokoneella (rivin jakojäännös 2). */
+  pair?: boolean
+}) {
   const to = useLocalePath()
   const t = SHOP_COPY[lang].category
   const name = t.names[category.id]
   return (
     <Link
       to={to(category.slug)}
-      className={`group relative block overflow-hidden rounded-2xl border border-line bg-card ${wide ? "col-span-2 lg:col-span-3" : ""}`}
+      className={`group relative block overflow-hidden rounded-2xl border border-line bg-card ${wide ? "col-span-2 lg:col-span-6" : pair ? "lg:col-span-3" : "lg:col-span-2"}`}
     >
       {/* srcSet + sizes: kortin kuvapaikka on 356 CSS-pikseliä mobiilissa,
           mutta ilman vaihtoehtoja selain latasi 1200 pikselin tiedoston (91 kt
           yhdestä kuvasta). 480 ja 800 pikselin versiot tulevat
           scripts/build-image-variants.mjs:stä. */}
-      <div className={`category-media overflow-hidden bg-sand-deep ${wide ? "category-media--wide" : ""}`}>
+      <div className={`category-media overflow-hidden bg-sand-deep ${wide ? "category-media--wide" : pair ? "category-media--pair" : ""}`}>
         <picture>
-          <source srcSet={imgSrcSet(category.image, 'avif')} sizes={CATEGORY_SIZES} type="image/avif" />
+          <source srcSet={imgSrcSet(category.image, 'avif')} sizes={pair ? PAIR_SIZES : CATEGORY_SIZES} type="image/avif" />
           <img
             src={`/images/${category.image}.webp`}
             srcSet={imgSrcSet(category.image, 'webp')}
-            sizes={CATEGORY_SIZES}
+            sizes={pair ? PAIR_SIZES : CATEGORY_SIZES}
             alt=""
             loading="lazy"
             decoding="async"

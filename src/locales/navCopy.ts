@@ -88,6 +88,7 @@ const en: NavCopy = {
     superfoods: 'Superfoods',
     merch: 'Merch',
     experiences: 'Experiences',
+    gear: 'Gear',
   },
   secShort: {
     // Koko nimi: "Lapland boutiques".
@@ -121,6 +122,7 @@ const fi: NavCopy = {
     superfoods: 'Superfoodit',
     merch: 'Merch',
     experiences: 'Elämykset',
+    gear: 'Varusteet',
   },
   secShort: {
     // Koko nimi: "Lapin putiikit".
@@ -154,6 +156,7 @@ const de: NavCopy = {
     superfoods: 'Superfoods',
     merch: 'Merch',
     experiences: 'Erlebnisse',
+    gear: 'Ausrüstung',
   },
   secShort: {
     // Koko nimi: "Boutiquen in Lappland".
@@ -187,6 +190,7 @@ const sv: NavCopy = {
     superfoods: 'Superfoods',
     merch: 'Merch',
     experiences: 'Upplevelser',
+    gear: 'Utrustning',
   },
   secShort: {
     // Koko nimi: "Butiker i Lappland".
@@ -220,6 +224,7 @@ const fr: NavCopy = {
     superfoods: 'Superaliments',
     merch: 'Merch',
     experiences: 'Expériences',
+    gear: 'Équipement',
   },
   secShort: {
     // Koko nimi: "Boutiques de Laponie". Sana on sama kuin englannissa.
@@ -253,6 +258,7 @@ const es: NavCopy = {
     superfoods: 'Superalimentos',
     merch: 'Merch',
     experiences: 'Experiencias',
+    gear: 'Equipo',
   },
   secShort: {
     // Koko nimi: "Boutiques de Laponia". Sana on sama kuin englannissa.
@@ -286,6 +292,7 @@ const it: NavCopy = {
     superfoods: 'Superfood',
     merch: 'Merch',
     experiences: 'Esperienze',
+    gear: 'Attrezzatura',
   },
   secShort: {
     // Koko nimi: "Boutique della Lapponia".
@@ -319,6 +326,7 @@ const nl: NavCopy = {
     superfoods: 'Superfoods',
     merch: 'Merch',
     experiences: 'Belevenissen',
+    gear: 'Uitrusting',
   },
   secShort: {
     // Koko nimi: "Boetieks in Lapland".
@@ -352,6 +360,7 @@ const ptBR: NavCopy = {
     superfoods: 'Superalimentos',
     merch: 'Merch',
     experiences: 'Experiências',
+    gear: 'Equipamentos',
   },
   secShort: {
     // Koko nimi: "Boutiques da Lapônia". Sana on sama kuin englannissa.
@@ -385,6 +394,7 @@ const ja: NavCopy = {
     superfoods: 'スーパーフード',
     merch: 'グッズ',
     experiences: '体験',
+    gear: '装備',
   },
   secShort: {
     // Koko nimi: "ラップランドのブティック".
@@ -417,6 +427,7 @@ const zhCN: NavCopy = {
     superfoods: '超级食物',
     merch: '周边',
     experiences: '体验',
+    gear: '装备',
   },
   secShort: {
     // Koko nimi: "拉普兰精品店".
@@ -449,6 +460,7 @@ const ko: NavCopy = {
     superfoods: '슈퍼푸드',
     merch: '굿즈',
     experiences: '체험',
+    gear: '준비물',
   },
   secShort: {
     // Koko nimi: "라플란드 부티크".

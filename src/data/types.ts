@@ -1,4 +1,4 @@
-/** Kaupan seitsemän kategoriaa. URL-slug = tämä arvo. */
+/** Kaupan kahdeksan kategoriaa. URL-slug = tämä arvo. */
 export type CategoryId =
   | 'design'
   | 'clothing'
@@ -7,9 +7,10 @@ export type CategoryId =
   | 'superfoods'
   | 'merch'
   | 'experiences'
+  | 'gear'
 
 export const CATEGORY_IDS: CategoryId[] = [
-  'design', 'clothing', 'handicrafts', 'treats', 'superfoods', 'merch', 'experiences',
+  'design', 'clothing', 'handicrafts', 'treats', 'superfoods', 'merch', 'experiences', 'gear',
 ]
 
 /**

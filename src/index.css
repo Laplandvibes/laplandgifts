@@ -299,6 +299,8 @@ header select:focus-visible {
 /* Yksin jäänyt viimeinen tiili leviää koko riville: matala panoraama, ei jättikuva. */
 .category-media--wide { aspect-ratio: 3 / 1.15; }
 @media (min-width: 1024px) { .category-media--wide { aspect-ratio: 3 / 0.85; } }
+/* Kaksi viimeistä korttia 1,5-kertaisella leveydellä: 9/4 pitää korkeuden samana kuin 3/2-korteilla. */
+@media (min-width: 1024px) { .category-media--pair { aspect-ratio: 9 / 4; } }
 
 /* Cache-bust 2026-07-31: Cloudflaren reunavälimuistiin jäi deployn jälkeen
    myrkyttynyt kopio /assets/index-*.css:stä. Origin-otsakkeen sisältävä

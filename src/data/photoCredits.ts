@@ -109,6 +109,15 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     shows: "Gifts wrapped in woodland-print paper and jute twine on a pale grey table",
     changes: "resized 6016×4016 → 2560×1709, mirrored horizontally (subject on the right, text on the left), AVIF + WebP; no crop", checks: CHECKS,
   },
+  // Varusteet Lappiin (29.11.2026): Ylläs, Kolari. Varattu ledgeriin claim.mjs take 29.11.2026.
+  "cat-gear": {
+    source: "Flickr", title: "Ylläs", author: "Jumilla",
+    license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+    sourceUrl: "https://www.flickr.com/photos/jumilla/13991920633/", sourceId: "13991920633",
+    taken: "2014-04-20", retrieved: "2026-11-29",
+    shows: "Snow-covered rounded fells of Ylläs with spruce forest below and a cloudy blue sky",
+    changes: "resized 3750×2500 → 2560×1707, AVIF + WebP; no crop", checks: "name and pixel check against all repos with claim.mjs 29.11.2026; no people, plates or lettering",
+  },
   "cat-artisan-crafts": {
     source: "Flickr", title: "Duodji", author: "Anne Marie Hætta",
     license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/",

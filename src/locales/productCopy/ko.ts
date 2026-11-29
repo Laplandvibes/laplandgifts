@@ -2755,4 +2755,298 @@ export const PRODUCT_COPY_KO: ProductCopyMap = {
     ],
     specLabels: [undefined, '디자인', 'EAN'],
   },
+  // ── Varusteet Lappiin (gear), 29.11.2026 ──
+  'salomon-sentry-pro-otg-goggles': {
+    name: 'Salomon Sentry Pro OTG 스키 고글',
+    description:
+      '도수 안경 위에 쓰도록 만든 고글이라, 슬로프에서도 평소 쓰는 안경을 그대로 쓴 채 탈 수 있습니다. Sigma Green 렌즈는 카테고리 2이며, 상점은 이를 구름이 조금 낀 날에 맞는 렌즈로 분류합니다.',
+    specs: [
+      '135 g',
+      'Sigma Green 렌즈',
+      '2, 구름 조금 낀 날씨',
+      '예 (OTG)',
+    ],
+    specLabels: [undefined, undefined, '렌즈 카테고리', '안경 위 착용'],
+  },
+  'smith-blazer-ski-goggles': {
+    name: 'Smith Blazer 스키 고글',
+    description:
+      '빛에 따라 색이 짙어지고 옅어지는 변색 렌즈가 카테고리 1과 2 사이를 오가므로, 한 번 내려오는 동안 어둑한 오후와 잠깐 밝아지는 순간을 고글 하나로 감당합니다.',
+    specs: [
+      '블랙',
+      '1~2, 변색',
+    ],
+    specLabels: [undefined, '렌즈 카테고리'],
+  },
+  'salomon-pioneer-3-ski-helmet': {
+    name: 'Salomon Pioneer 3 스키 헬멧',
+    description:
+      '다이얼로 착용감을 세밀하게 맞출 수 있는 Salomon 스키 헬멧으로, 무게는 430 그램입니다. 헬멧은 스키장에서도 빌릴 수 있지만, 직접 가져온 헬멧은 이미 내 머리에 맞게 조절되어 있습니다.',
+    specs: [
+      '430 g',
+    ],
+  },
+  'smith-rodeo-mips-ski-helmet': {
+    name: 'Smith Rodeo MIPS 스키 헬멧',
+    description:
+      '비스듬히 부딪칠 때 생기는 회전력을 줄여 주는 MIPS 층을 넣은 성인용 헬멧입니다. 슬로프에서 따로 조절할 통풍구가 없고, 상점에 따르면 한 시즌만 써서는 낡아 보이지 않습니다.',
+    specs: [
+      '회전력을 줄이는 MIPS',
+    ],
+    specLabels: ['보호'],
+  },
+  'devold-expedition-zip-neck-men': {
+    name: 'Devold Expedition Merino 235 집넥 베이스레이어, 남성',
+    description:
+      '본격적인 추위를 위한 235 g/m²의 두꺼운 메리노 레이어입니다. 안쪽은 18.7 미크론의 고운 메리노, 바깥쪽은 폴리아미드 10%를 섞은 메리노입니다. 피부에 바로 닿는 이 층이 투어 업체가 빌려주지 않는 바로 그 옷입니다.',
+    specs: [
+      '안쪽 메리노 울 100%, 18.7 미크론. 바깥쪽 메리노 울 90%, 20.5 미크론, 폴리아미드 10%',
+      '원단 235 g/m²',
+    ],
+  },
+  'devold-expedition-zip-neck-women': {
+    name: 'Devold Expedition Merino 235 집넥 베이스레이어, 여성',
+    description:
+      'Devold의 두꺼운 Expedition 집넥을 여성용으로 재단했습니다. 235 g/m² 메리노에, 피부에 닿는 쪽은 18.7 미크론의 고운 섬유입니다. 허스키 농장에서 빌려주는 방한복 대신 입는 것이 아니라 그 안에 입는 옷입니다.',
+    specs: [
+      '안쪽 메리노 울 100%, 18.7 미크론. 바깥쪽 메리노 울 90%, 20.5 미크론, 폴리아미드 10%',
+      '원단 235 g/m²',
+    ],
+  },
+  'stanley-classic-bottle-094': {
+    name: 'Stanley Legendary Classic 보온병 0.94 l',
+    description:
+      '용량 9.4 dl의 스테인리스 스틸 보온병으로, 오로라를 오래 기다리거나 스키를 타는 하루에 충분한 뜨거운 음료를 담을 수 있습니다. 무게는 693 그램이고 충격에도 잘 견딥니다.',
+    specs: [
+      '9.4 dl',
+      '30.8 x 9.2 cm',
+      '693 g',
+      '스테인리스 스틸',
+    ],
+  },
+  'petzl-tikka-core-headlamp': {
+    name: 'Petzl Tikka Core 헤드램프 450 lm',
+    description:
+      '450 루멘에 밝기 세 단계, 그리고 하늘을 보는 동안 어둠에 익은 눈을 지켜 주는 붉은빛 모드가 있습니다. 충전식이며, 추위에 배터리가 약해지면 AAA 건전지로도 쓸 수 있습니다.',
+    specs: [
+      '84 g',
+      '최대 450 lm',
+      '최대 75 m',
+      '충전식 배터리 또는 AAA 건전지',
+    ],
+    specLabels: [undefined, '밝기', '조사 거리', '전원'],
+  },
+  'black-diamond-storm-headlamp': {
+    name: 'Black Diamond Storm 헤드램프',
+    description:
+      '550 루멘에 빛이 137 미터까지 닿고, 빛 색상은 네 가지입니다. 충전식이고 무게는 102 그램이라, 극야의 저녁에 통나무집에서 사우나까지 걸어갈 때 알맞습니다.',
+    specs: [
+      '102 g',
+      '최대 550 lm',
+      '최대 137 m',
+      '모드에 따라 4~70시간',
+    ],
+    specLabels: [undefined, '밝기', '조사 거리', '사용 시간'],
+  },
+  'thaw-rc-handwarmer-10k': {
+    name: 'Thaw 충전식 손난로 겸 조명, 10,000 mAh',
+    description:
+      '양면이 45, 50 또는 60 °C까지 데워져서 두 손바닥 사이에 쥐고 있을 수 있습니다. 본체는 손전등으로도 쓸 수 있고, 10,000 mAh 배터리로 휴대폰을 충전할 수도 있습니다.',
+    specs: [
+      '45, 50, 60 °C',
+      '10000 mAh, 보조배터리 겸용',
+    ],
+    specLabels: ['온도 단계', '배터리'],
+  },
+  'kaps-alu-super-insoles': {
+    name: 'Kaps Alu Super 보온 깔창',
+    description:
+      '윗면 원단 아래에는 단열용 폴리에틸렌 폼이, 맨 아래에는 열을 발 쪽으로 되돌려 보내는 알루미늄 층이 있는 겨울용 깔창입니다. 두께가 보통이라 신발이 끼지 않습니다.',
+    specs: [
+      '보온 원단 상층, 단열 폴리에틸렌 폼, 열 반사 알루미늄 층',
+    ],
+  },
+  'fjallraven-nordic-heater-hat': {
+    name: 'Fjällräven Nordic Heater 트래퍼 모자',
+    description:
+      '본격적인 추위를 위한 트래퍼 모자입니다. 챙과 귀덮개, 안쪽 테두리에 인조 털을 댔고, 바람이 세지면 큰 귀덮개를 턱 밑에서 여밀 수 있습니다. 귀 부분에 작은 구멍이 있어 가이드의 말이 잘 들립니다.',
+    specs: [
+      '방풍, 방수 겉감, 안감은 아크릴 100% Arctic Fur 인조 털',
+      '블랙',
+    ],
+  },
+  'halti-kenai-mid-2-spike-women': {
+    name: '할티 Kenai Mid 2 DX Spike 스파이크 겨울 신발, 여성',
+    description:
+      '발목까지 오는 방수 겨울 신발로, 강철 스파이크가 얼어붙은 마을 길과 다져진 눈 위에서 미끄러지지 않게 잡아 줍니다. DrymaxX 멤브레인과 따뜻한 텍스타일 안감, 오래 걷도록 만든 쿠션을 갖췄습니다.',
+    specs: [
+      '재활용 소프트셸 갑피와 방수 DrymaxX 멤브레인, 따뜻한 텍스타일 안감',
+      '강철 스파이크를 박은 GripmaxX Spike',
+      '넓음',
+    ],
+    specLabels: [undefined, '밑창', '발볼'],
+  },
+  'icebug-moen-bugrip': {
+    name: 'Icebug Moen BUGrip 스파이크 겨울 신발',
+    description:
+      '플리스 안감을 댄 따뜻한 겨울 신발입니다. 카바이드 팁을 단 BUGrip 강철 스파이크는 단단한 바닥에서 밑창 안으로 일부 들어갑니다. 재활용 립스탑 갑피는 물을 튕겨 내지만 방수 멤브레인은 없습니다.',
+    specs: [
+      '갑피 재활용 립스탑 폴리에스터 100%, 발수, 방수 멤브레인 없음. 플리스 안감',
+      'BUGrip, 노면에 맞춰 움직이는 카바이드 팁 강철 스파이크',
+    ],
+    specLabels: [undefined, '스파이크'],
+  },
+  'devisys-studded-ice-grips': {
+    name: 'Devisys 스파이크 아이젠',
+    description:
+      '지금 신고 있는 신발의 뒤꿈치에 끈으로 고정하는 스파이크 아이젠입니다. 새 신발을 사지 않고도 얼어붙은 거리에서 미끄럼을 막을 수 있습니다.',
+    specs: [
+      '뒤꿈치에 끈으로 고정',
+    ],
+    specLabels: ['고정 방식'],
+  },
+  'clr-sports-reflective-bands': {
+    name: 'CLR Sports 반사 밴드, 2개',
+    description:
+      '팔이나 발목에 두르는 신축성 밴드 두 개로, 정품 3M Scotchlite 반사면을 썼습니다. 마을에는 시내보다 가로등이 적고, 운전자는 반사판을 멀리서도 알아봅니다.',
+    specs: [
+      '밴드 2개',
+      '펼쳤을 때 35 x 5 cm',
+      '3M Scotchlite 반사면, 벨크로 고정',
+    ],
+  },
+  'savotta-kahakka-15': {
+    name: 'Savotta Kahakka 15 데이팩',
+    description:
+      'Savotta의 15 리터 데이팩으로, 튼튼한 1000D Cordura로 만들었고 입구는 돌돌 말아 닫는 롤톱 방식입니다. 기내 휴대 수하물 크기라 비행기에 함께 타고, 당일 하이킹에서는 보온병을 담아 갑니다.',
+    specs: [
+      '15 l',
+      '42.5 x 25 x 15 cm',
+      '1000 g',
+      '1000D, 500D Cordura',
+    ],
+  },
+  'fjallraven-kanken-16': {
+    name: 'Fjällräven Kånken 백팩 16 l',
+    description:
+      '1978년부터 만들어 온 스웨덴의 클래식입니다. 용량 16 리터, 무게 300 그램에 기내 휴대 수하물 크기입니다. 눈 속에서 보내는 하루에 여벌 옷과 벙어리장갑, 간식을 넣을 공간이 있습니다.',
+    specs: [
+      '16 l',
+      '38 x 27 x 13 cm',
+      '300 g',
+    ],
+  },
+  'gv-nyflex-expedition-snowshoes': {
+    name: 'GV Nyflex Expedition Spin 스노슈',
+    description:
+      '캐나다 제조사 GV의 성인용 스노슈로, GV가 처음으로 유럽 시장을 위해 설계한 모델입니다. 복합 소재 프레임에 EU 37~46 사이즈 신발이 맞고, 단단한 눈에서는 27~105 kg을 지탱합니다.',
+    specs: [
+      '71 x 20 cm',
+      '1.93 kg',
+      '복합 소재 프레임',
+      'EU 37~46',
+      '단단한 눈 27~105 kg, 깊은 눈 27~68 kg',
+    ],
+    specLabels: [undefined, undefined, undefined, '신발 사이즈', '적정 하중'],
+  },
+  'julbo-shield-m-sunglasses': {
+    name: 'Julbo Shield M 선글라스, 카테고리 3',
+    description:
+      '늦겨울의 밝은 햇빛을 위한 카테고리 3 선글라스로, 3월과 4월의 햇빛이 눈에 반사될 때 알맞습니다. 프레임은 작은 사이즈이고 무게는 42 그램입니다.',
+    specs: [
+      '42 g',
+      '그레이 프레임, 핑크 Spectron 3CF 렌즈',
+      '3, 맑은 날씨',
+    ],
+    specLabels: [undefined, undefined, '렌즈 카테고리'],
+  },
+  'marttiini-fire-steel': {
+    name: '마르띠니 파이어스틸',
+    description:
+      '로바니에미의 마르띠니가 만든 파이어스틸입니다. 막대와 스트라이커를 단단히 쥐고 긁으면, 간이 대피소 모닥불 자리의 자작나무 껍질이나 불쏘시개 위로 불꽃이 쏟아집니다.',
+    specs: [
+      '파이어스틸 막대와 스트라이커',
+    ],
+  },
+  'thermos-king-food-jar-710': {
+    name: 'Thermos Stainless King 보온죽통 710 ml',
+    description:
+      '당일 하이킹에 수프나 따뜻한 죽을 담아 가는 스테인리스 스틸 보온죽통으로, 용량은 7.1 dl, 무게는 470 그램입니다. 간이 대피소에 도착해도 점심이 따뜻합니다.',
+    specs: [
+      '7.1 dl',
+      '188 x 96 mm',
+      '470 g',
+      '스테인리스 스틸',
+    ],
+  },
+  'reima-stavanger-overall': {
+    name: 'Reima Stavanger 일체형 방한복, 어린이',
+    description:
+      '핀란드 브랜드 Reima의 패딩 방한복입니다. 겉감은 재활용 소재를 일부 섞은 폴리아미드에 라미네이트 처리를 했고, 충전재는 재활용 폴리에스터입니다. 전체가 한 벌로 이어져 있어 밖에서 하루 종일 놀아도 눈이 틈으로 들어오지 않습니다.',
+    specs: [
+      '겉감 재활용 폴리아미드 59%, 폴리아미드 41%, 폴리우레탄 라미네이트. 안감 재활용 폴리에스터 55%, 폴리에스터 45%. 충전재 재활용 Repreve 폴리에스터 90%, 재활용 폴리에스터 10%',
+    ],
+  },
+  'reima-kumpula-winter-jacket': {
+    name: 'Reima Kumpula 겨울 재킷, 어린이',
+    description:
+      '아주 따뜻하고 기장이 긴 어린이 겨울 재킷으로, 겉감은 100% 재활용 폴리에스터에 라미네이트 처리를 했습니다. 겨울 바지와 함께 입으면 더 이상 일체형 방한복을 입지 않는 큰 아이에게 맞습니다.',
+    specs: [
+      '겉감 재활용 폴리에스터 100%, 폴리우레탄 라미네이트. 안감 폴리에스터',
+    ],
+  },
+  'halti-tornio-jr-dx-boots': {
+    name: '할티 Tornio Jr DX 겨울 부츠, 어린이',
+    description:
+      'Thinsulate 보온재와 방수 DrymaxX 멤브레인을 갖춘 어린이 겨울 부츠로, 놀 때나 볼일 보러 나갈 때, 하이킹할 때 신기 좋습니다. 많은 등산화 밑창과 달리 이 밑창은 추위에 딱딱해지거나 미끄러워지지 않습니다.',
+    specs: [
+      'Thinsulate 보온재, 방수 DrymaxX 멤브레인',
+      '넓음',
+    ],
+    specLabels: [undefined, '발볼'],
+  },
+  'atomic-four-jr-ski-helmet': {
+    name: 'Atomic Four Jr 스키 헬멧, 어린이',
+    description:
+      '상점에 따르면 Atomic의 Holo Core 구조는 스키 헬멧 표준이 요구하는 것보다 충격을 약 30% 더 잘 흡수합니다. 탈착식 안감 덕분에 비니 위에 쓸 수 있고, 안감은 세탁기로 빨 수 있습니다.',
+    specs: [
+      'In-Mold, Holo Core',
+      '탈착식 안감, 세탁기 사용 가능',
+    ],
+    specLabels: ['구조', undefined],
+  },
+  'reima-lapanen-wool-mittens': {
+    name: 'Reima Lapanen 울 벙어리장갑, 어린이',
+    description:
+      '울 70%에 재활용 폴리에스터 플리스 안감을 댄 어린이 벙어리장갑입니다. 울은 축축해져도 계속 따뜻하고, 벙어리장갑 안에는 어차피 눈이 들어갑니다.',
+    specs: [
+      '겉감 울 70%, 폴리아미드 30%. 안감 재활용 폴리에스터 플리스',
+    ],
+  },
+  'reima-starrie-balaclava': {
+    name: 'Reima Starrie 바라클라바, 유아',
+    description:
+      '면 안감과 방풍 귀 덮개를 갖춘 유아용 메리노 울 바라클라바입니다. 바람이 불면 방한복 후드 아래에서 볼과 목을 덮어 줍니다.',
+    specs: [
+      '메리노 울, 면 안감, 방풍 귀 덮개',
+    ],
+  },
+  'north-outdoor-sensitive-jr-overall': {
+    name: '노스아웃도어 Sensitive 225 메리노 일체형 내복, 어린이',
+    description:
+      '오울루의 노스아웃도어가 만든 일체형 베이스레이어입니다. 바깥쪽은 따뜻한 메리노, 피부에 닿는 안쪽은 부드러운 대나무 비스코스라 따끔거리지 않습니다. 평평한 봉제선과 턱 밑 지퍼 덮개 덕분에 다른 옷을 겹쳐 입어도 하루 종일 편합니다.',
+    specs: [
+      '메리노 울, 비스코스, 폴리아미드, 피부 쪽은 대나무 비스코스',
+      '블랙',
+    ],
+  },
+  'north-outdoor-all-day-socks-jr': {
+    name: '노스아웃도어 All Day 줄무늬 메리노 양말, 어린이',
+    description:
+      '뮬싱 프리 메리노로 만든 어린이용 줄무늬 양말로, 신발 안에서 흘러내리지 않습니다. 두 켤레를 챙기면 좋습니다. 한 켤레는 신고, 한 켤레는 말리면 됩니다.',
+    specs: [
+      '뮬싱 프리 메리노 울, 폴리아미드, 폴리에스터',
+      '블랙과 오프화이트',
+    ],
+  },
 }

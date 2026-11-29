@@ -20,6 +20,9 @@ export const CATEGORIES: Category[] = [
   { id: 'superfoods',   slug: '/superfoods',   image: 'cat-superfoods', focal: 'center 50%',    order: 5 },
   { id: 'merch',        slug: '/merch',        image: 'cat-pod-merch', focal: 'center 58%',     order: 6 },
   { id: 'experiences',  slug: '/experiences',  image: 'cat-gift-experiences', focal: 'center 62%', order: 7 },
+  // Varusteet Lappiin (29.11.2026, Vesa: "tästähän saadaan oiva uusi osio"). Hyllyt käytön mukaan,
+  // ks. data/gear.ts. Kuva: Ylläksen tunturit huhtikuussa 2014 (Flickr, Jumilla, CC BY 2.0).
+  { id: 'gear',         slug: '/gear',         image: 'cat-gear', focal: 'center 57%',          order: 8 },
 ]
 
 export function categoryBySlug(slug: string): Category | undefined {
