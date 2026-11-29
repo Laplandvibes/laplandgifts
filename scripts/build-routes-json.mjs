@@ -30,6 +30,7 @@ import { LUXURY_COPY } from '../src/locales/luxuryCopy.ts'
 import { luxuryProducts } from '../src/data/luxury.ts'
 import { THEME_COPY } from '../src/locales/themeCopy.ts'
 import { PRODUCTS } from '../src/data/products.ts'
+import { NATIVE_LOCALES } from '../src/i18n/nativeLocales.ts'
 // 🔴 Kieltenväliset tuotetekstit ladataan SUORAAN kielitiedostoista eikä
 // productCopy/index.ts:n kautta: index tuo ne laajennuksettomilla poluilla
 // ('./de'), joita Node ei ratkaise. Kielitiedostot itse ovat puhdasta dataa,
@@ -659,11 +660,21 @@ const productRoutes = PRODUCTS.map((product) => {
 // sisältö on käännetty vain englanniksi ja suomeksi, joten saksankielinen
 // meta lupaisi saksankielisen sivun jota ei ole. Kun sivut käännetään,
 // vaihda nämä samaan `route(path, build)`-muotoon kuin muut.
+// [LV-NATIVE-LOCALES 2026-11-29] Lista luetaan src/i18n/nativeLocales.ts:stä, jota myös selaimen Hreflang
+// lukee. Kaatuu, jos reittiä ei ole siellä tai kielet eroavat: kaksi listaa ajautui erilleen ennen tätä.
+const nativeLocalesOf = (path, expected) => {
+  const list = NATIVE_LOCALES[path]
+  if (!list || list.join() !== expected.join()) {
+    throw new Error(`nativeLocales: ${path} puuttuu src/i18n/nativeLocales.ts:stä tai kielet eroavat (${expected.join(', ')})`)
+  }
+  return [...list]
+}
+
 const enFiOnly = (path, en, fi) => ({
   path,
   // [LV-DUP 2026-09-06] the other ten locales serve this English page: canonical → /en,
   // no hreflang cluster for them (prerender `nativeLocales`). Titles stay as they were.
-  nativeLocales: ['en', 'fi'],
+  nativeLocales: nativeLocalesOf(path, ['en', 'fi']),
   fallbackTitle: en.title,
   fallbackDescription: en.description,
   fallbackTitleByLang: Object.fromEntries(LANGS.map((l) => [l, l === 'fi' ? fi.title : en.title])),
@@ -741,7 +752,7 @@ const pakuri = enFiOnly(
 // kymmenen kieltä saavat englannin metan, koska sivukin on niillä englantia.
 const deEnOnly = (path, en, deMeta) => ({
   path,
-  nativeLocales: ['en', 'de'],
+  nativeLocales: nativeLocalesOf(path, ['en', 'de']),
   fallbackTitle: en.title,
   fallbackDescription: en.description,
   fallbackTitleByLang: Object.fromEntries(

@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
-import { stripLocale } from './useLang'
+import { stripLocale, useLang } from './useLang'
+import { NATIVE_LOCALES } from './nativeLocales'
 
 const BASE = 'https://laplandgifts.com'
 const LANGS: Array<{ code: string; prefix: string }> = [
@@ -21,13 +22,23 @@ const LANGS: Array<{ code: string; prefix: string }> = [
 /**
  * Emits hreflang alternates for the current page across all 11 locales (+ x-default).
  * Cleans up its own link tags on unmount/route change.
+ *
+ * A route in NATIVE_LOCALES lists only its native locales, and a locale outside that list
+ * (which serves the English page) lists only English: the same rule as the prerenderer
+ * (`nativeLocales` in scripts/routes.json). Until 2026-11-29 this listed all twelve on those
+ * pages while the prerendered HTML listed two (gate:og-js hreflang conflict on 10 live URLs).
  */
 export default function Hreflang() {
   const { pathname } = useLocation()
+  const lang = useLang()
   useEffect(() => {
     const bare = stripLocale(pathname)
+    const native = NATIVE_LOCALES[bare.replace(/\/+$/, '') || '/']
+    const langs = native
+      ? LANGS.filter(({ code }) => (native.includes(lang) ? native.includes(code) : code === 'en'))
+      : LANGS
     const created: HTMLLinkElement[] = []
-    for (const { code, prefix } of LANGS) {
+    for (const { code, prefix } of langs) {
       // Trailing-slash form matches the prerendered HTML and sitemap.xml
       // (no-slash URLs 308-redirect on Cloudflare Pages).
       const href = `${BASE}${prefix}${bare === '/' ? '' : bare}`.replace(/\/?$/, '/')
@@ -50,6 +61,6 @@ export default function Hreflang() {
     return () => {
       for (const el of created) el.remove()
     }
-  }, [pathname])
+  }, [pathname, lang])
   return null
 }
