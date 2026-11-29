@@ -23,6 +23,7 @@ import { useShippingCountry } from '../context/ShippingCountry'
 import { countryName } from '../data/countryNames'
 import { useLang, useLocalePath, stripLocale, type Lang } from '../i18n/useLang'
 import { imgSrcSet } from '../lib/img'
+import { useHashScroll } from '../lib/useHashScroll'
 import PhotoMark from '../components/PhotoMark'
 import PageCredits from '../components/PageCredits'
 import { SHOP_COPY } from '../locales/shopCopy'
@@ -129,6 +130,8 @@ export default function Category() {
   const to = useLocalePath()
   const { pathname } = useLocation()
   const { country, setCountry } = useShippingCountry()
+  // Hyllyankkuri (#layers …) vierittää hyllyyn hydraation jälkeen; ennen varhaista paluuta (hookien järjestys).
+  useHashScroll(pathname)
   const t = SHOP_COPY[lang].category
   const tx = SHOP_COPY[lang].experience
 
@@ -340,7 +343,7 @@ export default function Category() {
                   // koska sivun kärjen teemanosto jätetään silloin pois (themesForCategory).
                   const shelfTheme = SUBGROUP_THEME[g.id]
                   return (
-                    <section key={g.id} id={g.id} className="mb-12 scroll-mt-28 last:mb-0">
+                    <section key={g.id} id={g.id} className="mb-12 scroll-mt-36 last:mb-0">
                       {label && (
                         <h2 className={`${note ? 'mb-2' : 'mb-5'} font-heading text-3xl tracking-wide text-gray text-center lg:text-left`}>
                           {label}
