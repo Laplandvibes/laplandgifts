@@ -25,7 +25,7 @@ function RelatedSites() {
           <p className="text-muted text-[15px] md:text-base leading-relaxed max-w-xl mx-auto w-fit lg:mx-0 lg:w-auto">{t.sub}</p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:max-lg:[&>*:last-child:nth-child(odd)]:col-span-2 sm:max-lg:[&>*:last-child:nth-child(odd)]:justify-self-center sm:max-lg:[&>*:last-child:nth-child(odd)]:w-[calc(50%_-_0.75rem)]">
           {t.items.map((item) => (
             <a
               key={item.href}
