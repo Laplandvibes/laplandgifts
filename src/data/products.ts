@@ -1127,9 +1127,9 @@ export const PRODUCTS: Product[] = [
     // parasta ennen 27.11.2026, normaalihinta 6,58 €). Luettelo ei saa näyttää
     // kauppaa kalliimpaa hintaa, mutta kun erä loppuu, hinta palaa 6,58:aan:
     // lue tuote uudelleen 28.11. ja palauta normaalihinta, jos erä on poissa.
-    priceFrom: 3.77,
+    priceFrom: 2.51,
     currency: 'EUR',
-    priceCheckedAt: '2026-11-26',
+    priceCheckedAt: '2026-12-01',
     image: 'prod-finnish-flavours-palalaku-salmiakki',
     imageIsPartner: true,
     partnerId: 'suomikauppa',
