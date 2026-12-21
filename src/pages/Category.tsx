@@ -30,8 +30,6 @@ import { SHOP_COPY } from '../locales/shopCopy'
 import NotFound from './NotFound'
 import ProductRail, { type RailPartner } from '../shared/ads/ProductRail'
 import type { PartnerSnapshot } from '../shared/ads/data/partnerTypes'
-import nordicnestRail from '../shared/ads/rails/nordicnest'
-import nordicnestPicks from '../shared/ads/data/nordicnestPicks'
 import nordicbuddiesRail from '../shared/ads/rails/nordicbuddies'
 import nordicbuddiesPicks from '../shared/ads/data/nordicbuddiesPicks'
 import { trackAffiliateClick } from '../lib/analytics'
@@ -48,7 +46,7 @@ import { sidoYhdysmerkki } from '../lib/nimiRivitys'
  * Nordicbuddies. Muut kategoriat: ei riviä ennen kuin on osuva kumppani.
  */
 const CATEGORY_RAIL: Record<string, { partner: RailPartner; snapshot: PartnerSnapshot }> = {
-  design: { partner: nordicnestRail, snapshot: nordicnestPicks },
+  // Design: Nordic Nest -rivi poistettu 21.12.2026 (116 näyttöä, 0 klikkiä).
   clothing: { partner: nordicbuddiesRail, snapshot: nordicbuddiesPicks },
 }
 

@@ -16,8 +16,8 @@ import { useLang, LANG_PREFIX } from '../i18n/useLang'
 // prerenderin kanssa: selain näytti eri otsikkoa kuin hakukone.
 import { HOME_META } from '../locales/homeMeta'
 import ProductRail from '../shared/ads/ProductRail'
-import suomikauppaRail from '../shared/ads/rails/suomikauppa'
-import suomikauppaPicks from '../shared/ads/data/suomikauppaPicks'
+import { SuomikauppaKortti } from '../shared/ads/KampanjaKortti'
+import { SUOMIKAUPPA_COPY_BY_LANG } from '../data/suomikauppaAd'
 import ivaloRail from '../shared/ads/rails/ivalo'
 import ivaloPicks from '../shared/ads/data/ivaloPicks'
 import KalevalaRail from '../shared/ads/KalevalaRail'
@@ -99,10 +99,18 @@ export default function Home() {
               ruudukko eivät renderöidy (jaettu sääntö 4.9.). */}
           <HomeAdSlots config={AD_SLOTS} locale={lang} surface="light" wide />
 
-          <div className={rail}>
-            <ProductRail partner={suomikauppaRail} snapshot={suomikauppaPicks} lang={lang} sid="home_gifts_suomikauppa" variant="light"
-              onCtaClick={(k, sid, url) => trackAffiliateClick(k, `ad_unit:${sid}`, url)} />
-          </div>
+          {lang !== 'fi' && (
+            <div className={rail}>
+              <SuomikauppaKortti
+                lang={lang}
+                sid="home_gifts_suomikauppa"
+                copyByLang={SUOMIKAUPPA_COPY_BY_LANG}
+                logoSrc="/images/partners/suomikauppa.png"
+                unmodifiedTiles
+                onCtaClick={(k, sid, url) => trackAffiliateClick(k, `ad_unit:${sid}`, url)}
+              />
+            </div>
+          )}
 
           <GiftGuide />
 
