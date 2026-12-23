@@ -31,7 +31,9 @@ describe('teemat', () => {
     // Alle kahdeksan tuotteen teemasivu on tyhjän näköinen, ja sen linkki
     // navigaatiossa lupaa enemmän kuin sivu antaa.
     for (const t of THEMES) {
-      expect(productsByTheme(t.id).length, `${t.id}`).toBeGreaterThanOrEqual(8)
+      // Koko luettelosta: loppunut tuote palaa, eikä kaupan päivän varasto poista teemasivua.
+      expect(t.slugs.length, `${t.id}`).toBeGreaterThanOrEqual(8)
+      expect(productsByTheme(t.id).length, `${t.id}: saatavilla`).toBeGreaterThanOrEqual(4)
     }
   })
 
