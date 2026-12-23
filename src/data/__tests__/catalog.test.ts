@@ -4,7 +4,7 @@ import { PRODUCTS, productsByCategory, productBySlug, featuredProducts } from '.
 import { CATEGORIES } from '../categories'
 import { PARTNERS } from '../partners'
 import { CATEGORY_IDS } from '../types'
-import { COUNTRY_NAMES } from '../countryNames'
+import { COUNTRY_NAMES, countryName, countryNames } from '../countryNames'
 import { mergeExcept, shipsTo } from '../shipping'
 
 describe('katalogin eheys', () => {
@@ -213,6 +213,17 @@ describe('toimitusrajaukset', () => {
         expect(row.fi.trim().length, `${where}: ${code}.fi tyhjä`).toBeGreaterThan(0)
       }
     }
+  })
+
+  it('jokaisella maalla on nimi kaikilla 12 kielellä, ei englantia varalla', () => {
+    // 23.12.2026: kymmenellä kielellä tuotesivu luetteli poikkeusmaat englanniksi.
+    const langs = ['en', 'fi', 'de', 'sv', 'fr', 'es', 'it', 'nl', 'pt-BR', 'ja', 'zh-CN', 'ko'] as const
+    for (const [code, row] of Object.entries(COUNTRY_NAMES)) {
+      for (const l of langs) expect(row[l]?.trim(), `${code}.${l} puuttuu`).toBeTruthy()
+      for (const l of ['ja', 'zh-CN', 'ko'] as const) expect(row[l], `${code}.${l}`).not.toMatch(/[A-Za-z]/)
+    }
+    expect(countryName('DE', 'sv')).toBe('Tyskland')
+    expect(countryNames(['US', 'DE'], 'de')).toEqual(['Deutschland', 'Vereinigte Staaten'])
   })
 
   it('poikkeuslista on joko puuttuva tai epätyhjä ilman kaksoiskappaleita', () => {

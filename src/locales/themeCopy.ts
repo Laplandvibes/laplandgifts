@@ -58,7 +58,7 @@ export const THEME_COPY: Record<Lang, ThemeCopy> = {
       moomin:
         'Mukeja, lapasia, lakanoita ja julisteita. Muumitavara on täällä neljässä eri kategoriassa, joten tämä sivu kerää sen yhteen.',
       arctic:
-        'Marjat, koivu, poro ja napapiirin pohjoispuolella kasvavat kasvit: se osa Lappia, jonka voi ottaa mukaan.',
+        'Marjat, koivu, poro ja napapiirin pohjoispuolella kasvavat kasvit, se osa Lappia, jonka voi ottaa mukaan.',
       sauna:
         'Vihdat, hatut, tuoksut ja tyynyt. Se, mitä lauteille tarvitaan, niistä kaupoista, jotka pitävät sitä hyllyssä.',
       christmas:
@@ -84,7 +84,7 @@ export const THEME_COPY: Record<Lang, ThemeCopy> = {
       arctic:
         'Beeren, Birke, Rentier und die Pflanzen nördlich des Polarkreises, der Teil Lapplands, den man mitnehmen kann.',
       sauna:
-        'Quasten, Hüte, Düfte und Kissen. Was auf die Bank gehört, aus den Läden, die es in Finnland führen.',
+        'Birkenquasten, Saunahüte, Düfte und Kissen. Was auf die Saunabank gehört, aus den Läden, die es in Finnland führen.',
       christmas:
         'Adventskalender, Weihnachtsschokolade, Baumschmuck und weihnachtliche Saunadüfte auf einer Seite, aus den finnischen Shops, die sie diesen Winter verkaufen.',
       winter:
@@ -101,10 +101,10 @@ export const THEME_COPY: Record<Lang, ThemeCopy> = {
     count: (n) => `${n} Produkte`,
   },
   sv: {
-    name: { moomin: 'Moomin', arctic: 'Arktisk natur', sauna: 'Bastu', christmas: 'Jul', winter: 'Vinter' },
+    name: { moomin: 'Mumin', arctic: 'Arktisk natur', sauna: 'Bastu', christmas: 'Jul', winter: 'Vinter' },
     intro: {
       moomin:
-        'Muggar, vantar, sängkläder och affischer. Moominsakerna finns här i fyra kategorier, den här sidan samlar dem.',
+        'Muggar, vantar, sängkläder och affischer. Muminsakerna finns här i fyra kategorier, och den här sidan samlar dem.',
       arctic:
         'Bär, björk, ren och växterna norr om polcirkeln, den del av Lappland som går att ta med hem.',
       sauna:
@@ -132,7 +132,7 @@ export const THEME_COPY: Record<Lang, ThemeCopy> = {
       arctic:
         'Baies, bouleau, renne et les plantes qui poussent au nord du cercle polaire, la part de Laponie qu’on peut emporter.',
       sauna:
-        'Balais, bonnets, parfums et coussins. Ce qu’il faut sur le banc, venu des boutiques qui le vendent en Finlande.',
+        'Fagots de bouleau, bonnets, parfums et coussins. Ce qu’il faut sur le banc du sauna, venu des boutiques qui le vendent en Finlande.',
       christmas:
         'Calendriers de l’Avent, chocolats, décorations de sapin et parfums de sauna de Noël, réunis sur une page, des boutiques finlandaises qui les vendent cet hiver.',
       winter:
@@ -154,9 +154,9 @@ export const THEME_COPY: Record<Lang, ThemeCopy> = {
       moomin:
         'Tazas, manoplas, ropa de cama y pósteres. Lo de Moomin está aquí en cuatro categorías; esta página lo reúne.',
       arctic:
-        'Bayas, abedul, reno y las plantas que crecen al norte del Círculo Polar: la parte de Laponia que se puede llevar a casa.',
+        'Bayas, abedul, reno y las plantas que crecen al norte del Círculo Polar, la parte de Laponia que se puede llevar a casa.',
       sauna:
-        'Ramos, gorros, aromas y cojines. Lo que hace falta en el banco, de las tiendas que lo tienen en Finlandia.',
+        'Ramas de abedul, gorros, aromas y cojines. Lo que hace falta en el banco de la sauna, de las tiendas que lo tienen en Finlandia.',
       christmas:
         'Calendarios de Adviento, bombones, adornos para el árbol y aromas de sauna navideños de las tiendas finlandesas que los venden este invierno, en una página.',
       winter:
@@ -176,9 +176,9 @@ export const THEME_COPY: Record<Lang, ThemeCopy> = {
     name: { moomin: 'Moomin', arctic: 'Natura artica', sauna: 'Sauna', christmas: 'Natale', winter: 'Inverno' },
     intro: {
       moomin:
-        'Tazze, muffole, biancheria e poster. Le cose Moomin qui stanno in quattro categorie; questa pagina le mette insieme.',
+        'Tazze, muffole, biancheria da letto e poster. Le cose Moomin qui stanno in quattro categorie; questa pagina le mette insieme.',
       arctic:
-        'Bacche, betulla, renna e le piante che crescono oltre il Circolo Polare: la parte di Lapponia che si può portare a casa.',
+        'Bacche, betulla, renna e le piante che crescono oltre il Circolo Polare, la parte di Lapponia che si può portare a casa.',
       sauna:
         'Fasci di betulla, cappelli, profumi e cuscini. Quello che serve sulla panca, dai negozi che lo tengono in Finlandia.',
       christmas:
@@ -204,7 +204,7 @@ export const THEME_COPY: Record<Lang, ThemeCopy> = {
       arctic:
         'Bessen, berk, rendier en de planten boven de poolcirkel, het deel van Lapland dat mee naar huis kan.',
       sauna:
-        'Twijgbundels, mutsen, geuren en kussens. Wat u op de bank nodig hebt, van de winkels die het in Finland voeren.',
+        'Berkentakken, mutsen, geuren en kussens. Wat u op de saunabank nodig hebt, van de winkels die het in Finland voeren.',
       christmas:
         'Adventskalenders, kerstchocolade, kerstboomversiering en kerstige saunageuren op één pagina, uit de Finse winkels die ze deze winter verkopen.',
       winter:
@@ -228,7 +228,7 @@ export const THEME_COPY: Record<Lang, ThemeCopy> = {
       arctic:
         'Frutas silvestres, bétula, rena e as plantas que crescem acima do Círculo Polar, a parte da Lapônia que dá para levar.',
       sauna:
-        'Feixes de bétula, chapéus, aromas e almofadas. O que se usa no banco, das lojas que têm isso na Finlândia.',
+        'Feixes de bétula, chapéus, aromas e almofadas. O que se usa no banco da sauna, das lojas que têm isso na Finlândia.',
       christmas:
         'Calendários do Advento, chocolates de Natal, enfeites de árvore e aromas de sauna natalinos, em uma página, de lojas finlandesas que os vendem neste inverno.',
       winter:
@@ -252,7 +252,7 @@ export const THEME_COPY: Record<Lang, ThemeCopy> = {
       arctic:
         'ベリー、白樺、トナカイ、そして北極圏で育つ植物。ラップランドのうち、持ち帰れる部分です。',
       sauna:
-        'ヴィヒタ、帽子、香り、座布。ベンチに必要なものを、フィンランドで実際に扱っている店から。',
+        'ヴィヒタ、サウナハット、アロマ、サウナマット。ベンチに必要なものを、フィンランドで実際に扱っている店から。',
       christmas:
         'アドベントカレンダー、クリスマスチョコレート、ツリーのオーナメント、クリスマスのサウナアロマを、この冬それらを販売しているフィンランドのショップからこのページに集めました。',
       winter:
@@ -274,7 +274,7 @@ export const THEME_COPY: Record<Lang, ThemeCopy> = {
       moomin:
         '马克杯、连指手套、床品和海报。姆明的东西分散在四个分类里，这一页把它们收在一起。',
       arctic:
-        '浆果、桦木、驯鹿，以及生长在北极圈以北的植物：拉普兰当中可以带走的那部分。',
+        '浆果、桦木、驯鹿，以及生长在北极圈以北的植物，这些是拉普兰可以带走的部分。',
       sauna:
         '桦树枝束、帽子、香氛和坐垫。长凳上要用的东西，来自芬兰真正在卖它们的店。',
       christmas:
@@ -300,7 +300,7 @@ export const THEME_COPY: Record<Lang, ThemeCopy> = {
       arctic:
         '베리, 자작나무, 순록, 그리고 북극권 위에서 자라는 식물들. 라플란드에서 가져갈 수 있는 부분입니다.',
       sauna:
-        '자작나무 다발, 모자, 향, 방석. 벤치에 필요한 것들을, 핀란드에서 실제로 파는 가게에서.',
+        '자작나무 가지 묶음, 사우나 모자, 향, 방석. 벤치에 필요한 것들을, 핀란드에서 실제로 파는 가게에서.',
       christmas:
         '어드벤트 캘린더, 크리스마스 초콜릿, 트리 장식, 크리스마스 사우나 향을 올겨울 판매 중인 핀란드 가게들에서 모아 한 페이지에 담았습니다.',
       winter:

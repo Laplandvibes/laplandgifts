@@ -41,7 +41,7 @@ export const NEWSLETTER_PRIVACY: Record<Lang, { lead: string; link: string }> = 
   'zh-CN': { lead: '我们如何处理您的数据：', link: '隐私政策' },
   ko: { lead: '개인정보 처리 방법:', link: '개인정보 처리방침' },
   fr: { lead: 'Comment nous traitons vos données :', link: 'Politique de confidentialité' },
-  it: { lead: 'Come trattiamo i tuoi dati:', link: 'Informativa sulla privacy' },
+  it: { lead: 'Come trattiamo i Suoi dati:', link: 'Informativa sulla privacy' },
   nl: { lead: 'Hoe wij met uw gegevens omgaan:', link: 'Privacybeleid' },
   sv: { lead: 'Så hanterar vi dina uppgifter:', link: 'Integritetspolicy' },
 }

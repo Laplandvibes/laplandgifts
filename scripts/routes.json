@@ -8,34 +8,34 @@
       "fi": "Lapin tuliaiset ja suomalaiset lahjat",
       "de": "Finnisches Design und Geschenke aus Lappland",
       "ja": "フィンランドのお土産・ラップランドのギフト",
-      "es": "Diseño finlandés y artesanía de Laponia",
+      "es": "Souvenirs de Laponia y regalos finlandeses",
       "pt-BR": "Presentes finlandeses e souvenirs da Lapônia",
-      "zh-CN": "芬兰设计与拉普兰手工艺，直送到家",
+      "zh-CN": "芬兰礼物与拉普兰纪念品，直送到家",
       "ko": "핀란드 기념품과 라플란드 선물",
       "fr": "Souvenirs de Laponie et artisanat finlandais",
-      "it": "Design finlandese e artigianato della Lapponia",
+      "it": "Souvenir dalla Lapponia e regali finlandesi",
       "nl": "Fins design en Laplands ambacht thuisbezorgd",
-      "sv": "Finsk design och lappländskt hantverk"
+      "sv": "Finsk design och presenter från Lappland"
     },
     "fallbackDescriptionByLang": {
       "en": "Moomin and Arabia design, Marttiini puukko knives, Finnish sweets, Arctic berry powders and Lapland experience gifts, from the shops that ship them home.",
-      "fi": "Muumi- ja Arabia-designia, Marttiinin puukkoja, suomalaisia herkkuja, arktisia marjajauheita ja Lapin elämyslahjoja niistä kaupoista, jotka myös lähettävät ne.",
-      "de": "Finnisches Design, Handwerk aus Lappland, Delikatessen, Superfoods und Erlebnisgeschenke. Bestellt wird bei Partnershops, die nach Hause liefern.",
+      "fi": "Tuliaiset Lapista ja lahjat Suomesta kotiin tilattuna. Muumit, Arabia, Marttiinin puukot, herkut, marjajauheet ja elämyslahjat kaupoista, jotka toimittavat ne.",
+      "de": "Souvenirs aus Finnland und Geschenke aus Lappland online bestellen. Design, Handwerk, Delikatessen und Erlebnisse aus Shops, die nach Hause liefern.",
       "ja": "フィンランドのお土産をオンラインで。ムーミンやイッタラのデザイン、ラップランドの手工芸品、フィンランドのお菓子、スーパーフード、体験ギフト。提携ショップからご自宅の国へ届きます。",
-      "es": "Diseño finlandés seleccionado, artesanía de Laponia, delicias, superalimentos y regalos de experiencias. Compre en tiendas asociadas que envían a su país.",
-      "pt-BR": "Souvenirs da Lapônia e presentes finlandeses: Moomin e Iittala, facas Marttiini, doces e superalimentos. Compre em lojas parceiras que entregam no seu país.",
-      "zh-CN": "精选芬兰设计、拉普兰手工艺品、特色食品、超级食物和体验礼物。在合作商店下单，商品直接寄送到您所在的国家，行李里不必再挤出空间。",
-      "ko": "핀란드 기념품과 라플란드 선물: 무민과 아라비아 디자인, 수공예품, 핀란드 과자, 슈퍼푸드, 체험 선물까지. 제휴 상점에서 주문하면 사는 나라로 배송됩니다.",
-      "fr": "Que ramener de Laponie ? Souvenirs et artisanat finlandais : Moomin, Iittala, Marttiini, gourmandises, dans des boutiques en ligne qui livrent chez vous.",
-      "it": "Design finlandese selezionato, artigianato della Lapponia, specialità, superfood e regali esperienza. Ordini dai negozi partner che spediscono a casa Sua.",
-      "nl": "Geselecteerd Fins design, Laplands ambacht, lekkernijen, superfoods en beleveniscadeaus. Bestel bij partnerwinkels die naar uw eigen land bezorgen.",
-      "sv": "Utvald finsk design, lappländskt hantverk, delikatesser, superfoods och upplevelsepresenter. Beställ från partnerbutiker som levererar till ditt hemland."
+      "es": "Souvenirs de Finlandia y regalos de Laponia para comprar en línea. Diseño, artesanía, delicias y experiencias de tiendas asociadas que envían a su país.",
+      "pt-BR": "Souvenirs da Lapônia e presentes finlandeses para comprar online. Moomin, Iittala, facas Marttiini e doces de lojas parceiras que entregam no seu país.",
+      "zh-CN": "在线选购芬兰礼物与拉普兰纪念品。芬兰设计、手工艺品、特色食品、超级食物和体验礼物，在合作商店下单，商品直接寄送到您所在的国家。",
+      "ko": "핀란드 기념품과 라플란드 선물을 온라인으로 만나 보세요. 무민과 아라비아 디자인, 수공예품, 핀란드 과자, 슈퍼푸드, 체험 선물을 제휴 상점에서 주문하면 사는 나라로 배송됩니다.",
+      "fr": "Que ramener de Laponie ? Souvenirs et artisanat finlandais, Moomin, Iittala, Marttiini et gourmandises, dans des boutiques en ligne qui livrent chez vous.",
+      "it": "Souvenir dalla Finlandia e regali dalla Lapponia da ordinare online. Design, artigianato, specialità ed esperienze da negozi che spediscono a casa Sua.",
+      "nl": "Souvenirs uit Lapland en Finse cadeaus online bestellen. Design, ambacht, lekkernijen, superfoods en belevenissen van partnerwinkels die in uw land bezorgen.",
+      "sv": "Finska presenter och souvenirer från Lappland på nätet. Design, hantverk, godis, superfoods och upplevelser från partnerbutiker som levererar till ditt hemland."
     }
   },
   {
     "path": "/design",
     "fallbackTitle": "Finnish design gifts",
-    "fallbackDescription": "Moomin mugs, Iittala glass, Marimekko and Aarikka wooden jewellery: the Finnish design that actually travels home.",
+    "fallbackDescription": "Moomin mugs, Iittala glass, Marimekko and Aarikka wooden jewellery. This is the Finnish design that actually travels home.",
     "fallbackTitleByLang": {
       "en": "Finnish design gifts",
       "fi": "Suomalainen design",
@@ -51,18 +51,18 @@
       "sv": "Finsk design"
     },
     "fallbackDescriptionByLang": {
-      "en": "Moomin mugs, Iittala glass, Marimekko and Aarikka wooden jewellery: the Finnish design that actually travels home.",
-      "fi": "Muumimukeja, Iittalan lasia, Marimekkoa ja Aarikan puukoruja: sitä suomalaista designia, joka oikeasti lähtee matkaan.",
-      "de": "Moomin-Becher, Glas von Iittala, Marimekko und Holzschmuck von Aarikka: das finnische Design, das wirklich mit nach Hause reist.",
+      "en": "Moomin mugs, Iittala glass, Marimekko and Aarikka wooden jewellery. This is the Finnish design that actually travels home.",
+      "fi": "Muumimukeja, Iittalan lasia, Marimekkoa ja Aarikan puukoruja. Tällainen suomalainen design lähtee oikeasti matkaan.",
+      "de": "Moomin-Becher, Glas von Iittala, Marimekko und Holzschmuck von Aarikka. Finnisches Design, das wirklich mit nach Hause reist.",
       "ja": "ムーミンのマグ、イッタラのガラス、マリメッコ、アアリッカの木のアクセサリー。本当に持ち帰りたくなるフィンランドデザインです。どの品も、それを販売するフィンランドまたは北欧のショップから発送されます。価格はすべて提携ショップから取得したもので、取得日を併記しています。配送エリアは各カードに記載しています。",
-      "es": "Tazas Moomin, vidrio de Iittala, Marimekko y joyas de madera de Aarikka: el diseño finlandés que de verdad tiene un lugar en su casa.",
-      "pt-BR": "Canecas Moomin, vidro da Iittala, Marimekko e joias de madeira da Aarikka: o design finlandês que realmente vai para casa com você.",
-      "zh-CN": "姆明马克杯、Iittala 玻璃、Marimekko 和 Aarikka 木饰品：真正会被带回家的芬兰设计。每件商品都由销售它的芬兰或北欧商店寄出。每件商品的价格均取自合作商店，并注明读取日期。每张卡片上都标注了配送区域。",
+      "es": "Tazas Moomin, vidrio de Iittala, Marimekko y joyas de madera de Aarikka. Diseño finlandés que de verdad viaja hasta su casa.",
+      "pt-BR": "Canecas Moomin, vidro da Iittala, Marimekko e joias de madeira da Aarikka. É o design finlandês que vai mesmo para casa com você.",
+      "zh-CN": "姆明马克杯、Iittala 玻璃、Marimekko 和 Aarikka 木饰品，都是真正会被带回家的芬兰设计。每件商品都由销售它的芬兰或北欧商店寄出。每件商品的价格均取自合作商店，并注明读取日期。每张卡片上都标注了配送区域。",
       "ko": "무민 머그, 이딸라 유리, 마리메꼬, 아리카의 나무 장신구까지. 실제로 집까지 따라오는 핀란드 디자인입니다. 모든 상품은 판매하는 핀란드 또는 북유럽 상점에서 발송됩니다. 모든 가격은 표시된 날짜에 제휴 상점에서 확인한 것입니다. 배송 지역은 모든 상품 카드에 표시됩니다.",
-      "fr": "Mugs Moomin, verre Iittala, Marimekko et bijoux en bois Aarikka : le design finlandais qui rentre vraiment à la maison.",
-      "it": "Tazze Moomin, vetro Iittala, Marimekko e gioielli in legno Aarikka: il design finlandese che torna davvero a casa con Lei.",
-      "nl": "Moomin-mokken, glas van Iittala, Marimekko en houten sieraden van Aarikka: het Finse design dat echt mee naar huis gaat.",
-      "sv": "Moominmuggar, glas från Iittala, Marimekko och träsmycken från Aarikka: den finska design som faktiskt följer med hem."
+      "fr": "Mugs Moomin, verre Iittala, Marimekko et bijoux en bois Aarikka. Le design finlandais que l’on rapporte vraiment chez soi.",
+      "it": "Tazze Moomin, vetro Iittala, Marimekko e gioielli in legno Aarikka. Il design finlandese che si porta davvero a casa.",
+      "nl": "Moomin-mokken, glas van Iittala, Marimekko en houten sieraden van Aarikka. Fins design dat echt mee naar huis gaat.",
+      "sv": "Muminmuggar, glas från Iittala, Marimekko och träsmycken från Aarikka. Det är finsk design som faktiskt följer med hem."
     },
     "ogImage": "/og/design.jpg",
     "ogCard": {
@@ -93,12 +93,12 @@
       "fi": "Haltin kuoritakkeja, Makian helsinkiläistä streetweariä ja North Outdoorin merinoneuleita, jotka neulotaan Oulussa. Jokainen hinta on luettu kumppanin kaupasta.",
       "de": "Hardshelljacken von Halti, Streetwear von Makia aus Helsinki und Merinostrick von North Outdoor, gestrickt in der eigenen Fabrik in Oulu. Preise aus den Shops.",
       "ja": "ハルティのシェルジャケット、ヘルシンキ発のマキアのストリートウェア、そしてオウルの自社工場で編まれるノースアウトドアのメリノニット。価格はすべて提携ショップから取得したもので、取得日を併記しています。配送エリアは各カードに記載しています。",
-      "es": "Chaquetas técnicas de Halti, streetwear de Makia desde Helsinki y punto de merino de North Outdoor, tejido en su propia fábrica de Oulu. Precios de las tiendas.",
-      "pt-BR": "Jaquetas técnicas da Halti, streetwear da Makia vindo de Helsinque e tricô de merino da North Outdoor, feito na própria malharia em Oulu. Com área de entrega.",
+      "es": "Chaquetas técnicas de Halti, ropa urbana de Makia, de Helsinki, y punto de merino de North Outdoor, tejido en su propia fábrica de Oulu. Precios de las tiendas.",
+      "pt-BR": "Jaquetas técnicas da Halti, streetwear da Makia, de Helsinque, e tricô de merino da North Outdoor, feito na própria malharia em Oulu. Com área de entrega.",
       "zh-CN": "Halti 的冲锋衣、来自赫尔辛基的 Makia 街头服饰，以及 North Outdoor 在奥卢自有工厂织成的美利奴针织。每件商品的价格均取自合作商店，并注明读取日期。每张卡片上都标注了配送区域。",
       "ko": "할티의 쉘 재킷, 헬싱키에서 온 마키아의 스트리트웨어, 그리고 오울루의 자체 공장에서 짜는 노스 아웃도어의 메리노 니트. 모든 가격은 표시된 날짜에 제휴 상점에서 확인한 것입니다. 배송 지역은 모든 상품 카드에 표시됩니다.",
-      "fr": "Vestes coupe-vent Halti, streetwear Makia venu d’Helsinki et tricots mérinos North Outdoor, tricotés dans leur propre filature à Oulu.",
-      "it": "Giacche guscio Halti, streetwear Makia da Helsinki e maglieria in merino North Outdoor, lavorata nel proprio maglificio a Oulu. Area di consegna su ogni scheda.",
+      "fr": "Vestes imperméables Halti, streetwear Makia venu d’Helsinki et tricots mérinos North Outdoor, tricotés dans son propre atelier à Oulu.",
+      "it": "Giacche guscio Halti, streetwear Makia da Helsinki e maglieria in merino North Outdoor, prodotta nel maglificio dell’azienda a Oulu. Prezzi rilevati dai negozi.",
       "nl": "Shelljassen van Halti, streetwear van Makia uit Helsinki en merinobreigoed van North Outdoor, gebreid in de eigen breierij in Oulu. Bezorggebied op elke kaart.",
       "sv": "Skaljackor från Halti, streetwear från Makia i Helsingfors och merinostickat från North Outdoor, stickat i egen fabrik i Uleåborg. Priser hämtas från butikerna."
     },
@@ -111,7 +111,7 @@
   {
     "path": "/handicrafts",
     "fallbackTitle": "Finnish handicrafts",
-    "fallbackDescription": "Marttiini knives from Rovaniemi, Kupilka camp dishes, Lapuan Kankurit linen from Lapua and Pentik ceramics from Posio: handicraft that gets used, not shelved.",
+    "fallbackDescription": "Marttiini knives from Rovaniemi, Kupilka camp dishes, Lapuan Kankurit linen from Lapua and Pentik ceramics from Posio. Handicraft that gets used, not shelved.",
     "fallbackTitleByLang": {
       "en": "Finnish handicrafts",
       "fi": "Suomalaiset käsityöt",
@@ -127,18 +127,18 @@
       "sv": "Finskt hantverk"
     },
     "fallbackDescriptionByLang": {
-      "en": "Marttiini knives from Rovaniemi, Kupilka camp dishes, Lapuan Kankurit linen from Lapua and Pentik ceramics from Posio: handicraft that gets used, not shelved.",
-      "fi": "Marttiinin puukkoja Rovaniemeltä, Kupilkan retkiastioita, Lapuan Kankureiden pellavaa Lapualta ja Pentikin keramiikkaa Posiolta: käsityötä, joka kuluu käytössä.",
-      "de": "Marttiini-Messer aus Rovaniemi, Campinggeschirr von Kupilka, Leinen von Lapuan Kankurit aus Lapua und Keramik von Pentik aus Posio: Handwerk.",
+      "en": "Marttiini knives from Rovaniemi, Kupilka camp dishes, Lapuan Kankurit linen from Lapua and Pentik ceramics from Posio. Handicraft that gets used, not shelved.",
+      "fi": "Marttiinin puukkoja Rovaniemeltä, Kupilkan retkiastioita, Lapuan Kankureiden pellavaa Lapualta ja Pentikin keramiikkaa Posiolta.",
+      "de": "Marttiini-Messer aus Rovaniemi, Campinggeschirr von Kupilka, Leinen von Lapuan Kankurit aus Lapua und Keramik von Pentik aus Posio.",
       "ja": "ロヴァニエミのマルッティーニのナイフ、クピルカのアウトドア食器、ラプアのラプアン・カンクリのリネン、ポシオのペンティックの陶器。飾るためではなく使うための手仕事です。価格はすべて提携ショップから取得したもので、取得日を併記しています。配送エリアは各カードに記載しています。",
-      "es": "Cuchillos Marttiini de Rovaniemi, vajilla de camping Kupilka, lino de Lapuan Kankurit desde Lapua y cerámica de Pentik desde Posio: artesanía para usar.",
-      "pt-BR": "Facas Marttiini de Rovaniemi, louça de camping Kupilka, linho da Lapuan Kankurit de Lapua e cerâmica da Pentik de Posio: artesanato para usar.",
-      "zh-CN": "罗瓦涅米的 Marttiini 刀具、Kupilka 户外餐具、来自拉普阿的 Lapuan Kankurit 亚麻，以及波西奥的 Pentik 陶瓷：用来用的手工艺，不是摆着看的。每件商品的价格均取自合作商店，并注明读取日期。每张卡片上都标注了配送区域。",
+      "es": "Cuchillos Marttiini de Rovaniemi, vajilla de camping Kupilka, lino de Lapuan Kankurit, de Lapua, y cerámica de Pentik, de Posio.",
+      "pt-BR": "Facas Marttiini de Rovaniemi, louça de camping Kupilka, linho da Lapuan Kankurit, de Lapua, e cerâmica da Pentik, de Posio.",
+      "zh-CN": "罗瓦涅米的 Marttiini 刀具、Kupilka 户外餐具、来自拉普阿的 Lapuan Kankurit 亚麻，以及波西奥的 Pentik 陶瓷。这些手工艺品是拿来用的，不是摆着看的。每件商品的价格均取自合作商店，并注明读取日期。每张卡片上都标注了配送区域。",
       "ko": "로바니에미의 마르띠니 나이프, 쿠필카의 야외용 식기, 라푸아의 라푸안 칸쿠리트 리넨, 포시오의 펜틱 도자기. 진열장이 아니라 손에 쓰이는 수공예입니다. 모든 가격은 표시된 날짜에 제휴 상점에서 확인한 것입니다. 배송 지역은 모든 상품 카드에 표시됩니다.",
-      "fr": "Couteaux Marttiini de Rovaniemi, vaisselle de camp Kupilka, lin Lapuan Kankurit de Lapua et céramique Pentik de Posio : de l’artisanat qui sert au lieu de.",
-      "it": "Coltelli Marttiini da Rovaniemi, stoviglie da campo Kupilka, lino Lapuan Kankurit da Lapua e ceramica Pentik da Posio: artigianato che si usa.",
-      "nl": "Marttiini-messen uit Rovaniemi, kampeerservies van Kupilka, linnen van Lapuan Kankurit uit Lapua en keramiek van Pentik uit Posio: ambacht dat gebruikt wordt.",
-      "sv": "Marttiinis knivar från Rovaniemi, Kupilkas friluftskärl, linne från Lapuan Kankurit i Lappo och keramik från Pentik i Posio: hantverk som används i stället för."
+      "fr": "Couteaux Marttiini de Rovaniemi, vaisselle de camping Kupilka, lin Lapuan Kankurit de Lapua et céramique Pentik de Posio.",
+      "it": "Coltelli Marttiini di Rovaniemi, stoviglie da campeggio Kupilka, lino Lapuan Kankurit di Lapua e ceramica Pentik di Posio.",
+      "nl": "Marttiini-messen uit Rovaniemi, kampeerservies van Kupilka, linnen van Lapuan Kankurit uit Lapua en keramiek van Pentik uit Posio.",
+      "sv": "Marttiinis knivar från Rovaniemi, Kupilkas friluftskärl, linne från Lapuan Kankurit i Lappo och keramik från Pentik i Posio."
     },
     "ogImage": "/og/handicrafts.jpg",
     "ogCard": {
@@ -149,7 +149,7 @@
   {
     "path": "/treats",
     "fallbackTitle": "Finnish sweets and food gifts",
-    "fallbackDescription": "Finnish sweets and food gifts: salmiakki, Fazer chocolate, Nordqvist and Moomin teas, Paulig coffee, reindeer jerky and cloudberry jam.",
+    "fallbackDescription": "Finnish sweets and food gifts such as salmiakki, Fazer chocolate, Nordqvist and Moomin teas, Paulig coffee, reindeer jerky and cloudberry jam.",
     "fallbackTitleByLang": {
       "en": "Finnish sweets and food gifts",
       "fi": "Suomalaiset herkut",
@@ -165,18 +165,18 @@
       "sv": "Sötsaker och matpresenter"
     },
     "fallbackDescriptionByLang": {
-      "en": "Finnish sweets and food gifts: salmiakki, Fazer chocolate, Nordqvist and Moomin teas, Paulig coffee, reindeer jerky and cloudberry jam.",
-      "fi": "Suomalaisia herkkuja: salmiakkia, Fazerin suklaata, Nordqvistin ja Muumien teetä, Pauligin kahvia, poron kuivalihaa ja lakkahilloa.",
-      "de": "Finnische Süßigkeiten und Essgeschenke: Salmiak, Fazer-Schokolade, Tee von Nordqvist und Moomin, Kaffee von Paulig.",
+      "en": "Finnish sweets and food gifts such as salmiakki, Fazer chocolate, Nordqvist and Moomin teas, Paulig coffee, reindeer jerky and cloudberry jam.",
+      "fi": "Suomalaisia herkkuja, kuten salmiakkia, Fazerin suklaata, Nordqvistin ja Muumien teetä, Pauligin kahvia, poron kuivalihaa ja lakkahilloa.",
+      "de": "Finnische Süßigkeiten und kulinarische Geschenke wie Salmiak, Fazer-Schokolade, Tee von Nordqvist und Moomin, Kaffee von Paulig.",
       "ja": "フィンランドのお菓子と食の贈り物。サルミアッキ、ファッツェルのチョコレート、ノルドクヴィストとムーミンの紅茶、パウリグのコーヒー、トナカイの干し肉、クラウドベリーのジャム。輸入規則は国ごとに異なるため、各カードの配送に関する記載をご確認ください。価格はすべて提携ショップから取得したもので、取得日を併記しています。",
-      "es": "Dulces y regalos gourmet finlandeses: salmiakki, chocolate de Fazer, tés de Nordqvist y Moomin, café Paulig, cecina de reno y mermelada de mora ártica.",
-      "pt-BR": "Doces e presentes gastronômicos finlandeses: salmiakki, chocolate da Fazer, chás da Nordqvist e Moomin, café Paulig.",
-      "zh-CN": "芬兰甜食与美食礼品：咸甘草糖、Fazer 巧克力、Nordqvist 与姆明茶、Paulig 咖啡、驯鹿肉干和云莓果酱。各国的进口规定不同，请查看每张卡片上的配送说明。每件商品的价格均取自合作商店，并注明读取日期。每张卡片上都标注了配送区域。",
+      "es": "Dulces y regalos gourmet finlandeses, como salmiakki, chocolate de Fazer, tés de Nordqvist y Moomin, café Paulig, cecina de reno y mermelada de mora ártica.",
+      "pt-BR": "Doces e presentes gastronômicos finlandeses, como salmiakki, chocolate da Fazer, chás da Nordqvist e Moomin, café Paulig.",
+      "zh-CN": "芬兰甜食与美食礼品，有咸甘草糖、Fazer 巧克力、Nordqvist 与姆明茶、Paulig 咖啡、驯鹿肉干和云莓果酱。各国的进口规定不同，请查看每张商品卡片上的配送说明。每件商品的价格均取自合作商店，并注明读取日期。每张卡片上都标注了配送区域。",
       "ko": "핀란드의 과자와 식품 선물. 살미아키, 파제르 초콜릿, 노르드크비스트와 무민 차, 파울리그 커피, 순록 육포, 클라우드베리 잼. 수입 규정은 나라마다 다르므로 각 카드의 배송 안내를 확인하세요. 모든 가격은 표시된 날짜에 제휴 상점에서 확인한 것입니다. 각 카드에 배송 지역이 있습니다.",
-      "fr": "Douceurs et cadeaux gourmands finlandais : salmiakki, chocolat Fazer, thés Nordqvist et Moomin, café Paulig.",
-      "it": "Dolci e regali gastronomici finlandesi: salmiakki, cioccolato Fazer, tè Nordqvist e Moomin, caffè Paulig, carne di renna essiccata e confettura di mora artica.",
-      "nl": "Fins lekkers en eetbare cadeaus: salmiak, chocolade van Fazer, thee van Nordqvist en Moomin, koffie van Paulig, gedroogd rendiervlees en kruipbramenjam.",
-      "sv": "Finska sötsaker och matgåvor: salmiak, choklad från Fazer, te från Nordqvist och Moomin, kaffe från Paulig, torkat renkött och hjortronsylt."
+      "fr": "Douceurs et cadeaux gourmands finlandais, comme le salmiakki, le chocolat Fazer, les thés Nordqvist et Moomin, le café Paulig.",
+      "it": "Dolci e regali gastronomici finlandesi, come salmiakki, cioccolato Fazer, tè Nordqvist e Moomin, caffè Paulig.",
+      "nl": "Fins lekkers en eetbare cadeaus, zoals salmiak, chocolade van Fazer, thee van Nordqvist en Moomin, koffie van Paulig, gedroogd rendiervlees en kruipbramenjam.",
+      "sv": "Finska sötsaker och matpresenter som salmiak, choklad från Fazer, te från Nordqvist och Mumin, kaffe från Paulig, torkat renkött och hjortronsylt."
     },
     "ogImage": "/og/treats.jpg",
     "ogCard": {
@@ -211,7 +211,7 @@
       "pt-BR": "Pós de frutas árticas, chaga e produtos de ervas da Arctic Warriors feitos em Rovaniemi, de produtores finlandeses. A área de entrega é indicada em cada cartão.",
       "zh-CN": "北极浆果粉、桦褐孔菌，以及在罗瓦涅米生产的 Arctic Warriors 草本产品，均来自芬兰生产者。每件商品的价格均取自合作商店，并注明读取日期。每张卡片上都标注了配送区域。",
       "ko": "북극 베리 파우더와 차가버섯, 그리고 로바니에미에서 만드는 아크틱 워리어스의 허브 제품. 모두 핀란드 생산자의 것입니다. 모든 가격은 표시된 날짜에 제휴 상점에서 확인한 것입니다. 배송 지역은 모든 상품 카드에 표시됩니다.",
-      "fr": "Poudres de baies arctiques, chaga et produits à base de plantes Arctic Warriors fabriqués à Rovaniemi, chez des producteurs finlandais.",
+      "fr": "Poudres de baies arctiques, chaga et produits à base de plantes Arctic Warriors fabriqués à Rovaniemi. Tous viennent de producteurs finlandais.",
       "it": "Polveri di bacche artiche, chaga e prodotti alle erbe Arctic Warriors realizzati a Rovaniemi, da produttori finlandesi. I prezzi provengono dai negozi partner.",
       "nl": "Arctische bessenpoeders, chaga en kruidenproducten van Arctic Warriors, gemaakt in Rovaniemi bij Finse producenten. De prijzen komen van de partnerwinkels.",
       "sv": "Arktiska bärpulver, chaga och Arctic Warriors örtprodukter tillverkade i Rovaniemi, från finska producenter. Varje pris hämtas från partnerbutiken och dateras."
@@ -242,11 +242,11 @@
       "ja": "当サイトの #LAPLANDVIBES プリントを入れたTシャツ、パーカー、キャップ。プリントショップはまだ開いていないため、現在ここで購入できる商品はありません。開店時はニュースレターでお知らせします。価格はすべて提携ショップから取得したもので、取得日を併記しています。配送エリアは各カードに記載しています。",
       "es": "Nuestra propia estampación #LAPLANDVIBES en camisetas, sudaderas y gorras. El taller de impresión aún no está abierto.",
       "pt-BR": "Nossa própria estampa #LAPLANDVIBES em camisetas, moletons e bonés. A loja de estampas ainda não abriu, então hoje não há nada para comprar aqui.",
-      "zh-CN": "我们自己的 #LAPLANDVIBES 印花，用在T恤、连帽衫和帽子上。印制商店尚未开张，所以今天这里还没有可买的东西。开张时会在电子报中通知。每件商品的价格均取自合作商店，并注明读取日期。每张卡片上都标注了配送区域。",
+      "zh-CN": "我们自己的 #LAPLANDVIBES 印花，用在T恤、连帽衫和帽子上。印花商店尚未开业，所以今天这里还没有可买的东西。开业时会在邮件简报中通知。每件商品的价格均取自合作商店，并注明读取日期。每张卡片上都标注了配送区域。",
       "ko": "저희 #LAPLANDVIBES 프린트를 넣은 티셔츠와 후디, 모자입니다. 프린트 상점이 아직 열지 않아 오늘은 여기서 살 수 있는 것이 없습니다. 문을 열면 뉴스레터로 알려드립니다. 모든 가격은 표시된 날짜에 제휴 상점에서 확인한 것입니다. 배송 지역은 모든 상품 카드에 표시됩니다.",
       "fr": "Notre propre impression #LAPLANDVIBES sur t-shirts, sweats et casquettes. L’atelier d’impression n’est pas encore ouvert.",
       "it": "La nostra stampa #LAPLANDVIBES su t-shirt, felpe e cappellini. La stamperia non è ancora aperta, quindi oggi qui non c’è nulla da comprare.",
-      "nl": "Onze eigen #LAPLANDVIBES-print op T-shirts, hoodies en petten. De drukkerij is nog niet open, dus hier valt vandaag nog niets te kopen.",
+      "nl": "Onze eigen #LAPLANDVIBES-print op T-shirts, hoodies en petten. De printshop is nog niet open, dus hier valt vandaag nog niets te kopen.",
       "sv": "Vårt eget #LAPLANDVIBES-tryck på t-shirtar, hoodies och kepsar. Tryckbutiken är ännu inte öppen, så här finns inget att köpa i dag."
     }
   },
@@ -271,22 +271,22 @@
     "fallbackDescriptionByLang": {
       "en": "Northern lights tours, husky sledding and Santa Claus Village, bought as a gift now and booked when the recipient picks a date. Prices are read from the shops.",
       "fi": "Revontuliretkiä, huskysafareita ja Joulupukin Pajakylää lahjaksi ostettuna, varattavaksi silloin, kun saaja itse valitsee päivän. Toimitusalue näkyy kortissa.",
-      "de": "Nordlichttouren, Huskyschlitten und das Dorf des Weihnachtsmanns, jetzt als Geschenk gekauft und dann gebucht, wenn die beschenkte Person ein Datum wählt.",
+      "de": "Nordlichttouren, Huskyschlittenfahrten und das Weihnachtsmanndorf, jetzt als Geschenk gekauft und erst gebucht, wenn die beschenkte Person ein Datum wählt.",
       "ja": "オーロラツアー、ハスキーぞり、サンタクロース村。今は贈り物として購入し、受け取った方が日付を選んでから予約します。価格はすべて提携ショップから取得したもので、取得日を併記しています。配送エリアは各カードに記載しています。",
-      "es": "Salidas a ver auroras boreales, trineos de huskies y el pueblo de Papá Noel, comprados como regalo ahora y reservados cuando la persona elija la fecha.",
+      "es": "Salidas a ver auroras boreales, paseos en trineo de huskies y el pueblo de Papá Noel, comprados como regalo ahora y reservados cuando la persona elija la fecha.",
       "pt-BR": "Passeios para ver a aurora boreal, trenós puxados por huskies e a aldeia do Papai Noel.",
-      "zh-CN": "极光之旅、哈士奇雪橇和圣诞老人村：现在作为礼物买下，等收礼的人选好日期再预订。每件商品的价格均取自合作商店，并注明读取日期。每张卡片上都标注了配送区域。",
+      "zh-CN": "极光之旅、哈士奇雪橇和圣诞老人村，现在作为礼物买下，等收礼的人选好日期再预订。每件商品的价格均取自合作商店，并注明读取日期。每张卡片上都标注了配送区域。",
       "ko": "오로라 투어, 허스키 썰매, 산타클로스 마을. 지금은 선물로 구매하고, 받는 사람이 날짜를 고르면 예약합니다. 모든 가격은 표시된 날짜에 제휴 상점에서 확인한 것입니다. 배송 지역은 모든 상품 카드에 표시됩니다.",
       "fr": "Sorties aurores boréales, traîneaux à chiens et village du père Noël, achetés en cadeau maintenant et réservés quand la personne choisit sa date.",
       "it": "Escursioni per l’aurora boreale, slitte trainate dagli husky e il villaggio di Babbo Natale.",
-      "nl": "Noorderlichttochten, huskysleeën en het dorp van de Kerstman, nu als cadeau gekocht en geboekt wanneer de ontvanger een datum kiest. Bezorggebied op elke kaart.",
-      "sv": "Norrskensturer, hundspann och Jultomtens by, köpta som present nu och bokade när mottagaren väljer ett datum. Varje pris hämtas från partnerbutiken och dateras."
+      "nl": "Noorderlichttochten, huskytochten en het dorp van de Kerstman. U koopt ze nu als cadeau en de ontvanger kiest later zelf een datum. Bezorggebied op elke kaart.",
+      "sv": "Norrskensturer, hundspannsturer och Jultomtens by, köpta som present nu och bokade när mottagaren väljer ett datum. Varje pris är hämtat från partnerbutiken."
     }
   },
   {
     "path": "/gear",
     "fallbackTitle": "Lapland clothing and gear",
-    "fallbackDescription": "What you need besides the overall and boots a safari company lends: merino base layers, goggles, headlamps, studded shoes and kids’ winter wear.",
+    "fallbackDescription": "Merino base layers, goggles, headlamps, studded shoes and kids’ winter wear. This is what you need besides the overall and boots a safari company lends.",
     "fallbackTitleByLang": {
       "en": "Lapland clothing and gear",
       "fi": "Varusteet Lappiin",
@@ -302,18 +302,18 @@
       "sv": "Kläder och utrustning för finska Lappland"
     },
     "fallbackDescriptionByLang": {
-      "en": "What you need besides the overall and boots a safari company lends: merino base layers, goggles, headlamps, studded shoes and kids’ winter wear.",
-      "fi": "Mitä tarvitset safariyrityksen lainahaalarin ja -⁠kenkien lisäksi: merinokerrastot, laskettelulasit, otsalamput, nastakengät ja lasten talvivarusteet.",
-      "de": "Was Sie außer Overall und Stiefeln vom Safarianbieter brauchen: Merino-Unterwäsche, Skibrillen, Stirnlampen.",
+      "en": "Merino base layers, goggles, headlamps, studded shoes and kids’ winter wear. This is what you need besides the overall and boots a safari company lends.",
+      "fi": "Merinokerrastot, laskettelulasit, otsalamput, nastakengät ja lasten talvivarusteet. Näitä tarvitset safariyrityksen lainahaalarin ja -⁠kenkien lisäksi.",
+      "de": "Merino-Unterwäsche, Skibrillen, Stirnlampen, Spikeschuhe und Winterkleidung für Kinder aus finnischen Outdoor-Shops.",
       "ja": "ラップランドのツアー会社で借りる防寒つなぎとブーツのほかに必要な物を、フィンランドのアウトドアショップで。メリノのベースレイヤー、ゴーグル、ヘッドランプ、スパイク付きの靴、子どもの防寒着。価格はすべて提携ショップから取得したもので、取得日を併記しています。配送エリアは各カードに記載しています。",
-      "es": "Además del mono y las botas prestados: capas de merino, gafas de esquí, linternas frontales, calzado con clavos y ropa infantil, de tiendas finlandesas.",
-      "pt-BR": "Além de macacão e botas emprestados: segunda pele merino, óculos de esqui, lanternas de cabeça, calçado com cravos e roupa infantil, de lojas finlandesas.",
-      "zh-CN": "去拉普兰，除了当地旅游公司借给你的连体服和靴子，你还需要这些：美利奴内层衣、滑雪镜、头灯、防滑钉鞋和儿童冬装，都可以在芬兰户外用品店买到。每件商品的价格均取自合作商店，并注明读取日期。每张卡片上都标注了配送区域。",
+      "es": "Capas de merino, gafas de esquí, linternas frontales, calzado con clavos y ropa de invierno infantil, de tiendas finlandesas.",
+      "pt-BR": "Segunda pele de merino, óculos de esqui, lanternas de cabeça, calçados com cravos e roupas infantis de inverno, de lojas finlandesas.",
+      "zh-CN": "去拉普兰，除了当地旅游公司借给您的连体服和靴子，您还需要美利奴内层衣、滑雪镜、头灯、防滑钉鞋和儿童冬装，都可以在芬兰户外用品店买到。每件商品的价格均取自合作商店，并注明读取日期。每张卡片上都标注了配送区域。",
       "ko": "투어 업체가 빌려주는 방한복과 부츠 외에 따로 챙겨야 할 준비물입니다. 메리노 베이스레이어, 스키 고글, 헤드램프, 스파이크 신발, 어린이 겨울옷까지 핀란드 아웃도어 상점의 제품을 모았습니다. 모든 가격은 표시된 날짜에 제휴 상점에서 확인한 것입니다. 각 카드에 배송 지역이 있습니다.",
-      "fr": "Outre la combinaison et les bottes du safari : sous-couches mérinos, masques de ski, frontales, chaussures à crampons et tenues enfant.",
-      "it": "Oltre a tuta e stivali prestati dal safari: intimo in merino, maschere da sci, frontali, scarpe chiodate e capi per bambini, da negozi outdoor finlandesi.",
-      "nl": "Naast het geleende thermopak en de laarzen: merino-onderkleding, skibrillen, hoofdlampen, spikes en kinderwinterkleding, van Finse outdoorwinkels.",
-      "sv": "Utöver overall och kängor från safariföretaget i finska Lappland: merinounderställ, skidglasögon, pannlampor, dubbskor och barnens vinterkläder."
+      "fr": "Sous-couches mérinos, masques de ski, lampes frontales, chaussures à crampons et tenues d’hiver pour enfant, de boutiques finlandaises.",
+      "it": "Intimo in merino, maschere da sci, torce frontali, scarpe chiodate e capi invernali per bambini, da negozi outdoor finlandesi.",
+      "nl": "Merino-onderkleding, skibrillen, hoofdlampen, schoenen met spikes en winterkleding voor kinderen, van Finse outdoorwinkels.",
+      "sv": "Merinounderställ, skidglasögon, pannlampor, dubbskor och vinterkläder för barn från finska friluftsbutiker."
     },
     "ogImage": "/og/gear.jpg",
     "ogCard": {
@@ -349,9 +349,9 @@
       "zh-CN": "马克杯、连指手套、床品和海报。姆明的东西分散在四个分类里，这一页把它们收在一起。每件商品的价格均取自合作商店，并注明读取日期。每张卡片上都标注了配送区域。",
       "ko": "머그, 벙어리장갑, 침구, 포스터. 무민 물건은 이곳에서 네 개 분류에 흩어져 있어, 이 페이지에 한데 모았습니다. 모든 가격은 표시된 날짜에 제휴 상점에서 확인한 것입니다. 배송 지역은 모든 상품 카드에 표시됩니다.",
       "fr": "Mugs, moufles, linge de lit et affiches. Les objets Moumine sont ici répartis dans quatre catégories ; cette page les rassemble. Zones de livraison indiquées.",
-      "it": "Tazze, muffole, biancheria e poster. Le cose Moomin qui stanno in quattro categorie; questa pagina le mette insieme. Ogni prezzo è rilevato dal negozio partner.",
+      "it": "Tazze, muffole, biancheria da letto e poster. Le cose Moomin qui stanno in quattro categorie; questa pagina le mette insieme. Area di consegna su ogni scheda.",
       "nl": "Mokken, wanten, beddengoed en posters. Moomin-spullen staan hier in vier categorieën; deze pagina brengt ze samen. De prijzen komen van de partnerwinkels.",
-      "sv": "Muggar, vantar, sängkläder och affischer. Moominsakerna finns här i fyra kategorier, den här sidan samlar dem. Varje pris är hämtat från partnerbutiken."
+      "sv": "Muggar, vantar, sängkläder och affischer. Muminsakerna finns här i fyra kategorier, och den här sidan samlar dem. Varje pris är hämtat från partnerbutiken."
     }
   },
   {
@@ -374,15 +374,15 @@
     },
     "fallbackDescriptionByLang": {
       "en": "Berries, birch, reindeer and the plants that grow above the Arctic Circle, the part of Lapland you can take home. Every price is read from the partner shop.",
-      "fi": "Marjat, koivu, poro ja napapiirin pohjoispuolella kasvavat kasvit: se osa Lappia, jonka voi ottaa mukaan. Jokainen hinta on luettu kumppanin kaupasta.",
+      "fi": "Marjat, koivu, poro ja napapiirin pohjoispuolella kasvavat kasvit, se osa Lappia, jonka voi ottaa mukaan. Jokainen hinta on luettu kumppanin kaupasta.",
       "de": "Beeren, Birke, Rentier und die Pflanzen nördlich des Polarkreises, der Teil Lapplands, den man mitnehmen kann. Jeder Preis stammt aus dem Partnershop.",
       "ja": "ベリー、白樺、トナカイ、そして北極圏で育つ植物。ラップランドのうち、持ち帰れる部分です。価格はすべて提携ショップから取得したもので、取得日を併記しています。配送エリアは各カードに記載しています。",
-      "es": "Bayas, abedul, reno y las plantas que crecen al norte del Círculo Polar: la parte de Laponia que se puede llevar a casa. Precios de las tiendas asociadas.",
+      "es": "Bayas, abedul, reno y las plantas que crecen al norte del Círculo Polar, la parte de Laponia que se puede llevar a casa. Precios de las tiendas asociadas.",
       "pt-BR": "Frutas silvestres, bétula, rena e as plantas que crescem acima do Círculo Polar, a parte da Lapônia que dá para levar. Cada preço é consultado na loja parceira.",
-      "zh-CN": "浆果、桦木、驯鹿，以及生长在北极圈以北的植物：拉普兰当中可以带走的那部分。每件商品的价格均取自合作商店，并注明读取日期。每张卡片上都标注了配送区域。",
+      "zh-CN": "浆果、桦木、驯鹿，以及生长在北极圈以北的植物，这些是拉普兰可以带走的部分。每件商品的价格均取自合作商店，并注明读取日期。每张卡片上都标注了配送区域。",
       "ko": "베리, 자작나무, 순록, 그리고 북극권 위에서 자라는 식물들. 라플란드에서 가져갈 수 있는 부분입니다. 모든 가격은 표시된 날짜에 제휴 상점에서 확인한 것입니다. 배송 지역은 모든 상품 카드에 표시됩니다.",
       "fr": "Baies, bouleau, renne et les plantes qui poussent au nord du cercle polaire, la part de Laponie qu’on peut emporter. Les zones de livraison sont indiquées.",
-      "it": "Bacche, betulla, renna e le piante che crescono oltre il Circolo Polare: la parte di Lapponia che si può portare a casa. I prezzi provengono dai negozi partner.",
+      "it": "Bacche, betulla, renna e le piante che crescono oltre il Circolo Polare, la parte di Lapponia che si può portare a casa. I prezzi provengono dai negozi partner.",
       "nl": "Bessen, berk, rendier en de planten boven de poolcirkel, het deel van Lapland dat mee naar huis kan. Elke prijs is overgenomen van de partnerwinkel, met datum.",
       "sv": "Bär, björk, ren och växterna norr om polcirkeln, den del av Lappland som går att ta med hem. Varje pris är hämtat från partnerbutiken det datum som visas."
     }
@@ -408,15 +408,15 @@
     "fallbackDescriptionByLang": {
       "en": "Whisks, hats, scents and cushions. What you need for the bench, from the shops that stock it in Finland. Each price is read from the partner shop and dated.",
       "fi": "Vihdat, hatut, tuoksut ja tyynyt. Se, mitä lauteille tarvitaan, niistä kaupoista, jotka pitävät sitä hyllyssä. Jokainen hinta on luettu kumppanin kaupasta.",
-      "de": "Quasten, Hüte, Düfte und Kissen. Was auf die Bank gehört, aus den Läden, die es in Finnland führen. Jeder Preis stammt aus dem Partnershop und ist datiert.",
-      "ja": "ヴィヒタ、帽子、香り、座布。ベンチに必要なものを、フィンランドで実際に扱っている店から。価格はすべて提携ショップから取得したもので、取得日を併記しています。配送エリアは各カードに記載しています。",
-      "es": "Ramos, gorros, aromas y cojines. Lo que hace falta en el banco, de las tiendas que lo tienen en Finlandia. Cada precio se consulta en la tienda asociada.",
-      "pt-BR": "Feixes de bétula, chapéus, aromas e almofadas. O que se usa no banco, das lojas que têm isso na Finlândia. A área de entrega é indicada em cada cartão.",
+      "de": "Birkenquasten, Saunahüte, Düfte und Kissen. Was auf die Saunabank gehört, aus den Läden, die es in Finnland führen. Jeder Preis stammt aus dem Partnershop.",
+      "ja": "ヴィヒタ、サウナハット、アロマ、サウナマット。ベンチに必要なものを、フィンランドで実際に扱っている店から。価格はすべて提携ショップから取得したもので、取得日を併記しています。配送エリアは各カードに記載しています。",
+      "es": "Ramas de abedul, gorros, aromas y cojines. Lo que hace falta en el banco de la sauna, de las tiendas que lo tienen en Finlandia. Zonas de entrega indicadas.",
+      "pt-BR": "Feixes de bétula, chapéus, aromas e almofadas. O que se usa no banco da sauna, das lojas que têm isso na Finlândia. A área de entrega é indicada em cada cartão.",
       "zh-CN": "桦树枝束、帽子、香氛和坐垫。长凳上要用的东西，来自芬兰真正在卖它们的店。每件商品的价格均取自合作商店，并注明读取日期。每张卡片上都标注了配送区域。",
-      "ko": "자작나무 다발, 모자, 향, 방석. 벤치에 필요한 것들을, 핀란드에서 실제로 파는 가게에서. 모든 가격은 표시된 날짜에 제휴 상점에서 확인한 것입니다. 배송 지역은 모든 상품 카드에 표시됩니다.",
-      "fr": "Balais, bonnets, parfums et coussins. Ce qu’il faut sur le banc, venu des boutiques qui le vendent en Finlande. La zone de livraison figure sur chaque fiche.",
+      "ko": "자작나무 가지 묶음, 사우나 모자, 향, 방석. 벤치에 필요한 것들을, 핀란드에서 실제로 파는 가게에서. 모든 가격은 표시된 날짜에 제휴 상점에서 확인한 것입니다. 배송 지역은 모든 상품 카드에 표시됩니다.",
+      "fr": "Fagots de bouleau, bonnets, parfums et coussins. Ce qu’il faut sur le banc du sauna, venu des boutiques qui le vendent en Finlande.",
       "it": "Fasci di betulla, cappelli, profumi e cuscini. Quello che serve sulla panca, dai negozi che lo tengono in Finlandia. Ogni prezzo è rilevato dal negozio partner.",
-      "nl": "Twijgbundels, mutsen, geuren en kussens. Wat u op de bank nodig hebt, van de winkels die het in Finland voeren. Elke prijs is overgenomen van de partnerwinkel.",
+      "nl": "Berkentakken, mutsen, geuren en kussens. Wat u op de saunabank nodig hebt, van de winkels die het in Finland voeren. De prijzen komen van de partnerwinkels.",
       "sv": "Vastar, hattar, dofter och dynor. Det som hör laven till, från butikerna som har det i Finland. Varje pris är hämtat från partnerbutiken det datum som visas."
     }
   },
@@ -522,7 +522,7 @@
   {
     "path": "/luxury",
     "fallbackTitle": "Lapland luxury",
-    "fallbackDescription": "Lapland's most expensive gifts on one page: 11 items, €80–€1,490. Every price is read from the partner shop on the date shown. Delivery area on every card.",
+    "fallbackDescription": "Lapland's most expensive gifts on one page, 11 items from €80 to €1,490. Each price is read from the partner shop and dated. The delivery area is on every card.",
     "fallbackTitleByLang": {
       "en": "Lapland luxury",
       "fi": "Lapin luxus",
@@ -538,18 +538,18 @@
       "sv": "Lyx från Lappland"
     },
     "fallbackDescriptionByLang": {
-      "en": "Lapland's most expensive gifts on one page: 11 items, €80–€1,490. Every price is read from the partner shop on the date shown. Delivery area on every card.",
-      "fi": "Lapin kalleimmat lahjat yhdellä sivulla: 11 tuotetta, 80 €–1 490 €. Ensin elämykset: kullanhuuhdonta Inarissa, yö lasi-iglussa ja aamu porojen kanssa.",
-      "de": "Lapplands teuerste Geschenke auf einer Seite: 11 Produkte, 80 €–1.490 €. Jeder Preis stammt aus dem Partnershop und ist datiert. Liefergebiet auf jeder Karte.",
-      "ja": "ラップランドで最も高価なギフトを1ページに：11点、€80–€1,490。まずは体験。イナリでの砂金採り、グラスイグルーでの一夜、トナカイと過ごす朝。その次に、Kalevalaのジュエリーと、何十年も同じ作り方で作られてきた4つの定番。価格はパートナーショップのものです。価格はすべて提携ショップから取得しています。",
-      "es": "Los regalos más caros de Laponia en una sola página: 11 productos, 80 €–1490 €. Cada precio se consulta en la tienda asociada. Zona de entrega en cada tarjeta.",
-      "pt-BR": "Os presentes mais caros da Lapônia em uma só página: 11 produtos, € 80–€ 1.490. Os preços vêm das lojas parceiras. A área de entrega é indicada em cada cartão.",
-      "zh-CN": "拉普兰最贵的礼物集中在一页：11 件，€80–€1,490。先是体验：在伊纳里淘金、玻璃冰屋的一夜、与驯鹿共度的早晨。然后是Kalevala珠宝和四件几十年来做法不变的经典之作。价格以合作商店为准。每件商品的价格均取自合作商店，并注明读取日期。每张卡片上都标注了配送区域。",
-      "ko": "라플란드에서 가장 비싼 선물을 한 페이지에: 11개, €80–€1,490. 먼저 체험: 이나리 사금 채취, 유리 이글루에서의 하룻밤, 순록과 함께하는 아침. 그다음 Kalevala 주얼리와 수십 년째 같은 방식으로 만드는 네 가지 클래식. 가격은 파트너 상점 기준입니다.",
-      "fr": "Les cadeaux les plus chers de Laponie sur une seule page : 11 produits, 80 €–1 490 €. Chaque prix est relevé auprès de la boutique partenaire et daté.",
-      "it": "I regali più costosi della Lapponia in una sola pagina: 11 prodotti, 80 €–1490 €. Ogni prezzo è rilevato dal negozio partner. Area di consegna su ogni scheda.",
-      "nl": "De duurste cadeaus van Lapland op één pagina: 11 producten, € 80–€ 1.490. Elke prijs is overgenomen van de partnerwinkel, met datum. Bezorggebied op elke kaart.",
-      "sv": "Lapplands dyraste presenter på en sida: 11 produkter, 80 €–1 490 €. Först upplevelserna: guldvaskning i Enare, en natt i glasigloo och en morgon med renarna."
+      "en": "Lapland's most expensive gifts on one page, 11 items from €80 to €1,490. Each price is read from the partner shop and dated. The delivery area is on every card.",
+      "fi": "Lapin kalleimmat lahjat yhdellä sivulla, 11 tuotetta, hinnat 80 €–1 490 €. Ensin elämykset eli kullanhuuhdonta Inarissa, yö lasi-iglussa ja aamu porojen kanssa.",
+      "de": "Lapplands teuerste Geschenke auf einer Seite, 11 Produkte von 80 € bis 1.490 €. Jeder Preis stammt aus dem Partnershop und ist datiert. Liefergebiete angegeben.",
+      "ja": "ラップランドで最も高価なギフトを1ページに集めました。全11点、€80〜€1,490です。まずはイナリでの砂金採り、グラスイグルーでの一夜、トナカイと過ごす朝といった体験。続いて、Kalevalaのジュエリーと、何十年も同じ作り方で作られてきた4つの定番。価格はパートナーショップのものです。配送エリアを表示しています。",
+      "es": "Los regalos más caros de Laponia en una sola página, 11 productos de 80 € a 1490 €. Cada precio se consulta en la tienda asociada en la fecha indicada.",
+      "pt-BR": "Os presentes mais caros da Lapônia em uma só página, 11 produtos de € 80 a € 1.490. Todos os preços são consultados na loja parceira na data indicada.",
+      "zh-CN": "拉普兰最贵的礼物集中在这一页，共 11 件，价格 €80–€1,490。先是体验，有在伊纳里淘金、玻璃冰屋的一夜和与驯鹿共度的早晨。然后是 Kalevala 珠宝和四件几十年来做法不变的经典之作。价格以合作商店为准。每件商品的价格均取自合作商店，并注明读取日期。每张卡片上都标注了配送区域。",
+      "ko": "라플란드에서 가장 비싼 선물을 한 페이지에 모았습니다. 모두 11개, 가격은 €80–€1,490입니다. 먼저 이나리 사금 채취, 유리 이글루에서의 하룻밤, 순록과 함께하는 아침 같은 체험이 나옵니다. 모든 가격은 표시된 날짜에 제휴 상점에서 확인한 것입니다. 배송 지역이 표시됩니다.",
+      "fr": "Les cadeaux les plus chers de Laponie sur une seule page, 11 produits de 80 € à 1 490 €. Chaque prix est relevé auprès de la boutique partenaire et daté.",
+      "it": "I regali più costosi della Lapponia in una sola pagina, 11 prodotti da 80 € a 1490 €. Ogni prezzo è rilevato dal negozio partner ed è datato. Aree di consegna.",
+      "nl": "De duurste cadeaus van Lapland op één pagina, 11 producten van € 80 tot € 1.490. Elke prijs is overgenomen van de partnerwinkel. Bezorggebieden staan vermeld.",
+      "sv": "Lapplands dyraste presenter på en sida, 11 produkter från 80 € till 1 490 €. Varje pris är hämtat från partnerbutiken det datum som visas. Leveransområde anges."
     }
   },
   {
@@ -2647,7 +2647,7 @@
       "fr": "Infusion Nordqvist Moomin hibiscus et baies des bois.",
       "it": "Infuso Nordqvist Moomin ai frutti di bosco e ibisco.",
       "nl": "Nordqvist Moomin bosvruchten- en hibiscusthee, 20 zakjes",
-      "sv": "Nordqvist Moomin skogsbär- och hibiskuste, 20 påsar"
+      "sv": "Nordqvist Mumin skogsbärs- och hibiskuste, 20 påsar"
     },
     "fallbackDescriptionByLang": {
       "en": "Organic hibiscus with apple and forest berries, naturally caffeine free, blended at the Nordqvist factory in Nurmijärvi. The delivery area is on this page.",
@@ -3076,7 +3076,7 @@
       "fr": "Mug Arabia Moomin, Snufkin : design finlandais",
       "it": "Tazza Arabia Moomin, Snufkin: design finlandese",
       "nl": "Arabia Moomin mok, Snufkin: Fins design",
-      "sv": "Arabia Moominmugg, Snusmumriken: finsk design"
+      "sv": "Arabia Muminmugg, Snusmumriken: finsk design"
     },
     "fallbackDescriptionByLang": {
       "en": "Arabia has printed Tove Jansson’s drawings on these mugs since 1990, and collectors track the retired ones by year. The price is read from the partner shop.",
@@ -3109,7 +3109,7 @@
       "fr": "Mug Arabia Moomin, Friendship : design finlandais",
       "it": "Tazza Arabia Moomin, Friendship: design finlandese",
       "nl": "Arabia Moomin mok, Friendship: Fins design",
-      "sv": "Arabia Moominmugg, Friendship: finsk design"
+      "sv": "Arabia Muminmugg, Friendship: finsk design"
     },
     "fallbackDescriptionByLang": {
       "en": "The mug shows Ninny, the invisible child who is afraid of the dark and slowly becomes visible again once someone is kind to her. You buy it in the partner shop.",
@@ -3142,7 +3142,7 @@
       "fr": "Mini-figurine Arabia Moomin, Moomin : design finlandais",
       "it": "Minifigura Arabia Moomin, Moomin: design finlandese",
       "nl": "Arabia Moomin minifiguur, Moomin: Fins design",
-      "sv": "Arabia Moomin minifigur, Moomintrollet: finsk design"
+      "sv": "Arabia Mumin minifigur, Mumintrollet: finsk design"
     },
     "fallbackDescriptionByLang": {
       "en": "A hand made ceramic figurine drawn up by Tuulikki Pietilä in the 1990s and sold in its own box. Small enough that it travels home in a coat pocket.",
@@ -4568,7 +4568,7 @@
       "fi": "Opas vie moottorikelkoilla tunturiin Kilpisjärven lähelle, koko matka noin 15 kilometriä, ja perillä pilkitään porontaljalla istuen. Toimitusalue näkyy sivulla.",
       "de": "Ein Guide bringt Sie mit dem Schneemobil ins Fjell bei Kilpisjärvi, insgesamt rund 15 km, wo Sie auf einem Rentierfell sitzend durch ein Eisloch angeln.",
       "ja": "ガイドがスノーモービルでキルピスヤルヴィ近くの山あいへ案内します（全行程約 15 km）。トナカイの毛皮に座り、氷に開けた穴から釣り糸を垂らします。イワナやマスがかかることもあり、釣り道具は用意されています。ツアーは 11 時 15 分から 14 時 15 分までです。価格は提携ショップから取得し、ご購入もそちらで。",
-      "es": "Un guía os lleva en moto de nieve a las montañas cerca de Kilpisjärvi, unos 15 km en total. El precio procede de la tienda asociada, donde también se compra.",
+      "es": "Un guía les lleva en moto de nieve a las montañas cerca de Kilpisjärvi, unos 15 km en total. El precio procede de la tienda asociada, donde también se compra.",
       "pt-BR": "Um guia leva vocês de snowmobile às montanhas perto de Kilpisjärvi, cerca de 15 km no total, onde se pesca por um buraco no gelo sentados em uma pele de rena.",
       "zh-CN": "向导开雪地摩托带您进入基尔皮斯耶尔维附近的山地，全程约 15 km，坐在驯鹿皮上从冰洞垂钓。可能钓到红点鲑或鳟鱼，钓具由主办方提供。行程时间为 11:15 至 14:15。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
       "ko": "가이드가 스노모빌로 킬피스야르비 근처 툰투리로 안내합니다(전체 거리 약 15 km). 순록 가죽 위에 앉아 얼음 구멍으로 낚싯줄을 내립니다. 북극곤들매기나 송어가 물 수도 있으며 낚시 도구는 제공됩니다. 투어는 11시 15분부터 14시 15분까지입니다. 제휴 상점에서 구매합니다.",
@@ -4693,7 +4693,7 @@
       "fr": "Nordicbuddies Moufles Moumine : vêtements et tricots",
       "it": "Nordicbuddies Muffole Moomintroll: abbigliamento e maglieria",
       "nl": "Nordicbuddies Moomintroll wanten: kleding en breigoed",
-      "sv": "Nordicbuddies Moomintrollet vantar: kläder och stickat"
+      "sv": "Nordicbuddies Mumintrollet vantar: kläder och stickat"
     },
     "fallbackDescriptionByLang": {
       "en": "Knitted mittens lined with soft fleece, 24 centimetres tall so the cuff reaches past a jacket sleeve. The price is read from the partner shop, where you buy it.",
@@ -4726,7 +4726,7 @@
       "fr": "Chaussettes rétro Moumine Love : vêtements et tricots",
       "it": "Calzini retro Moomintroll Love: abbigliamento e maglieria",
       "nl": "Moomintroll Love retrosokken: kleding en breigoed",
-      "sv": "Moomintrollet Love retrostrumpor: kläder och stickat"
+      "sv": "Mumintrollet Love retrostrumpor: kläder och stickat"
     },
     "fallbackDescriptionByLang": {
       "en": "Light blue ribbed socks with Moomintroll embroidered into a pink heart on the shin, not printed on, so it survives the wash. One size covers EU 36 to 42.",
@@ -4740,7 +4740,7 @@
       "fr": "Chaussettes côtelées bleu clair avec Moumine brodé dans un cœur rose sur le tibia, brodé et non imprimé, ce qui lui permet de résister au lavage.",
       "it": "Calzini azzurri a coste con Moomintroll ricamato dentro un cuore rosa sullo stinco, ricamato e non stampato, quindi resiste al lavaggio. Venduto dal partner.",
       "nl": "Lichtblauwe geribbelde sokken met Moomintroll geborduurd in een roze hart op het scheenbeen, geborduurd en niet bedrukt, dus het motief overleeft de was.",
-      "sv": "Ljusblå ribbade strumpor med Moomintrollet broderat i ett rosa hjärta på smalbenet, inte tryckt, så motivet klarar tvätten. En storlek täcker EU 36 till 42."
+      "sv": "Ljusblå ribbade strumpor med Mumintrollet broderat i ett rosa hjärta på smalbenet, inte tryckt, så motivet klarar tvätten. En storlek täcker EU 36 till 42."
     }
   },
   {
@@ -4773,7 +4773,7 @@
       "fr": "Un t-shirt en coton de 260 grammes coloris lavande, coupe carrée, avec un petit Moumine brodé sur la poitrine plutôt qu'un grand imprimé.",
       "it": "Una t-shirt in cotone da 260 grammi color lavanda, vestibilità squadrata, con un piccolo Moomintroll ricamato sul petto invece di una stampa grande.",
       "nl": "Een katoenen T-shirt van 260 gram in lavendel, boxy pasvorm, met een klein geborduurd Moomintroll op de borst in plaats van een grote print.",
-      "sv": "En t-shirt i 260 gram bomull i lavendel, boxig passform, med ett litet broderat Moomintroll på bröstet i stället för ett stort tryck. Säljs av partnerbutiken."
+      "sv": "En t-shirt i 260 gram bomull i lavendel, boxig passform, med ett litet broderat Mumintroll på bröstet i stället för ett stort tryck. Säljs av partnerbutiken."
     }
   },
   {
@@ -4825,7 +4825,7 @@
       "fr": "Nordicbuddies Sweat à capuche Moumine : vêtements et tricots",
       "it": "Felpa con cappuccio Moomintroll: abbigliamento e maglieria",
       "nl": "Nordicbuddies Moomintroll hoodie: kleding en breigoed",
-      "sv": "Nordicbuddies Moomintrollet hoodie: kläder och stickat"
+      "sv": "Nordicbuddies Mumintrollet hoodie: kläder och stickat"
     },
     "fallbackDescriptionByLang": {
       "en": "A 300 gram cotton and polyester hoodie printed in Finland, unisex straight fit. The layer people actually live in on a cabin evening once the sauna has cooled.",
@@ -4924,7 +4924,7 @@
       "fr": "Parure de lit Moomin 150 x 210 cm, Sydänkäpyset",
       "it": "Set copripiumino Moomin 150 x 210 cm, Sydänkäpyset",
       "nl": "Dekbedovertrekset 150 x 210 cm, Sydänkäpyset: Fins design",
-      "sv": "Moomin bäddset 150 x 210 cm, Sydänkäpyset: finsk design"
+      "sv": "Mumin bäddset 150 x 210 cm, Sydänkäpyset: finsk design"
     },
     "fallbackDescriptionByLang": {
       "en": "A GOTS certified cotton duvet set printed with Moomintroll and Snorkmaiden. The price is read from the partner shop, where you buy it. Delivery area is listed.",
@@ -4938,7 +4938,7 @@
       "fr": "Parure de lit en coton certifiée GOTS, avec Moumine et Mademoiselle Snorque. Le prix est relevé auprès de la boutique partenaire et l'achat se fait chez elle.",
       "it": "Set letto in cotone certificato GOTS, con Moomintroll e la Signorina Snork. Il prezzo è rilevato dal negozio partner, dove viene effettuato anche l'acquisto.",
       "nl": "GOTS-gecertificeerd katoenen beddengoedset met Moomintroll en Snorkjuffrouw. De prijs komt van de partnerwinkel, waar u het ook koopt. Bezorggebied is vermeld.",
-      "sv": "GOTS-certifierat bäddset i bomull med Moomintrollet och Snorkfröken. Det finska mönsternamnet Sydänkäpyset beskriver just den relation som mönstret visar."
+      "sv": "GOTS-certifierat bäddset i bomull med Mumintrollet och Snorkfröken. Det finska mönsternamnet Sydänkäpyset beskriver just den relation som mönstret visar."
     }
   },
   {
@@ -5023,7 +5023,7 @@
       "fr": "Bouteille en verre Moumine Muurla 1 l, Pommes",
       "it": "Bottiglia di vetro Moomin Muurla 1 l, Mele",
       "nl": "Muurla Moomin glazen fles 1 l, Appels: Fins design",
-      "sv": "Muurla Moominglasflaska 1 l, Äpplen: finsk design"
+      "sv": "Muurla Mumin glasflaska 1 l, Äpplen: finsk design"
     },
     "fallbackDescriptionByLang": {
       "en": "A soda-glass bottle with a patent stopper, for water or juice on the table rather than a carton. The price comes from the partner shop, where you also buy it.",
@@ -5221,7 +5221,7 @@
       "fr": "Nordicbuddies Coussin Moumine Love : design finlandais",
       "it": "Nordicbuddies Cuscino Moomin Love: design finlandese",
       "nl": "Nordicbuddies Moomin Love kussen: Fins design",
-      "sv": "Nordicbuddies Moomintrollet Love-kudde: finsk design"
+      "sv": "Nordicbuddies Mumintrollet Love-kudde: finsk design"
     },
     "fallbackDescriptionByLang": {
       "en": "A shaped Moomintroll cushion rather than a square with a print on it, sold in several sizes from 45 to 75 centimetres tall. The delivery area is on this page.",
@@ -5235,7 +5235,7 @@
       "fr": "Un coussin découpé à la forme de Moumine plutôt qu’un carré imprimé, proposé en plusieurs tailles de 45 à 75 centimètres de haut. Zone de livraison indiquée.",
       "it": "Un cuscino sagomato come Moomin invece del solito quadrato stampato, in più misure dai 45 ai 75 centimetri di altezza. Il prezzo è rilevato dal negozio partner.",
       "nl": "Een kussen in de vorm van Moomin in plaats van een vierkant met opdruk, in meerdere maten van 45 tot 75 centimeter hoog. Het bezorggebied staat op deze pagina.",
-      "sv": "En kudde formad som Moomintrollet i stället för en fyrkant med tryck, i flera storlekar från 45 till 75 centimeter hög. Leveransområdet står på den här sidan."
+      "sv": "En kudde formad som Mumintrollet i stället för en fyrkant med tryck, i flera storlekar från 45 till 75 centimeter hög. Leveransområdet står på den här sidan."
     }
   },
   {
@@ -10921,17 +10921,17 @@
     },
     "fallbackDescriptionByLang": {
       "en": "Where to buy Lapland crafts, in the shops themselves. 17 boutiques: Rovaniemi, Inari, Posio, Levi, Sodankylä, Ylläs, Saariselkä, Enontekiö, Utsjoki.",
-      "fi": "Mistä Lapin käsityöt ostetaan, kaupoista itsestään. 17 putiikkia: Rovaniemi, Inari, Posio, Levi, Sodankylä, Ylläs, Saariselkä, Enontekiö, Utsjoki.",
+      "fi": "Lapin käsitöitä suoraan niistä kaupoista, jotka niitä myyvät. 17 putiikkia: Rovaniemi, Inari, Posio, Levi, Sodankylä, Ylläs, Saariselkä, Enontekiö, Utsjoki.",
       "de": "Wo Sie Handwerk aus Lappland kaufen, direkt in den Läden. 17 Boutiquen: Rovaniemi, Inari, Posio, Levi, Sodankylä, Ylläs, Saariselkä, Enontekiö, Utsjoki.",
-      "ja": "ラップランドの工芸品を買える店を、店ごとに。 17店: ロヴァニエミ, イナリ, ポシオ, レヴィ, ソダンキュラ, ユッラス, サーリセルカ, エノンテキオ, ウツヨキ.",
+      "ja": "ラップランドの工芸品が買えるお店を紹介します。 17店: ロヴァニエミ, イナリ, ポシオ, レヴィ, ソダンキュラ, ユッラス, サーリセルカ, エノンテキオ, ウツヨキ.",
       "es": "Dónde comprar artesanía de Laponia, en las propias tiendas. 17 tiendas: Rovaniemi, Inari, Posio, Levi, Sodankylä, Ylläs, Saariselkä, Enontekiö, Utsjoki.",
       "pt-BR": "Onde comprar artesanato da Lapônia, nas próprias lojas. 17 lojas: Rovaniemi, Inari, Posio, Levi, Sodankylä, Ylläs, Saariselkä, Enontekiö, Utsjoki.",
-      "zh-CN": "在店里买到拉普兰手工艺品。 17 家店: Rovaniemi, Inari, Posio, Levi, Sodankylä, Ylläs, Saariselkä, Enontekiö, Utsjoki.",
-      "ko": "라플란드 공예품을 사는 곳, 가게에서 직접. 17곳: Rovaniemi, Inari, Posio, Levi, Sodankylä, Ylläs, Saariselkä, Enontekiö, Utsjoki.",
-      "fr": "Où acheter l'artisanat de Laponie, dans les boutiques elles-mêmes. 17 boutiques: Rovaniemi, Inari, Posio, Levi, Sodankylä, Ylläs, Saariselkä, Enontekiö, Utsjoki.",
-      "it": "Dove comprare artigianato della Lapponia, nei negozi stessi. 17 boutique: Rovaniemi, Inari, Posio, Levi, Sodankylä, Ylläs, Saariselkä, Enontekiö, Utsjoki.",
-      "nl": "Waar u handwerk uit Lapland koopt, in de winkels zelf. 17 boetieks: Rovaniemi, Inari, Posio, Levi, Sodankylä, Ylläs, Saariselkä, Enontekiö, Utsjoki.",
-      "sv": "Var du köper lappländskt hantverk, i butikerna själva. 17 butiker: Rovaniemi, Inari, Posio, Levi, Sodankylä, Ylläs, Saariselkä, Enontekiö, Utsjoki."
+      "zh-CN": "在这些店里可以买到拉普兰手工艺品。 17 家店: Rovaniemi, Inari, Posio, Levi, Sodankylä, Ylläs, Saariselkä, Enontekiö, Utsjoki.",
+      "ko": "라플란드 공예품을 직접 살 수 있는 가게를 소개합니다. 17곳: Rovaniemi, Inari, Posio, Levi, Sodankylä, Ylläs, Saariselkä, Enontekiö, Utsjoki.",
+      "fr": "Où acheter de l’artisanat de Laponie, directement en boutique. 17 boutiques: Rovaniemi, Inari, Posio, Levi, Sodankylä, Ylläs, Saariselkä, Enontekiö, Utsjoki.",
+      "it": "Dove comprare artigianato della Lapponia, direttamente in negozio. 17 boutique: Rovaniemi, Inari, Posio, Levi, Sodankylä, Ylläs, Saariselkä, Enontekiö, Utsjoki.",
+      "nl": "Ambacht uit Lapland kopen, rechtstreeks in de winkel. 17 boetieks: Rovaniemi, Inari, Posio, Levi, Sodankylä, Ylläs, Saariselkä, Enontekiö, Utsjoki.",
+      "sv": "Här köper du lappländskt hantverk, direkt i butikerna. 17 butiker: Rovaniemi, Inari, Posio, Levi, Sodankylä, Ylläs, Saariselkä, Enontekiö, Utsjoki."
     }
   },
   {
@@ -10954,17 +10954,17 @@
     },
     "fallbackDescriptionByLang": {
       "en": "Where to buy Lapland crafts, in the shops themselves. 3 boutiques: Duodji Shop, Samekki, Siida Shop.",
-      "fi": "Mistä Lapin käsityöt ostetaan, kaupoista itsestään. 3 putiikkia: Duodji Shop, Samekki, Siida Shop.",
+      "fi": "Lapin käsitöitä suoraan niistä kaupoista, jotka niitä myyvät. 3 putiikkia: Duodji Shop, Samekki, Siida Shop.",
       "de": "Wo Sie Handwerk aus Lappland kaufen, direkt in den Läden. 3 Boutiquen: Duodji Shop, Samekki, Siida Shop.",
-      "ja": "ラップランドの工芸品を買える店を、店ごとに。 3店: Duodji Shop, Samekki, Siida Shop. ラップランドの工芸品を買える店を、店ごとに。",
+      "ja": "ラップランドの工芸品が買えるお店を紹介します。 3店: Duodji Shop, Samekki, Siida Shop. ラップランドの工芸品が買えるお店を紹介します。",
       "es": "Dónde comprar artesanía de Laponia, en las propias tiendas. 3 tiendas: Duodji Shop, Samekki, Siida Shop.",
       "pt-BR": "Onde comprar artesanato da Lapônia, nas próprias lojas. 3 lojas: Duodji Shop, Samekki, Siida Shop.",
-      "zh-CN": "在店里买到拉普兰手工艺品。 3 家店: Duodji Shop, Samekki, Siida Shop. 在店里买到拉普兰手工艺品。 本页每一家店都是拉普兰本地企业。",
-      "ko": "라플란드 공예품을 사는 곳, 가게에서 직접. 3곳: Duodji Shop, Samekki, Siida Shop. 라플란드 공예품을 사는 곳, 가게에서 직접.",
-      "fr": "Où acheter l'artisanat de Laponie, dans les boutiques elles-mêmes. 3 boutiques: Duodji Shop, Samekki, Siida Shop.",
-      "it": "Dove comprare artigianato della Lapponia, nei negozi stessi. 3 boutique: Duodji Shop, Samekki, Siida Shop.",
-      "nl": "Waar u handwerk uit Lapland koopt, in de winkels zelf. 3 boetieks: Duodji Shop, Samekki, Siida Shop.",
-      "sv": "Var du köper lappländskt hantverk, i butikerna själva. 3 butiker: Duodji Shop, Samekki, Siida Shop."
+      "zh-CN": "在这些店里可以买到拉普兰手工艺品。 3 家店: Duodji Shop, Samekki, Siida Shop. 在这些店里可以买到拉普兰手工艺品。",
+      "ko": "라플란드 공예품을 직접 살 수 있는 가게를 소개합니다. 3곳: Duodji Shop, Samekki, Siida Shop. 라플란드 공예품을 직접 살 수 있는 가게를 소개합니다.",
+      "fr": "Où acheter de l’artisanat de Laponie, directement en boutique. 3 boutiques: Duodji Shop, Samekki, Siida Shop.",
+      "it": "Dove comprare artigianato della Lapponia, direttamente in negozio. 3 boutique: Duodji Shop, Samekki, Siida Shop.",
+      "nl": "Ambacht uit Lapland kopen, rechtstreeks in de winkel. 3 boetieks: Duodji Shop, Samekki, Siida Shop.",
+      "sv": "Här köper du lappländskt hantverk, direkt i butikerna. 3 butiker: Duodji Shop, Samekki, Siida Shop."
     }
   },
   {
@@ -10987,17 +10987,17 @@
     },
     "fallbackDescriptionByLang": {
       "en": "Where to buy Lapland crafts, in the shops themselves. 7 boutiques: Lauri Handicrafts, Marttiini, Piece of Lapland, Rovaniemi Souvenirs Shop.",
-      "fi": "Mistä Lapin käsityöt ostetaan, kaupoista itsestään. 7 putiikkia: Lauri Handicrafts, Marttiini, Piece of Lapland, Rovaniemi Souvenirs Shop.",
+      "fi": "Lapin käsitöitä suoraan niistä kaupoista, jotka niitä myyvät. 7 putiikkia: Lauri Handicrafts, Marttiini, Piece of Lapland, Rovaniemi Souvenirs Shop.",
       "de": "Wo Sie Handwerk aus Lappland kaufen, direkt in den Läden. 7 Boutiquen: Lauri Handicrafts, Marttiini, Piece of Lapland, Rovaniemi Souvenirs Shop.",
-      "ja": "ラップランドの工芸品を買える店を、店ごとに。 7店: Lauri Handicrafts, Marttiini, Piece of Lapland, Rovaniemi Souvenirs Shop, Christmas House Shop, Korundi Shop, Lahjapuoti Tiinuska.",
+      "ja": "ラップランドの工芸品が買えるお店を紹介します。 7店: Lauri Handicrafts, Marttiini, Piece of Lapland, Rovaniemi Souvenirs Shop, Christmas House Shop, Korundi Shop, Lahjapuoti Tiinuska.",
       "es": "Dónde comprar artesanía de Laponia, en las propias tiendas. 7 tiendas: Lauri Handicrafts, Marttiini, Piece of Lapland, Rovaniemi Souvenirs Shop.",
       "pt-BR": "Onde comprar artesanato da Lapônia, nas próprias lojas. 7 lojas: Lauri Handicrafts, Marttiini, Piece of Lapland, Rovaniemi Souvenirs Shop.",
-      "zh-CN": "在店里买到拉普兰手工艺品。 7 家店: Lauri Handicrafts, Marttiini, Piece of Lapland, Rovaniemi Souvenirs Shop, Christmas House Shop, Korundi Shop, Lahjapuoti Tiinuska.",
-      "ko": "라플란드 공예품을 사는 곳, 가게에서 직접. 7곳: Lauri Handicrafts, Marttiini, Piece of Lapland, Rovaniemi Souvenirs Shop, Christmas House Shop, Korundi Shop, Lahjapuoti Tiinuska.",
-      "fr": "Où acheter l'artisanat de Laponie, dans les boutiques elles-mêmes. 7 boutiques: Lauri Handicrafts, Marttiini, Piece of Lapland, Rovaniemi Souvenirs Shop.",
-      "it": "Dove comprare artigianato della Lapponia, nei negozi stessi. 7 boutique: Lauri Handicrafts, Marttiini, Piece of Lapland, Rovaniemi Souvenirs Shop.",
-      "nl": "Waar u handwerk uit Lapland koopt, in de winkels zelf. 7 boetieks: Lauri Handicrafts, Marttiini, Piece of Lapland, Rovaniemi Souvenirs Shop.",
-      "sv": "Var du köper lappländskt hantverk, i butikerna själva. 7 butiker: Lauri Handicrafts, Marttiini, Piece of Lapland, Rovaniemi Souvenirs Shop."
+      "zh-CN": "在这些店里可以买到拉普兰手工艺品。 7 家店: Lauri Handicrafts, Marttiini, Piece of Lapland, Rovaniemi Souvenirs Shop, Christmas House Shop, Korundi Shop, Lahjapuoti Tiinuska.",
+      "ko": "라플란드 공예품을 직접 살 수 있는 가게를 소개합니다. 7곳: Lauri Handicrafts, Marttiini, Piece of Lapland, Rovaniemi Souvenirs Shop, Christmas House Shop, Korundi Shop.",
+      "fr": "Où acheter de l’artisanat de Laponie, directement en boutique. 7 boutiques: Lauri Handicrafts, Marttiini, Piece of Lapland, Rovaniemi Souvenirs Shop.",
+      "it": "Dove comprare artigianato della Lapponia, direttamente in negozio. 7 boutique: Lauri Handicrafts, Marttiini, Piece of Lapland, Rovaniemi Souvenirs Shop.",
+      "nl": "Ambacht uit Lapland kopen, rechtstreeks in de winkel. 7 boetieks: Lauri Handicrafts, Marttiini, Piece of Lapland, Rovaniemi Souvenirs Shop.",
+      "sv": "Här köper du lappländskt hantverk, direkt i butikerna. 7 butiker: Lauri Handicrafts, Marttiini, Piece of Lapland, Rovaniemi Souvenirs Shop."
     }
   },
   {
@@ -11022,11 +11022,11 @@
       "en": "Handcrafted knives, jewellery and felt products since 1924. Reindeer bone, curly birch and Finnish steel. Rovaniemi.",
       "fi": "Käsintehtyjä puukkoja, koruja ja huopatuotteita vuodesta 1924. Poronluuta, visakoivua ja suomalaista terästä. Rovaniemi.",
       "de": "Handgefertigte Puukko-Messer, Schmuck und Filzwaren seit 1924. Rentierknochen, Maserbirke und finnischer Stahl. Rovaniemi.",
-      "ja": "1924年創業の手作りナイフ、ジュエリー、フェルト製品。トナカイの骨、カーリーバーチ、フィンランドの鋼を使用。 ロヴァニエミ. ラップランドの工芸品を買える店を、店ごとに。",
+      "ja": "1924年創業の手作りナイフ、ジュエリー、フェルト製品。トナカイの骨、カーリーバーチ、フィンランドの鋼を使用。 ロヴァニエミ. ラップランドの工芸品が買えるお店を紹介します。",
       "es": "Cuchillos, joyas y productos de fieltro hechos a mano desde 1924. Hueso de reno, abedul rizado y acero finlandés. Rovaniemi.",
       "pt-BR": "Facas, joias e produtos de feltro feitos à mão desde 1924. Osso de rena, bétula encaracolada e aço finlandês. Rovaniemi.",
-      "zh-CN": "自 1924 年以来手工制作的刀具、饰品和毛毡制品。驯鹿骨、卷纹桦木与芬兰钢。 Rovaniemi. 在店里买到拉普兰手工艺品。 本页每一家店都是拉普兰本地企业。",
-      "ko": "1924년부터 손으로 만든 칼, 장신구, 펠트 제품. 순록 뼈, 컬리 자작나무, 핀란드 강철. Rovaniemi. 라플란드 공예품을 사는 곳, 가게에서 직접.",
+      "zh-CN": "自 1924 年以来手工制作的刀具、饰品和毛毡制品。驯鹿骨、卷纹桦木与芬兰钢。 Rovaniemi. 在这些店里可以买到拉普兰手工艺品。 本页每一家店都是拉普兰本地企业。",
+      "ko": "1924년부터 손으로 만든 칼, 장신구, 펠트 제품. 순록 뼈, 컬리 자작나무, 핀란드 강철. Rovaniemi. 라플란드 공예품을 직접 살 수 있는 가게를 소개합니다.",
       "fr": "Couteaux, bijoux et produits en feutre faits main depuis 1924. Os de renne, bouleau ronceux et acier finlandais. Rovaniemi.",
       "it": "Coltelli, gioielli e prodotti in feltro fatti a mano dal 1924. Osso di renna, betulla riccia e acciaio finlandese. Rovaniemi.",
       "nl": "Met de hand gemaakte messen, sieraden en viltproducten sinds 1924. Rendierbot, gevlamde berk en Fins staal. Rovaniemi.",
@@ -11055,11 +11055,11 @@
       "en": "World-renowned knives since 1928. Factory outlet and Brand Store, free engraving. Rovaniemi.",
       "fi": "Maailmankuuluja puukkoja vuodesta 1928. Tehtaanmyymälä ja Brand Store, ilmainen kaiverrus. Rovaniemi.",
       "de": "Weltbekannte Puukko-Messer seit 1928. Fabrikverkauf und Brand Store. Kostenfreie Gravur. Rovaniemi.",
-      "ja": "1928年創業の世界的に有名なナイフ。工場直営アウトレットとブランドストア。刻印サービス無料。 ロヴァニエミ. ラップランドの工芸品を買える店を、店ごとに。",
+      "ja": "1928年創業の世界的に有名なナイフ。工場直営アウトレットとブランドストア。刻印サービス無料。 ロヴァニエミ. ラップランドの工芸品が買えるお店を紹介します。",
       "es": "Cuchillos de fama mundial desde 1928. Tienda de fábrica y Brand Store. Grabado gratuito. Rovaniemi.",
       "pt-BR": "Facas mundialmente famosas desde 1928. Loja de fábrica e Brand Store. Gravação gratuita. Rovaniemi.",
-      "zh-CN": "自 1928 年以来享誉世界的刀具。工厂直销店与品牌专卖店。免费刻字。 Rovaniemi. 在店里买到拉普兰手工艺品。 本页每一家店都是拉普兰本地企业。",
-      "ko": "1928년부터 세계적으로 유명한 칼. 공장 직영점과 브랜드 매장. 각인 무료. Rovaniemi. 라플란드 공예품을 사는 곳, 가게에서 직접.",
+      "zh-CN": "自 1928 年以来享誉世界的刀具。工厂直销店与品牌专卖店。免费刻字。 Rovaniemi. 在这些店里可以买到拉普兰手工艺品。 本页每一家店都是拉普兰本地企业。",
+      "ko": "1928년부터 세계적으로 유명한 칼. 공장 직영점과 브랜드 매장. 각인 무료. Rovaniemi. 라플란드 공예품을 직접 살 수 있는 가게를 소개합니다.",
       "fr": "Couteaux de renommée mondiale depuis 1928. Magasin d'usine et boutique de marque. Gravure offerte. Rovaniemi.",
       "it": "Coltelli di fama mondiale dal 1928. Spaccio aziendale e Brand Store. Incisione gratuita. Rovaniemi.",
       "nl": "Wereldberoemde messen sinds 1928. Fabriekswinkel en merkwinkel. Gratis graveren. Rovaniemi.",
@@ -11088,11 +11088,11 @@
       "en": "The world's northernmost ceramic factory in Posio since 1971. Ceramics, home decor and design. Posio.",
       "fi": "Maailman pohjoisin keramiikkatehdas Posiolla vuodesta 1971. Keramiikkaa, sisustusta ja designia. Posio.",
       "de": "Die nördlichste Keramikmanufaktur der Welt, in Posio seit 1971. Keramik, Wohnaccessoires und Design. Posio.",
-      "ja": "1971年創業、ポシオにある世界最北の陶器工房。陶器、インテリア、デザインアイテム。 ポシオ. ラップランドの工芸品を買える店を、店ごとに。",
+      "ja": "1971年創業、ポシオにある世界最北の陶器工房。陶器、インテリア、デザインアイテム。 ポシオ. ラップランドの工芸品が買えるお店を紹介します。",
       "es": "La fábrica de cerámica más septentrional del mundo, en Posio desde 1971. Cerámica, decoración del hogar y diseño. Posio.",
       "pt-BR": "A fábrica de cerâmica mais ao norte do mundo, em Posio desde 1971. Cerâmica, decoração e design. Posio.",
-      "zh-CN": "自 1971 年起在波西奥运营的世界最北陶瓷工厂。陶瓷、家居装饰与设计。 Posio. 在店里买到拉普兰手工艺品。 本页每一家店都是拉普兰本地企业。",
-      "ko": "1971년부터 포시오에서 운영 중인 세계 최북단 도자기 공방. 도자기, 인테리어, 디자인. Posio. 라플란드 공예품을 사는 곳, 가게에서 직접.",
+      "zh-CN": "自 1971 年起在波西奥运营的世界最北陶瓷工厂。陶瓷、家居装饰与设计。 Posio. 在这些店里可以买到拉普兰手工艺品。 本页每一家店都是拉普兰本地企业。",
+      "ko": "1971년부터 포시오에서 운영 중인 세계 최북단 도자기 공방. 도자기, 인테리어, 디자인. Posio. 라플란드 공예품을 직접 살 수 있는 가게를 소개합니다.",
       "fr": "La fabrique de céramique la plus au nord du monde, à Posio depuis 1971. Céramique, décoration et design. Posio.",
       "it": "La fabbrica di ceramiche più a nord del mondo, a Posio dal 1971. Ceramiche, décor e design. Posio.",
       "nl": "De noordelijkste keramiekfabriek ter wereld in Posio sinds 1971. Keramiek, woondecoratie en design. Posio.",
@@ -11121,11 +11121,11 @@
       "en": "Finland's widest selection of authentic Sámi crafts at the Sajos cultural centre. Inari, Sajos.",
       "fi": "Suomen laajin valikoima aitoja saamelaiskäsitöitä Sajos-kulttuurikeskuksessa. Inari, Sajos.",
       "de": "Finnlands größte Auswahl an authentischem Sámi-Handwerk im Kulturzentrum Sajos. Inari, Sajos.",
-      "ja": "Sajos文化センター内、フィンランド最大規模の本格的なサーミ工芸品セレクション。 イナリ, Sajos. ラップランドの工芸品を買える店を、店ごとに。",
+      "ja": "Sajos文化センター内、フィンランド最大規模の本格的なサーミ工芸品セレクション。 イナリ, Sajos. ラップランドの工芸品が買えるお店を紹介します。",
       "es": "La selección más amplia de Finlandia de auténtica artesanía sami, en el centro cultural Sajos. Inari, Sajos.",
       "pt-BR": "A mais ampla seleção da Finlândia de autêntico artesanato sámi, no centro cultural Sajos. Inari, Sajos.",
-      "zh-CN": "位于 Sajos 文化中心。芬兰种类最齐全的正宗萨米手工艺品。 Inari, Sajos. 在店里买到拉普兰手工艺品。 本页每一家店都是拉普兰本地企业。",
-      "ko": "Sajos 문화 센터에 위치. 핀란드에서 가장 폭넓은 정통 사미 공예품 셀렉션. Inari, Sajos. 라플란드 공예품을 사는 곳, 가게에서 직접.",
+      "zh-CN": "位于 Sajos 文化中心。芬兰种类最齐全的正宗萨米手工艺品。 Inari, Sajos. 在这些店里可以买到拉普兰手工艺品。 本页每一家店都是拉普兰本地企业。",
+      "ko": "Sajos 문화 센터에 위치. 핀란드에서 가장 폭넓은 정통 사미 공예품 셀렉션. Inari, Sajos. 라플란드 공예품을 직접 살 수 있는 가게를 소개합니다.",
       "fr": "La plus large sélection finlandaise d'artisanat sami authentique, au centre culturel Sajos. Inari, Sajos.",
       "it": "La più ampia selezione finlandese di autentico artigianato sami, al centro culturale Sajos. Inari, Sajos.",
       "nl": "De grootste selectie authentieke Sami-ambachten in Finland, in het culturele centrum Sajos. Inari, Sajos.",
@@ -11154,11 +11154,11 @@
       "en": "Handcrafted Sámi silver jewellery: rings, brooches and traditional duodji pieces. Inari.",
       "fi": "Käsintehtyä saamelaista hopeakorumuotoilua: sormukset, soljet ja perinteiset duodji-esineet. Inari.",
       "de": "Handgefertigter Sámi-Silberschmuck: Ringe, Broschen und traditionelle Duodji-Stücke. Inari.",
-      "ja": "手作りのサーミ銀細工：指輪、ブローチ、伝統的なドゥオッジ作品。 イナリ. ラップランドの工芸品を買える店を、店ごとに。 このページの店はすべてラップランドの企業です。",
+      "ja": "手作りのサーミ銀細工：指輪、ブローチ、伝統的なドゥオッジ作品。 イナリ. ラップランドの工芸品が買えるお店を紹介します。 このページの店はすべてラップランドの企業です。",
       "es": "Joyería sami en plata hecha a mano: anillos, broches y piezas duodji tradicionales. Inari.",
       "pt-BR": "Joias sámi em prata feitas à mão: anéis, broches e peças duodji tradicionais. Inari.",
-      "zh-CN": "手工制作的萨米银饰：戒指、胸针和传统杜奥吉(duodji)作品。 Inari. 在店里买到拉普兰手工艺品。 本页每一家店都是拉普兰本地企业。",
-      "ko": "손으로 만든 사미 은세공: 반지, 브로치, 전통 두오지 작품. Inari. 라플란드 공예품을 사는 곳, 가게에서 직접. 이 페이지의 모든 가게는 라플란드 기업입니다.",
+      "zh-CN": "手工制作的萨米银饰：戒指、胸针和传统杜奥吉(duodji)作品。 Inari. 在这些店里可以买到拉普兰手工艺品。 本页每一家店都是拉普兰本地企业。",
+      "ko": "손으로 만든 사미 은세공: 반지, 브로치, 전통 두오지 작품. Inari. 라플란드 공예품을 직접 살 수 있는 가게를 소개합니다.",
       "fr": "Bijoux sami en argent faits main : bagues, broches et pièces duodji traditionnelles. Inari.",
       "it": "Gioielli sami in argento fatti a mano: anelli, spille e pezzi duodji tradizionali. Inari.",
       "nl": "Met de hand gemaakt Sami-zilverwerk: ringen, broches en traditionele duodji-stukken. Inari.",
@@ -11187,11 +11187,11 @@
       "en": "Souvenirs, Sámi crafts, wood carvings and aurora-themed products. Rovaniemi.",
       "fi": "Matkamuistoja, saamelaiskäsitöitä, puuveistoksia ja revontuliteemaisia tuotteita. Rovaniemi.",
       "de": "Souvenirs, Sámi-Handwerk, Holzschnitzereien und Produkte mit Polarlicht-Motiv. Rovaniemi.",
-      "ja": "北欧グッズ、サーミ工芸品、木彫り、オーロラをテーマにした商品。 ロヴァニエミ. ラップランドの工芸品を買える店を、店ごとに。 このページの店はすべてラップランドの企業です。",
+      "ja": "北欧グッズ、サーミ工芸品、木彫り、オーロラをテーマにした商品。 ロヴァニエミ. ラップランドの工芸品が買えるお店を紹介します。 このページの店はすべてラップランドの企業です。",
       "es": "Recuerdos, artesanía sami, tallas de madera y productos con temática de auroras boreales. Rovaniemi.",
       "pt-BR": "Lembranças, artesanato sámi, esculturas em madeira e produtos com tema de aurora boreal. Rovaniemi.",
-      "zh-CN": "纪念品、萨米工艺品、木雕，以及极光主题商品。 Rovaniemi. 在店里买到拉普兰手工艺品。 本页每一家店都是拉普兰本地企业。 有的可以寄到家，有的需要到店，每个链接都通向企业自己的网站。",
-      "ko": "기념품, 사미 공예품, 목각, 그리고 오로라 테마 상품. Rovaniemi. 라플란드 공예품을 사는 곳, 가게에서 직접. 이 페이지의 모든 가게는 라플란드 기업입니다.",
+      "zh-CN": "纪念品、萨米工艺品、木雕，以及极光主题商品。 Rovaniemi. 在这些店里可以买到拉普兰手工艺品。 本页每一家店都是拉普兰本地企业。 有的可以寄到家，有的需要到店，每个链接都通向企业自己的网站。",
+      "ko": "기념품, 사미 공예품, 목각, 그리고 오로라 테마 상품. Rovaniemi. 라플란드 공예품을 직접 살 수 있는 가게를 소개합니다.",
       "fr": "Souvenirs, artisanat sami, sculptures sur bois et produits sur le thème de l'aurore boréale. Rovaniemi.",
       "it": "Souvenir, artigianato sami, sculture in legno e prodotti a tema aurora boreale. Rovaniemi.",
       "nl": "Souvenirs, Sami-ambacht, houtsnijwerk en producten met noorderlicht-thema. Rovaniemi.",
@@ -11220,11 +11220,11 @@
       "en": "Handcrafted reindeer-antler products in their own workshop, free engraving. On the Arctic Circle. Rovaniemi, Joulupukin Pajakylä.",
       "fi": "Käsintehtyjä poronsarvituotteita omassa pajassa, ilmainen kaiverrus. Napapiirillä. Rovaniemi, Joulupukin Pajakylä.",
       "de": "Handgefertigte Produkte aus Rentiergeweih in eigener Werkstatt. Kostenfreie Gravur. Polarkreis. Rovaniemi, Joulupukin Pajakylä.",
-      "ja": "自社工房で手作りするトナカイの角の製品。刻印サービス無料。北極圏。 ロヴァニエミ, Joulupukin Pajakylä. ラップランドの工芸品を買える店を、店ごとに。",
+      "ja": "自社工房で手作りするトナカイの角の製品。刻印サービス無料。北極圏。 ロヴァニエミ, Joulupukin Pajakylä. ラップランドの工芸品が買えるお店を紹介します。",
       "es": "Productos de asta de reno hechos a mano en su propio taller. Grabado gratuito. Círculo Polar Ártico. Rovaniemi, Joulupukin Pajakylä.",
       "pt-BR": "Produtos de chifre de rena feitos à mão no próprio ateliê. Gravação gratuita. Círculo Polar Ártico. Rovaniemi, Joulupukin Pajakylä.",
-      "zh-CN": "在自家工作坊手工制作的驯鹿角制品。免费刻字。北极圈。 Rovaniemi, Joulupukin Pajakylä. 在店里买到拉普兰手工艺品。",
-      "ko": "자체 공방에서 손으로 만드는 순록 뿔 제품. 각인 무료. 북극권. Rovaniemi, Joulupukin Pajakylä. 라플란드 공예품을 사는 곳, 가게에서 직접.",
+      "zh-CN": "在自家工作坊手工制作的驯鹿角制品。免费刻字。北极圈。 Rovaniemi, Joulupukin Pajakylä. 在这些店里可以买到拉普兰手工艺品。",
+      "ko": "자체 공방에서 손으로 만드는 순록 뿔 제품. 각인 무료. 북극권. Rovaniemi, Joulupukin Pajakylä. 라플란드 공예품을 직접 살 수 있는 가게를 소개합니다.",
       "fr": "Produits en bois de renne faits main dans leur propre atelier. Gravure offerte. Cercle polaire arctique. Rovaniemi, Joulupukin Pajakylä.",
       "it": "Prodotti in corno di renna fatti a mano nel proprio laboratorio. Incisione gratuita. Circolo Polare Artico. Rovaniemi, Joulupukin Pajakylä.",
       "nl": "Met de hand gemaakte producten van rendiergewei in eigen werkplaats. Gratis graveren. Poolcirkel. Rovaniemi, Joulupukin Pajakylä.",
@@ -11256,7 +11256,7 @@
       "ja": "サンタクロース村最大のお土産ショップ：ラップランド製品、ジュエリー、お菓子、認定証。 ロヴァニエミ, Joulupukin Pajakylä.",
       "es": "La mayor tienda de recuerdos del Pueblo de Papá Noel: productos de Laponia, joyas, golosinas y certificados. Rovaniemi, Joulupukin Pajakylä.",
       "pt-BR": "A maior loja de lembranças da Vila do Papai Noel: produtos da Lapônia, joias, guloseimas e certificados. Rovaniemi, Joulupukin Pajakylä.",
-      "zh-CN": "圣诞老人村最大的纪念品商店：拉普兰商品、饰品、美食与证书。 Rovaniemi, Joulupukin Pajakylä. 在店里买到拉普兰手工艺品。",
+      "zh-CN": "圣诞老人村最大的纪念品商店：拉普兰商品、饰品、美食与证书。 Rovaniemi, Joulupukin Pajakylä. 在这些店里可以买到拉普兰手工艺品。",
       "ko": "산타클로스 마을 최대의 기념품점: 라플란드 상품, 장신구, 별미, 인증서. Rovaniemi, Joulupukin Pajakylä.",
       "fr": "La plus grande boutique de souvenirs du village du Père Noël : produits de Laponie, bijoux, gourmandises et certificats. Rovaniemi, Joulupukin Pajakylä.",
       "it": "Il più grande negozio di souvenir del Villaggio di Babbo Natale: prodotti della Lapponia, gioielli, dolci e certificati. Rovaniemi, Joulupukin Pajakylä.",
@@ -11286,11 +11286,11 @@
       "en": "Arctic art and design at the Korundi cultural centre. Unique gifts and high-end products. Rovaniemi.",
       "fi": "Arktista taidetta ja designia Korundi-kulttuuritalossa. Uniikkeja lahjoja ja korkeatasoisia tuotteita. Rovaniemi.",
       "de": "Arktische Kunst und Design im Kulturhaus Korundi. Einzigartige Geschenke und hochwertige Produkte. Rovaniemi.",
-      "ja": "Korundi文化センターで北極のアートとデザインを。世界に一つの贈り物と上質な商品。 ロヴァニエミ. ラップランドの工芸品を買える店を、店ごとに。",
+      "ja": "Korundi文化センターで北極のアートとデザインを。世界に一つの贈り物と上質な商品。 ロヴァニエミ. ラップランドの工芸品が買えるお店を紹介します。",
       "es": "Arte y diseño árticos en el centro cultural Korundi. Regalos únicos y productos de alta gama. Rovaniemi.",
       "pt-BR": "Arte e design árticos no centro cultural Korundi. Presentes únicos e produtos de alto padrão. Rovaniemi.",
-      "zh-CN": "在 Korundi 文化中心欣赏并选购北极艺术与设计。独特礼物与高端商品。 Rovaniemi. 在店里买到拉普兰手工艺品。 本页每一家店都是拉普兰本地企业。",
-      "ko": "Korundi 문화 센터의 북극 예술과 디자인. 독특한 선물과 고급 상품. Rovaniemi. 라플란드 공예품을 사는 곳, 가게에서 직접.",
+      "zh-CN": "在 Korundi 文化中心欣赏并选购北极艺术与设计。独特礼物与高端商品。 Rovaniemi. 在这些店里可以买到拉普兰手工艺品。 本页每一家店都是拉普兰本地企业。",
+      "ko": "Korundi 문화 센터의 북극 예술과 디자인. 독특한 선물과 고급 상품. Rovaniemi. 라플란드 공예품을 직접 살 수 있는 가게를 소개합니다.",
       "fr": "Art et design arctiques au centre culturel Korundi. Cadeaux uniques et produits haut de gamme. Rovaniemi.",
       "it": "Arte e design artici al centro culturale Korundi. Regali unici e prodotti di alta gamma. Rovaniemi.",
       "nl": "Arctische kunst en design in het culturele centrum Korundi. Unieke geschenken en topproducten. Rovaniemi.",
@@ -11352,11 +11352,11 @@
       "en": "Gold jewellery, real gold and minerals from the heart of Lapland's gold-panning tradition. Sodankylä, Tankavaara.",
       "fi": "Kultakoruja, aitoa kultaa ja mineraaleja Lapin kullankaivuuperinteen keskuksesta. Sodankylä, Tankavaara.",
       "de": "Goldschmuck, echtes Gold und Mineralien aus dem Zentrum der lappländischen Goldwaschtradition. Sodankylä, Tankavaara.",
-      "ja": "ラップランドの砂金採取の伝統の中心地から、金のジュエリー、本物の金、鉱物をお届け。 ソダンキュラ, Tankavaara. ラップランドの工芸品を買える店を、店ごとに。",
+      "ja": "ラップランドの砂金採取の伝統の中心地から、金のジュエリー、本物の金、鉱物をお届け。 ソダンキュラ, Tankavaara. ラップランドの工芸品が買えるお店を紹介します。",
       "es": "Joyas de oro, oro auténtico y minerales desde el corazón de la tradición de búsqueda de oro de Laponia. Sodankylä, Tankavaara.",
       "pt-BR": "Joias de ouro, ouro de verdade e minerais do coração da tradição de garimpo de ouro da Lapônia. Sodankylä, Tankavaara.",
-      "zh-CN": "来自拉普兰淘金传统中心的金饰、真金与矿石。 Sodankylä, Tankavaara. 在店里买到拉普兰手工艺品。 本页每一家店都是拉普兰本地企业。",
-      "ko": "라플란드 사금 채취 전통의 중심지에서 만드는 금 장신구, 진짜 금과 광물. Sodankylä, Tankavaara. 라플란드 공예품을 사는 곳, 가게에서 직접.",
+      "zh-CN": "来自拉普兰淘金传统中心的金饰、真金与矿石。 Sodankylä, Tankavaara. 在这些店里可以买到拉普兰手工艺品。 本页每一家店都是拉普兰本地企业。",
+      "ko": "라플란드 사금 채취 전통의 중심지에서 만드는 금 장신구, 진짜 금과 광물. Sodankylä, Tankavaara. 라플란드 공예품을 직접 살 수 있는 가게를 소개합니다.",
       "fr": "Bijoux en or, or véritable et minéraux issus du cœur de la tradition d'orpaillage de Laponie. Sodankylä, Tankavaara.",
       "it": "Gioielli in oro, oro vero e minerali dal cuore della tradizione della ricerca dell'oro in Lapponia. Sodankylä, Tankavaara.",
       "nl": "Gouden sieraden, echt goud en mineralen uit het hart van de Laplandse goudwastraditie. Sodankylä, Tankavaara.",
@@ -11385,7 +11385,7 @@
       "en": "A gift and souvenir shop at the Äkäslompolo crossroads, the largest of its kind in Ylläs. Founded in 1970. Ylläs, Äkäslompolo.",
       "fi": "Lahjatavaroiden ja tuliaisten erikoisliike Äkäslompolon risteyksessä, lajissaan Ylläksen suurin. Perustettu 1970. Ylläs, Äkäslompolo.",
       "de": "Fachgeschäft für Geschenke und Mitbringsel an der Kreuzung von Äkäslompolo, das größte seiner Art in Ylläs. 1970 gegründet. Ylläs, Äkäslompolo.",
-      "ja": "アカスロンポロの交差点にあるギフト・土産の専門店。ユッラス最大規模で、1970年創業です。 ユッラス, Äkäslompolo. ラップランドの工芸品を買える店を、店ごとに。",
+      "ja": "アカスロンポロの交差点にあるギフト・土産の専門店。ユッラス最大規模で、1970年創業です。 ユッラス, Äkäslompolo. ラップランドの工芸品が買えるお店を紹介します。",
       "es": "Tienda de regalos y recuerdos en el cruce de Äkäslompolo, la mayor de su tipo en Ylläs. Fundada en 1970. Ylläs, Äkäslompolo.",
       "pt-BR": "Loja de presentes e lembranças no cruzamento de Äkäslompolo, a maior do gênero em Ylläs. Fundada em 1970. Ylläs, Äkäslompolo.",
       "zh-CN": "位于 Äkäslompolo 十字路口的礼品与纪念品专门店，是 Ylläs 同类中最大的一家。1970 年创立。 Ylläs, Äkäslompolo.",
@@ -11421,7 +11421,7 @@
       "ja": "サーリセルカのショッピングセンターにある土産・ラップランドの味覚・テキスタイルの店。自家製ベリー加工品（ジャム、ゼリー、ソース、ジュース）も扱います。 サーリセルカ.",
       "es": "Recuerdos, delicias de Laponia y textiles en el centro comercial de Saariselkä. Productos propios de bayas: mermeladas, jaleas, salsas y zumos. Saariselkä.",
       "pt-BR": "Lembranças, iguarias da Lapônia e têxteis no centro comercial de Saariselkä. Produtos próprios de frutas silvestres: geleias, molhos e sucos. Saariselkä.",
-      "zh-CN": "位于 Saariselkä 购物中心的纪念品、拉普兰美味与纺织品商店。自制浆果制品：果酱、果冻、酱汁与果汁。 Saariselkä. 在店里买到拉普兰手工艺品。",
+      "zh-CN": "位于 Saariselkä 购物中心的纪念品、拉普兰美味与纺织品商店。自制浆果制品：果酱、果冻、酱汁与果汁。 Saariselkä. 在这些店里可以买到拉普兰手工艺品。",
       "ko": "사리셀카 쇼핑센터에 있는 기념품·라플란드 먹거리·직물 매장입니다. 잼, 젤리, 소스, 주스 등 자체 베리 가공품도 있습니다. Saariselkä.",
       "fr": "Souvenirs, spécialités de Laponie et textiles dans le centre commercial de Saariselkä. Produits maison à base de baies : confitures, gelées, sauces et jus.",
       "it": "Souvenir, specialità della Lapponia e tessuti nel centro commerciale di Saariselkä. Prodotti propri ai frutti di bosco: marmellate, gelatine, salse e succhi.",
@@ -11451,10 +11451,10 @@
       "en": "A clothing shop in Enontekiö stocking Anar, Nanso, Rukka and Luhta, alongside jewellery and prints. Enontekiö.",
       "fi": "Vaatekauppa Enontekiöllä: Anar, Nanso, Rukka ja Luhta. Valikoimassa myös koruja ja printtejä. Enontekiö.",
       "de": "Bekleidungsgeschäft in Enontekiö mit Anar, Nanso, Rukka und Luhta, dazu Schmuck und Drucke. Enontekiö.",
-      "ja": "エノンテキオの衣料品店。Anar、Nanso、Rukka、Luhtaに加え、ジュエリーやプリント作品も扱います。 エノンテキオ. ラップランドの工芸品を買える店を、店ごとに。",
+      "ja": "エノンテキオの衣料品店。Anar、Nanso、Rukka、Luhtaに加え、ジュエリーやプリント作品も扱います。 エノンテキオ. ラップランドの工芸品が買えるお店を紹介します。",
       "es": "Tienda de ropa en Enontekiö con Anar, Nanso, Rukka y Luhta, además de joyas y láminas. Enontekiö.",
       "pt-BR": "Loja de roupas em Enontekiö com Anar, Nanso, Rukka e Luhta, além de joias e estampas. Enontekiö.",
-      "zh-CN": "Enontekiö 的服装店，经营 Anar、Nanso、Rukka 与 Luhta，另有饰品与版画。 Enontekiö. 在店里买到拉普兰手工艺品。",
+      "zh-CN": "Enontekiö 的服装店，经营 Anar、Nanso、Rukka 与 Luhta，另有饰品与版画。 Enontekiö. 在这些店里可以买到拉普兰手工艺品。",
       "ko": "에논테키외의 의류 매장으로 Anar, Nanso, Rukka, Luhta를 갖추고 있으며 장신구와 프린트 작품도 취급합니다. Enontekiö.",
       "fr": "Magasin de vêtements à Enontekiö proposant Anar, Nanso, Rukka et Luhta, ainsi que des bijoux et des impressions. Enontekiö.",
       "it": "Negozio di abbigliamento a Enontekiö con Anar, Nanso, Rukka e Luhta, oltre a gioielli e stampe. Enontekiö.",
@@ -11520,7 +11520,7 @@
       "ja": "レヴィ中心部にあるLappituoteの店舗。土産、ジビエとベリーの保存食、トナカイの角、プーッコナイフ、ククサを扱います。 レヴィ, Sirkka.",
       "es": "Tienda de Lappituote en el centro de Levi: recuerdos, conservas de caza y bayas, asta de reno, cuchillos puukko y tazas kuksa. Levi, Sirkka.",
       "pt-BR": "Loja da Lappituote no centro de Levi: lembranças, conservas de caça e frutas silvestres, chifre de rena, facas puukko e canecas kuksa. Levi, Sirkka.",
-      "zh-CN": "Lappituote 位于 Levi 市中心的门店：纪念品、野味与浆果罐头、驯鹿角制品、芬兰传统刀与木杯。 Levi, Sirkka. 在店里买到拉普兰手工艺品。",
+      "zh-CN": "Lappituote 位于 Levi 市中心的门店：纪念品、野味与浆果罐头、驯鹿角制品、芬兰传统刀与木杯。 Levi, Sirkka. 在这些店里可以买到拉普兰手工艺品。",
       "ko": "레비 중심가에 있는 Lappituote 매장입니다. 기념품, 사냥고기와 베리 저장식품, 순록 뿔 제품, 푸코 칼, 쿡사 컵을 취급합니다. Levi, Sirkka.",
       "fr": "Magasin Lappituote au centre de Levi : souvenirs, conserves de gibier et de baies, bois de renne, couteaux puukko et tasses kuksa. Levi, Sirkka.",
       "it": "Negozio Lappituote nel centro di Levi: souvenir, conserve di selvaggina e frutti di bosco, corno di renna, coltelli puukko e tazze kuksa. Levi, Sirkka.",
@@ -11550,10 +11550,10 @@
       "en": "Handmade by Juha Reinola from genuine northern materials: reindeer antler, curly birch, kelo pine, reindeer leather and birch bark. Utsjoki.",
       "fi": "Juha Reinolan käsin tekemiä tuotteita aidoista pohjoisen raaka-aineista: poronsarvea, visakoivua, kelopuuta, poronnahkaa ja tuohta. Utsjoki.",
       "de": "Von Juha Reinola handgefertigt aus echten Materialien des Nordens: Rentiergeweih, Maserbirke, Kelo-Kiefer, Rentierleder und Birkenrinde. Utsjoki.",
-      "ja": "ユハ・レイノラが北欧の本物の素材から手作りする品々。トナカイの角、カーリーバーチ、ケロ材、トナカイ革、白樺の樹皮を使用。 ウツヨキ. ラップランドの工芸品を買える店を、店ごとに。",
+      "ja": "ユハ・レイノラが北欧の本物の素材から手作りする品々。トナカイの角、カーリーバーチ、ケロ材、トナカイ革、白樺の樹皮を使用。 ウツヨキ. ラップランドの工芸品が買えるお店を紹介します。",
       "es": "Hecho a mano por Juha Reinola con materiales auténticos del norte: asta de reno, abedul rizado, pino kelo, cuero de reno y corteza de abedul. Utsjoki.",
       "pt-BR": "Feito à mão por Juha Reinola com materiais autênticos do norte: chifre de rena, bétula encaracolada, pinho kelo, couro de rena e casca de bétula. Utsjoki.",
-      "zh-CN": "由 Juha Reinola 用北方的天然材料手工制作：驯鹿角、卷纹桦木、枯立松、驯鹿皮与桦树皮。 Utsjoki. 在店里买到拉普兰手工艺品。",
+      "zh-CN": "由 Juha Reinola 用北方的天然材料手工制作：驯鹿角、卷纹桦木、枯立松、驯鹿皮与桦树皮。 Utsjoki. 在这些店里可以买到拉普兰手工艺品。",
       "ko": "유하 레이놀라가 북방의 진짜 재료로 손수 만듭니다. 순록 뿔, 컬리 자작나무, 켈로 소나무, 순록 가죽, 자작나무 껍질을 씁니다. Utsjoki.",
       "fr": "Fait main par Juha Reinola à partir de matériaux authentiques du Nord : bois de renne, bouleau ronceux, pin kelo, cuir de renne et écorce de bouleau. Utsjoki.",
       "it": "Fatto a mano da Juha Reinola con materiali autentici del nord: corno di renna, betulla riccia, pino kelo, pelle di renna e corteccia di betulla. Utsjoki.",

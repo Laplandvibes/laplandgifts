@@ -832,7 +832,7 @@ export const PRODUCT_COPY_ES: ProductCopyMap = {
   'aurora-tour-kilpisjarvi': {
     name: 'Auroras boreales en moto de nieve para dos, Kilpisjärvi',
     description:
-      'Kilpisjärvi es conocido por su cielo nocturno excepcionalmente limpio. Un corto trayecto en moto de nieve os lleva a un lugar donde observar las auroras en plena calma natural, con bebidas calientes contra el frío. Por la noche de 20.00 a 23.00, con reserva meteorológica.',
+      'Kilpisjärvi es conocido por su cielo nocturno excepcionalmente limpio. Un corto trayecto en moto de nieve les lleva a un lugar donde observar las auroras en plena calma natural, con bebidas calientes contra el frío. Por la noche de 20.00 a 23.00, con reserva meteorológica.',
     specs: [
       'Excursión guiada de auroras boreales para dos, unos 15 km en moto de nieve, bebidas calientes incluidas',
       '3 horas, de 20.00 a 23.00',
@@ -934,7 +934,7 @@ export const PRODUCT_COPY_ES: ProductCopyMap = {
   'fell-ice-fishing-kilpisjarvi': {
     name: 'Pesca en el hielo en las montañas para dos, Kilpisjärvi',
     description:
-      'Un guía os lleva en moto de nieve a las montañas cerca de Kilpisjärvi, unos 15 km en total, donde se pesca por un agujero en el hielo sentados sobre una piel de reno. Pueden picar salvelinos o truchas, y el equipo de pesca está incluido. La salida es de 11:15 a 14:15 h.',
+      'Un guía les lleva en moto de nieve a las montañas cerca de Kilpisjärvi, unos 15 km en total, donde se pesca por un agujero en el hielo sentados sobre una piel de reno. Pueden picar salvelinos o truchas, y el equipo de pesca está incluido. La salida es de 11:15 a 14:15 h.',
     specs: [
       'Excursión guiada de unos 15 km para dos, ropa de moto de nieve (mono, botas, casco), equipo de pesca, zumo caliente y un dulce, IVA y seguros',
       'Unas 3 horas',

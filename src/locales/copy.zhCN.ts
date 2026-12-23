@@ -48,7 +48,7 @@ const zhCN: ChromeCopy = {
   },
   productGrid: {
     h2: '即将上市',
-    sub: '我们的首个系列正在从拉普兰最出色的手艺人中甄选。有新品时，简报会告诉你。',
+    sub: '我们的首个系列正在从拉普兰最出色的手艺人中甄选。有新品时，简报会告诉您。',
     priceTbd: '价格待定',
     notifyMe: '通知我',
     notifyAria: (name) => `${name} 上架时通知我`,
