@@ -6,7 +6,7 @@ import { COPY } from '../locales/copy'
 import { SHOP_COPY } from '../locales/shopCopy'
 import { productName } from '../locales/productCopy'
 import { imgSrcSet } from '../lib/img'
-import { hintaTuore } from '../lib/hinnanTuoreus'
+import { onLoppu, hintaNakyy, loppuViimeiseksi } from '../lib/saatavuus'
 import { Nuoli, OsionOtsikko, taustat } from './evOsat'
 
 /**
@@ -75,10 +75,11 @@ function GiftGuide() {
             const occasion = t.occasions[i]
             if (!occasion) return null
             /* Etusivulla neljä ensimmäistä ehdotusta, sivulla kaikki kuusi. */
-            const picks = productsForOccasion(i).slice(0, 4)
+            // Loppunut kaupasta (lib/saatavuus) vain, jos saatavilla olevia ei ole neljää: tilaisuudella on kuusi ehdotusta.
+            const picks = loppuViimeiseksi(productsForOccasion(i)).slice(0, 4)
             if (picks.length === 0) return null
-            // Haarukka ja korttien hinnat vain tuoreista hinnoista (lib/hinnanTuoreus).
-            const priceList = picks.filter((p) => hintaTuore(p.priceCheckedAt)).map((p) => p.priceFrom)
+            // Haarukka ja korttien hinnat vain tuoreista hinnoista saatavilla olevilta (lib/hinnanTuoreus, lib/saatavuus).
+            const priceList = picks.filter((p) => hintaNakyy(p)).map((p) => p.priceFrom)
             const cur = picks[0].currency
             return (
               <li key={occasion.name} className="ev-paneeli lg-tilaisuus">
@@ -95,9 +96,9 @@ function GiftGuide() {
                   {picks.map((p) => (
                     <li key={p.slug} className="min-w-0">
                       <Link to={to(`/product/${p.slug}`)}>
-                        <img src={`/images/${p.image}.webp`} srcSet={imgSrcSet(p.image, 'webp')} sizes="(min-width: 768px) 20vw, 42vw" alt="" loading="lazy" decoding="async" width={640} height={640} />
+                        <img src={`/images/${p.image}.webp`} srcSet={imgSrcSet(p.image, 'webp')} sizes="(min-width: 768px) 20vw, 42vw" alt="" loading="lazy" decoding="async" width={640} height={640} className={onLoppu(p) ? 'opacity-50 grayscale' : undefined} />
                         <span className="lg-osuma-nimi">{productName(p, lang)}</span>
-                        {hintaTuore(p.priceCheckedAt) && <span className="lg-osuma-hinta">{money(p.priceFrom, p.currency, lang)}</span>}
+                        {onLoppu(p) ? <span className="lg-osuma-hinta">{s.product.outOfStock}</span> : hintaNakyy(p) && <span className="lg-osuma-hinta">{money(p.priceFrom, p.currency, lang)}</span>}
                       </Link>
                     </li>
                   ))}

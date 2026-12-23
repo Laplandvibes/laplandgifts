@@ -8,7 +8,7 @@ import { VALITTAVAT_MAAT } from '../data/shipping'
 import type { CategoryId } from '../data/types'
 import { useShippingCountry } from '../context/ShippingCountry'
 import { useLang, useLocalePath } from '../i18n/useLang'
-import { hintaTuore } from '../lib/hinnanTuoreus'
+import { hintaNakyy, onLoppu } from '../lib/saatavuus'
 import { imgSrcSet } from '../lib/img'
 import { LAHJAHAKU_COPY } from '../locales/lahjahakuCopy'
 import { productName } from '../locales/productCopy'
@@ -47,7 +47,7 @@ export default function Hero() {
   const euro = (n: number, desimaalit = 0) =>
     new Intl.NumberFormat(lang, { style: 'currency', currency: 'EUR', minimumFractionDigits: desimaalit, maximumFractionDigits: desimaalit }).format(n)
   // Hintarajaa ei tarjota, jos yhtään tuoretta hintaa ei ole: silloin mikään raja ei osuisi.
-  const hintoja = lahjahaku({ category, max: 0, country: '' }).some((p) => hintaTuore(p.priceCheckedAt))
+  const hintoja = lahjahaku({ category, max: 0, country: '' }).some((p) => hintaNakyy(p))
   const slug = categoryById(category).slug
   const nappi =
     osumat.length === 0
@@ -126,9 +126,9 @@ export default function Hero() {
               {osumat.slice(0, 3).map((p) => (
                 <li key={p.slug}>
                   <Link to={to(`/product/${p.slug}`)}>
-                    <img src={`/images/${p.image}.webp`} srcSet={imgSrcSet(p.image, 'webp')} sizes="(min-width: 640px) 150px, 30vw" alt="" width={320} height={320} loading="lazy" decoding="async" />
+                    <img src={`/images/${p.image}.webp`} srcSet={imgSrcSet(p.image, 'webp')} sizes="(min-width: 640px) 150px, 30vw" alt="" width={320} height={320} loading="lazy" decoding="async" className={onLoppu(p) ? 'opacity-50 grayscale' : undefined} />
                     <span className="lg-osuma-nimi">{productName(p, lang)}</span>
-                    {hintaTuore(p.priceCheckedAt) && <span className="lg-osuma-hinta">{euro(p.priceFrom, Number.isInteger(p.priceFrom) ? 0 : 2)}</span>}
+                    {onLoppu(p) ? <span className="lg-osuma-hinta">{s.product.outOfStock}</span> : hintaNakyy(p) && <span className="lg-osuma-hinta">{euro(p.priceFrom, Number.isInteger(p.priceFrom) ? 0 : 2)}</span>}
                   </Link>
                 </li>
               ))}

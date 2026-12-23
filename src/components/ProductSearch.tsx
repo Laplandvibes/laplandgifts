@@ -2,6 +2,7 @@ import { useEffect, useId, useMemo, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { Search, X } from 'lucide-react'
 import { PRODUCTS } from '../data/products'
+import { onLoppu } from '../lib/saatavuus'
 import { CATEGORIES } from '../data/categories'
 import { useLang, useLocalePath } from '../i18n/useLang'
 import { SHOP_COPY } from '../locales/shopCopy'
@@ -68,6 +69,7 @@ export default function ProductSearch({
           catLabel: catNames[p.category],
           catSlug: cat?.slug ?? '/',
           haystack: `${name} ${p.brand} ${catNames[p.category]}`.toLowerCase(),
+          loppu: onLoppu(p) ? 1 : 0,
         }
       }),
     [lang, catNames],
@@ -81,7 +83,8 @@ export default function ProductSearch({
     const scored = index
       .filter((it) => it.haystack.includes(term))
       .map((it) => ({ it, lead: new RegExp(`\\b${term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`).test(it.haystack) ? 0 : 1 }))
-      .sort((a, b) => a.lead - b.lead)
+      // Loppunut kaupasta (lib/saatavuus) saman osuvuuden saatavilla olevien perään: se löytyy yhä nimellä.
+      .sort((a, b) => a.lead - b.lead || a.it.loppu - b.it.loppu)
     return scored.slice(0, MAX_HITS).map((s) => s.it)
   }, [q, index])
 

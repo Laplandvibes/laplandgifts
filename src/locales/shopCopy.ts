@@ -97,6 +97,12 @@ export interface ShopCopy {
      * tapahtuu vasta kumppanin kaupassa tuotesivun kautta.
      */
     viewProduct: string
+    /** Loppunut kaupasta (lib/saatavuus, Vesa 26.11.2026): kortin merkki, kortin kehote, tuotesivun laatikko ja saman hyllyn rivi. */
+    outOfStock: string
+    seeAlternatives: string
+    outOfStockH2: string
+    outOfStockNote: (date: string, partner: string) => string
+    sameShelf: string
     /**
      * Tuotetieto-osio. Renderöityy vain jos tuotteella on `details`.
      *
@@ -343,6 +349,11 @@ const en: ShopCopy = {
     related: 'More from this category',
     backToCategory: 'Back to category',
     viewProduct: 'View product',
+    outOfStock: 'Out of stock',
+    seeAlternatives: 'See alternatives',
+    outOfStockH2: 'Out of stock at the partner shop',
+    outOfStockNote: (date, partner) => `This item has been out of stock at the partner shop (${partner}) since ${date}. We check availability every week.`,
+    sameShelf: 'In stock on the same shelf',
     detailsH2: 'Product details',
     specLabels: {
       material: 'Material',
@@ -508,6 +519,11 @@ const fi: ShopCopy = {
     related: 'Lisää tästä kategoriasta',
     backToCategory: 'Takaisin kategoriaan',
     viewProduct: 'Katso tuote',
+    outOfStock: 'Loppu kaupasta',
+    seeAlternatives: 'Katso vaihtoehdot',
+    outOfStockH2: 'Loppu kumppanin kaupasta',
+    outOfStockNote: (date, partner) => `Tuote on ollut loppu kumppanin (${partner}) kaupasta ${date} lähtien. Tarkistamme saatavuuden joka viikko.`,
+    sameShelf: 'Saatavilla samalta hyllyltä',
     detailsH2: 'Tuotetiedot',
     specLabels: {
       material: 'Materiaali',
@@ -706,6 +722,11 @@ const de: ShopCopy = over({
     related: 'Mehr aus dieser Kategorie',
     backToCategory: 'Zurück zur Kategorie',
     viewProduct: 'Produkt ansehen',
+    outOfStock: 'Ausverkauft',
+    seeAlternatives: 'Alternativen',
+    outOfStockH2: 'Im Partnershop ausverkauft',
+    outOfStockNote: (date, partner) => `Dieser Artikel ist seit dem ${date} im Partnershop ${partner} ausverkauft. Wir prüfen die Verfügbarkeit wöchentlich.`,
+    sameShelf: 'Im selben Regal verfügbar',
     detailsH2: 'Produktdaten',
     specLabels: {
       material: 'Material',
@@ -871,6 +892,11 @@ const sv: ShopCopy = over({
     related: 'Mer i den här kategorin',
     backToCategory: 'Tillbaka till kategorin',
     viewProduct: 'Visa produkt',
+    outOfStock: 'Slut i lager',
+    seeAlternatives: 'Visa alternativ',
+    outOfStockH2: 'Slut i partnerbutiken',
+    outOfStockNote: (date, partner) => `Produkten har varit slut i partnerbutiken ${partner} sedan den ${date}. Vi kontrollerar lagerstatus varje vecka.`,
+    sameShelf: 'I lager på samma hylla',
     detailsH2: 'Produktuppgifter',
     specLabels: {
       material: 'Material',
@@ -1037,6 +1063,11 @@ const fr: ShopCopy = over({
     related: 'Plus dans cette catégorie',
     backToCategory: 'Retour à la catégorie',
     viewProduct: 'Voir le produit',
+    outOfStock: 'Rupture de stock',
+    seeAlternatives: 'Autres idées',
+    outOfStockH2: 'Rupture de stock chez le marchand',
+    outOfStockNote: (date, partner) => `Ce produit est en rupture de stock chez notre partenaire ${partner} depuis le ${date}. Nous vérifions la disponibilité chaque semaine.`,
+    sameShelf: 'En stock dans le même rayon',
     detailsH2: 'Informations produit',
     specLabels: {
       material: 'Matière',
@@ -1202,6 +1233,11 @@ const es: ShopCopy = over({
     related: 'Más de esta categoría',
     backToCategory: 'Volver a la categoría',
     viewProduct: 'Ver producto',
+    outOfStock: 'Agotado',
+    seeAlternatives: 'Ver alternativas',
+    outOfStockH2: 'Agotado en la tienda asociada',
+    outOfStockNote: (date, partner) => `Este producto está agotado en la tienda asociada ${partner} desde el ${date}. Revisamos la disponibilidad cada semana.`,
+    sameShelf: 'Disponibles en la misma sección',
     detailsH2: 'Información del producto',
     specLabels: {
       material: 'Material',
@@ -1367,6 +1403,11 @@ const it: ShopCopy = over({
     related: 'Altro da questa categoria',
     backToCategory: 'Torna alla categoria',
     viewProduct: 'Vedi il prodotto',
+    outOfStock: 'Esaurito',
+    seeAlternatives: 'Vedi alternative',
+    outOfStockH2: 'Al momento esaurito nel negozio partner',
+    outOfStockNote: (date, partner) => `Il prodotto risulta esaurito nel negozio partner ${partner} dal giorno ${date}. Controlliamo la disponibilità ogni settimana.`,
+    sameShelf: 'Disponibili nello stesso reparto',
     detailsH2: 'Informazioni sul prodotto',
     specLabels: {
       material: 'Materiale',
@@ -1532,6 +1573,11 @@ const nl: ShopCopy = over({
     related: 'Meer uit deze categorie',
     backToCategory: 'Terug naar de categorie',
     viewProduct: 'Bekijk product',
+    outOfStock: 'Uitverkocht',
+    seeAlternatives: 'Alternatieven',
+    outOfStockH2: 'Uitverkocht bij de partnerwinkel',
+    outOfStockNote: (date, partner) => `Dit product is sinds ${date} uitverkocht bij de partnerwinkel ${partner}. We controleren de beschikbaarheid elke week.`,
+    sameShelf: 'Wel op voorraad in hetzelfde schap',
     detailsH2: 'Productgegevens',
     specLabels: {
       material: 'Materiaal',
@@ -1697,6 +1743,11 @@ const ptBR: ShopCopy = over({
     related: 'Mais desta categoria',
     backToCategory: 'Voltar para a categoria',
     viewProduct: 'Ver produto',
+    outOfStock: 'Esgotado',
+    seeAlternatives: 'Ver alternativas',
+    outOfStockH2: 'Esgotado no momento na loja parceira',
+    outOfStockNote: (date, partner) => `Este produto está esgotado na loja parceira ${partner} desde ${date}. Verificamos a disponibilidade toda semana.`,
+    sameShelf: 'Disponíveis na mesma seção',
     detailsH2: 'Informações do produto',
     specLabels: {
       material: 'Material',
@@ -1862,6 +1913,11 @@ const ja: ShopCopy = over({
     related: 'このカテゴリーの他の商品',
     backToCategory: 'カテゴリーに戻る',
     viewProduct: '商品を見る',
+    outOfStock: '品切れ',
+    seeAlternatives: '代替品を見る',
+    outOfStockH2: 'パートナーショップで品切れ中',
+    outOfStockNote: (date, partner) => `この商品は${date}から、パートナーショップ（${partner}）で品切れになっています。在庫は毎週確認しています。`,
+    sameShelf: '同じコーナーで在庫のある商品',
     detailsH2: '商品情報',
     specLabels: {
       material: '素材',
@@ -2027,6 +2083,11 @@ const zhCN: ShopCopy = over({
     related: '这个分类的更多商品',
     backToCategory: '返回分类',
     viewProduct: '查看商品',
+    outOfStock: '缺货',
+    seeAlternatives: '查看替代商品',
+    outOfStockH2: '合作商店已缺货',
+    outOfStockNote: (date, partner) => `自${date}起，该商品在合作商店（${partner}）处于缺货状态。我们每周核对一次库存。`,
+    sameShelf: '同类有货商品',
     detailsH2: '商品信息',
     specLabels: {
       material: '材质',
@@ -2192,6 +2253,11 @@ const ko: ShopCopy = over({
     related: '이 카테고리의 다른 상품',
     backToCategory: '카테고리로 돌아가기',
     viewProduct: '상품 보기',
+    outOfStock: '품절',
+    seeAlternatives: '대체 상품 보기',
+    outOfStockH2: '파트너 상점에서 품절',
+    outOfStockNote: (date, partner) => `이 상품은 ${date}부터 파트너 상점(${partner})에서 품절 상태입니다. 재고는 매주 확인합니다.`,
+    sameShelf: '같은 코너에서 구매 가능한 상품',
     detailsH2: '상품 정보',
     specLabels: {
       material: '소재',

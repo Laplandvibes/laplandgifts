@@ -1,3 +1,4 @@
+import { loppuViimeiseksi } from '../lib/saatavuus'
 import { Link } from 'react-router-dom'
 import { featuredProducts } from '../data/products'
 import { PARTNERS } from '../data/partners'
@@ -40,14 +41,16 @@ export default function ProductGrid() {
   const s = SHOP_COPY[lang]
   const { country } = useShippingCountry()
   const all = featuredProducts(Number.MAX_SAFE_INTEGER)
-  const products = (
+  const ehdokkaat = (
     country
       ? all.filter((p) => {
           const partner = PARTNERS[p.partnerId]
           return shipsTo(partner.shipsTo, country, mergeExcept(partner.shipsExcept, p.shipsExcept))
         })
       : byShippingBreadth(all)
-  ).slice(0, 8)
+  )
+  // Loppunut kaupasta (lib/saatavuus) pois nostosta, kun saatavilla olevia on tarpeeksi: kahdeksan nostetaan viidestätoista.
+  const products = loppuViimeiseksi(ehdokkaat).slice(0, 8)
   const itemListSchema = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',

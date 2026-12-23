@@ -5,7 +5,7 @@ import { faqItemsFor } from '../components/FAQ'
 import { productBySlug } from '../data/products'
 import { PARTNERS } from '../data/partners'
 import { productName, productDescription } from '../locales/productCopy'
-import { hintaTuore } from '../lib/hinnanTuoreus'
+import { hintaNakyy } from '../lib/saatavuus'
 
 const BASE = 'https://laplandgifts.com'
 
@@ -94,8 +94,9 @@ export default function StructuredData() {
         // 🔴 Kuvaa ei liitetä: tuotesivun kuva on tunnelmakuva, ei kuva juuri
         // tästä tuotteesta (sivu sanoo sen itse). Product.image lupaisi
         // hakukoneelle tuotekuvan, joten kenttä jätetään pois.
-        // Hinta hakukoneelle vain tuoreena (lib/hinnanTuoreus); vanha hinta ei saa näkyä hakutuloksessa.
-        ...(hintaTuore(product.priceCheckedAt) ? { offers: {
+        // Hinta hakukoneelle vain tuoreena ja saatavilla olevalta (lib/hinnanTuoreus, lib/saatavuus): vanha hinta tai
+        // loppunut tuote ei saa näkyä hakutuloksessa ostettavana.
+        ...(hintaNakyy(product) ? { offers: {
           '@type': 'Offer',
           price: String(product.priceFrom),
           // Valuutta luetaan tuotteelta: osa katalogista hinnoittelee punnissa.

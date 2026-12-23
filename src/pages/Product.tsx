@@ -23,7 +23,8 @@ import { SHOP_COPY } from '../locales/shopCopy'
 import NotFound from './NotFound'
 import { productName, productDescription, specValue, specLabel } from '../locales/productCopy'
 import { sidoYhdysmerkki } from '../lib/nimiRivitys'
-import { hintaTuore } from '../lib/hinnanTuoreus'
+import { onLoppu, hintaNakyy, loppuViimeiseksi } from '../lib/saatavuus'
+import { subgroupOf } from '../data/subgroups'
 
 /** Päähakuva: täysleveä kapealla, puoli ruudukkoa lg:stä ylöspäin. */
 const PRODUCT_SIZES = '(min-width: 1024px) 500px, 92vw'
@@ -72,9 +73,67 @@ export default function Product() {
   // laajimmin toimittavat ensin. Lukija on tuotesivulla eli lahella ostoa,
   // ja rivi jossa jokainen kortti sanoo "vain Suomi" on umpikuja.
   const brandProfile = brandByName(product.brand)
-  const related = byShippingBreadth(
-    productsByCategory(product.category).filter((p) => p.slug !== product.slug),
-  ).slice(0, 4)
+  const loppu = onLoppu(product)
+  const muut = productsByCategory(product.category).filter((p) => p.slug !== product.slug)
+  // Loppuneelle tuotteelle SAMAN HYLLYN saatavilla olevat ensin (Jaffan tilalle muut suklaat ja keksit, ei koko
+  // herkkukategoriaa), sitten saman kategorian muut saatavilla olevat. Saatavilla olevan tuotteen rivi on ennallaan,
+  // mutta loppuneet siirtyvät sen perään, joten rivi ei suosittele tuotetta, jota ei voi ostaa.
+  const hylly = subgroupOf(product.slug)
+  const related = loppu
+    ? loppuViimeiseksi([
+        ...byShippingBreadth(muut.filter((p) => subgroupOf(p.slug) === hylly)),
+        ...byShippingBreadth(muut.filter((p) => subgroupOf(p.slug) !== hylly)),
+      ]).slice(0, 4)
+    : loppuViimeiseksi(byShippingBreadth(muut)).slice(0, 4)
+
+  // Tuotetiedot ostonapin alla. Loppuneella tuotteella ne ovat saman hyllyn rivin alla: lukijan seuraava askel on
+  // vaihtoehto, ei loppuneen tuotteen mitat.
+  const tuotetiedot = details ? (
+    <section className="mt-3 border-t border-line pt-6">
+      <h2 className="mb-4 font-heading text-2xl text-gray">{t.product.detailsH2}</h2>
+      <dl className="text-sm">
+        {details.specs.map((spec, i) => (
+          <div
+            key={`${spec.key}-${i}`}
+            className="flex flex-col gap-1 border-b border-line py-3 sm:flex-row sm:gap-4"
+          >
+            <dt className="font-semibold text-gray sm:w-44 sm:shrink-0">
+              {spec.key === 'other' && spec.label
+                ? (specLabel(product, i, lang) ?? pick(spec.label))
+                : t.product.specLabels[
+                    spec.key as keyof typeof t.product.specLabels
+                  ]}
+            </dt>
+            <dd className="min-w-0 break-words text-gray/90">{specValue(product, i, lang)}</dd>
+          </div>
+        ))}
+      </dl>
+
+      {details.ingredients && (
+        <div className="mt-6">
+          <h3 className="font-semibold text-gray">{t.product.ingredientsH3}</h3>
+          <p className="mt-1 break-words text-sm text-gray/90" lang={supplierLang}>
+            {pick(details.ingredients)}
+          </p>
+        </div>
+      )}
+
+      {/* Allergeenit erottuvat muusta tekstistä: ne ovat
+          turvallisuustieto, eivät tuotekuvausta. */}
+      {details.allergens && (
+        <div className="mt-4 rounded-xl border border-amber/40 bg-amber/10 p-4">
+          <h3 className="font-semibold text-gray">{t.product.allergensH3}</h3>
+          <p className="mt-1 break-words text-sm text-gray" lang={supplierLang}>
+            {pick(details.allergens)}
+          </p>
+        </div>
+      )}
+
+      <p className="mt-4 text-xs text-muted">
+        {t.product.detailsSource(partner.name, lukupaiva(details.fetchedAt, lang))}
+      </p>
+    </section>
+  ) : null
 
   return (
     <>
@@ -155,40 +214,52 @@ export default function Product() {
               <h1 className="font-body text-3xl font-semibold leading-tight tracking-normal text-gray md:text-4xl">{sidoYhdysmerkki(name)}</h1>
               <p className="text-lg leading-relaxed text-gray/90">{description}</p>
 
-              <div className="flex flex-wrap items-center gap-3">
-                {/* Hinta on aina kumppanin "alkaen"-hinta omassa valuutassaan,
-                    ei meidän hintamme. Lähde ja lukupäivä ovat heti alla. */}
-                {hintaTuore(product.priceCheckedAt) ? (
-                  <span className="font-heading text-3xl text-gray">
-                    {t.product.priceFrom(product.priceFrom, product.currency)}
-                  </span>
-                ) : null}
-                <ShippingBadge zone={partner.shipsTo} lang={lang} exceptCount={except.length} />
-              </div>
-              {except.length > 0 && (
-                <p className="rounded-xl border border-amber/40 bg-amber/10 p-3 text-sm text-gray">
-                  {t.shipping.exceptNote(countryNames(except, lang))}
-                </p>
-              )}
-              {hintaTuore(product.priceCheckedAt) ? (
-                <p className="text-sm text-muted">
-                  {t.product.priceNote(lukupaiva(product.priceCheckedAt, lang), partner.name)}
-                </p>
-              ) : null}
-              {/* Auditti 13.8.2026: yksikään sivu ei kertonut sisältyykö alv
-                  hintaan tai tuleeko EU:n ulkopuolelle tullia. Teksti on
-                  hinnan vieressä eikä vain käyttöehdoissa, koska siellä
-                  ostopäätös tehdään. */}
-              <p className="text-sm text-muted">{TAX_NOTE[lang]}</p>
+              {loppu ? (
+                // Loppunut kaupasta (lib/saatavuus): ei hintaa eikä ostonappia, jotka veisivät kaupan loppu-sivulle.
+                <section className="rounded-2xl border border-line bg-card p-5">
+                  <h2 className="font-heading text-2xl tracking-wide text-gray">{t.product.outOfStockH2}</h2>
+                  <p className="mt-2 text-sm leading-relaxed text-gray/90">
+                    {t.product.outOfStockNote(lukupaiva(product.outOfStockSince!, lang), partner.name)}
+                  </p>
+                </section>
+              ) : (
+                <>
+                  <div className="flex flex-wrap items-center gap-3">
+                    {/* Hinta on aina kumppanin "alkaen"-hinta omassa valuutassaan,
+                        ei meidän hintamme. Lähde ja lukupäivä ovat heti alla. */}
+                    {hintaNakyy(product) ? (
+                      <span className="font-heading text-3xl text-gray">
+                        {t.product.priceFrom(product.priceFrom, product.currency)}
+                      </span>
+                    ) : null}
+                    <ShippingBadge zone={partner.shipsTo} lang={lang} exceptCount={except.length} />
+                  </div>
+                  {except.length > 0 && (
+                    <p className="rounded-xl border border-amber/40 bg-amber/10 p-3 text-sm text-gray">
+                      {t.shipping.exceptNote(countryNames(except, lang))}
+                    </p>
+                  )}
+                  {hintaNakyy(product) ? (
+                    <p className="text-sm text-muted">
+                      {t.product.priceNote(lukupaiva(product.priceCheckedAt, lang), partner.name)}
+                    </p>
+                  ) : null}
+                  {/* Auditti 13.8.2026: yksikään sivu ei kertonut sisältyykö alv
+                      hintaan tai tuleeko EU:n ulkopuolelle tullia. Teksti on
+                      hinnan vieressä eikä vain käyttöehdoissa, koska siellä
+                      ostopäätös tehdään. */}
+                  <p className="text-sm text-muted">{TAX_NOTE[lang]}</p>
 
-              {/* sid kantaa tuoteslugin: vakio "gifts_product_cta" olisi yksi
-                  raportointirivi 77 tuotteelle, eikä komissiota voisi yhdistää
-                  tuotteeseen. Worker katkaisee domain+sidin 50 merkkiin —
-                  sids.test.ts vahtii ettei katkaisu sulauta kahta tuotetta. */}
-              <BuyButton product={product} sid={`p_${product.slug}`} lang={lang} />
-              {/* Kumppanin määräaikainen kampanja (shared/ads/kampanjat.ts): näkyy vain aikaikkunassa. */}
-              <KampanjaNauha mainostaja={product.partnerId} lang={lang} />
-              <p className="text-sm text-muted">{t.product.checkoutNote}</p>
+                  {/* sid kantaa tuoteslugin: vakio "gifts_product_cta" olisi yksi
+                      raportointirivi 77 tuotteelle, eikä komissiota voisi yhdistää
+                      tuotteeseen. Worker katkaisee domain+sidin 50 merkkiin —
+                      sids.test.ts vahtii ettei katkaisu sulauta kahta tuotetta. */}
+                  <BuyButton product={product} sid={`p_${product.slug}`} lang={lang} />
+                  {/* Kumppanin määräaikainen kampanja (shared/ads/kampanjat.ts): näkyy vain aikaikkunassa. */}
+                  <KampanjaNauha mainostaja={product.partnerId} lang={lang} />
+                  <p className="text-sm text-muted">{t.product.checkoutNote}</p>
+                </>
+              )}
 
               {PAKURI_GUIDE_SLUGS.has(product.slug) && (
                 <p className="text-sm text-muted">
@@ -213,58 +284,13 @@ export default function Product() {
                   kahteen palstaan vasta sm:stä ylöspäin. Kiinteä kaksipalstainen
                   ruudukko valuttaa pitkät arvot (ainesosaluettelot) yli 390
                   pikselin ruudulla. */}
-              {details && (
-                <section className="mt-3 border-t border-line pt-6">
-                  <h2 className="mb-4 font-heading text-2xl text-gray">{t.product.detailsH2}</h2>
-                  <dl className="text-sm">
-                    {details.specs.map((spec, i) => (
-                      <div
-                        key={`${spec.key}-${i}`}
-                        className="flex flex-col gap-1 border-b border-line py-3 sm:flex-row sm:gap-4"
-                      >
-                        <dt className="font-semibold text-gray sm:w-44 sm:shrink-0">
-                          {spec.key === 'other' && spec.label
-                            ? (specLabel(product, i, lang) ?? pick(spec.label))
-                            : t.product.specLabels[
-                                spec.key as keyof typeof t.product.specLabels
-                              ]}
-                        </dt>
-                        <dd className="min-w-0 break-words text-gray/90">{specValue(product, i, lang)}</dd>
-                      </div>
-                    ))}
-                  </dl>
-
-                  {details.ingredients && (
-                    <div className="mt-6">
-                      <h3 className="font-semibold text-gray">{t.product.ingredientsH3}</h3>
-                      <p className="mt-1 break-words text-sm text-gray/90" lang={supplierLang}>
-                        {pick(details.ingredients)}
-                      </p>
-                    </div>
-                  )}
-
-                  {/* Allergeenit erottuvat muusta tekstistä: ne ovat
-                      turvallisuustieto, eivät tuotekuvausta. */}
-                  {details.allergens && (
-                    <div className="mt-4 rounded-xl border border-amber/40 bg-amber/10 p-4">
-                      <h3 className="font-semibold text-gray">{t.product.allergensH3}</h3>
-                      <p className="mt-1 break-words text-sm text-gray" lang={supplierLang}>
-                        {pick(details.allergens)}
-                      </p>
-                    </div>
-                  )}
-
-                  <p className="mt-4 text-xs text-muted">
-                    {t.product.detailsSource(partner.name, lukupaiva(details.fetchedAt, lang))}
-                  </p>
-                </section>
-              )}
+              {!loppu && tuotetiedot}
             </div>
           </div>
 
           {related.length > 0 && (
             <section className="mt-16">
-              <h2 className="mb-6 font-heading text-2xl text-gray text-center lg:text-left">{t.product.related}</h2>
+              <h2 className="mb-6 font-heading text-2xl text-gray text-center lg:text-left">{loppu ? t.product.sameShelf : t.product.related}</h2>
               <div className="grid grid-cols-2 gap-3 sm:gap-5 md:grid-cols-3 lg:grid-cols-4 md:max-lg:[&>*:last-child:nth-child(3n+1)]:col-start-2">
                 {related.map((p) => (
                   <ProductCard key={p.slug} product={p} lang={lang} />
@@ -272,6 +298,7 @@ export default function Product() {
               </div>
             </section>
           )}
+          {loppu && tuotetiedot && <div className="mt-12 max-w-3xl">{tuotetiedot}</div>}
         </div>
       </main>
       <Footer />

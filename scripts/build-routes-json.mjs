@@ -573,7 +573,9 @@ const luxuryRoute = (() => {
   const lux = luxuryProducts(PRODUCTS)
   const money = (lang, n) => new Intl.NumberFormat(lang === 'pt-BR' ? 'pt-BR' : lang, { style: 'currency', currency: lux[0]?.currency ?? 'EUR', maximumFractionDigits: 0 }).format(n)
   // Haarukka kattaa kaikki tuotteet: ala alas, yläraja ylös (sama kuin Luxury.tsx, 15.11.2026).
-  const lead = (lang) => LUXURY_COPY[lang].lead(lux.length, money(lang, Math.floor(Math.min(...lux.map((p) => p.priceFrom)))), money(lang, Math.ceil(Math.max(...lux.map((p) => p.priceFrom)))))
+  // Loppunut kaupasta (outOfStockSince, src/lib/saatavuus.ts) ei vaikuta haarukkaan, kuten sivullakaan.
+  const luxHinnat = (lux.some((p) => !p.outOfStockSince) ? lux.filter((p) => !p.outOfStockSince) : lux).map((p) => p.priceFrom)
+  const lead = (lang) => LUXURY_COPY[lang].lead(lux.length, money(lang, Math.floor(Math.min(...luxHinnat))), money(lang, Math.ceil(Math.max(...luxHinnat))))
   const build = (lang) => ({
     title: fitTitle([LUXURY_COPY[lang].title]),
     description: fitDescription(leadingSentences(lead(lang)), CATEGORY_TAILS[lang]),
