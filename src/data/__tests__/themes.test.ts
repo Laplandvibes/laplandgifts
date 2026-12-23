@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { PRODUCTS } from '../products'
+import { KAIKKI_TUOTTEET as PRODUCTS } from '../products' // myös loppuneet: niiden data palaa sivuille
 import { THEMES, themeById } from '../themes'
 import { productsByTheme, themesForCategory } from '../themeProducts'
 import { SUBGROUP_THEME, subgroupOf } from '../subgroups'

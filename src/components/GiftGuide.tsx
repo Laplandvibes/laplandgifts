@@ -8,7 +8,8 @@ import { COPY } from '../locales/copy'
 import { SHOP_COPY } from '../locales/shopCopy'
 import { productName } from '../locales/productCopy'
 import { imgSrcSet } from '../lib/img'
-import { onLoppu, hintaNakyy, loppuViimeiseksi } from '../lib/saatavuus'
+import Tuotenimi from './shop/Tuotenimi'
+import { hintaNakyy } from '../lib/saatavuus'
 
 /**
  * Etusivun lahjaopas — lukijalle joka ei tiedä mitä ostaa. FUNKTIO: tilaisuus →
@@ -80,8 +81,7 @@ function GiftGuide() {
           {t.occasions.map((occasion, i) => {
             const Icon = OCCASION_THEMES[i % OCCASION_THEMES.length].Icon
             /* Etusivulla neljä ensimmäistä ehdotusta, sivulla kaikki kuusi. */
-            // Loppunut kaupasta (lib/saatavuus) vain, jos saatavilla olevia ei ole neljää: tilaisuudella on kuusi ehdotusta.
-            const picks = loppuViimeiseksi(productsForOccasion(i)).slice(0, 4)
+            const picks = productsForOccasion(i).slice(0, 4)
             if (picks.length === 0) return null
             // Haarukka ja korttien hinnat vain tuoreista hinnoista saatavilla olevilta (lib/hinnanTuoreus, lib/saatavuus).
             const priceList = picks.filter((p) => hintaNakyy(p)).map((p) => p.priceFrom)
@@ -136,15 +136,13 @@ function GiftGuide() {
                             decoding="async"
                             width={640}
                             height={640}
-                            className={`h-full w-full object-contain transition-transform duration-300 group-hover:scale-[1.04] motion-reduce:transition-none${onLoppu(p) ? ' opacity-50 grayscale' : ''}`}
+                            className={`h-full w-full object-contain transition-transform duration-300 group-hover:scale-[1.04] motion-reduce:transition-none`}
                           />
                         </div>
                         <div className="flex flex-1 flex-col gap-1.5 px-3.5 pb-3.5 pt-1">
                           <span className="text-[10.5px] font-semibold uppercase tracking-[0.14em] text-muted">{p.brand}</span>
-                          <span className="line-clamp-2 text-[12.5px] font-semibold leading-snug text-gray">{productName(p, lang)}</span>
-                          {onLoppu(p) ? (
-                            <span className="mt-auto w-fit rounded-full bg-gray px-2.5 py-1 text-xs font-semibold text-white">{s.product.outOfStock}</span>
-                          ) : hintaNakyy(p) ? (
+                          <span className="text-[12.5px] font-semibold leading-snug text-gray"><Tuotenimi nimi={productName(p, lang)} /></span>
+                          {hintaNakyy(p) ? (
                             <span className="mt-auto text-[14px] font-bold text-gray">{money(p.priceFrom, p.currency, lang)}</span>
                           ) : null}
                         </div>

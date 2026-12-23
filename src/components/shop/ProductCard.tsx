@@ -12,8 +12,8 @@ import { mergeExcept } from '../../data/shipping'
 import { SHOP_COPY } from '../../locales/shopCopy'
 import ShippingBadge from './ShippingBadge'
 import { productName } from '../../locales/productCopy'
-import { naytolle } from '../../lib/nimiRivitys'
-import { onLoppu, hintaNakyy } from '../../lib/saatavuus'
+import Tuotenimi from './Tuotenimi'
+import { hintaNakyy } from '../../lib/saatavuus'
 
 /**
  * Kuvapaikan leveys layoutin mukaan. Mitattu selaimesta: 2 palstaa < 768 px
@@ -44,7 +44,6 @@ export default function ProductCard({ product, lang }: { product: Product; lang:
   // maailmalle mutta elintarvikkeen vain osaan maista.
   const except = mergeExcept(partner.shipsExcept, product.shipsExcept)
   const name = productName(product, lang)
-  const loppu = onLoppu(product)
   return (
     <Link
       to={to(`/product/${product.slug}`)}
@@ -78,7 +77,7 @@ export default function ProductCard({ product, lang }: { product: Product; lang:
             decoding="async"
             width={640}
             height={640}
-            className={`h-full w-full object-contain transition-transform duration-500 group-hover:scale-105${loppu ? ' opacity-50 grayscale' : ''}`}
+            className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-105"
           />
         </picture>
       </div>
@@ -95,21 +94,17 @@ export default function ProductCard({ product, lang }: { product: Product; lang:
             "MARTTIINI LAPINLEUKU 255", josta ei enää erota mikä on brändi ja
             mikä mallinumero. Nimi tulee siis leipätekstifontilla. */}
         <h3 className="font-body text-sm font-semibold leading-snug tracking-normal text-gray sm:text-base lg:text-lg">
-          {naytolle(name)}
+          <Tuotenimi nimi={name} />
         </h3>
         <div className="mt-auto flex flex-col items-start gap-1.5 pt-1.5">
           {/* priceFrom saa valuutan tuotteelta (osa katalogista hinnoittelee
               punnissa), joten €-merkkiä ei kirjoiteta mihinkään käsin. */}
-          {/* Hinta vain tuoreena (lib/hinnanTuoreus): luettu enintään 10 päivää sitten. Loppunut kaupasta
-              (lib/saatavuus): hinnan tilalla merkki, kuva harmaana ja kehote vie tuotesivun vaihtoehtoihin. */}
-          {loppu ? (
-            <span className="rounded-full bg-gray px-2.5 py-1 text-xs font-semibold text-white">{t.outOfStock}</span>
-          ) : hintaNakyy(product) ? (
+          {/* Hinta vain tuoreena (lib/hinnanTuoreus): luettu enintään 10 päivää sitten. */}
+          {hintaNakyy(product) ? (
             <span className="text-sm font-semibold text-gray sm:text-base">
               {t.priceFrom(product.priceFrom, product.currency)}
             </span>
           ) : null}
-          {/* Toimitusmerkki jää myös loppuneeseen korttiin: rivin sisarkorteissa sama rakenne, rivit tasan. */}
           <ShippingBadge
             zone={partner.shipsTo}
             lang={lang}
@@ -117,7 +112,7 @@ export default function ProductCard({ product, lang }: { product: Product; lang:
             exceptCount={except.length}
           />
           <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-amber group-hover:underline">
-            {loppu ? t.seeAlternatives : t.viewProduct}
+            {t.viewProduct}
             <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
           </span>
         </div>

@@ -74,12 +74,25 @@ export const OCCASION_PICKS: string[][] = [
 ]
 
 /**
+ * Varapoiminnat samaan tilaisuuteen (23.12.2026, sääntö 115). Kun varsinainen poiminta on loppu kaupasta, tästä
+ * täydennetään järjestyksessä takaisin kuuteen, joten etusivun rivi (4) ja oppaan ruudukko (2 × 3) pysyvät täysinä.
+ */
+export const OCCASION_RESERVE: string[][] = [
+  ['sk-karl-fazer-gingerbread-bar', 'sk-muurla-moomin-bauble-pyjamas', 'iittala-toikka-annual-bird-2026', 'sk-emendo-christmas-sauna-set', 'rj-christmas-coffee'],
+  ['fl-lino-linen-duvet-set', 'pentik-posio-mug', 'sk-muurla-moomin-led-ball', 'arabia-moomin-mug-snufkin'],
+  ['sk-rento-sauna-hat', 'sk-karl-fazer-collection-chocolates', 'stanley-classic-bottle-094', 'sk-muurla-moomin-bottle'],
+  ['sk-karl-fazer-collection-chocolates', 'stanley-classic-bottle-094', 'sk-rento-sauna-hat', 'arabia-moomin-mug-snufkin'],
+]
+
+const TAYSI = 6
+
+/**
  * Tilaisuuden tuotteet katalogijärjestyksen sijaan poimintajärjestyksessä:
  * ensimmäinen slug on ensimmäinen kortti. Tuntematon slug pudotetaan, jotta
  * sivu ei kaadu, ja testi kertoo siitä erikseen.
  */
 export function productsForOccasion(index: number): Product[] {
-  const slugs = OCCASION_PICKS[index] ?? []
+  const slugs = [...(OCCASION_PICKS[index] ?? []), ...(OCCASION_RESERVE[index] ?? [])]
   // 🔴 Jarjestys on TARKOITUKSELLA poimintajarjestys, ja occasions.test.ts
   // vahtii sita. Toimituslaajuuden mukainen jarjestys tehdaan vasta
   // renderoitaessa (GiftGuides.tsx), jotta kuratoitu lista sailyy datana
@@ -87,4 +100,5 @@ export function productsForOccasion(index: number): Product[] {
   return slugs
     .map((slug) => PRODUCTS.find((p) => p.slug === slug))
     .filter((p): p is Product => Boolean(p))
+    .slice(0, TAYSI)
 }

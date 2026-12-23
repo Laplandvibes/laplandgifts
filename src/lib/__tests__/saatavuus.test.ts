@@ -1,41 +1,55 @@
+import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import type { Product } from '../../data/types'
-import { PRODUCTS } from '../../data/products'
-import { pickHighlights } from '../../data/sortProducts'
-import { hintaNakyy, loppuViimeiseksi, onLoppu } from '../saatavuus'
+import { KAIKKI_TUOTTEET, LOPPUNEET, PRODUCTS, featuredProducts, productBySlug, productsByCategory } from '../../data/products'
+import { CATEGORIES } from '../../data/categories'
+import { THEMES } from '../../data/themes'
+import { productsByTheme } from '../../data/themeProducts'
+import { productsForOccasion } from '../../data/occasions'
+import { subgroupOf } from '../../data/subgroups'
+// @ts-expect-error: Node-skriptin puhdas moduuli (scripts/loppuneet-ohjaukset.mjs), ei tyyppejä
+import { ohjausrivit } from '../../../scripts/loppuneet-ohjaukset.mjs'
+import { hintaNakyy, onLoppu } from '../saatavuus'
 
 const paiva = (iso: string) => Date.parse(`${iso}T12:00:00Z`)
 const pohja = PRODUCTS.find((p) => p.partnerId === 'suomikauppa')!
 const tuote = (slug: string, muut: Partial<Product> = {}): Product => ({ ...pohja, slug, brand: slug, priceCheckedAt: '2026-11-26', ...muut })
 
-describe('loppunut kaupasta', () => {
-  it('merkintä ratkaisee, ei hinnan ikä', () => {
+describe('loppunut kaupasta (sääntö 115)', () => {
+  it('merkintä ratkaisee, ei hinnan ikä, eikä loppuneen hinta näy', () => {
     expect(onLoppu(tuote('a'))).toBe(false)
     expect(onLoppu(tuote('b', { outOfStockSince: '2026-11-26' }))).toBe(true)
-  })
-
-  it('loppuneen hinta ei näy, vaikka se olisi tuore', () => {
     expect(hintaNakyy(tuote('a'), paiva('2026-11-27'))).toBe(true)
     expect(hintaNakyy(tuote('b', { outOfStockSince: '2026-11-26' }), paiva('2026-11-27'))).toBe(false)
-    expect(hintaNakyy(tuote('c', { priceCheckedAt: '2026-11-01' }), paiva('2026-11-27'))).toBe(false)
   })
 
-  it('ruudukko pitää kaikki kortit ja siirtää loppuneet perään järjestyksessään', () => {
-    const lista = [tuote('a'), tuote('x', { outOfStockSince: '2026-11-26' }), tuote('b'), tuote('y', { outOfStockSince: '2026-11-19' }), tuote('c')]
-    expect(loppuViimeiseksi(lista).map((p) => p.slug)).toEqual(['a', 'b', 'c', 'x', 'y'])
+  it('loppunutta ei ole missään luettelossa, josta sivut lukevat', () => {
+    expect(PRODUCTS.length + LOPPUNEET.length).toBe(KAIKKI_TUOTTEET.length)
+    const listat = [
+      PRODUCTS, featuredProducts(999), ...CATEGORIES.map((c) => productsByCategory(c.id)), ...THEMES.map((t) => productsByTheme(t.id)), ...[0, 1, 2, 3].map(productsForOccasion),
+    ]
+    expect(listat.flat().filter(onLoppu)).toEqual([])
+    for (const p of LOPPUNEET) expect(productBySlug(p.slug), p.slug).toBeUndefined()
   })
 
-  it('nosto ottaa loppuneen vain, jos saatavilla olevia ei ole tarpeeksi', () => {
-    const lista = [tuote('x', { outOfStockSince: '2026-11-26', priceFrom: 999 }), tuote('a'), tuote('b'), tuote('c'), tuote('d'), tuote('e')]
-    expect(pickHighlights(lista, 4).map((p) => p.slug)).not.toContain('x')
-    const vajaa = [tuote('x', { outOfStockSince: '2026-11-26', priceFrom: 999 }), tuote('a'), tuote('b'), tuote('c')]
-    const nosto = pickHighlights(vajaa, 4)
-    expect(nosto).toHaveLength(4)
-    expect(nosto[3].slug).toBe('x')
+  it('jokainen loppunut ohjautuu omaan hyllyynsä 12 kielellä, väliaikaisesti', () => {
+    const rivit = ohjausrivit(LOPPUNEET)
+    expect(rivit.length).toBe(LOPPUNEET.length * 24)
+    for (const p of LOPPUNEET) {
+      const hylly = CATEGORIES.find((c) => c.id === p.category)!.slug
+      expect(rivit).toContain(`/fi/product/${p.slug}/ /fi${hylly}/#${subgroupOf(p.slug)} 302`)
+    }
+    expect(rivit.every((r: string) => r.endsWith(' 302'))).toBe(true)
+  })
+
+  it('hintalukija lukee koko luettelon: muuten loppunut ei palaisi koskaan', () => {
+    const lukija = readFileSync('scripts/lue-hinnat.mjs', 'utf8')
+    expect(lukija).toMatch(/const tuotteet = KAIKKI_TUOTTEET\.filter/)
+    expect(lukija).not.toMatch(/\{ PRODUCTS \}/)
   })
 
   it('luettelon merkintä on ISO-päivä eikä tulevaisuudessa', () => {
-    for (const p of PRODUCTS.filter(onLoppu)) {
+    for (const p of LOPPUNEET) {
       expect(p.outOfStockSince, p.slug).toMatch(/^\d{4}-\d{2}-\d{2}$/)
       expect(Date.parse(p.outOfStockSince!), p.slug).toBeLessThanOrEqual(Date.now())
     }

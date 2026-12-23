@@ -358,7 +358,7 @@ export const PRODUCT_COPY_NL: ProductCopyMap = {
       'Vier kleine potjes Finse bessenjam in één doos: kruipbraam, veenbes, zwarte bes en bosbes. De jams zijn handgemaakt, van bessen die met de hand zijn geplukt in Finse bossen en tuinen. Elk potje bestaat voor 75 procent uit bessen, en er zitten geen kunstmatige smaak- of kleurstoffen in. Een potje van 45 g is genoeg om de jam te proeven op brood, op pannenkoeken of in de pap.',
     specs: [
       '4 × 45 g',
-      'Kruipbramen-, veenbessen-, zwartebessen- en bosbessenjam',
+      'Kruipbramenjam, Veenbessenjam, Zwartebessenjam, Bosbessenjam',
       '75 % Finse bessen in elke jam, met de hand geplukt',
       'Lactosevrij, glutenvrij, veganistisch',
       'Energie 512 kJ / 122 kcal, vet 0,8 g, waarvan verzadigd 0 g, koolhydraten 24 g, waarvan suikers 19 g, eiwit 1,1 g, zout 0,1 g',
@@ -2124,7 +2124,7 @@ export const PRODUCT_COPY_NL: ProductCopyMap = {
   'sk-fazer-christmas-box': {
     name: 'Fazer kerstbox 2026',
     description:
-      'De kerstbox van Fazer voor 2026 met 6 verpakkingen seizoenschocolade, snoep en gemberkoekjes. Erin zitten Karl Fazer-bonbons, een Karl Fazer-chocoladereep met gemberkoek, Remix Xmas + Choco, Dumle Winter Mix-toffees, Vihreät kuulat-geleesnoepjes met peer en Marianne-gemberkoekjes met muntchocolade.',
+      'De kerstbox van Fazer voor 2026 met 6 verpakkingen seizoenschocolade, snoep en gemberkoekjes.',
     specs: [
       'Karl Fazer-bonbons 250 g, Karl Fazer-chocoladereep met gemberkoek 200 g, Remix Xmas + Choco snoepmix 300 g, Dumle Winter Mix toffeemix 180 g, Vihreät kuulat geleesnoepjes met peer 260 g, Marianne gemberkoekjes met muntchocolade 175 g',
       'Melkchocolade met minstens 30 % cacao',
@@ -2212,7 +2212,7 @@ export const PRODUCT_COPY_NL: ProductCopyMap = {
     description:
       'Het hele vaste assortiment van Kuivalihakundi in één doos: vijf soorten rundvlees, twee soorten kip en één soort varkensvlees, in totaal acht hersluitbare zakjes. De smaken lopen van Original en Smoked tot Mild Habanero en Hot Naga, dus de doos past zowel bij wie jerky mild lekker vindt als bij wie het pittig wil. De jerky blijft ongeveer 11 maanden goed en hoeft niet in de koelkast, ook niet na opening.',
     specs: [
-      '8 zakjes: rundvleesjerky Original, Mild Habanero, Hot Naga, Garlic en Smoked (elk 40 g); kipjerky Lemongrass en Sriracha (elk 40 g); Greasy Pork Smoky BBQ (50 g)',
+      'Rundvleesjerky Original 40 g, Rundvleesjerky Mild Habanero 40 g, Rundvleesjerky Hot Naga 40 g, Rundvleesjerky Garlic 40 g, Rundvleesjerky Smoked 40 g, Kipjerky Lemongrass 40 g, Kipjerky Sriracha 40 g, Greasy Pork Smoky BBQ 50 g',
       'Is een smaak uitverkocht, dan vervangt de winkel die door Beef Jerky Teriyaki 40 g, Butter Chicken 40 g of Greasy Pork Smokey Apple 50 g',
       'Ongeveer 11 maanden na aankoop, hoeft ook na opening niet in de koelkast',
       'Hersluitbare zakjes in één doos',

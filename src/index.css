@@ -435,3 +435,17 @@ h1 > span, h2 > span, h3 > span, h4 > span, button > span, summary > span {
   .lv-navvasen .lv-wm-paikka { display: contents; }
 }
 /* LV-NAV-SANAMERKKI:loppu */
+
+/* Tuotenimi (components/shop/Tuotenimi.tsx, sääntö 116): merkki ja tuote samalla rivillä, kun ne mahtuvat. Viiva on
+   tuotteen edessä, ja kun tuote alkaa uuden rivin, viiva jää säiliön vasemman reunan ulkopuolelle ja leikkautuu. */
+.lv-nimi {
+  --lv-nimi-vali: 0.62em;
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: calc(-1 * var(--lv-nimi-vali));
+  clip-path: inset(-0.3em 0 -0.3em var(--lv-nimi-vali));
+}
+.lv-nimi[data-tiivis] { --lv-nimi-vali: 0.38em; }
+.lv-nimi > span { position: relative; min-width: 0; padding-left: var(--lv-nimi-vali); }
+.lv-nimi-viiva { position: absolute; left: 0.25em; }
+.lv-nimi[data-tiivis] .lv-nimi-viiva { left: 0.02em; }

@@ -30,7 +30,11 @@ import type { Product } from './types'
  *     joita ei voi ostaa emmekä keksi tuotesivupolkuja kauppaan jota ei ole.
  * catalog.test.ts:n kategoriakattavuustesti ohittaa nämä kaksi.
  */
-export const PRODUCTS: Product[] = [
+/**
+ * Koko luettelo, myös kaupasta loppuneet (`outOfStockSince`). Vain hintalukija, ohjaukset ja testit lukevat tätä.
+ * Sivut käyttävät PRODUCTS-luetteloa, jossa loppuneita ei ole (Vesa 23.12.2026, sääntö 115).
+ */
+export const KAIKKI_TUOTTEET: Product[] = [
   // ── design ────────────────────────────────────────────────────────────────
 
   {
@@ -1186,7 +1190,7 @@ export const PRODUCTS: Product[] = [
     details: {
       specs: [
         { key: 'weight', value: { en: '4 × 45 g', fi: '4 × 45 g' } },
-        { key: 'contents', value: { en: 'Cloudberry, cranberry, blackcurrant and bilberry jam', fi: 'Lakka-, karpalo-, mustaherukka- ja mustikkahillo' } },
+        { key: 'contents', value: { en: 'Cloudberry jam, Cranberry jam, Blackcurrant jam, Bilberry jam', fi: 'Lakkahillo, Karpalohillo, Mustaherukkahillo, Mustikkahillo' } },
         { key: 'origin', value: { en: '75 % Finnish berries in each jam, picked by hand', fi: 'Jokaisessa hillossa 75 % käsin poimittuja suomalaisia marjoja' } },
         { key: 'other', label: { en: 'Diet', fi: 'Ruokavalio' }, value: { en: 'Lactose free, gluten free, vegan', fi: 'Laktoositon, gluteeniton, vegaaninen' } },
         { key: 'other', label: { en: 'Nutrition per 100 g', fi: 'Ravintosisältö per 100 g' }, value: { en: 'Energy 512 kJ / 122 kcal, fat 0.8 g of which saturates 0 g, carbohydrate 24 g of which sugars 19 g, protein 1.1 g, salt 0.1 g', fi: 'Energia 512 kJ / 122 kcal, rasva 0,8 g, josta tyydyttyneitä 0 g, hiilihydraatit 24 g, joista sokeria 19 g, proteiini 1,1 g, suola 0,1 g' } },
@@ -7760,8 +7764,8 @@ export const PRODUCTS: Product[] = [
       fi: 'Fazer-jouluboksi 2026',
     },
     description: {
-      en: 'Fazer\'s Christmas box for 2026 with 6 packs of seasonal chocolate, sweets and gingerbread. It holds Karl Fazer chocolates, a Karl Fazer gingerbread chocolate bar, Remix Xmas + Choco, Dumle Winter Mix toffees, Vihreät kuulat pear jellies and Marianne mint chocolate gingerbread biscuits.',
-      fi: 'Fazerin jouluboksi vuodelle 2026, jossa on 6 pakkausta jouluisia suklaita, makeisia ja piparkakkuja. Boksissa ovat Karl Fazer -suklaakonvehdit, Karl Fazer -piparkakkusuklaalevy, Remix Xmas + Choco -makeissekoitus, Dumle Winter Mix -toffeesekoitus, Vihreät kuulat -päärynämarmeladit ja Marianne-minttusuklaapiparkakut.',
+      en: 'Fazer\'s Christmas box for 2026 with 6 packs of seasonal chocolate, sweets and gingerbread.',
+      fi: 'Fazerin jouluboksi vuodelle 2026, jossa on 6 pakkausta jouluisia suklaita, makeisia ja piparkakkuja.',
     },
     priceFrom: 37.52,
     currency: 'EUR',
@@ -8002,7 +8006,7 @@ export const PRODUCTS: Product[] = [
     partnerProductUrl: 'https://kuivalihakundi.com/products/lihalaatikko-2',
     details: {
       specs: [
-        { key: 'contents', value: { en: '8 bags: beef jerky Original, Mild Habanero, Hot Naga, Garlic and Smoked (40 g each); chicken jerky Lemongrass and Sriracha (40 g each); Greasy Pork Smoky BBQ (50 g)', fi: '8 pussia: naudan kuivaliha Original, Mild Habanero, Hot Naga, Garlic ja Smoked (40 g kukin); kanan kuivaliha Lemongrass ja Sriracha (40 g kukin); Greasy Pork Smoky BBQ (50 g)' } },
+        { key: 'contents', value: { en: 'Beef jerky Original 40 g, Beef jerky Mild Habanero 40 g, Beef jerky Hot Naga 40 g, Beef jerky Garlic 40 g, Beef jerky Smoked 40 g, Chicken jerky Lemongrass 40 g, Chicken jerky Sriracha 40 g, Greasy Pork Smoky BBQ 50 g', fi: 'Naudan kuivaliha Original 40 g, Naudan kuivaliha Mild Habanero 40 g, Naudan kuivaliha Hot Naga 40 g, Naudan kuivaliha Garlic 40 g, Naudan kuivaliha Smoked 40 g, Kanan kuivaliha Lemongrass 40 g, Kanan kuivaliha Sriracha 40 g, Greasy Pork Smoky BBQ 50 g' } },
         { key: 'other', label: { en: 'Substitutions', fi: 'Korvaavat maut' }, value: { en: 'If a flavour is out of stock, the shop replaces it with Beef Jerky Teriyaki 40 g, Butter Chicken 40 g or Greasy Pork Smokey Apple 50 g', fi: 'Jos jokin maku on loppu, kauppa korvaa sen jollakin näistä: Beef Jerky Teriyaki 40 g, Butter Chicken 40 g tai Greasy Pork Smokey Apple 50 g' } },
         { key: 'shelfLife', value: { en: 'About 11 months from purchase, no fridge needed even after opening', fi: 'Noin 11 kuukautta ostopäivästä, ei vaadi kylmäsäilytystä avattunakaan' } },
         { key: 'other', label: { en: 'Packaging', fi: 'Pakkaus' }, value: { en: 'Resealable bags in one box', fi: 'Uudelleensuljettavat pussit samassa laatikossa' } },
@@ -9801,6 +9805,15 @@ export const PRODUCTS: Product[] = [
     },
   },
 ]
+
+/**
+ * Sivuston tuotteet: vain ne, joita kaupassa on. Loppunut tuote katoaa kaikkialta (hyllyt, etusivu, oppaat, haku,
+ * teemat, brändit, sivukartta) tällä yhdellä rivillä ja palaa itsestään, kun hintalukija poistaa merkinnän.
+ */
+export const PRODUCTS: Product[] = KAIKKI_TUOTTEET.filter((p) => !p.outOfStockSince)
+
+/** Kaupasta loppuneet. Tuotesivu ohjaa oman hyllynsä sivulle (scripts/loppuneet-ohjaukset.mjs, pages/Product.tsx). */
+export const LOPPUNEET: Product[] = KAIKKI_TUOTTEET.filter((p) => p.outOfStockSince)
 
 export function productsByCategory(id: Product['category']): Product[] {
   return PRODUCTS.filter((p) => p.category === id)

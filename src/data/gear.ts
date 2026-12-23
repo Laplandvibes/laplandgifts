@@ -1,5 +1,5 @@
 import type { CategoryId, Product } from './types'
-import { PRODUCTS, productsByCategory } from './products'
+import { PRODUCTS, productsByCategory } from './products.ts'
 
 /**
  * Varusteet Lappiin (29.11.2026). Vesa: *"onko meillä täällä osio vaatetus lappiin tms. eli sieltä löytyisi

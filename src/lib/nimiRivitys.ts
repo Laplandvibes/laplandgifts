@@ -1,23 +1,4 @@
 /**
- * Estää rivinvaihdon tuotenimen sanaa aloittavan yhdysmerkin jälkeen.
- *
- * Suomen nimissä on rakenne "Sisu Kaamos -suolalakritsipastilli 80 g". Selain
- * saa katkaista rivin yhdysmerkin JÄLKEEN, jolloin puhelimella näkyi
- * "Sisu Kaamos -" ja seuraavalla rivillä "suolalakritsipastilli" (mitattu 19.11.2026
- * livestä: /fi-kategoriasivuilla 96 tällaista katkoa 320 ja 390 px:n leveydellä).
- * Oikea katko on ennen yhdysmerkkiä, koska yhdysmerkki kuuluu sanaan.
- *
- * Yhdysmerkin perään lisätään näkymätön sanaliitos (U+2060 WORD JOINER), joka
- * kieltää vain tämän yhden katkon. Muut rivitysmahdollisuudet säilyvät, joten pitkä
- * sana kapeassa kortissa rivittyy kuten ennenkin eikä vuoda yli. (Ensimmäinen
- * versio kääri osan inline-blockiin: 320 px:n korteissa 17 nimeä vuoti yli.)
- * Käytä vain näytettävään nimeen, ei hakuun, kuvatekstiin eikä metatietoihin.
- */
-export function sidoYhdysmerkki(text: string): string {
-  return text.replace(/(?<=\s)-(?=[\p{L}\p{N}])/gu, '-\u2060')
-}
-
-/**
  * Pitkien yhdyssanojen tavutuskohdat (Hero 23.12.2026): kapeassa kortissa "piparkakkusuklaalevy" katkesi
  * kirjaimen kohdalta ("-piparkakkusuklaalev / y 200 g"). Selaimet eivät tavuta suomea, joten sanan osien väliin
  * lisätään pehmeä tavuviiva (U+00AD). Se näkyy vain, kun rivi oikeasti katkeaa siitä. Mukana tuotenimien vähintään
@@ -59,7 +40,45 @@ export function tavutaPitkat(text: string): string {
   })
 }
 
-/** Tuotenimi ja kuvausteksti näytölle: sanan alussa oleva viiva pysyy sanassaan, ja pitkä sana katkeaa osien välistä. */
+/** Moniosaiset merkit ja tuotesarjat, joiden sanat eivät eroa toisistaan leipätekstissä. */
+const MERKIT = [
+  'Remix Xmas + Choco', 'Dumle Winter Mix', 'Golden Crown Levin Iglut', 'Pesosen Mehiläistarhat', 'Wild About Lapland', 'Finnish Flavours',
+  'Arctic Warriors', 'Aurora Borealis', 'Kääpä Mushrooms', 'Poikain Parhaat', 'Vihreät kuulat', 'Tyrkisk Peber', 'North Outdoor', 'Kaavi Porcini',
+  'KAINO Drinks', 'Karl Fazer', '칼 파제르', 'Moomin Classics',
+]
+/** Näin pitkä nimi mahtuu puhelimessa yhdelle riville (360 px, 18 px:n teksti). */
+export const SIDO_ENINTAAN = 34
+const NBSP = '\u00a0', WJ = '\u2060'
+
+/**
+ * Merkki ja tuote samalle riville leipätekstissä ja luetteloissa (sääntö 116): "Karl Fazer -piparkakkusuklaalevy" ja
+ * "Marianne-minttusuklaapiparkakut" eivät katkea, kun ne ovat enintään 34 merkkiä. Pidemmässä nimessä viiva pysyy
+ * viimeisen merkkisanan ja tuotteen välissä.
+ */
+export function sidoNimet(text: string): string {
+  let t = text
+  for (const m of MERKIT) t = t.replaceAll(m, m.replaceAll(' ', NBSP))
+  t = t.replace(/((?:(?:\p{Lu}[\p{L}\d.’']*|\+|\d+)[ \u00a0]){0,5})([^\s]+)[ \u00a0]-(\p{L}+)/gu, (koko, alku: string, viimeinen: string, tuote: string) =>
+    koko.length <= SIDO_ENINTAAN
+      ? `${alku.replaceAll(' ', NBSP)}${viimeinen}${NBSP}-${WJ}${tuote}`
+      : `${alku}${viimeinen}${viimeinen.length + tuote.length + 2 <= SIDO_ENINTAAN ? NBSP : ' '}-${WJ}${tuote}`)
+  return t.replace(/\p{L}+-\p{L}+/gu, (sana) => (sana.length <= SIDO_ENINTAAN ? sana.replace('-', `-${WJ}`) : sana))
+}
+
+/** Kuvausteksti ja tuotetiedot näytölle: merkki ja tuote samalla rivillä, pitkä sana katkeaa osien välistä. */
 export function naytolle(text: string): string {
-  return tavutaPitkat(sidoYhdysmerkki(text))
+  return tavutaPitkat(sidoNimet(text))
+}
+
+/**
+ * Nimi osiin: merkki ja tuote (components/shop/Tuotenimi.tsx). "Karl Fazer -piparkakkusuklaalevy 200 g" ja "Muurla
+ * Muumi-lasipullo 1 l" jakautuvat, "Marttiini Lapinleuku 255" ei. `tiivis` = viivan edessä ei ole välilyöntiä.
+ */
+export function jaaNimi(nimi: string): { merkki: string; tuote?: string; tiivis?: boolean } {
+  const siisti = (x: string) => tavutaPitkat(x.replace(/([ ,])-(?=\p{L})/gu, '$1').replace(/(\p{L})-(?=\p{L})/gu, (_, a: string) => `${a}-${x.length > 20 ? '' : WJ}`))
+  const vali = nimi.match(/^(.+?) -(\p{L}.*)$/u)
+  if (vali) return { merkki: tavutaPitkat(vali[1]), tuote: siisti(vali[2]) }
+  const kiinni = nimi.match(/^((?:.* )?\p{Lu}\p{L}{2,})-(\p{Ll}{4,}.*)$/u)
+  if (kiinni) return { merkki: tavutaPitkat(kiinni[1]), tuote: siisti(kiinni[2]), tiivis: true }
+  return { merkki: tavutaPitkat(nimi) }
 }

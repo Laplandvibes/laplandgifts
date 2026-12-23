@@ -13,6 +13,7 @@ import GygTopRated from '../components/shop/GygTopRated'
 import { GYG_PRICE_AS_OF, gygFreshPrice } from '../shared/gyg/picks'
 import { ArrowRight } from 'lucide-react'
 import { groupProducts, subgroupLabel, subgroupNote, SUBGROUP_THEME } from '../data/subgroups'
+import { taytaHylly } from '../data/hyllynTaydennys'
 import { THEME_COPY } from '../locales/themeCopy'
 import { themesForCategory } from '../data/themeProducts'
 import { byShippingBreadth, pickHighlights } from '../data/sortProducts'
@@ -323,7 +324,11 @@ export default function Category() {
                     <ThemePicks key={theme.id} themeId={theme.id} items={items} lang={lang} />
                   ))}
               {(() => {
-                const groups = groupProducts(category.id, visible).map((g) => ({ ...g, items: shelfOrder(g.items) }))
+                const groups = groupProducts(category.id, visible).map((g) => {
+                  const items = shelfOrder(g.items)
+                  // Ilman maavalintaa vajaa rivi täydentyy saman aiheen tuotteilla (data/hyllynTaydennys.ts).
+                  return { ...g, items: country ? items : taytaHylly(g.id, items, visible) }
+                })
                 if (!visible.length || groups.length <= 1) {
                   return (
                     <ProductGridSection

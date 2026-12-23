@@ -358,7 +358,7 @@ export const PRODUCT_COPY_IT: ProductCopyMap = {
       'Quattro vasetti di confettura di bacche finlandesi nella stessa scatola: mora artica, cranberry, ribes nero e mirtillo. Le confetture sono fatte a mano con bacche raccolte a mano nei boschi e nei giardini finlandesi. Le bacche sono il 75 per cento di ogni vasetto, e non ci sono aromi né coloranti artificiali. Un vasetto da 45 g basta per assaggiarle sul pane, sulle crespelle o nel porridge.',
     specs: [
       '4 × 45 g',
-      'Confetture di mora artica, cranberry, ribes nero e mirtillo',
+      'Confettura di mora artica, Confettura di cranberry, Confettura di ribes nero, Confettura di mirtillo',
       '75 % di bacche finlandesi raccolte a mano in ogni confettura',
       'Senza lattosio, senza glutine, vegane',
       'Energia 512 kJ / 122 kcal, grassi 0,8 g di cui saturi 0 g, carboidrati 24 g di cui zuccheri 19 g, proteine 1,1 g, sale 0,1 g',
@@ -2124,7 +2124,7 @@ export const PRODUCT_COPY_IT: ProductCopyMap = {
   'sk-fazer-christmas-box': {
     name: 'Confezione natalizia Fazer 2026',
     description:
-      'La confezione natalizia Fazer per il 2026 contiene 6 confezioni di cioccolato, dolciumi e pan di zenzero di stagione. Dentro ci sono i cioccolatini Karl Fazer, una tavoletta di cioccolato Karl Fazer al pan di zenzero, Remix Xmas + Choco, i toffee Dumle Winter Mix, le gelatine alla pera Vihreät kuulat e i biscotti di pan di zenzero Marianne al cioccolato e menta.',
+      'La confezione natalizia Fazer per il 2026 contiene 6 confezioni di cioccolato, dolciumi e pan di zenzero di stagione.',
     specs: [
       'Cioccolatini Karl Fazer 250 g, tavoletta di cioccolato Karl Fazer al pan di zenzero 200 g, mix di caramelle Remix Xmas + Choco 300 g, mix di toffee Dumle Winter Mix 180 g, gelatine alla pera Vihreät kuulat 260 g, biscotti di pan di zenzero Marianne al cioccolato e menta 175 g',
       'Cioccolato al latte con almeno il 30 % di cacao',
@@ -2212,7 +2212,7 @@ export const PRODUCT_COPY_IT: ProductCopyMap = {
     description:
       'Tutto l’assortimento fisso di Kuivalihakundi in un’unica scatola: cinque carni secche di manzo, due di pollo e una di maiale, otto bustine richiudibili in tutto. I gusti vanno da Original e Smoked a Mild Habanero e Hot Naga, quindi la scatola va bene sia per chi ama la carne secca delicata sia per chi la preferisce piccante. La carne si conserva per circa 11 mesi e non ha bisogno del frigorifero, nemmeno dopo l’apertura.',
     specs: [
-      '8 bustine: manzo essiccato Original, Mild Habanero, Hot Naga, Garlic e Smoked (40 g ciascuna); pollo essiccato Lemongrass e Sriracha (40 g ciascuna); Greasy Pork Smoky BBQ (50 g)',
+      'Manzo essiccato Original 40 g, Manzo essiccato Mild Habanero 40 g, Manzo essiccato Hot Naga 40 g, Manzo essiccato Garlic 40 g, Manzo essiccato Smoked 40 g, Pollo essiccato Lemongrass 40 g, Pollo essiccato Sriracha 40 g, Greasy Pork Smoky BBQ 50 g',
       'Se un gusto è esaurito, il negozio lo sostituisce con Beef Jerky Teriyaki 40 g, Butter Chicken 40 g o Greasy Pork Smokey Apple 50 g',
       'Circa 11 mesi dall’acquisto, non serve il frigorifero nemmeno dopo l’apertura',
       'Bustine richiudibili in un’unica scatola',

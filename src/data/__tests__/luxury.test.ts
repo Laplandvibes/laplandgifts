@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { PRODUCTS } from '../products'
+import { KAIKKI_TUOTTEET as PRODUCTS } from '../products' // myös loppuneet: niiden data palaa sivuille
 import { PARTNERS } from '../partners'
 import { LUXURY_MIN_PRICE, LUXURY_HERO_SLUGS, LUXURY_OBJECT_SLUGS, luxuryProducts } from '../luxury'
 import { LUXURY_COPY } from '../../locales/luxuryCopy'

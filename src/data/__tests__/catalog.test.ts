@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest'
 import { readdirSync } from 'node:fs'
-import { PRODUCTS, productsByCategory, productBySlug, featuredProducts } from '../products'
+import { KAIKKI_TUOTTEET as PRODUCTS, PRODUCTS as SAATAVILLA, productsByCategory, productBySlug, featuredProducts } from '../products'
 import { CATEGORIES } from '../categories'
 import { PARTNERS } from '../partners'
 import { CATEGORY_IDS } from '../types'
@@ -166,7 +166,7 @@ describe('katalogin eheys', () => {
   })
 
   it('productBySlug löytää tuotteen ja palauttaa undefined tuntemattomalle', () => {
-    expect(productBySlug(PRODUCTS[0].slug)?.slug).toBe(PRODUCTS[0].slug)
+    expect(productBySlug(SAATAVILLA[0].slug)?.slug).toBe(SAATAVILLA[0].slug)
     expect(productBySlug('ei-ole-olemassa')).toBeUndefined()
   })
 

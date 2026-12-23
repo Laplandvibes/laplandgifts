@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest'
 import { buyLinkProps } from '../buyLink'
-import { PRODUCTS } from '../products'
+import { KAIKKI_TUOTTEET as PRODUCTS } from '../products' // myös loppuneet: niiden data palaa sivuille
 
 describe('buyLinkProps', () => {
   it('antaa jokaiselle tuotteelle pakolliset affiliate-attribuutit', () => {

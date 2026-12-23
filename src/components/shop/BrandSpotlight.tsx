@@ -11,8 +11,8 @@ import { imgSrcSet } from '../../lib/img'
 import { SHOP_COPY } from '../../locales/shopCopy'
 import { THEME_COPY } from '../../locales/themeCopy'
 import { productName, productDescription } from '../../locales/productCopy'
-import { naytolle } from '../../lib/nimiRivitys'
-import { hintaNakyy, onLoppu } from '../../lib/saatavuus'
+import Tuotenimi from './Tuotenimi'
+import { hintaNakyy } from '../../lib/saatavuus'
 
 /** Nostokuva on puolet leveydestä työpöydällä, koko leveys kapealla. */
 const SHOT_SIZES = '(min-width: 768px) 380px, 88vw'
@@ -42,7 +42,6 @@ export default function BrandSpotlight({
   const partner = PARTNERS[product.partnerId]
   const except = mergeExcept(partner.shipsExcept, product.shipsExcept)
   const name = productName(product, lang)
-  const loppu = onLoppu(product)
   // Ensimmäinen virke riittää nostoon: koko kuvaus on tuotesivulla.
   const blurb = productDescription(product, lang).match(/^[^.。]+[.。]/)?.[0] ?? ''
 
@@ -75,7 +74,7 @@ export default function BrandSpotlight({
             to={to(`/product/${product.slug}`)}
             className="font-body text-2xl font-semibold leading-tight text-gray hover:text-pink md:text-3xl"
           >
-            {naytolle(name)}
+            <Tuotenimi nimi={name} />
           </Link>
           {blurb && <p className="text-sm leading-relaxed text-muted">{blurb}</p>}
           <div className="flex flex-wrap items-center gap-3">
@@ -83,24 +82,17 @@ export default function BrandSpotlight({
               <span className="font-heading text-2xl text-gray">
                 {t.product.priceFrom(product.priceFrom, product.currency)}
               </span>
-            ) : loppu ? (
-              <span className="rounded-full bg-gray px-2.5 py-1 text-xs font-semibold text-white">{t.product.outOfStock}</span>
             ) : null}
             <ShippingBadge zone={partner.shipsTo} lang={lang} exceptCount={except.length} />
           </div>
           {/* sid erottaa brändisivun myynnin muista pinnoista raportissa. */}
-          {/* Nosto valitsee saatavilla olevan (pickHighlights), mutta jos brändin kaikki tuotteet ovat loppu, ei ostonappia. */}
-          {!loppu && (
-            <>
-              <BuyButton product={product} sid={`brand_${product.slug}`} lang={lang} />
-              <KampanjaNauha mainostaja={product.partnerId} lang={lang} />
-            </>
-          )}
+          <BuyButton product={product} sid={`brand_${product.slug}`} lang={lang} />
+          <KampanjaNauha mainostaja={product.partnerId} lang={lang} />
           <Link
             to={to(`/product/${product.slug}`)}
             className="lv-tap inline-flex items-center gap-2 font-body text-sm text-pink"
           >
-            {loppu ? t.product.seeAlternatives : t.product.viewProduct}
+            {t.product.viewProduct}
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </Link>
         </div>

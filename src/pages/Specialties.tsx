@@ -1,5 +1,6 @@
 import { ArrowRight, ArrowUpRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
+import { productBySlug } from '../data/products'
 import ShopNav from '../components/ShopNav'
 // components/Footer on tämän sivuston kääre jaetun SharedFooterin ympärillä.
 // Se kantaa myös verkoston affiliate-disclosuren jokaiselle kielelle, joten
@@ -431,7 +432,7 @@ export default function Specialties() {
                           <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                         </a>
                       )}
-                      {item.productSlug && c.productLabel && (
+                      {item.productSlug && productBySlug(item.productSlug) && c.productLabel && (
                         <Link
                           to={to(`/product/${item.productSlug}`)}
                           className="inline-flex min-h-11 items-center justify-center gap-1.5 rounded-full border border-line bg-white px-5 py-2.5 text-sm font-semibold text-gray transition-colors hover:bg-sand-deep"

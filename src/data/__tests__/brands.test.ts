@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
-import { PRODUCTS } from '../products'
+import { KAIKKI_TUOTTEET, PRODUCTS } from '../products'
 import { BRANDS, brandById, brandByName } from '../brands'
-import { productsByBrand, brandsWithProducts } from '../brandProducts'
+import { brandsWithProducts } from '../brandProducts'
 import { BRAND_COPY } from '../../locales/brandCopy'
 import { LANG_PREFIX, type Lang } from '../../i18n/useLang'
 
@@ -13,7 +13,7 @@ describe('brändiesittelyt', () => {
     // products.ts:ssä, esittely jää orvoksi ja sivu näyttää tyhjältä —
     // mutta mikään ei kaadu. Siksi tämä on testi eikä toive.
     for (const b of BRANDS) {
-      expect(productsByBrand(b.id).length, `${b.id}: ei yhtään tuotetta`).toBeGreaterThan(0)
+      expect(KAIKKI_TUOTTEET.filter((p) => p.brand === b.name).length, `${b.id}: ei yhtään tuotetta`).toBeGreaterThan(0)
     }
   })
 
@@ -109,7 +109,7 @@ describe('brändiesittelyt', () => {
 
   it('brandsWithProducts järjestää suurimman valikoiman ensin', () => {
     const rows = brandsWithProducts()
-    expect(rows.length).toBe(BRANDS.length)
+    expect(rows.length).toBe(BRANDS.filter((b) => PRODUCTS.some((p) => p.brand === b.name)).length)
     for (let i = 1; i < rows.length; i++) {
       expect(rows[i - 1].count).toBeGreaterThanOrEqual(rows[i].count)
     }

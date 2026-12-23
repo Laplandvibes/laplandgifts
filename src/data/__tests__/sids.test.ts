@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { PRODUCTS } from '../products'
+import { KAIKKI_TUOTTEET as PRODUCTS } from '../products' // myös loppuneet: niiden data palaa sivuille
 
 /**
  * Ostonapin sid on `p_<slug>` (Product.tsx). Redirect-Worker rakentaa

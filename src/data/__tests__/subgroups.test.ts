@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { PRODUCTS, productsByCategory } from '../products'
+import { KAIKKI_TUOTTEET as PRODUCTS, productsByCategory } from '../products'
 import { CATEGORIES } from '../categories'
 import {
   SUBGROUP_LABELS,

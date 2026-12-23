@@ -1,4 +1,3 @@
-import { loppuViimeiseksi } from '../lib/saatavuus'
 import ProductRail, { type RailLang } from '../shared/ads/ProductRail'
 import sukkamestaritRail from '../shared/ads/rails/sukkamestarit'
 import sukkamestaritPicks from '../shared/ads/data/sukkamestaritPicks'
@@ -60,8 +59,7 @@ export default function GiftGuides() {
             // Kuratoitu lista, mutta laajimmin toimittavat ensin: sama
             // saanto kuin etusivulla ja kategoriasivuilla. Yksikaan tuote ei
             // putoa pois, vain jarjestys muuttuu.
-            // Loppunut kaupasta (lib/saatavuus) jää listaan viimeiseksi merkillä.
-            const picks = loppuViimeiseksi(byShippingBreadth(productsForOccasion(i)))
+            const picks = byShippingBreadth(productsForOccasion(i))
             const theme = occasionTheme(i)
             const Icon = theme.Icon
             return (
