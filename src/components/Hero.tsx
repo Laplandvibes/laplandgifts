@@ -106,7 +106,7 @@ export default function Hero() {
               {c.country}
               <select value={country} onChange={(e) => setCountry(e.target.value)}>
                 <option value="">{s.shipping.selectorAll}</option>
-                {VALITTAVAT_MAAT.map((m): [string, string] => [m, maanNimi(m, lang)])
+                {VALITTAVAT_MAAT.map((m): [string, string] => [m, countryName(m, lang)])
                   .sort((a, b) => a[1].localeCompare(b[1], lang))
                   .map(([m, nimi]) => (
                     <option key={m} value={m}>{nimi}</option>
@@ -139,13 +139,4 @@ export default function Hero() {
       </div>
     </section>
   )
-}
-
-/** Maan nimi sivun kielellä. Haku piirretään vain selaimessa, joten Intl käy; varalla kaupan oma suomi–englanti-taulukko. */
-function maanNimi(koodi: string, lang: string): string {
-  try {
-    return new Intl.DisplayNames([lang], { type: 'region' }).of(koodi) ?? countryName(koodi, lang)
-  } catch {
-    return countryName(koodi, lang)
-  }
 }
