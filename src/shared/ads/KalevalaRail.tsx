@@ -2,6 +2,7 @@ import { ArrowRight, Gem, Truck } from 'lucide-react'
 import { hintaTuore, ilmanPaivaa, lukupaiva } from './ProductRail'
 import picks from "./data/kalevalaPicks"
 import partnerBrand from './data/partnerBrand'
+import { saatavilla } from './data/loppuneet'
 
 // ─────────────────────────────────────────────────────────────────────────────
 // KalevalaRail — a PRODUCT rail for Kulta-Center's Kalevala Koru range.
@@ -279,6 +280,9 @@ export default function KalevalaRail({
   const tuore = hintaTuore(picks.fetchedAt)
   const note = tuore ? c.priceNote.replace('{date}', lukupaiva(picks.fetchedAt, lang)) : ilmanPaivaa(c.priceNote)
   const allHref = linkFor(CATEGORY_URL[shop], `${sid}_all`)
+  // Kaupasta loppunut ei näy, ja vajaa rivi jää kokonaan pois (sääntö 115).
+  const tuotteet = saatavilla(picks.route, picks.products)
+  if (!tuotteet.length) return null
 
   return (
     <section
@@ -379,7 +383,7 @@ export default function KalevalaRail({
               'linear-gradient(to right, transparent 0, #000 12px, #000 calc(100% - 40px), transparent 100%)',
           }}
         >
-          {picks.products.map((p) => {
+          {tuotteet.map((p) => {
             // shop → English → Finnish. `urls` only ever holds store views that
             // genuinely exist (the sync drops the partner's mislabelled ones).
             const dest = p.urls[shop] ?? p.urls.en ?? p.urls.fi
