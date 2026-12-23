@@ -21,7 +21,7 @@
  *     tuotteelta poistetaan `outOfStockSince` heti. Uusi loppu (tai 404) EI merkitse aamulla, vaan raportoi ehdokkaan
  *     (`uusi`): neljä aamun yhdestätoista palasi 26.11. saman päivän aikana. --merkitse-uudet (iltapäivän vahvistusluku,
  *     yleensä --slug=<ehdokkaat>) merkitsee ne, jotka ovat yhä loppu. Sivu näyttää merkityn kortin hyllyn lopussa
- *     merkillä "Tilapäisesti loppu" ja tuotesivulla saman hyllyn vaihtoehdot. Raportin `korvattava` = loppu kahdessa
+ *     merkillä "Loppu kaupasta" ja tuotesivulla saman hyllyn vaihtoehdot. Raportin `korvattava` = loppu kahdessa
  *     peräkkäisessä viikkoajossa tai tuotesivu poistettu: korvaaja vaatii Vesan hyväksynnän.
  *
  * Käyttö:

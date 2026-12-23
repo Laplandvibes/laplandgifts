@@ -7,7 +7,7 @@ import { hintaTuore } from './hinnanTuoreus'
  * Miksi: viikkoajo löysi 26.11. aamulla 11 loppunutta tuotetta, ja jokainen oli vaatinut käsin tehdyn korvaajan
  * (uusi tuote, kumppanin kuva, tekstit 12 kielellä, ohjaukset). Saman päivän iltana neljä oli palannut kauppaan, ja
  * 19.11. korvatuista kaksi palasi viikossa. Loppunut tuote ei siksi katoa eikä vaihdu heti: kortti jää hyllyyn
- * viimeiseksi merkillä "Tilapäisesti loppu" (rivit pysyvät täysinä), tuotesivulla ostonapin tilalla kerrotaan
+ * viimeiseksi merkillä "Loppu kaupasta" (rivit pysyvät täysinä), tuotesivulla ostonapin tilalla kerrotaan
  * loppumisesta ja näytetään saman hyllyn saatavilla olevat tuotteet. Korvaajaa ehdotetaan vasta, kun tuote on ollut
  * loppu kahdessa peräkkäisessä viikkoajossa tai kaupan tuotesivu on poistettu (scripts/lue-hinnat.mjs).
  *
