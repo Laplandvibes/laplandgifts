@@ -12,7 +12,7 @@ const fr: ChromeCopy = {
     badge: '',
     title: 'Offrez un morceau de',
     titleAccent: "l'Arctique",
-    lead: 'Design et artisanat finlandais, confiseries et poudres de baies, livrés jusqu’à votre porte. Chaque produit est vendu et expédié par une boutique finlandaise ou nordique.',
+    lead: 'Choisissez un pays pour ne voir que les cadeaux qui y sont livrés. Chacun est vendu et expédié par une boutique finlandaise ou nordique.',
     ctaExplore: 'Voir les cadeaux',
     ctaGuide: 'Guide des cadeaux',
   },
@@ -71,8 +71,8 @@ const fr: ChromeCopy = {
     catArtisan: 'artisanat',
   },
   giftGuide: {
-    h2: 'Guide des cadeaux',
-    sub: "Vous hésitez ? Nous vous aidons à trouver le cadeau parfait pour chaque occasion",
+    h2: 'Pour quelle occasion ?',
+    sub: 'Des idées pour chaque occasion, avec photos et prix.',
     suggested: 'Suggestions de cadeaux',
     occasions: [
       {
@@ -99,20 +99,20 @@ const fr: ChromeCopy = {
   },
   guides: {
     kicker: 'Guides gratuits',
-    h2: 'Guides arctiques',
-    sub: "Tout ce que nous savons de la Laponie, condensé dans deux guides gratuits. Laissez votre adresse e-mail ci-dessous et téléchargez-les immédiatement.",
+    h2: 'Deux guides gratuits sur la Laponie',
+    sub: 'Laissez votre e-mail et recevez les deux tout de suite.',
     guides: [
       {
         title: "L'artisanat secret",
         subtitle: "Le guide d'initié de l'artisanat authentique de Laponie",
-        description: "Apprenez à distinguer les vrais puukkos faits main des contrefaçons d'usine, comprenez la signification culturelle du duodji sami, découvrez les saisons des baies sauvages et maîtrisez les 5 règles d'or pour acheter de l'artisanat authentique de Laponie.",
+        description: 'Reconnaître un couteau puukko et une tasse kuksa faits main, et comprendre le duodji sámi.',
         topics: ['Couteaux puukko', 'Kuksas', 'Duodji sami', 'Baies sauvages', "Règles d'achat"],
         pages: 9,
       },
       {
         title: '7 jours de magie en Laponie',
         subtitle: 'Un programme jour par jour pour votre semaine',
-        description: 'Un itinéraire complet jour par jour de Rovaniemi à Inari et retour. Inclut conseils pour les aurores boréales, safaris en traîneau de huskies, croisières en brise-glace, planificateur de budget réaliste et liste complète des bagages arctiques.',
+        description: 'Une semaine de Rovaniemi à Inari et retour, avec budget et liste de bagages.',
         topics: ['Itinéraire 7 jours', 'Planificateur de budget', 'Liste de bagages', 'Guide saisonnier', 'Conseils locaux'],
         pages: 13,
       },
@@ -146,8 +146,8 @@ const fr: ChromeCopy = {
   },
   faq: {
     kicker: 'Bon à savoir',
-    h2: 'Cadeaux de Laponie, vos questions',
-    sub: "Quoi rapporter, comment acheter de façon éthique et ce qui s'expédie réellement à l'étranger.",
+    h2: 'Questions sur les cadeaux de Laponie',
+    sub: 'Ce qui vaut la peine et ce que vous pouvez rapporter.',
     items: [
       {
         q: 'Quels sont les souvenirs authentiques à acheter en Laponie ?',
@@ -159,7 +159,7 @@ const fr: ChromeCopy = {
       },
       {
         q: "Les boutiques de Laponie expédient-elles des cadeaux à l'étranger ?",
-        a: 'Beaucoup le font, et c’est ce qui fait tourner ce site : chaque produit présenté ici est vendu et posté par la boutique finlandaise ou nordique qui le fabrique ou le stocke, jamais par nous. Chaque fiche nomme la zone de livraison de cette boutique et les pays qu’elle laisse de côté, et les denrées alimentaires sont plus strictes : la viande de renne séchée circule dans l’Union européenne mais pas vers le Royaume-Uni, les États-Unis ni le Japon. Commander en ligne pendant le voyage permet aux objets fragiles de voyager à part plutôt que dans la valise. Notre propre merch imprimé #LaplandVibes n’est pas encore en vente.',
+        a: 'Certaines oui, d’autres non. Chaque fiche indique les pays livrés. Les règles sont plus strictes pour la nourriture : la viande de renne séchée ne peut pas être envoyée au Royaume-Uni, aux États-Unis ni au Japon.',
       },
       {
         q: 'Que rapporter de Rovaniemi ?',
@@ -171,7 +171,7 @@ const fr: ChromeCopy = {
       },
       {
         q: "Combien de temps à l'avance faut-il commander des cadeaux de Noël depuis la Laponie ?",
-        a: "Pour une livraison en décembre, commandez bien avant les dates limites des transporteurs mi-décembre, l'expédition internationale ralentit dans les semaines précédant Noël, et les pièces artisanales sont fabriquées en petites séries. Si vous visitez la Laponie en automne ou au début de l'hiver, commander pendant votre voyage est le moyen le plus simple d'avoir vos cadeaux à la maison à temps. Inscrivez-vous à la newsletter et nous vous signalerons les dates limites de saison.",
+        a: 'Pour une livraison à l’étranger, commandez en novembre au plus tard. La date limite exacte figure sur le site de la boutique.',
       },
     ],
   },

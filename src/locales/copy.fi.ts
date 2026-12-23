@@ -12,7 +12,7 @@ const fi: ChromeCopy = {
     badge: '',
     title: 'Lahjoita pala',
     titleAccent: 'Arktista',
-    lead: 'Suomalaista designia ja käsitöitä, herkkuja ja marjajauheita suoraan kotiovellesi. Jokaisen tuotteen myy ja lähettää suomalainen tai pohjoismainen kauppa.',
+    lead: 'Valitse maa, niin näet vain ne lahjat, jotka toimitetaan sinne. Tuotteen myy ja lähettää suomalainen tai pohjoismainen kauppa.',
     ctaExplore: 'Tutustu lahjoihin',
     ctaGuide: 'Lahjaopas',
   },
@@ -70,8 +70,8 @@ const fi: ChromeCopy = {
     catArtisan: 'käsityö',
   },
   giftGuide: {
-    h2: 'Lahjaopas',
-    sub: 'Etkö osaa päättää? Autamme löytämään täydellisen lahjan jokaiseen tilaisuuteen',
+    h2: 'Mihin juhlaan lahja tulee?',
+    sub: 'Ehdotuksia jokaiseen tilaisuuteen, kuvat ja hinnat valmiina.',
     suggested: 'Lahjaehdotukset',
     occasions: [
       {
@@ -98,20 +98,20 @@ const fi: ChromeCopy = {
   },
   guides: {
     kicker: 'Ilmaiset oppaat',
-    h2: 'Arktiset oppaat',
-    sub: 'Kaikki tieto Lapista pakattuna kahteen ilmaiseen oppaaseen. Jätä sähköpostisi alle ja lataa heti.',
+    h2: 'Kaksi ilmaista Lappi-opasta',
+    sub: 'Jätä sähköpostisi, niin saat molemmat heti.',
     guides: [
       {
         title: 'Käsityön salaisuus',
         subtitle: 'Sisäpiirin opas aitoon lappilaiseen käsityöhön',
-        description: 'Opi tunnistamaan aidot käsintehdyt puukot tehdaskopioiden joukosta, ymmärrä saamelaisen duodjin kulttuurinen merkitys, tunne villimarjojen sesongit ja hallitse viisi kultaista sääntöä aitojen Lapin käsitöiden ostamiseen.',
+        description: 'Näin tunnistat käsintehdyn puukon ja kuksan ja tiedät, mitä saamelainen duodji tarkoittaa.',
         topics: ['Puukot', 'Kuksat', 'Saamelainen duodji', 'Villimarjat', 'Ostajan säännöt'],
         pages: 9,
       },
       {
         title: '7 päivää Lapin taikaa',
         subtitle: 'Viikon suunnitelma päivä päivältä',
-        description: 'Kattava päiväkohtainen reitti Rovaniemeltä Inariin ja takaisin. Sisältää revontulivinkit, husky-safarit, jäänmurtajaristeilyt, realistisen budjettilaskurin ja täyden arktisen pakkauslistan.',
+        description: 'Viikon reitti Rovaniemeltä Inariin ja takaisin, budjetti ja pakkauslista.',
         topics: ['7 päivän reitti', 'Budjettilaskuri', 'Pakkauslista', 'Sesonkiopas', 'Paikalliset vinkit'],
         pages: 13,
       },
@@ -145,8 +145,8 @@ const fi: ChromeCopy = {
   },
   faq: {
     kicker: 'Hyvä tietää',
-    h2: 'Lapin lahjat, usein kysytyt',
-    sub: 'Mitä tuoda kotiin, miten ostaa eettisesti ja mikä todella kulkee rajojen yli.',
+    h2: 'Kysyttyä Lapin tuliaisista',
+    sub: 'Mitä kannattaa ostaa ja mitä saa viedä kotiin.',
     items: [
       {
         q: 'Mitkä ovat aitoja matkamuistoja Lapista?',
@@ -158,7 +158,7 @@ const fi: ChromeCopy = {
       },
       {
         q: 'Lähettävätkö Lapin kaupat lahjoja ulkomaille?',
-        a: 'Moni lähettää, ja koko tämä sivusto perustuu siihen: jokaisen tuotteen myy ja postittaa se suomalainen tai pohjoismainen kauppa, joka sen tekee tai varastoi, emme me. Kortti kertoo kaupan toimitusalueen ja ne maat, jotka jäävät ulkopuolelle. Elintarvikkeissa säännöt ovat tiukemmat: poron kuivaliha kulkee EU:n sisällä mutta ei Britanniaan, Yhdysvaltoihin eikä Japaniin. Matkan aikana tilaamisen etu on se, että hauraat esineet matkaavat erikseen eivätkä matkalaukussa. Oma #LaplandVibes-painomallistomme ei ole vielä myynnissä.',
+        a: 'Osa lähettää, osa ei. Jokaisessa kortissa lukee, mihin maihin kauppa toimittaa. Ruoassa säännöt ovat tiukemmat, esimerkiksi poron kuivalihaa ei saa postittaa Britanniaan, Yhdysvaltoihin eikä Japaniin.',
       },
       {
         q: 'Mitä kannattaa tuoda kotiin Rovaniemeltä?',
@@ -170,7 +170,7 @@ const fi: ChromeCopy = {
       },
       {
         q: 'Kuinka ajoissa joululahjat kannattaa tilata Lapista?',
-        a: 'Joulutoimitusta varten tilaa hyvissä ajoin ennen joulukuun puolivälin kuljetusten takarajoja, kansainväliset toimitukset ruuhkautuvat jouluviikkoina, ja käsityötuotteet tehdään pienissä erissä. Jos vierailet Lapissa syksyllä tai alkutalvesta, tilaaminen matkan aikana on helpoin tapa saada lahjat kotiin ajoissa. Tilaa uutiskirje, niin kerromme sesongin takarajat.',
+        a: 'Tilaa ulkomaille viimeistään marraskuussa. Tarkka viimeinen tilauspäivä lukee kaupan omilla sivuilla.',
       },
     ],
   },

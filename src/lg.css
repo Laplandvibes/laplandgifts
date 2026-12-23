@@ -73,7 +73,6 @@ body { background: var(--ev-lumi); color: var(--ev-teksti); }
 .lg-lupaukset li { padding: 20px; border: 1px solid var(--ev-reunaviiva); border-radius: 20px; background: #fff; box-shadow: var(--ev-varjo); }
 .lg-lupaukset p { margin-top: 6px; font-size: 16px; line-height: 1.55; }
 @media (min-width: 640px) { .lg-lupaukset { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (min-width: 1200px) { .lg-lupaukset { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 
 /* ── Oppaat, kysymykset ja verkosto ── */
 .lg-kaksi { display: grid; gap: var(--ev-rako); }

@@ -279,59 +279,26 @@ const en: ShopCopy = {
   home: {
     heroTitle: 'Finnish gifts and',
     heroTitleAccent: 'Lapland souvenirs',
-    heroLead:
-      'Finnish design and handicrafts, sweets and berry powders, delivered to your door. Each product is sold and shipped by a Finnish or Nordic shop.',
+    heroLead: 'Choose a country and you only see gifts that ship there. Each one is sold and sent by a Finnish or Nordic shop.',
     categoriesH2: 'What to buy in Lapland',
-    categoriesSub:
-      'Finnish design, clothing, handicrafts, sweets, berry powders, our own merch and experience gifts. Each category opens the shop that actually ships the item.',
+    categoriesSub: 'Design, clothing, handicrafts, sweets, berry powders and experience gifts.',
     featuredH2: 'Gifts and souvenirs from partner shops',
-    featuredSub:
-      'A few products from across the categories. Every price is read from the partner shop and carries the date it was checked.',
+    featuredSub: 'Prices are read from the shops’ own pages.',
     valueProp: {
-      h2: 'How buying works here',
-      sub: 'LaplandGifts is a checked selection, not a checkout. Three steps from this page to the parcel.',
+      h2: 'How to buy a gift',
+      sub: 'We find and check the products. You buy them straight from the shop.',
       steps: [
-        {
-          title: 'Browse a checked selection',
-          description:
-            'Every product was opened on the shop’s own page before it was added here. The name, the materials and the price are read from there, not written by us.',
-        },
-        {
-          title: 'Check the delivery country',
-          description:
-            'Each card says whether that shop sends to where you live, and names the countries it leaves out. You know before you click, not at checkout.',
-        },
-        {
-          title: 'Buy in the partner shop',
-          description:
-            'The button opens the shop that sells the item. Payment, delivery, returns and warranty are theirs, and we earn a commission if you buy.',
-        },
+        { title: 'Choose a gift', description: 'See the price, materials and size on one page.' },
+        { title: 'Check the country', description: 'The card says if the shop ships to you.' },
+        { title: 'Buy from the shop', description: 'You pay the shop and it sends the parcel. Its delivery, return and warranty terms apply.' },
       ],
     },
     promises: {
-      h2: 'What LaplandGifts does',
-      sub: 'We run no warehouse and no checkout. The work is finding, checking and gathering.',
+      h2: 'Before you buy',
+      sub: '',
       items: [
-        {
-          title: 'Picked by hand',
-          description:
-            'Each product is chosen one at a time and read on the partner’s own page first. No product feeds, nothing added that we have not opened ourselves.',
-        },
-        {
-          title: 'Prices read from the source',
-          description:
-            'Every price comes from the partner’s product page and carries the date it was checked. The shop sets the final price.',
-        },
-        {
-          title: 'Product details in one place',
-          description:
-            'Material, size, volume, ingredients and allergens as the partner states them, so comparing does not take ten browser tabs.',
-        },
-        {
-          title: 'The shop’s own terms apply',
-          description:
-            'You buy in the partner’s shop, so their payment, delivery, return and warranty terms are the ones that count. They are also the ones who send the parcel.',
-        },
+        { title: 'We earn a commission', description: 'The shop pays it to us.' },
+        { title: 'We don’t sell Sámi crafts', description: 'Buy them from the maker or an authorised seller, and look for the Sámi Duodji mark.' },
       ],
     },
   },
@@ -394,7 +361,8 @@ const en: ShopCopy = {
   },
   faqAnswerFixes: {
     1: 'Yes. Duodji is the Sámi word for traditional handicraft, and the round “Sámi Duodji” trademark is a label of authenticity granted to crafts made by Sámi makers using traditional methods and materials. Choosing an item that carries the mark, or buying directly from a named Sámi artisan or an authorised seller, keeps the money with the community and the work genuine rather than a factory imitation. LaplandGifts lists no Sámi crafts at all: we would rather point you to a duodji seller than sell you a lookalike.',
-    2: 'Many do, and that is what this site runs on: every product here is sold and posted by the Finnish or Nordic shop that makes or stocks it, never by us. Each card names that shop’s delivery area and the countries it leaves out, and food is stricter than the rest, so dried reindeer travels inside the EU but not to the UK, the United States or Japan. Ordering online during your trip means fragile items travel separately instead of in your luggage. Our own #LaplandVibes print merchandise is not on sale yet.',
+    2: 'Some do, some don’t. Every card says which countries the shop ships to. Food rules are stricter, and dried reindeer meat can’t be posted to the UK, the US or Japan.',
+    5: 'For delivery abroad, order in November at the latest. The shop’s own site has the exact last order date.',
   },
   experience: {
     voucherH2: 'Experience gift cards',
@@ -476,59 +444,26 @@ const fi: ShopCopy = {
   home: {
     heroTitle: 'Lapin tuliaiset ja',
     heroTitleAccent: 'suomalaiset lahjat',
-    heroLead:
-      'Suomalaista designia ja käsitöitä, herkkuja ja marjajauheita suoraan kotiovellesi. Jokaisen tuotteen myy ja lähettää suomalainen tai pohjoismainen kauppa.',
+    heroLead: 'Valitse maa, niin näet vain ne lahjat, jotka toimitetaan sinne. Tuotteen myy ja lähettää suomalainen tai pohjoismainen kauppa.',
     categoriesH2: 'Mitä Lapista kannattaa ostaa',
-    categoriesSub:
-      'Suomalaista designia, vaatteita, käsitöitä, herkkuja, marjajauheita, omaa merchiä ja elämyslahjoja. Jokainen kategoria avaa sen kaupan, joka tuotteen oikeasti lähettää.',
+    categoriesSub: 'Designia, vaatteita, käsitöitä, herkkuja, marjajauheita ja elämyslahjoja.',
     featuredH2: 'Tuliaisia ja lahjoja kumppanikaupoista',
-    featuredSub:
-      'Muutama tuote eri kategorioista. Jokainen hinta on luettu kumppanin kaupasta ja kantaa päivän, jona se tarkistettiin.',
+    featuredSub: 'Hinnat on luettu kauppojen omilta sivuilta.',
     valueProp: {
-      h2: 'Näin ostaminen etenee',
-      sub: 'LaplandGifts on tarkistettu valikoima, ei kassa. Tältä sivulta pakettiin on kolme askelta.',
+      h2: 'Näin ostat lahjan',
+      sub: 'Me etsimme ja tarkistamme tuotteet. Ostat ne suoraan kaupasta.',
       steps: [
-        {
-          title: 'Selaa tarkistettua valikoimaa',
-          description:
-            'Jokainen tuote on avattu kaupan omalta sivulta, ennen kuin se lisättiin tänne. Nimi, materiaalit ja hinta ovat sieltä luettuja, eivät meidän kirjoittamiamme.',
-        },
-        {
-          title: 'Katso toimitusmaa',
-          description:
-            'Kortti kertoo, toimittaako kauppa sinne missä asut, ja nimeää maat, jotka jäävät ulkopuolelle. Tiedät sen ennen klikkausta, et vasta kassalla.',
-        },
-        {
-          title: 'Osta kumppanin kaupassa',
-          description:
-            'Nappi avaa sen kaupan, joka tuotteen myy. Maksu, toimitus, palautukset ja takuu ovat sen, ja me saamme ostosta komission.',
-        },
+        { title: 'Valitse lahja', description: 'Näet hinnan, materiaalit ja koon samalta sivulta.' },
+        { title: 'Katso toimitusmaa', description: 'Kortti kertoo, lähettääkö kauppa sinun maahasi.' },
+        { title: 'Osta kaupasta', description: 'Maksat kauppaan, ja se lähettää paketin. Kaupan toimitus-, palautus- ja takuuehdot ovat voimassa.' },
       ],
     },
     promises: {
-      h2: 'Mitä LaplandGifts tekee',
-      sub: 'Meillä ei ole varastoa eikä kassaa. Työ on etsimistä, tarkistamista ja kokoamista.',
+      h2: 'Hyvä tietää ennen ostoa',
+      sub: '',
       items: [
-        {
-          title: 'Poimittu käsin',
-          description:
-            'Jokainen tuote valitaan yksi kerrallaan ja luetaan ensin kumppanin omalta sivulta. Ei tuotesyötteitä eikä mitään, mitä emme ole itse avanneet.',
-        },
-        {
-          title: 'Hinta luettu lähteestä',
-          description:
-            'Jokainen hinta tulee kumppanin tuotesivulta ja kantaa päivän, jona se tarkistettiin. Lopullisen hinnan määrittää kauppa.',
-        },
-        {
-          title: 'Tuotetiedot yhdessä paikassa',
-          description:
-            'Materiaali, koko, tilavuus, ainesosat ja allergeenit sellaisina kuin kumppani ne ilmoittaa, jottei vertailu vaadi kymmentä välilehteä.',
-        },
-        {
-          title: 'Kaupan omat ehdot pätevät',
-          description:
-            'Ostat kumppanin kaupassa, joten sen maksu-, toimitus-, palautus- ja takuuehdot ovat ne, jotka pätevät. Se myös lähettää paketin.',
-        },
+        { title: 'Saamme ostosta palkkion', description: 'Kauppa maksaa sen meille.' },
+        { title: 'Emme myy saamelaiskäsitöitä', description: 'Osta ne suoraan tekijältä tai valtuutetulta myyjältä ja etsi Sámi Duodji -merkki.' },
       ],
     },
   },
@@ -591,7 +526,8 @@ const fi: ShopCopy = {
   },
   faqAnswerFixes: {
     1: 'Kyllä. Duodji on saamenkielinen sana perinteiselle käsityölle, ja pyöreä Sámi Duodji -tavaramerkki on aitoustakuu: se myönnetään saamelaisten tekijöiden perinteisin menetelmin ja materiaalein valmistamille tuotteille. Kun valitset merkillä varustetun tuotteen tai ostat suoraan nimetyltä saamelaiselta käsityöläiseltä tai valtuutetulta myyjältä, tuki menee yhteisölle ja työ on aitoa, ei tehtaassa jäljiteltyä. LaplandGiftsin valikoimassa ei ole yhtään saamelaiskäsityötä: ohjaamme mieluummin duodji-myyjän luo kuin myymme jäljitelmän.',
-    2: 'Moni lähettää, ja koko tämä sivusto perustuu siihen: jokaisen tuotteen myy ja postittaa se suomalainen tai pohjoismainen kauppa, joka sen tekee tai varastoi, emme me. Kortti kertoo kaupan toimitusalueen ja ne maat, jotka jäävät ulkopuolelle. Elintarvikkeissa säännöt ovat tiukemmat: poron kuivaliha kulkee EU:n sisällä mutta ei Britanniaan, Yhdysvaltoihin eikä Japaniin. Matkan aikana tilaamisen etu on se, että hauraat esineet matkaavat erikseen eivätkä matkalaukussa. Oma #LaplandVibes-painomallistomme ei ole vielä myynnissä.',
+    2: 'Osa lähettää, osa ei. Jokaisessa kortissa lukee, mihin maihin kauppa toimittaa. Ruoassa säännöt ovat tiukemmat, esimerkiksi poron kuivalihaa ei saa postittaa Britanniaan, Yhdysvaltoihin eikä Japaniin.',
+    5: 'Tilaa ulkomaille viimeistään marraskuussa. Tarkka viimeinen tilauspäivä lukee kaupan omilla sivuilla.',
   },
   experience: {
     voucherH2: 'Elämyslahjakortit',
@@ -706,59 +642,26 @@ const de: ShopCopy = over({
   home: {
     heroTitle: 'Finnische Geschenke und',
     heroTitleAccent: 'Souvenirs aus Lappland',
-    heroLead:
-      'Finnisches Design und Handwerk, Süßigkeiten und Beerenpulver bis an Ihre Haustür. Jedes Produkt wird von einem finnischen oder nordischen Shop verkauft und verschickt.',
+    heroLead: 'Wählen Sie ein Land, und Sie sehen nur Geschenke, die dorthin geliefert werden. Verkauft und verschickt werden sie von finnischen oder nordischen Shops.',
     categoriesH2: 'Was man in Lappland kauft',
-    categoriesSub:
-      'Finnisches Design, Kleidung, Handwerk, Süßes, Beerenpulver, unser eigenes Merch und Erlebnisgeschenke. Jede Kategorie öffnet den Shop, der die Ware tatsächlich verschickt.',
+    categoriesSub: 'Design, Kleidung, Handwerk, Süßes, Beerenpulver und Erlebnisgeschenke.',
     featuredH2: 'Geschenke und Souvenirs aus Partnershops',
-    featuredSub:
-      'Einige Produkte quer durch die Kategorien. Jeder Preis ist im Partnershop abgelesen und trägt das Datum der Prüfung.',
+    featuredSub: 'Die Preise stammen von den Seiten der Shops.',
     valueProp: {
-      h2: 'So läuft der Kauf hier',
-      sub: 'LaplandGifts ist eine geprüfte Auswahl, keine Kasse. Von dieser Seite bis zum Paket sind es drei Schritte.',
+      h2: 'So kaufen Sie ein Geschenk',
+      sub: 'Wir suchen und prüfen die Produkte. Sie kaufen direkt im Shop.',
       steps: [
-        {
-          title: 'Geprüfte Auswahl durchsehen',
-          description:
-            'Jedes Produkt wurde auf der Seite des Shops geöffnet, bevor es hier aufgenommen wurde. Name, Material und Preis sind von dort abgelesen und nicht von uns geschrieben.',
-        },
-        {
-          title: 'Lieferland prüfen',
-          description:
-            'Jede Karte sagt, ob dieser Shop dorthin liefert, wo Sie wohnen, und nennt die Länder, die er auslässt. Sie wissen es vor dem Klick und nicht erst an der Kasse.',
-        },
-        {
-          title: 'Im Partnershop kaufen',
-          description:
-            'Der Button öffnet den Shop, der die Ware verkauft. Zahlung, Lieferung, Rückgabe und Garantie liegen bei ihm, und wir erhalten eine Provision, wenn Sie kaufen.',
-        },
+        { title: 'Geschenk auswählen', description: 'Preis, Material und Größe stehen auf einer Seite.' },
+        { title: 'Lieferland prüfen', description: 'Die Karte zeigt, ob der Shop in Ihr Land liefert.' },
+        { title: 'Im Shop kaufen', description: 'Sie bezahlen beim Shop, und er verschickt das Paket. Es gelten seine Liefer-, Rückgabe- und Garantiebedingungen.' },
       ],
     },
     promises: {
-      h2: 'Was LaplandGifts macht',
-      sub: 'Wir betreiben kein Lager und keine Kasse. Die Arbeit ist Finden, Prüfen und Zusammentragen.',
+      h2: 'Gut zu wissen vor dem Kauf',
+      sub: '',
       items: [
-        {
-          title: 'Von Hand ausgesucht',
-          description:
-            'Jedes Produkt wird einzeln ausgewählt und zuerst auf der Seite des Partners gelesen. Keine Produktfeeds, nichts, was wir nicht selbst geöffnet haben.',
-        },
-        {
-          title: 'Preise an der Quelle abgelesen',
-          description:
-            'Jeder Preis stammt von der Produktseite des Partners und trägt das Datum der Prüfung. Den Endpreis setzt der Shop.',
-        },
-        {
-          title: 'Produktdaten an einem Ort',
-          description:
-            'Material, Größe, Inhalt, Zutaten und Allergene so, wie der Partner sie angibt, damit der Vergleich nicht zehn Browser-Tabs kostet.',
-        },
-        {
-          title: 'Es gelten die Bedingungen des Shops',
-          description:
-            'Sie kaufen im Shop des Partners, also gelten dessen Zahlungs-, Liefer-, Rückgabe- und Garantiebedingungen. Er verschickt auch das Paket.',
-        },
+        { title: 'Wir erhalten eine Provision', description: 'Der Shop zahlt sie an uns.' },
+        { title: 'Wir verkaufen kein samisches Handwerk', description: 'Kaufen Sie es direkt beim Hersteller oder bei autorisierten Händlern, und achten Sie auf das Zeichen Sámi Duodji.' },
       ],
     },
   },
@@ -821,7 +724,8 @@ const de: ShopCopy = over({
   },
   faqAnswerFixes: {
     1: 'Ja. Duodji ist das samische Wort für traditionelles Handwerk, und die runde Marke „Sámi Duodji“ ist ein Echtheitszeichen, das für Arbeiten samischer Handwerkerinnen und Handwerker mit traditionellen Methoden und Materialien vergeben wird. Wer ein Stück mit diesem Zeichen wählt oder direkt bei einer namentlich genannten samischen Werkstatt oder einem autorisierten Händler kauft, lässt das Geld in der Gemeinschaft und bekommt echte Arbeit statt einer Fabrikimitation. LaplandGifts führt überhaupt kein samisches Handwerk: Wir verweisen lieber auf einen Duodji-Händler, als Ihnen eine Nachahmung zu verkaufen.',
-    2: 'Viele tun das, und genau darauf baut diese Seite: Jedes Produkt hier wird von dem finnischen oder nordischen Shop verkauft und verschickt, der es herstellt oder führt, nie von uns. Jede Karte nennt dessen Liefergebiet und die Länder, die ausgelassen werden. Bei Lebensmitteln sind die Regeln strenger, deshalb reist getrocknetes Rentierfleisch innerhalb der EU, aber nicht ins Vereinigte Königreich, in die Vereinigten Staaten oder nach Japan. Wenn Sie während der Reise online bestellen, reisen zerbrechliche Stücke getrennt statt im Koffer. Unser eigenes #LaplandVibes-Merch ist noch nicht im Verkauf.',
+    2: 'Manche ja, manche nicht. Auf jeder Karte steht, in welche Länder der Shop liefert. Für Lebensmittel gelten strengere Regeln, getrocknetes Rentierfleisch darf zum Beispiel nicht nach Großbritannien, in die USA oder nach Japan geschickt werden.',
+    5: 'Bestellen Sie für den Versand ins Ausland spätestens im November. Den genauen letzten Bestelltag nennt der Shop auf seiner Seite.',
   },
   experience: {
     voucherH2: 'Erlebnis-Geschenkkarten',
@@ -903,59 +807,26 @@ const sv: ShopCopy = over({
   home: {
     heroTitle: 'Finska presenter och',
     heroTitleAccent: 'souvenirer från Lappland',
-    heroLead:
-      'Finsk design och finskt hantverk, godis och bärpulver direkt hem till dörren. Varje produkt säljs och skickas av en finsk eller nordisk butik.',
+    heroLead: 'Välj land, så ser du bara presenter som levereras dit. Varje produkt säljs och skickas av en finsk eller nordisk butik.',
     categoriesH2: 'Vad man köper i Lappland',
-    categoriesSub:
-      'Finsk design, kläder, hantverk, godis, bärpulver, vår egen merch och upplevelsepresenter. Varje kategori öppnar den butik som faktiskt skickar varan.',
+    categoriesSub: 'Design, kläder, hantverk, godis, bärpulver och upplevelsepresenter.',
     featuredH2: 'Presenter och souvenirer från partnerbutiker',
-    featuredSub:
-      'Några produkter från de olika kategorierna. Varje pris är avläst i partnerbutiken och bär datumet då det kontrollerades.',
+    featuredSub: 'Priserna är hämtade från butikernas egna sidor.',
     valueProp: {
-      h2: 'Så går köpet till',
-      sub: 'LaplandGifts är ett kontrollerat urval, inte en kassa. Från den här sidan till paketet är det tre steg.',
+      h2: 'Så köper du en present',
+      sub: 'Vi letar upp och kontrollerar produkterna. Du köper dem direkt i butiken.',
       steps: [
-        {
-          title: 'Bläddra i ett kontrollerat urval',
-          description:
-            'Varje produkt öppnades på butikens egen sida innan den lades till här. Namnet, materialen och priset är avlästa där, inte skrivna av oss.',
-        },
-        {
-          title: 'Kontrollera leveranslandet',
-          description:
-            'Varje kort berättar om butiken skickar dit du bor och namnger de länder den lämnar utanför. Du vet det före klicket, inte först i kassan.',
-        },
-        {
-          title: 'Köp i partnerbutiken',
-          description:
-            'Knappen öppnar den butik som säljer varan. Betalning, leverans, returer och garanti är deras, och vi får provision om du köper.',
-        },
+        { title: 'Välj en present', description: 'Du ser pris, material och storlek på samma sida.' },
+        { title: 'Kolla landet', description: 'Kortet visar om butiken skickar till ditt land.' },
+        { title: 'Köp i butiken', description: 'Du betalar till butiken, och den skickar paketet. Butikens villkor för leverans, retur och garanti gäller.' },
       ],
     },
     promises: {
-      h2: 'Vad LaplandGifts gör',
-      sub: 'Vi driver varken lager eller kassa. Arbetet är att hitta, kontrollera och samla.',
+      h2: 'Bra att veta före köpet',
+      sub: '',
       items: [
-        {
-          title: 'Utvalt för hand',
-          description:
-            'Varje produkt väljs en i taget och läses först på partnerns egen sida. Inga produktflöden, ingenting som vi inte själva har öppnat.',
-        },
-        {
-          title: 'Priser avlästa vid källan',
-          description:
-            'Varje pris kommer från partnerns produktsida och bär datumet då det kontrollerades. Butiken sätter slutpriset.',
-        },
-        {
-          title: 'Produktuppgifter på ett ställe',
-          description:
-            'Material, storlek, volym, ingredienser och allergener så som partnern uppger dem, så att en jämförelse inte kräver tio webbläsarflikar.',
-        },
-        {
-          title: 'Butikens egna villkor gäller',
-          description:
-            'Du köper i partnerns butik, så deras villkor för betalning, leverans, retur och garanti är de som gäller. Det är också de som skickar paketet.',
-        },
+        { title: 'Vi får provision på köpet', description: 'Butiken betalar den till oss.' },
+        { title: 'Vi säljer inte samiskt hantverk', description: 'Köp det direkt av tillverkaren eller en auktoriserad säljare och leta efter märket Sámi Duodji.' },
       ],
     },
   },
@@ -1018,7 +889,8 @@ const sv: ShopCopy = over({
   },
   faqAnswerFixes: {
     1: 'Ja. Duodji är det samiska ordet för traditionellt hantverk, och det runda varumärket Sámi Duodji är ett äkthetsmärke som ges till hantverk gjort av samiska hantverkare med traditionella metoder och material. Att välja en vara med märket, eller att köpa direkt av en namngiven samisk hantverkare eller en auktoriserad återförsäljare, håller pengarna kvar i samhället och arbetet äkta i stället för en fabriksimitation. LaplandGifts har inget samiskt hantverk alls i sortimentet: vi hänvisar hellre till en duodji-säljare än säljer dig en efterapning.',
-    2: 'Många gör det, och hela den här sajten bygger på det: varje produkt här säljs och postas av den finska eller nordiska butik som tillverkar eller lagerhåller den, aldrig av oss. Varje kort namnger butikens leveransområde och de länder den lämnar utanför, och för livsmedel är reglerna strängare, så torkat renkött reser inom EU men inte till Storbritannien, USA eller Japan. Att beställa på nätet under resan betyder att ömtåliga saker reser för sig i stället för i bagaget. Vår egen #LaplandVibes-merch är ännu inte till salu.',
+    2: 'En del gör det, andra inte. På varje kort står vilka länder butiken skickar till. Reglerna för mat är strängare, och torkat renkött får till exempel inte skickas till Storbritannien, USA eller Japan.',
+    5: 'Beställ senast i november om paketet ska utomlands. Den exakta sista beställningsdagen står på butikens egen sida.',
   },
   experience: {
     voucherH2: 'Upplevelsepresentkort',
@@ -1101,59 +973,26 @@ const fr: ShopCopy = over({
   home: {
     heroTitle: 'Cadeaux finlandais et',
     heroTitleAccent: 'souvenirs de Laponie',
-    heroLead:
-      'Design et artisanat finlandais, confiseries et poudres de baies, livrés jusqu’à votre porte. Chaque produit est vendu et expédié par une boutique finlandaise ou nordique.',
+    heroLead: 'Choisissez un pays pour ne voir que les cadeaux qui y sont livrés. Chacun est vendu et expédié par une boutique finlandaise ou nordique.',
     categoriesH2: 'Que rapporter de Laponie',
-    categoriesSub:
-      'Design finlandais, vêtements, artisanat, douceurs, poudres de baies, notre propre merch et des expériences à offrir. Chaque catégorie ouvre la boutique qui expédie réellement l’article.',
+    categoriesSub: 'Design, vêtements, artisanat, douceurs, poudres de baies et expériences à offrir.',
     featuredH2: 'Cadeaux et souvenirs des boutiques partenaires',
-    featuredSub:
-      'Quelques produits pris dans les différentes catégories. Chaque prix est relevé dans la boutique partenaire et porte la date de sa vérification.',
+    featuredSub: 'Les prix sont relevés sur les pages des boutiques.',
     valueProp: {
-      h2: 'Comment l’achat se passe ici',
-      sub: 'LaplandGifts est une sélection vérifiée, pas une caisse. De cette page au colis, il y a trois étapes.',
+      h2: 'Comment acheter un cadeau',
+      sub: 'Nous cherchons et vérifions les produits. Vous les achetez directement à la boutique.',
       steps: [
-        {
-          title: 'Parcourir une sélection vérifiée',
-          description:
-            'Chaque produit a été ouvert sur la page de la boutique avant d’être ajouté ici. Le nom, les matières et le prix y sont relevés, ils ne sont pas écrits par nous.',
-        },
-        {
-          title: 'Vérifier le pays de livraison',
-          description:
-            'Chaque fiche indique si cette boutique livre là où vous habitez et nomme les pays qu’elle laisse de côté. Vous le savez avant de cliquer, pas au moment de payer.',
-        },
-        {
-          title: 'Acheter dans la boutique partenaire',
-          description:
-            'Le bouton ouvre la boutique qui vend l’article. Le paiement, la livraison, les retours et la garantie lui appartiennent, et nous touchons une commission si vous achetez.',
-        },
+        { title: 'Choisissez un cadeau', description: 'Prix, matières et taille sont sur une même page.' },
+        { title: 'Vérifiez le pays', description: 'La fiche indique si la boutique livre chez vous.' },
+        { title: 'Achetez à la boutique', description: 'Vous payez la boutique, qui envoie le colis. Ses conditions de livraison, de retour et de garantie s’appliquent.' },
       ],
     },
     promises: {
-      h2: 'Ce que fait LaplandGifts',
-      sub: 'Nous n’avons ni entrepôt ni caisse. Le travail consiste à chercher, vérifier et rassembler.',
+      h2: 'À savoir avant d’acheter',
+      sub: '',
       items: [
-        {
-          title: 'Choisi à la main',
-          description:
-            'Chaque produit est choisi un par un et lu d’abord sur la page du partenaire. Aucun flux produit, rien que nous n’ayons ouvert nous-mêmes.',
-        },
-        {
-          title: 'Prix relevés à la source',
-          description:
-            'Chaque prix vient de la fiche produit du partenaire et porte la date de sa vérification. C’est la boutique qui fixe le prix final.',
-        },
-        {
-          title: 'Les informations produit au même endroit',
-          description:
-            'Matière, taille, contenance, ingrédients et allergènes tels que le partenaire les déclare, pour que comparer ne demande pas dix onglets.',
-        },
-        {
-          title: 'Ce sont les conditions de la boutique qui s’appliquent',
-          description:
-            'Vous achetez dans la boutique du partenaire : ses conditions de paiement, de livraison, de retour et de garantie sont celles qui comptent. C’est aussi elle qui envoie le colis.',
-        },
+        { title: 'Nous touchons une commission', description: 'C’est la boutique qui nous la verse.' },
+        { title: 'Nous ne vendons pas d’artisanat sámi', description: 'Achetez-le directement au créateur ou chez un vendeur agréé, et cherchez la marque Sámi Duodji.' },
       ],
     },
   },
@@ -1216,7 +1055,8 @@ const fr: ShopCopy = over({
   },
   faqAnswerFixes: {
     1: 'Oui. Duodji est le mot sami qui désigne l’artisanat traditionnel, et la marque ronde « Sámi Duodji » est un label d’authenticité accordé aux ouvrages réalisés par des artisans samis selon des méthodes et des matériaux traditionnels. Choisir une pièce qui porte ce label, ou acheter directement auprès d’un artisan sami nommé ou d’un revendeur autorisé, garde l’argent dans la communauté et le travail authentique plutôt qu’imité en usine. LaplandGifts ne propose aucun artisanat sami : nous préférons vous indiquer un vendeur duodji plutôt que vous vendre une copie.',
-    2: 'Beaucoup le font, et c’est ce qui fait tourner ce site : chaque produit présenté ici est vendu et posté par la boutique finlandaise ou nordique qui le fabrique ou le stocke, jamais par nous. Chaque fiche nomme la zone de livraison de cette boutique et les pays qu’elle laisse de côté, et les denrées alimentaires sont plus strictes : la viande de renne séchée circule dans l’Union européenne mais pas vers le Royaume-Uni, les États-Unis ni le Japon. Commander en ligne pendant le voyage permet aux objets fragiles de voyager à part plutôt que dans la valise. Notre propre merch imprimé #LaplandVibes n’est pas encore en vente.',
+    2: 'Certaines oui, d’autres non. Chaque fiche indique les pays livrés. Les règles sont plus strictes pour la nourriture : la viande de renne séchée ne peut pas être envoyée au Royaume-Uni, aux États-Unis ni au Japon.',
+    5: 'Pour une livraison à l’étranger, commandez en novembre au plus tard. La date limite exacte figure sur le site de la boutique.',
   },
   experience: {
     voucherH2: 'Cartes cadeaux expérience',
@@ -1298,59 +1138,26 @@ const es: ShopCopy = over({
   home: {
     heroTitle: 'Regalos finlandeses y',
     heroTitleAccent: 'souvenirs de Laponia',
-    heroLead:
-      'Diseño y artesanía de Finlandia, dulces y bayas en polvo, enviados hasta la puerta de su casa. Cada producto lo vende y lo envía una tienda finlandesa o nórdica.',
+    heroLead: 'Elija un país y verá solo los regalos que se envían allí. Cada uno lo vende y lo envía una tienda finlandesa o nórdica.',
     categoriesH2: 'Qué comprar en Laponia',
-    categoriesSub:
-      'Diseño finlandés, ropa, artesanía, dulces, polvos de bayas, nuestra propia merch y experiencias para regalar. Cada categoría abre la tienda que realmente envía el artículo.',
+    categoriesSub: 'Diseño, ropa, artesanía, dulces, polvos de bayas y experiencias para regalar.',
     featuredH2: 'Regalos y souvenirs de tiendas asociadas',
-    featuredSub:
-      'Unos cuantos productos de todas las categorías. Cada precio está leído en la tienda asociada y lleva la fecha en que se comprobó.',
+    featuredSub: 'Los precios se leen en las páginas de las tiendas.',
     valueProp: {
-      h2: 'Cómo se compra aquí',
-      sub: 'LaplandGifts es una selección comprobada, no una caja. De esta página al paquete hay tres pasos.',
+      h2: 'Cómo comprar un regalo',
+      sub: 'Buscamos y comprobamos los productos. Usted los compra directamente en la tienda.',
       steps: [
-        {
-          title: 'Explore una selección comprobada',
-          description:
-            'Cada producto se abrió en la página de la propia tienda antes de añadirlo aquí. El nombre, los materiales y el precio están leídos ahí, no escritos por nosotros.',
-        },
-        {
-          title: 'Compruebe el país de entrega',
-          description:
-            'Cada ficha dice si esa tienda envía a donde vive y nombra los países que deja fuera. Lo sabe antes de hacer clic, no al pagar.',
-        },
-        {
-          title: 'Compre en la tienda asociada',
-          description:
-            'El botón abre la tienda que vende el artículo. El pago, el envío, las devoluciones y la garantía son suyos, y nosotros cobramos una comisión si compra.',
-        },
+        { title: 'Elija un regalo', description: 'Precio, materiales y tamaño en una misma página.' },
+        { title: 'Compruebe el país', description: 'La ficha indica si la tienda envía a su país.' },
+        { title: 'Compre en la tienda', description: 'Usted paga a la tienda y ella envía el paquete. Se aplican sus condiciones de envío, devolución y garantía.' },
       ],
     },
     promises: {
-      h2: 'Qué hace LaplandGifts',
-      sub: 'No tenemos almacén ni caja. El trabajo es buscar, comprobar y reunir.',
+      h2: 'Antes de comprar',
+      sub: '',
       items: [
-        {
-          title: 'Elegido a mano',
-          description:
-            'Cada producto se elige de uno en uno y se lee primero en la página del socio. Sin catálogos automáticos, nada que no hayamos abierto nosotros mismos.',
-        },
-        {
-          title: 'Precios leídos en la fuente',
-          description:
-            'Cada precio viene de la ficha del socio y lleva la fecha en que se comprobó. La tienda fija el precio final.',
-        },
-        {
-          title: 'La información del producto en un sitio',
-          description:
-            'Material, talla, volumen, ingredientes y alérgenos tal y como los declara el socio, para que comparar no cueste diez pestañas del navegador.',
-        },
-        {
-          title: 'Se aplican las condiciones de la tienda',
-          description:
-            'Compra en la tienda del socio, así que sus condiciones de pago, envío, devolución y garantía son las que valen. También es quien manda el paquete.',
-        },
+        { title: 'Recibimos una comisión', description: 'La tienda nos la paga a nosotros.' },
+        { title: 'No vendemos artesanía sami', description: 'Cómprela directamente al artesano o a un vendedor autorizado, y busque la marca Sámi Duodji.' },
       ],
     },
   },
@@ -1413,7 +1220,8 @@ const es: ShopCopy = over({
   },
   faqAnswerFixes: {
     1: 'Sí. Duodji es la palabra sami para la artesanía tradicional, y la marca redonda «Sámi Duodji» es un sello de autenticidad que se concede a las piezas hechas por artesanos samis con métodos y materiales tradicionales. Elegir una pieza con ese sello, o comprar directamente a un artesano sami con nombre propio o a un vendedor autorizado, deja el dinero en la comunidad y mantiene el trabajo auténtico en lugar de una imitación de fábrica. LaplandGifts no vende ninguna artesanía sami: preferimos indicarle un vendedor duodji antes que venderle una copia.',
-    2: 'Muchas lo hacen, y en eso se basa este sitio: cada producto de aquí lo vende y lo envía la tienda finlandesa o nórdica que lo fabrica o lo tiene en stock, nunca nosotros. Cada ficha nombra la zona de entrega de esa tienda y los países que deja fuera, y con los alimentos las normas son más estrictas: la cecina de reno viaja dentro de la Unión Europea pero no al Reino Unido, Estados Unidos ni Japón. Comprar por internet durante el viaje hace que lo frágil viaje aparte en vez de en la maleta. Nuestra propia merch estampada #LaplandVibes todavía no está a la venta.',
+    2: 'Algunas sí y otras no. Cada ficha indica a qué países envía la tienda. Con la comida las normas son más estrictas: la carne seca de reno no se puede enviar al Reino Unido, a Estados Unidos ni a Japón.',
+    5: 'Para envíos al extranjero, haga el pedido como muy tarde en noviembre. La fecha límite exacta está en la web de la tienda.',
   },
   experience: {
     voucherH2: 'Tarjetas regalo de experiencias',
@@ -1495,59 +1303,26 @@ const it: ShopCopy = over({
   home: {
     heroTitle: 'Regali finlandesi e',
     heroTitleAccent: 'souvenir dalla Lapponia',
-    heroLead:
-      'Design e artigianato finlandesi, dolci e bacche in polvere, consegnati direttamente a casa Sua. Ogni prodotto è venduto e spedito da un negozio finlandese o nordico.',
+    heroLead: 'Scelga un paese e vedrà solo i regali che vi vengono spediti. Ognuno è venduto e spedito da un negozio finlandese o nordico.',
     categoriesH2: 'Cosa comprare in Lapponia',
-    categoriesSub:
-      'Design finlandese, abbigliamento, artigianato, dolci, polveri di bacche, il nostro merch e le esperienze da regalare. Ogni categoria apre il negozio che spedisce davvero l’articolo.',
+    categoriesSub: 'Design, abbigliamento, artigianato, dolci, polveri di bacche ed esperienze da regalare.',
     featuredH2: 'Regali e souvenir dai negozi partner',
-    featuredSub:
-      'Qualche prodotto preso da tutte le categorie. Ogni prezzo è letto dal negozio partner e porta la data in cui è stato verificato.',
+    featuredSub: 'I prezzi sono letti sulle pagine dei negozi.',
     valueProp: {
-      h2: 'Come funziona l’acquisto qui',
-      sub: 'LaplandGifts è una selezione verificata, non una cassa. Da questa pagina al pacco ci sono tre passaggi.',
+      h2: 'Come acquistare un regalo',
+      sub: 'Noi cerchiamo e controlliamo i prodotti. Lei li compra direttamente dal negozio.',
       steps: [
-        {
-          title: 'Sfoglia una selezione verificata',
-          description:
-            'Ogni prodotto è stato aperto sulla pagina del negozio prima di essere aggiunto qui. Nome, materiali e prezzo sono letti lì, non scritti da noi.',
-        },
-        {
-          title: 'Controlla il paese di consegna',
-          description:
-            'Ogni scheda dice se quel negozio spedisce dove vivi e nomina i paesi che esclude. Lo sai prima di cliccare, non alla cassa.',
-        },
-        {
-          title: 'Compra nel negozio partner',
-          description:
-            'Il pulsante apre il negozio che vende l’articolo. Pagamento, consegna, resi e garanzia sono suoi, e noi guadagniamo una commissione se acquisti.',
-        },
+        { title: 'Scelga un regalo', description: 'Prezzo, materiali e misure sono in un’unica pagina.' },
+        { title: 'Controlli il paese', description: 'La scheda indica se il negozio spedisce da Lei.' },
+        { title: 'Compri dal negozio', description: 'Lei paga il negozio, che spedisce il pacco. Valgono le sue condizioni di consegna, reso e garanzia.' },
       ],
     },
     promises: {
-      h2: 'Cosa fa LaplandGifts',
-      sub: 'Non abbiamo né magazzino né cassa. Il lavoro è cercare, verificare e raccogliere.',
+      h2: 'Da sapere prima dell’acquisto',
+      sub: '',
       items: [
-        {
-          title: 'Scelto a mano',
-          description:
-            'Ogni prodotto viene scelto uno alla volta e letto prima sulla pagina del partner. Nessun feed di prodotti, niente che non abbiamo aperto noi stessi.',
-        },
-        {
-          title: 'Prezzi letti alla fonte',
-          description:
-            'Ogni prezzo viene dalla scheda del partner e porta la data in cui è stato verificato. Il prezzo finale lo stabilisce il negozio.',
-        },
-        {
-          title: 'Le informazioni sul prodotto in un solo posto',
-          description:
-            'Materiale, taglia, volume, ingredienti e allergeni così come li dichiara il partner, perché confrontare non richieda dieci schede del browser.',
-        },
-        {
-          title: 'Valgono le condizioni del negozio',
-          description:
-            'Acquisti nel negozio del partner, quindi contano le sue condizioni di pagamento, consegna, reso e garanzia. È anche lui a spedire il pacco.',
-        },
+        { title: 'Riceviamo una commissione', description: 'Ce la paga il negozio.' },
+        { title: 'Non vendiamo artigianato sami', description: 'Lo compri direttamente dall’artigiano o da un rivenditore autorizzato e cerchi il marchio Sámi Duodji.' },
       ],
     },
   },
@@ -1610,7 +1385,8 @@ const it: ShopCopy = over({
   },
   faqAnswerFixes: {
     1: 'Sì. Duodji è la parola sami per l’artigianato tradizionale, e il marchio rotondo «Sámi Duodji» è un’etichetta di autenticità concessa ai manufatti realizzati da artigiani sami con metodi e materiali tradizionali. Scegliere un pezzo che porta quel marchio, o comprare direttamente da un artigiano sami con nome e cognome o da un rivenditore autorizzato, lascia il denaro nella comunità e mantiene il lavoro autentico invece di un’imitazione industriale. LaplandGifts non vende alcun artigianato sami: preferiamo indicarti un venditore duodji piuttosto che venderti una copia.',
-    2: 'Molti lo fanno, ed è su questo che si regge tutto il sito: ogni prodotto qui è venduto e spedito dal negozio finlandese o nordico che lo produce o lo tiene a magazzino, mai da noi. Ogni scheda nomina la zona di consegna di quel negozio e i paesi che restano fuori, e per gli alimenti le regole sono più severe: la carne di renna essiccata viaggia dentro l’Unione europea ma non verso il Regno Unito, gli Stati Uniti o il Giappone. Ordinare online durante il viaggio significa che gli oggetti fragili viaggiano a parte invece che in valigia. Il nostro merch stampato #LaplandVibes non è ancora in vendita.',
+    2: 'Alcuni sì, altri no. Ogni scheda indica in quali paesi spedisce il negozio. Per gli alimenti le regole sono più severe: la carne di renna essiccata non si può spedire nel Regno Unito, negli Stati Uniti o in Giappone.',
+    5: 'Per la consegna all’estero ordini al più tardi a novembre. La data limite esatta è sul sito del negozio.',
   },
   experience: {
     voucherH2: 'Carte regalo esperienza',
@@ -1692,59 +1468,26 @@ const nl: ShopCopy = over({
   home: {
     heroTitle: 'Finse cadeaus en',
     heroTitleAccent: 'souvenirs uit Lapland',
-    heroLead:
-      'Fins design en handwerk, snoep en bessenpoeder, tot aan uw voordeur bezorgd. Elk product wordt verkocht en verstuurd door een Finse of Noordse winkel.',
+    heroLead: 'Kies een land en u ziet alleen cadeaus die daar worden bezorgd. Elk cadeau wordt verkocht en verstuurd door een Finse of Noordse winkel.',
     categoriesH2: 'Wat u in Lapland koopt',
-    categoriesSub:
-      'Fins design, kleding, ambacht, lekkers, bessenpoeders, onze eigen merch en belevenissen om cadeau te doen. Elke categorie opent de winkel die het artikel echt verstuurt.',
+    categoriesSub: 'Design, kleding, ambacht, lekkers, bessenpoeders en belevenissen.',
     featuredH2: 'Cadeaus en souvenirs uit partnerwinkels',
-    featuredSub:
-      'Een paar producten uit alle categorieën. Elke prijs is afgelezen in de partnerwinkel en draagt de datum waarop hij is gecontroleerd.',
+    featuredSub: 'De prijzen komen van de pagina’s van de winkels zelf.',
     valueProp: {
-      h2: 'Zo werkt kopen hier',
-      sub: 'LaplandGifts is een gecontroleerde selectie, geen kassa. Van deze pagina tot het pakket zijn het drie stappen.',
+      h2: 'Zo koopt u een cadeau',
+      sub: 'Wij zoeken en controleren de producten. U koopt ze rechtstreeks bij de winkel.',
       steps: [
-        {
-          title: 'Blader door een gecontroleerde selectie',
-          description:
-            'Elk product is geopend op de eigen pagina van de winkel voordat het hier is toegevoegd. De naam, de materialen en de prijs zijn daar afgelezen, niet door ons geschreven.',
-        },
-        {
-          title: 'Controleer het bezorgland',
-          description:
-            'Elke kaart zegt of die winkel bezorgt waar u woont, en noemt de landen die eraf vallen. U weet het vóór u klikt, niet pas bij het afrekenen.',
-        },
-        {
-          title: 'Koop in de partnerwinkel',
-          description:
-            'De knop opent de winkel die het artikel verkoopt. Betaling, bezorging, retour en garantie zijn van hen, en wij krijgen commissie als u koopt.',
-        },
+        { title: 'Kies een cadeau', description: 'Prijs, materiaal en maat staan op één pagina.' },
+        { title: 'Controleer het land', description: 'Op de kaart staat of de winkel naar uw land verzendt.' },
+        { title: 'Koop bij de winkel', description: 'U betaalt de winkel en die verstuurt het pakket. De voorwaarden van de winkel voor levering, retour en garantie gelden.' },
       ],
     },
     promises: {
-      h2: 'Wat LaplandGifts doet',
-      sub: 'We hebben geen magazijn en geen kassa. Het werk is zoeken, controleren en samenbrengen.',
+      h2: 'Goed om te weten',
+      sub: '',
       items: [
-        {
-          title: 'Met de hand uitgekozen',
-          description:
-            'Elk product wordt één voor één gekozen en eerst op de eigen pagina van de partner gelezen. Geen productfeeds, niets wat we niet zelf hebben geopend.',
-        },
-        {
-          title: 'Prijzen bij de bron afgelezen',
-          description:
-            'Elke prijs komt van de productpagina van de partner en draagt de datum waarop hij is gecontroleerd. De winkel bepaalt de eindprijs.',
-        },
-        {
-          title: 'Productgegevens op één plek',
-          description:
-            'Materiaal, maat, inhoud, ingrediënten en allergenen zoals de partner ze opgeeft, zodat vergelijken geen tien browsertabbladen kost.',
-        },
-        {
-          title: 'De voorwaarden van de winkel gelden',
-          description:
-            'U koopt in de winkel van de partner, dus hun voorwaarden voor betaling, bezorging, retour en garantie zijn de voorwaarden die tellen. Zij sturen ook het pakket.',
-        },
+        { title: 'Wij krijgen commissie', description: 'De winkel betaalt die aan ons.' },
+        { title: 'Wij verkopen geen Samisch ambacht', description: 'Koop het bij de maker of een erkende verkoper en let op het merk Sámi Duodji.' },
       ],
     },
   },
@@ -1807,7 +1550,8 @@ const nl: ShopCopy = over({
   },
   faqAnswerFixes: {
     1: 'Ja. Duodji is het Samische woord voor traditioneel ambacht, en het ronde merk ‘Sámi Duodji’ is een echtheidskeurmerk dat wordt toegekend aan werk van Samische makers volgens traditionele methoden en met traditionele materialen. Kiest u een stuk met dat merk, of koopt u rechtstreeks bij een met naam genoemde Samische maker of een erkende verkoper, dan blijft het geld in de gemeenschap en is het werk echt in plaats van een fabrieksimitatie. LaplandGifts voert helemaal geen Samisch ambacht: we verwijzen u liever naar een duodji-verkoper dan dat we u een namaakstuk verkopen.',
-    2: 'Veel winkels doen dat, en daar draait deze site op: elk product hier wordt verkocht en verstuurd door de Finse of Noordse winkel die het maakt of op voorraad heeft, nooit door ons. Elke kaart noemt het bezorggebied van die winkel en de landen die eraf vallen, en bij levensmiddelen zijn de regels strenger: gedroogd rendiervlees reist binnen de Europese Unie, maar niet naar het Verenigd Koninkrijk, de Verenigde Staten of Japan. Online bestellen tijdens de reis betekent dat breekbare dingen apart reizen in plaats van in uw koffer. Onze eigen #LaplandVibes-merch is nog niet te koop.',
+    2: 'Sommige wel, andere niet. Op elke kaart staat naar welke landen de winkel verzendt. Voor eten zijn de regels strenger: gedroogd rendiervlees mag niet naar het Verenigd Koninkrijk, de VS of Japan worden gestuurd.',
+    5: 'Bestel voor bezorging in het buitenland uiterlijk in november. De exacte uiterste besteldatum staat op de site van de winkel.',
   },
   experience: {
     voucherH2: 'Belevenis-cadeaukaarten',
@@ -1889,59 +1633,26 @@ const ptBR: ShopCopy = over({
   home: {
     heroTitle: 'Presentes finlandeses e',
     heroTitleAccent: 'souvenires da Lapônia',
-    heroLead:
-      'Design e artesanato finlandeses, doces e frutas silvestres em pó, entregues na sua porta. Cada produto é vendido e enviado por uma loja finlandesa ou nórdica.',
+    heroLead: 'Escolha um país e veja só os presentes que são entregues lá. Cada um é vendido e enviado por uma loja finlandesa ou nórdica.',
     categoriesH2: 'O que comprar na Lapônia',
-    categoriesSub:
-      'Design finlandês, roupas, artesanato, doces, pós de frutas, nossa própria merch e experiências para presentear. Cada categoria abre a loja que de fato envia o produto.',
+    categoriesSub: 'Design, roupas, artesanato, doces, pós de frutas e experiências para presentear.',
     featuredH2: 'Presentes e souvenires das lojas parceiras',
-    featuredSub:
-      'Alguns produtos de todas as categorias. Cada preço foi lido na loja parceira e traz a data em que foi conferido.',
+    featuredSub: 'Os preços são lidos nas páginas das próprias lojas.',
     valueProp: {
-      h2: 'Como funciona a compra aqui',
-      sub: 'A LaplandGifts é uma seleção conferida, não um caixa. Desta página até a encomenda são três passos.',
+      h2: 'Como comprar um presente',
+      sub: 'Nós procuramos e conferimos os produtos. Você compra direto na loja.',
       steps: [
-        {
-          title: 'Explore uma seleção conferida',
-          description:
-            'Cada produto foi aberto na página da própria loja antes de ser incluído aqui. O nome, os materiais e o preço são lidos de lá, não escritos por nós.',
-        },
-        {
-          title: 'Confira o país de entrega',
-          description:
-            'Cada cartão diz se aquela loja envia para onde você mora e nomeia os países que ficam de fora. Você sabe antes de clicar, não na hora de pagar.',
-        },
-        {
-          title: 'Compre na loja parceira',
-          description:
-            'O botão abre a loja que vende o produto. Pagamento, entrega, devolução e garantia são dela, e nós ganhamos uma comissão se você comprar.',
-        },
+        { title: 'Escolha um presente', description: 'Preço, materiais e tamanho ficam na mesma página.' },
+        { title: 'Confira o país', description: 'O cartão diz se a loja envia para o seu país.' },
+        { title: 'Compre na loja', description: 'Você paga à loja, e ela envia o pacote. Valem as condições de entrega, devolução e garantia dela.' },
       ],
     },
     promises: {
-      h2: 'O que a LaplandGifts faz',
-      sub: 'Não temos depósito nem caixa. O trabalho é procurar, conferir e reunir.',
+      h2: 'Bom saber antes de comprar',
+      sub: '',
       items: [
-        {
-          title: 'Escolhido a dedo',
-          description:
-            'Cada produto é escolhido um a um e lido primeiro na página do parceiro. Sem catálogos automáticos, nada que não tenhamos aberto nós mesmos.',
-        },
-        {
-          title: 'Preços lidos na fonte',
-          description:
-            'Cada preço vem da página do parceiro e traz a data em que foi conferido. A loja define o preço final.',
-        },
-        {
-          title: 'Informações do produto em um só lugar',
-          description:
-            'Material, tamanho, volume, ingredientes e alérgenos como o parceiro os declara, para que comparar não custe dez abas do navegador.',
-        },
-        {
-          title: 'Valem as condições da loja',
-          description:
-            'Você compra na loja do parceiro, então as condições de pagamento, entrega, devolução e garantia dele são as que valem. É ele também que envia a encomenda.',
-        },
+        { title: 'Recebemos uma comissão', description: 'Quem paga é a loja.' },
+        { title: 'Não vendemos artesanato sámi', description: 'Compre direto de quem faz ou de um vendedor autorizado e procure a marca Sámi Duodji.' },
       ],
     },
   },
@@ -2004,7 +1715,8 @@ const ptBR: ShopCopy = over({
   },
   faqAnswerFixes: {
     1: 'Sim. Duodji é a palavra sami para o artesanato tradicional, e a marca redonda «Sámi Duodji» é um selo de autenticidade concedido a peças feitas por artesãos sami com métodos e materiais tradicionais. Escolher uma peça com esse selo, ou comprar direto de um artesão sami identificado pelo nome ou de um vendedor autorizado, mantém o dinheiro na comunidade e o trabalho autêntico em vez de uma imitação de fábrica. A LaplandGifts não vende nenhum artesanato sami: preferimos indicar um vendedor duodji a vender uma cópia.',
-    2: 'Muitas enviam, e é nisso que este site se apoia: cada produto daqui é vendido e postado pela loja finlandesa ou nórdica que o fabrica ou o mantém em estoque, nunca por nós. Cada cartão nomeia a área de entrega dessa loja e os países que ficam de fora, e com alimentos as regras são mais rígidas: a carne seca de rena circula dentro da União Europeia, mas não vai para o Reino Unido, os Estados Unidos nem o Japão. Comprar pela internet durante a viagem faz com que o que é frágil viaje separado em vez de na mala. Nossa própria merch estampada #LaplandVibes ainda não está à venda.',
+    2: 'Algumas enviam, outras não. Cada cartão diz para quais países a loja envia. Para comida as regras são mais rígidas: a carne seca de rena não pode ser enviada ao Reino Unido, aos EUA nem ao Japão.',
+    5: 'Para entrega no exterior, peça até novembro. A data limite exata está no site da loja.',
   },
   experience: {
     voucherH2: 'Cartões-presente de experiências',
@@ -2086,59 +1798,26 @@ const ja: ShopCopy = over({
   home: {
     heroTitle: 'フィンランド\u200Bの\u200B贈り物と',
     heroTitleAccent: 'ラップランド\u200Bの\u200Bおみやげ',
-    heroLead:
-      'フィンランドのデザインと手仕事、お菓子とベリーパウダーが、ご自宅まで届きます。販売と発送を行うのは、フィンランドまたは北欧のショップです。',
+    heroLead: '国を選ぶと、そこへ届くギフトだけが表示されます。販売と発送は、フィンランドまたは北欧のショップが行います。',
     categoriesH2: 'ラップランドで買うもの',
-    categoriesSub:
-      'フィンランドのデザイン、衣類、手仕事、お菓子、ベリーパウダー、当サイトのグッズ、そして体験ギフト。各カテゴリーから、実際に発送するショップへ進めます。',
+    categoriesSub: 'デザイン、衣類、手仕事、お菓子、ベリーパウダー、体験ギフト。',
     featuredH2: 'パートナーショップの贈り物とおみやげ',
-    featuredSub:
-      '各カテゴリーから選んだ商品です。価格はすべてパートナーショップで確認したもので、確認した日付を添えています。',
+    featuredSub: '価格は各ショップのページで確認したものです。',
     valueProp: {
-      h2: 'ご購入の流れ',
-      sub: 'LaplandGifts は確認済みのセレクションであり、レジではありません。このページから荷物が届くまで三つの手順です。',
+      h2: 'ギフトの買い方',
+      sub: '商品を探して確認するのは私たち、購入はショップで直接。',
       steps: [
-        {
-          title: '確認済みのセレクションを見る',
-          description:
-            'すべての商品は、掲載前にショップ自身のページで確認しています。商品名も素材も価格もそこから読み取ったもので、当サイトが書いたものではありません。',
-        },
-        {
-          title: '配送先の国を確認する',
-          description:
-            '各カードに、そのショップがお住まいの国へ送るかどうか、また対象外の国名を記載しています。レジではなく、クリックする前に分かります。',
-        },
-        {
-          title: 'パートナーショップで購入する',
-          description:
-            'ボタンを押すと、その商品を販売しているショップが開きます。支払い、配送、返品、保証はショップのもので、ご購入があった場合に当サイトは手数料を受け取ります。',
-        },
+        { title: 'ギフトを選ぶ', description: '価格、素材、サイズを1ページで確認できます。' },
+        { title: '配送先を確認する', description: 'お住まいの国へ発送できるかがカードに表示されます。' },
+        { title: 'ショップで購入する', description: 'お支払いはショップへ。発送もショップが行い、配送、返品、保証はショップの条件に従います。' },
       ],
     },
     promises: {
-      h2: 'LaplandGifts がしていること',
-      sub: '倉庫もレジも持っていません。仕事は、探し、確認し、まとめることです。',
+      h2: '購入前に知っておきたいこと',
+      sub: '',
       items: [
-        {
-          title: '一点ずつ手で選ぶ',
-          description:
-            '商品は一点ずつ選び、まずパートナーのページで内容を読みます。商品フィードは使わず、自分たちで開いていないものは載せません。',
-        },
-        {
-          title: '価格は出どころで確認',
-          description:
-            '価格はすべてパートナーの商品ページから取得し、確認した日付を添えています。最終的な価格を決めるのはショップです。',
-        },
-        {
-          title: '商品情報をひとつの場所に',
-          description:
-            '素材、サイズ、容量、原材料、アレルゲンをパートナーの表示どおりにまとめています。比較のためにタブを十枚開く必要はありません。',
-        },
-        {
-          title: 'ショップ自身の規約が適用されます',
-          description:
-            'ご購入はパートナーのショップで行われるため、支払い、配送、返品、保証はそのショップの規約に従います。荷物を送るのもそのショップです。',
-        },
+        { title: '購入ごとに手数料を受け取っています', description: '手数料はショップが私たちに支払います。' },
+        { title: 'サーミの手工芸品は販売していません', description: '作り手本人か正規の販売者から購入し、Sámi Duodjiのマークをご確認ください。' },
       ],
     },
   },
@@ -2201,7 +1880,8 @@ const ja: ShopCopy = over({
   },
   faqAnswerFixes: {
     1: 'はい。ドゥオッジ（duodji）はサーミ語で伝統的な手仕事を指す言葉で、丸い「Sámi Duodji」の商標は、サーミの作り手が伝統的な技法と材料でつくった品に与えられる真正性の証です。この商標のある品を選ぶこと、あるいは名前の分かるサーミの作り手や正規販売者から直接買うことで、対価は地域に残り、工場でつくられた模倣品ではなく本物の仕事が手に入ります。LaplandGifts はサーミの手仕事をひとつも扱っていません。似せた品を売るより、ドゥオッジの販売者をご案内したいからです。',
-    2: '多くのショップが対応しており、このサイト自体がその上に成り立っています。ここに並ぶ商品は、それをつくるか在庫として持つフィンランドまたは北欧のショップが販売し発送するもので、当サイトが送ることはありません。各カードにはそのショップの配送地域と対象外の国名を記載しています。食品の規則はより厳しく、トナカイの干し肉は欧州連合の域内では送れますが、イギリス、アメリカ、日本へは送れません。旅行中にオンラインで注文すれば、壊れやすい品はスーツケースではなく別便で届きます。当サイトの #LaplandVibes プリント商品はまだ販売していません。',
+    2: '発送する店もあれば、しない店もあります。発送先の国は各カードに書かれています。食品の規則はより厳しく、たとえば乾燥トナカイ肉はイギリス、アメリカ、日本へは送れません。',
+    5: '海外へ送る場合は、遅くとも11月中にご注文ください。正確な最終注文日は各ショップのサイトに書かれています。',
   },
   experience: {
     voucherH2: '体験ギフトカード',
@@ -2283,59 +1963,26 @@ const zhCN: ShopCopy = over({
   home: {
     heroTitle: '芬兰礼物与',
     heroTitleAccent: '拉普兰纪念品',
-    heroLead:
-      '芬兰设计与手工艺、糖果与浆果粉，直接寄到你家门口。每件商品都由芬兰或北欧的商店销售并寄出。',
+    heroLead: '选择国家后，只显示可以送达该国的礼物。每件礼物都由芬兰或北欧的商店销售并寄出。',
     categoriesH2: '在拉普兰买什么',
-    categoriesSub:
-      '芬兰设计、服装、手工艺、甜食、浆果粉、我们自己的周边，以及可以送人的体验。每个分类都会打开真正发货的那家商店。',
+    categoriesSub: '设计、服装、手工艺、甜食、浆果粉和体验礼物。',
     featuredH2: '来自合作商店的礼物与纪念品',
-    featuredSub:
-      '从各个分类中挑选的几件商品。每个价格都取自合作商店，并标注了核对日期。',
+    featuredSub: '价格取自各商店自己的页面。',
     valueProp: {
-      h2: '在这里怎么买',
-      sub: 'LaplandGifts 是一份核对过的选品，不是收银台。从这个页面到包裹，一共三步。',
+      h2: '如何购买礼物',
+      sub: '我们寻找并核对商品，您直接在商店购买。',
       steps: [
-        {
-          title: '浏览核对过的选品',
-          description:
-            '每件商品在收录之前，都已在商店自己的页面上打开查看过。名称、材质和价格都是从那里读来的，不是我们写的。',
-        },
-        {
-          title: '确认配送国家',
-          description:
-            '每张卡片都会说明这家商店是否寄到你居住的地方，并列出不发货的国家。你在点击之前就知道，而不是到结账时才发现。',
-        },
-        {
-          title: '在合作商店下单',
-          description:
-            '按钮会打开销售该商品的商店。付款、配送、退货和保修都归它，如果你下单，我们会获得佣金。',
-        },
+        { title: '选择礼物', description: '价格、材质和尺寸都在同一页。' },
+        { title: '查看配送国家', description: '卡片会显示商店是否寄到您的国家。' },
+        { title: '在商店购买', description: '您付款给商店，由商店寄出包裹。配送、退货和保修以商店条款为准。' },
       ],
     },
     promises: {
-      h2: 'LaplandGifts 做的事',
-      sub: '我们没有仓库，也没有收银台。工作是寻找、核对和汇总。',
+      h2: '购买前须知',
+      sub: '',
       items: [
-        {
-          title: '逐件手工挑选',
-          description:
-            '每件商品都是一件一件挑出来的，先在合作方自己的页面上读过。不用商品数据源，没有我们没亲自打开过的东西。',
-        },
-        {
-          title: '价格取自源头',
-          description:
-            '每个价格都来自合作方的商品页面，并标注核对日期。最终价格由商店决定。',
-        },
-        {
-          title: '商品信息集中在一处',
-          description:
-            '材质、尺寸、容量、成分和过敏原都按合作方的说明列出，比较时不必开十个浏览器标签。',
-        },
-        {
-          title: '适用商店自己的条款',
-          description:
-            '你在合作方的商店里下单，因此适用的是它的付款、配送、退货和保修条款。包裹也由它寄出。',
-        },
+        { title: '我们会获得佣金', description: '由商店支付给我们。' },
+        { title: '我们不销售萨米手工艺品', description: '请直接向制作者或授权卖家购买，并认准 Sámi Duodji 标志。' },
       ],
     },
   },
@@ -2398,7 +2045,8 @@ const zhCN: ShopCopy = over({
   },
   faqAnswerFixes: {
     1: '是的。Duodji 是萨米语中传统手工艺的说法，圆形的「Sámi Duodji」商标是真品标识，只授予由萨米工匠以传统技法和材料制作的作品。选择带有该标识的作品，或直接向具名的萨米工匠或授权卖家购买，可以让钱留在社区里，买到的是真正的手艺而不是工厂仿制品。LaplandGifts 完全不销售萨米手工艺品：我们宁愿把你指给一位 duodji 卖家，也不卖给你一件仿制品。',
-    2: '很多商店都寄，这个网站正是建立在这一点上：这里的每件商品都由制造或备货它的芬兰或北欧商店销售和寄出，从来不是我们。每张卡片都会写明那家商店的配送范围和不发货的国家。食品的规定更严格，驯鹿肉干可以在欧盟境内寄送，但不能寄往英国、美国或日本。旅行途中在网上下单，易碎的东西就会单独寄出，而不用塞进行李箱。我们自己的 #LaplandVibes 印花周边还没有开售。',
+    2: '有的寄，有的不寄。每张卡片都写明商店寄往哪些国家。食品规定更严格，例如驯鹿肉干不能寄往英国、美国和日本。',
+    5: '寄往海外请最晚在 11 月下单。准确的截止日期见商店自己的网站。',
   },
   experience: {
     voucherH2: '体验礼品卡',
@@ -2480,59 +2128,26 @@ const ko: ShopCopy = over({
   home: {
     heroTitle: '핀란드 선물과',
     heroTitleAccent: '라플란드 기념품',
-    heroLead:
-      '핀란드 디자인과 수공예품, 과자와 베리 파우더를 집 앞에서 받아 보세요. 모든 상품은 핀란드나 북유럽의 상점이 직접 판매하고 발송합니다.',
+    heroLead: '국가를 고르면 그곳으로 배송되는 선물만 보입니다. 모든 선물은 핀란드나 북유럽 상점이 판매하고 발송합니다.',
     categoriesH2: '라플란드에서 무엇을 살까',
-    categoriesSub:
-      '핀란드 디자인, 의류, 수공예, 과자, 베리 파우더, 저희 굿즈, 그리고 선물할 수 있는 체험. 각 카테고리는 실제로 상품을 보내는 상점으로 이어집니다.',
+    categoriesSub: '디자인, 의류, 수공예품, 과자, 베리 파우더, 체험 선물.',
     featuredH2: '파트너 상점의 선물과 기념품',
-    featuredSub:
-      '여러 카테고리에서 고른 상품 몇 가지입니다. 모든 가격은 파트너 상점에서 확인한 것이며 확인한 날짜가 함께 표시됩니다.',
+    featuredSub: '가격은 각 상점의 페이지에서 확인한 것입니다.',
     valueProp: {
-      h2: '이곳에서 구매하는 방법',
-      sub: 'LaplandGifts는 확인을 거친 선별 목록이지 결제창이 아닙니다. 이 페이지에서 소포까지 세 단계입니다.',
+      h2: '선물 구매 방법',
+      sub: '저희는 상품을 찾아 확인하고, 구매는 상점에서 직접 하시면 됩니다.',
       steps: [
-        {
-          title: '확인을 거친 선별 목록 둘러보기',
-          description:
-            '모든 상품은 이곳에 추가되기 전에 상점의 자체 페이지에서 직접 열어 확인했습니다. 이름과 소재, 가격은 그곳에서 읽어 온 것이지 저희가 쓴 것이 아닙니다.',
-        },
-        {
-          title: '배송 국가 확인하기',
-          description:
-            '각 카드에 그 상점이 사시는 곳으로 보내는지, 제외되는 나라는 어디인지 적혀 있습니다. 결제 단계가 아니라 누르기 전에 알 수 있습니다.',
-        },
-        {
-          title: '파트너 상점에서 구매하기',
-          description:
-            '버튼을 누르면 그 상품을 파는 상점이 열립니다. 결제와 배송, 반품과 보증은 그 상점의 몫이며, 구매가 이루어지면 저희는 수수료를 받습니다.',
-        },
+        { title: '선물 고르기', description: '가격, 소재, 크기를 한 페이지에서 볼 수 있습니다.' },
+        { title: '배송 국가 확인하기', description: '카드에 그 상점이 거주 국가로 배송하는지 나와 있습니다.' },
+        { title: '상점에서 구매하기', description: '결제는 상점에 하고, 상점이 소포를 보냅니다. 배송, 반품, 보증은 상점의 조건을 따릅니다.' },
       ],
     },
     promises: {
-      h2: 'LaplandGifts가 하는 일',
-      sub: '창고도 결제창도 없습니다. 저희 일은 찾고, 확인하고, 모으는 것입니다.',
+      h2: '구매 전에 알아 두세요',
+      sub: '',
       items: [
-        {
-          title: '하나씩 직접 고릅니다',
-          description:
-            '상품은 한 번에 하나씩 고르고, 먼저 파트너의 페이지에서 내용을 읽습니다. 상품 피드는 쓰지 않으며, 저희가 직접 열어 보지 않은 것은 올리지 않습니다.',
-        },
-        {
-          title: '가격은 출처에서 확인합니다',
-          description:
-            '모든 가격은 파트너의 상품 페이지에서 가져온 것이며 확인한 날짜가 함께 적혀 있습니다. 최종 가격은 상점이 정합니다.',
-        },
-        {
-          title: '상품 정보를 한곳에',
-          description:
-            '소재와 사이즈, 용량, 원재료, 알레르기 유발 물질을 파트너가 표시한 그대로 정리했습니다. 비교하려고 탭을 열 개 열 필요가 없습니다.',
-        },
-        {
-          title: '상점의 약관이 적용됩니다',
-          description:
-            '구매는 파트너의 상점에서 이루어지므로 결제와 배송, 반품과 보증은 그 상점의 약관을 따릅니다. 소포를 보내는 것도 그 상점입니다.',
-        },
+        { title: '저희는 수수료를 받습니다', description: '수수료는 상점이 저희에게 지급합니다.' },
+        { title: '사미 수공예품은 판매하지 않습니다', description: '만든 사람이나 공인 판매처에서 직접 구매하고 Sámi Duodji 마크를 확인하세요.' },
       ],
     },
   },
@@ -2595,7 +2210,8 @@ const ko: ShopCopy = over({
   },
   faqAnswerFixes: {
     1: '그렇습니다. 두오지(duodji)는 전통 수공예를 뜻하는 사미어이며, 둥근 「Sámi Duodji」 상표는 사미 장인이 전통적인 방식과 재료로 만든 물건에만 주어지는 진품 표시입니다. 이 표시가 있는 물건을 고르거나 이름이 알려진 사미 장인 또는 공인 판매처에서 직접 사면, 돈은 그 공동체에 남고 공장에서 흉내 낸 물건이 아니라 진짜 작업물을 얻게 됩니다. LaplandGifts는 사미 수공예를 하나도 취급하지 않습니다. 모조품을 파느니 두오지 판매처를 알려드리는 편이 낫다고 보기 때문입니다.',
-    2: '많은 상점이 보내며, 이 사이트 자체가 그 위에 서 있습니다. 여기 있는 모든 상품은 그것을 만들거나 재고로 두는 핀란드 또는 북유럽 상점이 팔고 부치며, 저희가 보내는 일은 없습니다. 각 카드에는 그 상점의 배송 지역과 제외되는 나라가 적혀 있고, 식품은 규정이 더 엄격해서 말린 순록 고기는 유럽연합 안에서는 오가지만 영국이나 미국, 일본으로는 갈 수 없습니다. 여행 중에 온라인으로 주문하면 깨지기 쉬운 물건이 짐가방이 아니라 따로 이동합니다. 저희 #LaplandVibes 프린트 굿즈는 아직 판매하지 않습니다.',
+    2: '보내는 곳도 있고 아닌 곳도 있습니다. 카드마다 배송 국가가 적혀 있습니다. 식품 규정은 더 엄격해서, 말린 순록 고기는 영국, 미국, 일본으로 보낼 수 없습니다.',
+    5: '해외 배송은 늦어도 11월에는 주문하세요. 정확한 마감일은 상점 사이트에 나와 있습니다.',
   },
   experience: {
     voucherH2: '체험 기프트 카드',

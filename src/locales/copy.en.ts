@@ -12,7 +12,7 @@ const en: ChromeCopy = {
     badge: '',
     title: 'Give a Piece of the',
     titleAccent: 'Arctic',
-    lead: 'Finnish design and handicrafts, sweets and berry powders, delivered to your door. Each product is sold and shipped by a Finnish or Nordic shop.',
+    lead: 'Choose a country and you only see gifts that ship there. Each one is sold and sent by a Finnish or Nordic shop.',
     ctaExplore: 'Explore Gifts',
     ctaGuide: 'Gift Guide',
   },
@@ -70,8 +70,8 @@ const en: ChromeCopy = {
     catArtisan: 'artisan',
   },
   giftGuide: {
-    h2: 'Gift Guide',
-    sub: 'Not sure what to choose? Let us help you find the perfect gift for every occasion',
+    h2: 'What’s the occasion?',
+    sub: 'Ideas for each occasion, with photos and prices.',
     suggested: 'Suggested gifts',
     occasions: [
       {
@@ -98,20 +98,20 @@ const en: ChromeCopy = {
   },
   guides: {
     kicker: 'Free Guides',
-    h2: 'Arctic Guides',
-    sub: 'Everything we know about Lapland, packed into two free guides. Leave your email below and download instantly.',
+    h2: 'Two free Lapland guides',
+    sub: 'Leave your e-mail and get both straight away.',
     guides: [
       {
         title: 'The Secret Craft',
         subtitle: "An Insider's Guide to Authentic Lapland Craftsmanship",
-        description: 'Learn to spot real handmade puukko knives from factory fakes, understand the cultural meaning of Sámi duodji, discover wild berry seasons, and master the 5 golden rules for buying genuine Lapland crafts.',
+        description: 'How to spot a handmade puukko knife and kuksa cup, and what Sámi duodji means.',
         topics: ['Puukko knives', 'Kuksa cups', 'Sámi duodji', 'Wild berries', "Buyer's rules"],
         pages: 9,
       },
       {
         title: '7 Days of Lapland Magic',
         subtitle: 'A day-by-day plan for your week',
-        description: 'A complete day-by-day route from Rovaniemi to Inari and back. Includes northern lights tips, husky safaris, icebreaker cruises, realistic budget planner, and a full Arctic packing list.',
+        description: 'A week from Rovaniemi to Inari and back, with a budget and a packing list.',
         topics: ['7-day itinerary', 'Budget planner', 'Packing list', 'Season guide', 'Local tips'],
         pages: 13,
       },
@@ -145,8 +145,8 @@ const en: ChromeCopy = {
   },
   faq: {
     kicker: 'Good to Know',
-    h2: 'Lapland Gifts, Your Questions',
-    sub: 'What to bring home, how to shop ethically, and what actually ships across borders.',
+    h2: 'Questions about Lapland gifts',
+    sub: 'What to buy and what you can take home.',
     items: [
       {
         q: 'What are authentic souvenirs to buy in Lapland?',
@@ -158,7 +158,7 @@ const en: ChromeCopy = {
       },
       {
         q: 'Do Lapland shops ship gifts internationally?',
-        a: 'Many do, and that is what this site runs on: every product here is sold and posted by the Finnish or Nordic shop that makes or stocks it, never by us. Each card names that shop’s delivery area and the countries it leaves out, and food is stricter than the rest, so dried reindeer travels inside the EU but not to the UK, the United States or Japan. Ordering online during your trip means fragile items travel separately instead of in your luggage. Our own #LaplandVibes print merchandise is not on sale yet.',
+        a: 'Some do, some don’t. Every card says which countries the shop ships to. Food rules are stricter, and dried reindeer meat can’t be posted to the UK, the US or Japan.',
       },
       {
         q: 'What should I bring home from Rovaniemi?',
@@ -170,7 +170,7 @@ const en: ChromeCopy = {
       },
       {
         q: 'How far ahead should I order Christmas gifts from Lapland?',
-        a: 'For December delivery, order well before the mid-December courier cut-offs, international shipping slows down in the weeks before Christmas, and handcrafted items are made in small batches. If you’re visiting Lapland in autumn or early winter, ordering during your trip is the easiest way to have gifts home in good time. Join the newsletter and we’ll flag seasonal cut-off dates.',
+        a: 'For delivery abroad, order in November at the latest. The shop’s own site has the exact last order date.',
       },
     ],
   },

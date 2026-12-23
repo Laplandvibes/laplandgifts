@@ -12,7 +12,7 @@ const de: ChromeCopy = {
     badge: '',
     title: 'Verschenken Sie ein Stück',
     titleAccent: 'Arktis',
-    lead: 'Finnisches Design und Handwerk, Süßigkeiten und Beerenpulver bis an Ihre Haustür. Jedes Produkt wird von einem finnischen oder nordischen Shop verkauft und verschickt.',
+    lead: 'Wählen Sie ein Land, und Sie sehen nur Geschenke, die dorthin geliefert werden. Verkauft und verschickt werden sie von finnischen oder nordischen Shops.',
     ctaExplore: 'Geschenke entdecken',
     ctaGuide: 'Geschenke-Ratgeber',
   },
@@ -70,8 +70,8 @@ const de: ChromeCopy = {
     catArtisan: 'Handwerk',
   },
   giftGuide: {
-    h2: 'Geschenke-Ratgeber',
-    sub: 'Unentschlossen? Wir helfen Ihnen, das perfekte Geschenk für jeden Anlass zu finden',
+    h2: 'Zu welchem Anlass?',
+    sub: 'Ideen für jeden Anlass, mit Fotos und Preisen.',
     suggested: 'Empfohlene Geschenke',
     occasions: [
       {
@@ -98,20 +98,20 @@ const de: ChromeCopy = {
   },
   guides: {
     kicker: 'Kostenlose Ratgeber',
-    h2: 'Arktis-Ratgeber',
-    sub: 'Unser gesamtes Wissen über Lappland, gebündelt in zwei kostenlosen Ratgebern. E-Mail eintragen und sofort herunterladen.',
+    h2: 'Zwei kostenlose Lappland-Ratgeber',
+    sub: 'Hinterlassen Sie Ihre E-Mail-Adresse, und Sie erhalten beide sofort.',
     guides: [
       {
         title: 'Das geheime Handwerk',
         subtitle: 'Ein Insider-Leitfaden zu echtem lappländischem Handwerk',
-        description: 'Lernen Sie, echte handgefertigte Puukko-Messer von Fabrikfälschungen zu unterscheiden, verstehen Sie die kulturelle Bedeutung des Sámi-Duodji, entdecken Sie die Saisonen wilder Beeren und beherrschen Sie die fünf goldenen Regeln für den Kauf echten lappländischen Handwerks.',
+        description: 'So erkennen Sie ein handgefertigtes Puukko-Messer und eine Kuksa, und was samisches Duodji bedeutet.',
         topics: ['Puukko-Messer', 'Kuksa-Becher', 'Sámi-Duodji', 'Wilde Beeren', 'Käuferregeln'],
         pages: 9,
       },
       {
         title: '7 Tage Lappland-Magie',
         subtitle: 'Ihre Woche, Tag für Tag geplant',
-        description: 'Eine vollständige Tag-für-Tag-Route von Rovaniemi nach Inari und zurück. Mit Nordlicht-Tipps, Husky-Safaris, Eisbrecher-Touren, realistischem Budgetplaner und kompletter arktischer Packliste.',
+        description: 'Eine Woche von Rovaniemi nach Inari und zurück, mit Budget und Packliste.',
         topics: ['7-Tage-Route', 'Budgetplaner', 'Packliste', 'Saison-Guide', 'Lokale Tipps'],
         pages: 13,
       },
@@ -145,8 +145,8 @@ const de: ChromeCopy = {
   },
   faq: {
     kicker: 'Gut zu wissen',
-    h2: 'Lappland-Geschenke, Ihre Fragen',
-    sub: 'Was Sie mit nach Hause nehmen, wie Sie fair einkaufen und was wirklich über Grenzen verschickt wird.',
+    h2: 'Fragen zu Geschenken aus Lappland',
+    sub: 'Was sich lohnt und was Sie mit nach Hause nehmen dürfen.',
     items: [
       {
         q: 'Welche authentischen Souvenirs kann man in Lappland kaufen?',
@@ -158,7 +158,7 @@ const de: ChromeCopy = {
       },
       {
         q: 'Versenden Geschäfte in Lappland Geschenke ins Ausland?',
-        a: 'Viele tun das, und genau darauf baut diese Seite: Jedes Produkt hier wird von dem finnischen oder nordischen Shop verkauft und verschickt, der es herstellt oder führt, nie von uns. Jede Karte nennt dessen Liefergebiet und die Länder, die ausgelassen werden. Bei Lebensmitteln sind die Regeln strenger, deshalb reist getrocknetes Rentierfleisch innerhalb der EU, aber nicht ins Vereinigte Königreich, in die Vereinigten Staaten oder nach Japan. Wenn Sie während der Reise online bestellen, reisen zerbrechliche Stücke getrennt statt im Koffer. Unser eigenes #LaplandVibes-Merch ist noch nicht im Verkauf.',
+        a: 'Manche ja, manche nicht. Auf jeder Karte steht, in welche Länder der Shop liefert. Für Lebensmittel gelten strengere Regeln, getrocknetes Rentierfleisch darf zum Beispiel nicht nach Großbritannien, in die USA oder nach Japan geschickt werden.',
       },
       {
         q: 'Was sollte man aus Rovaniemi mitbringen?',
@@ -170,7 +170,7 @@ const de: ChromeCopy = {
       },
       {
         q: 'Wie weit im Voraus sollte man Weihnachtsgeschenke aus Lappland bestellen?',
-        a: 'Für eine Lieferung im Dezember bestellen Sie deutlich vor den Annahmeschluss-Terminen der Zusteller Mitte Dezember, der internationale Versand verlangsamt sich in den Wochen vor Weihnachten, und handgefertigte Stücke werden in kleinen Mengen produziert. Wenn Sie Lappland im Herbst oder Frühwinter besuchen, ist eine Bestellung während der Reise der einfachste Weg, die Geschenke rechtzeitig nach Hause zu bekommen. Abonnieren Sie den Newsletter, dann nennen wir Ihnen die saisonalen Stichtage.',
+        a: 'Bestellen Sie für den Versand ins Ausland spätestens im November. Den genauen letzten Bestelltag nennt der Shop auf seiner Seite.',
       },
     ],
   },

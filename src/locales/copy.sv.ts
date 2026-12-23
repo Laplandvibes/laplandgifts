@@ -12,7 +12,7 @@ const sv: ChromeCopy = {
     badge: '',
     title: 'Ge en bit av',
     titleAccent: 'Arktis',
-    lead: 'Finsk design och finskt hantverk, godis och bärpulver direkt hem till dörren. Varje produkt säljs och skickas av en finsk eller nordisk butik.',
+    lead: 'Välj land, så ser du bara presenter som levereras dit. Varje produkt säljs och skickas av en finsk eller nordisk butik.',
     ctaExplore: 'Utforska presenter',
     ctaGuide: 'Presentguide',
   },
@@ -70,8 +70,8 @@ const sv: ChromeCopy = {
     catArtisan: 'Hantverk',
   },
   giftGuide: {
-    h2: 'Presentguide',
-    sub: 'Vet du inte vad du ska välja? Vi hjälper dig hitta den perfekta presenten för varje tillfälle',
+    h2: 'Till vilket tillfälle?',
+    sub: 'Förslag för varje tillfälle, med bilder och priser.',
     suggested: 'Föreslagna presenter',
     occasions: [
       {
@@ -98,20 +98,20 @@ const sv: ChromeCopy = {
   },
   guides: {
     kicker: 'Gratis guider',
-    h2: 'Arktiska guider',
-    sub: 'Allt vi vet om Lappland, samlat i två gratis guider. Lämna din e-post nedan och ladda ner direkt.',
+    h2: 'Två gratis Lapplandsguider',
+    sub: 'Lämna din e-postadress, så får du båda direkt.',
     guides: [
       {
         title: 'Det hemliga hantverket',
         subtitle: 'En insiderguide till äkta lappländskt hantverk',
-        description: 'Lär dig skilja äkta handgjorda puukkoknivar från fabrikskopior, förstå den kulturella betydelsen av Sámi duodji, upptäck säsongerna för vilda bär och behärska de 5 gyllene reglerna för att köpa äkta lappländskt hantverk.',
+        description: 'Så känner du igen en handgjord puukkokniv och en kuksa, och vad samisk duodji betyder.',
         topics: ['Puukkoknivar', 'Kuksakoppar', 'Sámi duodji', 'Vilda bär', 'Köpregler'],
         pages: 9,
       },
       {
         title: '7 dagar av lappländsk magi',
         subtitle: 'En plan dag för dag för din vecka',
-        description: 'En komplett dag-för-dag-rutt från Rovaniemi till Inari och tillbaka. Med tips om norrsken, hundspannssafarier, isbrytarkryssningar, en realistisk budgetplanerare och en fullständig arktisk packlista.',
+        description: 'En vecka från Rovaniemi till Enare och tillbaka, med budget och packlista.',
         topics: ['7-dagarsrutt', 'Budgetplanerare', 'Packlista', 'Säsongsguide', 'Lokala tips'],
         pages: 13,
       },
@@ -145,8 +145,8 @@ const sv: ChromeCopy = {
   },
   faq: {
     kicker: 'Bra att veta',
-    h2: 'Presenter från Lappland, dina frågor',
-    sub: 'Vad du tar med hem, hur du handlar etiskt och vad som faktiskt kan skickas över gränserna.',
+    h2: 'Frågor om presenter från Lappland',
+    sub: 'Vad som är värt att köpa och vad du får ta med hem.',
     items: [
       {
         q: 'Vilka är de äkta souvenirerna att köpa i Lappland?',
@@ -158,7 +158,7 @@ const sv: ChromeCopy = {
       },
       {
         q: 'Skickar butiker i Lappland presenter utomlands?',
-        a: 'Många gör det, och hela den här sajten bygger på det: varje produkt här säljs och postas av den finska eller nordiska butik som tillverkar eller lagerhåller den, aldrig av oss. Varje kort namnger butikens leveransområde och de länder den lämnar utanför, och för livsmedel är reglerna strängare, så torkat renkött reser inom EU men inte till Storbritannien, USA eller Japan. Att beställa på nätet under resan betyder att ömtåliga saker reser för sig i stället för i bagaget. Vår egen #LaplandVibes-merch är ännu inte till salu.',
+        a: 'En del gör det, andra inte. På varje kort står vilka länder butiken skickar till. Reglerna för mat är strängare, och torkat renkött får till exempel inte skickas till Storbritannien, USA eller Japan.',
       },
       {
         q: 'Vad ska jag ta med hem från Rovaniemi?',
@@ -170,7 +170,7 @@ const sv: ChromeCopy = {
       },
       {
         q: 'Hur långt i förväg bör jag beställa julklappar från Lappland?',
-        a: 'För leverans i december beställer du i god tid före transportörernas sista datum i mitten av december, internationell frakt går långsammare veckorna före jul och handgjorda ting tillverkas i små satser. Besöker du Lappland på hösten eller förvintern är beställning under resan det enklaste sättet att få hem presenterna i tid. Gå med i nyhetsbrevet, så flaggar vi för säsongens sista beställningsdatum.',
+        a: 'Beställ senast i november om paketet ska utomlands. Den exakta sista beställningsdagen står på butikens egen sida.',
       },
     ],
   },

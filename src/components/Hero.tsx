@@ -103,7 +103,7 @@ export default function Hero() {
               </label>
             )}
             <label className={hintoja ? 'lg-kentta' : 'lg-kentta lg-kentta--koko'}>
-              {s.shipping.selectorLabel}
+              {c.country}
               <select value={country} onChange={(e) => setCountry(e.target.value)}>
                 <option value="">{s.shipping.selectorAll}</option>
                 {VALITTAVAT_MAAT.map((m): [string, string] => [m, maanNimi(m, lang)])

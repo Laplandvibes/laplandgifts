@@ -1,4 +1,4 @@
-import { CATEGORIES } from '../data/categories'
+import { HAUN_KATEGORIAT } from '../data/lahjahaku'
 import { useLang } from '../i18n/useLang'
 import { SHOP_COPY } from '../locales/shopCopy'
 import { OsionOtsikko, taustat } from './evOsat'
@@ -20,9 +20,10 @@ export default function ProductCategories() {
       <div className="ev-sisus">
         <OsionOtsikko id="lg-kategoriat" otsikko={t.categoriesH2} johdanto={t.categoriesSub} />
         <ul className="ev-ruudukko lg-kategoriat">
-          {CATEGORIES.map((c) => (
-            <li key={c.id} className="min-w-0">
-              <CategoryCard category={c} lang={lang} />
+          {/* Vain kategoriat, joissa on ostettavaa. Pariton määrä: ensimmäinen kortti vie kaksi ruutua, joten rivit täyttyvät. */}
+          {HAUN_KATEGORIAT.map((c, i) => (
+            <li key={c.id} className={`min-w-0${i === 0 && HAUN_KATEGORIAT.length % 2 === 1 ? ' ev-leve' : ''}`}>
+              <CategoryCard category={c} lang={lang} leve={i === 0 && HAUN_KATEGORIAT.length % 2 === 1} />
             </li>
           ))}
         </ul>

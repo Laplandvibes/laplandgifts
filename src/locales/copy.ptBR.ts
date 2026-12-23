@@ -12,7 +12,7 @@ const ptBR: ChromeCopy = {
     badge: '',
     title: 'Presenteie um pedaço do',
     titleAccent: 'Ártico',
-    lead: 'Design e artesanato finlandeses, doces e frutas silvestres em pó, entregues na sua porta. Cada produto é vendido e enviado por uma loja finlandesa ou nórdica.',
+    lead: 'Escolha um país e veja só os presentes que são entregues lá. Cada um é vendido e enviado por uma loja finlandesa ou nórdica.',
     ctaExplore: 'Ver presentes',
     ctaGuide: 'Guia de presentes',
   },
@@ -70,8 +70,8 @@ const ptBR: ChromeCopy = {
     catArtisan: 'artesanato',
   },
   giftGuide: {
-    h2: 'Guia de presentes',
-    sub: 'Não sabe o que escolher? A gente te ajuda a encontrar o presente perfeito para cada ocasião',
+    h2: 'Para qual ocasião?',
+    sub: 'Ideias para cada ocasião, com fotos e preços.',
     suggested: 'Sugestões de presente',
     occasions: [
       {
@@ -98,20 +98,20 @@ const ptBR: ChromeCopy = {
   },
   guides: {
     kicker: 'Guias gratuitos',
-    h2: 'Guias árticos',
-    sub: 'Tudo o que sabemos sobre a Lapônia, reunido em dois guias gratuitos. Deixe seu e-mail abaixo e baixe na hora.',
+    h2: 'Dois guias gratuitos da Lapônia',
+    sub: 'Deixe seu e-mail e receba os dois na hora.',
     guides: [
       {
         title: 'O ofício secreto',
         subtitle: 'Um guia interno da autêntica artesania da Lapônia',
-        description: 'Aprenda a reconhecer facas puukko realmente feitas à mão entre as falsificações de fábrica, entenda o significado cultural do duodji sámi, descubra as estações das frutas silvestres e domine as 5 regras de ouro para comprar artesanato genuíno da Lapônia.',
+        description: 'Como reconhecer uma faca puukko e uma caneca kuksa feitas à mão, e o que significa duodji.',
         topics: ['Facas puukko', 'Kuksas', 'Sámi duodji', 'Frutas silvestres', 'Regras do comprador'],
         pages: 9,
       },
       {
         title: '7 dias de magia na Lapônia',
         subtitle: 'Um plano dia a dia para a sua semana',
-        description: 'Uma rota completa dia a dia de Rovaniemi a Inari e de volta. Inclui dicas para ver aurora boreal, safáris de huskies, cruzeiros em quebra-gelo, planejador de orçamento realista e uma lista de bagagem ártica completa.',
+        description: 'Uma semana de Rovaniemi a Inari e volta, com orçamento e lista de bagagem.',
         topics: ['Roteiro de 7 dias', 'Planejador de orçamento', 'Lista de bagagem', 'Guia sazonal', 'Dicas locais'],
         pages: 13,
       },
@@ -145,8 +145,8 @@ const ptBR: ChromeCopy = {
   },
   faq: {
     kicker: 'Bom saber',
-    h2: 'Presentes da Lapônia, suas perguntas',
-    sub: 'O que levar para casa, como comprar de forma ética e o que realmente é enviado para outros países.',
+    h2: 'Perguntas sobre presentes da Lapônia',
+    sub: 'O que vale a pena comprar e o que você pode levar para casa.',
     items: [
       {
         q: 'Quais são as lembranças autênticas para comprar na Lapônia?',
@@ -158,7 +158,7 @@ const ptBR: ChromeCopy = {
       },
       {
         q: 'As lojas da Lapônia enviam presentes para o exterior?',
-        a: 'Muitas enviam, e é nisso que este site se apoia: cada produto daqui é vendido e postado pela loja finlandesa ou nórdica que o fabrica ou o mantém em estoque, nunca por nós. Cada cartão nomeia a área de entrega dessa loja e os países que ficam de fora, e com alimentos as regras são mais rígidas: a carne seca de rena circula dentro da União Europeia, mas não vai para o Reino Unido, os Estados Unidos nem o Japão. Comprar pela internet durante a viagem faz com que o que é frágil viaje separado em vez de na mala. Nossa própria merch estampada #LaplandVibes ainda não está à venda.',
+        a: 'Algumas enviam, outras não. Cada cartão diz para quais países a loja envia. Para comida as regras são mais rígidas: a carne seca de rena não pode ser enviada ao Reino Unido, aos EUA nem ao Japão.',
       },
       {
         q: 'O que levar para casa de Rovaniemi?',
@@ -170,7 +170,7 @@ const ptBR: ChromeCopy = {
       },
       {
         q: 'Com quanta antecedência devo pedir presentes de Natal da Lapônia?',
-        a: 'Para entrega em dezembro, faça o pedido bem antes dos prazos das transportadoras em meados de dezembro o envio internacional fica mais lento nas semanas anteriores ao Natal, e as peças artesanais são feitas em pequenos lotes. Se você visita a Lapônia no outono ou início do inverno, pedir durante a viagem é a forma mais fácil de ter os presentes em casa a tempo. Assine o boletim e avisaremos as datas-limite da temporada.',
+        a: 'Para entrega no exterior, peça até novembro. A data limite exata está no site da loja.',
       },
     ],
   },

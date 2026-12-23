@@ -12,7 +12,7 @@ const it: ChromeCopy = {
     badge: '',
     title: 'Regala un pezzo di',
     titleAccent: 'Artico',
-    lead: 'Design e artigianato finlandesi, dolci e bacche in polvere, consegnati direttamente a casa Sua. Ogni prodotto è venduto e spedito da un negozio finlandese o nordico.',
+    lead: 'Scelga un paese e vedrà solo i regali che vi vengono spediti. Ognuno è venduto e spedito da un negozio finlandese o nordico.',
     ctaExplore: 'Scopri i regali',
     ctaGuide: 'Guida ai regali',
   },
@@ -70,8 +70,8 @@ const it: ChromeCopy = {
     catArtisan: 'artigianato',
   },
   giftGuide: {
-    h2: 'Guida ai regali',
-    sub: 'Non sa cosa scegliere? La aiutiamo a trovare il regalo perfetto per ogni occasione',
+    h2: 'Per quale occasione?',
+    sub: 'Idee per ogni occasione, con foto e prezzi.',
     suggested: 'Regali consigliati',
     occasions: [
       {
@@ -98,20 +98,20 @@ const it: ChromeCopy = {
   },
   guides: {
     kicker: 'Guide gratuite',
-    h2: 'Guide artiche',
-    sub: "Tutto ciò che sappiamo sulla Lapponia, racchiuso in due guide gratuite. Lasci la Sua e-mail qui sotto e scarichi subito.",
+    h2: 'Due guide gratuite sulla Lapponia',
+    sub: 'Lasci la Sua e-mail e le riceve subito entrambe.',
     guides: [
       {
         title: "L'artigianato segreto",
         subtitle: "La guida dell'esperto all'autentico artigianato della Lapponia",
-        description: "Impari a riconoscere i veri coltelli puukko fatti a mano dalle imitazioni industriali, comprenda il significato culturale del duodji sami, scopra le stagioni delle bacche selvatiche e padroneggi le 5 regole d'oro per acquistare autentico artigianato della Lapponia.",
+        description: 'Come riconoscere un coltello puukko e una tazza kuksa fatti a mano, e che cosa significa duodji.',
         topics: ['Coltelli puukko', 'Kuksa', 'Duodji sami', 'Bacche selvatiche', "Regole d'acquisto"],
         pages: 9,
       },
       {
         title: '7 giorni di magia in Lapponia',
         subtitle: 'Un programma giorno per giorno per la Sua settimana',
-        description: 'Un percorso completo giorno per giorno da Rovaniemi a Inari e ritorno. Include consigli per l\'aurora boreale, safari con husky, crociere rompighiaccio, pianificatore di budget realistico e una lista bagagli artica completa.',
+        description: 'Una settimana da Rovaniemi a Inari e ritorno, con budget e lista dei bagagli.',
         topics: ['Itinerario 7 giorni', 'Pianificatore di budget', 'Lista bagagli', 'Guida stagionale', 'Consigli locali'],
         pages: 13,
       },
@@ -145,8 +145,8 @@ const it: ChromeCopy = {
   },
   faq: {
     kicker: 'Buono a sapersi',
-    h2: 'Regali della Lapponia, le Sue domande',
-    sub: "Cosa portare a casa, come acquistare in modo etico e cosa viene davvero spedito all'estero.",
+    h2: 'Domande sui regali dalla Lapponia',
+    sub: 'Che cosa conviene comprare e che cosa può portare a casa.',
     items: [
       {
         q: 'Quali sono i souvenir autentici da acquistare in Lapponia?',
@@ -158,7 +158,7 @@ const it: ChromeCopy = {
       },
       {
         q: "I negozi della Lapponia spediscono regali all'estero?",
-        a: 'Molti lo fanno, ed è su questo che si regge tutto il sito: ogni prodotto qui è venduto e spedito dal negozio finlandese o nordico che lo produce o lo tiene a magazzino, mai da noi. Ogni scheda nomina la zona di consegna di quel negozio e i paesi che restano fuori, e per gli alimenti le regole sono più severe: la carne di renna essiccata viaggia dentro l’Unione europea ma non verso il Regno Unito, gli Stati Uniti o il Giappone. Ordinare online durante il viaggio significa che gli oggetti fragili viaggiano a parte invece che in valigia. Il nostro merch stampato #LaplandVibes non è ancora in vendita.',
+        a: 'Alcuni sì, altri no. Ogni scheda indica in quali paesi spedisce il negozio. Per gli alimenti le regole sono più severe: la carne di renna essiccata non si può spedire nel Regno Unito, negli Stati Uniti o in Giappone.',
       },
       {
         q: 'Cosa portare a casa da Rovaniemi?',
@@ -170,7 +170,7 @@ const it: ChromeCopy = {
       },
       {
         q: 'Con quanto anticipo conviene ordinare i regali di Natale dalla Lapponia?',
-        a: "Per la consegna a dicembre, ordini con largo anticipo rispetto alle scadenze dei corrieri di metà dicembre, le spedizioni internazionali rallentano nelle settimane prima di Natale e i pezzi artigianali sono prodotti in piccole quantità. Se visita la Lapponia in autunno o a inizio inverno, ordinare durante il viaggio è il modo più semplice per avere i regali a casa in tempo. Si iscriva alla newsletter e Le segnaleremo le date di scadenza stagionali.",
+        a: 'Per la consegna all’estero ordini al più tardi a novembre. La data limite esatta è sul sito del negozio.',
       },
     ],
   },

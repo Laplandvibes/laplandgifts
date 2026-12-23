@@ -12,7 +12,7 @@ const nl: ChromeCopy = {
     badge: '',
     title: 'Geef een stukje',
     titleAccent: 'Arctis',
-    lead: 'Fins design en handwerk, snoep en bessenpoeder, tot aan uw voordeur bezorgd. Elk product wordt verkocht en verstuurd door een Finse of Noordse winkel.',
+    lead: 'Kies een land en u ziet alleen cadeaus die daar worden bezorgd. Elk cadeau wordt verkocht en verstuurd door een Finse of Noordse winkel.',
     ctaExplore: 'Bekijk cadeaus',
     ctaGuide: 'Cadeaugids',
   },
@@ -70,8 +70,8 @@ const nl: ChromeCopy = {
     catArtisan: 'ambacht',
   },
   giftGuide: {
-    h2: 'Cadeaugids',
-    sub: 'Geen idee wat u moet kiezen? Wij helpen u het perfecte cadeau te vinden voor elke gelegenheid',
+    h2: 'Voor welke gelegenheid?',
+    sub: 'Ideeën voor elke gelegenheid, met foto’s en prijzen.',
     suggested: 'Voorgestelde cadeaus',
     occasions: [
       {
@@ -98,20 +98,20 @@ const nl: ChromeCopy = {
   },
   guides: {
     kicker: 'Gratis gidsen',
-    h2: 'Arctische gidsen',
-    sub: 'Alles wat wij over Lapland weten, samengebracht in twee gratis gidsen. Laat hieronder uw e-mailadres achter en download ze meteen.',
+    h2: 'Twee gratis Laplandgidsen',
+    sub: 'Laat uw e-mailadres achter en u krijgt ze meteen allebei.',
     guides: [
       {
         title: 'Het geheime ambacht',
         subtitle: 'Een insidergids voor authentiek Laplands vakmanschap',
-        description: 'Leer echte handgemaakte puukko-messen onderscheiden van fabriekskopieën, begrijp de culturele betekenis van Sami duodji, ontdek de seizoenen van wilde bessen en beheers de 5 gouden regels voor het kopen van echt Laplands ambacht.',
+        description: 'Zo herkent u een handgemaakt puukko-mes en een kuksa, en wat Samisch duodji betekent.',
         topics: ['Puukko-messen', 'Kuksa-bekers', 'Sami duodji', 'Wilde bessen', 'Kopersregels'],
         pages: 9,
       },
       {
         title: '7 dagen Lapland-magie',
         subtitle: 'Een dag-tot-dagplanning voor uw week',
-        description: 'Een complete dag-tot-dag route van Rovaniemi naar Inari en terug. Inclusief tips voor het noorderlicht, husky-safari\'s, ijsbrekercruises, realistische budgetplanner en een volledige arctische paklijst.',
+        description: 'Een week van Rovaniemi naar Inari en terug, met budget en paklijst.',
         topics: ['7-daagse route', 'Budgetplanner', 'Paklijst', 'Seizoensgids', 'Lokale tips'],
         pages: 13,
       },
@@ -145,8 +145,8 @@ const nl: ChromeCopy = {
   },
   faq: {
     kicker: 'Goed om te weten',
-    h2: 'Cadeaus uit Lapland, uw vragen',
-    sub: 'Wat u mee naar huis neemt, hoe u ethisch koopt en wat er echt over de grens wordt verzonden.',
+    h2: 'Vragen over cadeaus uit Lapland',
+    sub: 'Wat de moeite waard is en wat u mee naar huis mag nemen.',
     items: [
       {
         q: 'Wat zijn authentieke souvenirs om in Lapland te kopen?',
@@ -158,7 +158,7 @@ const nl: ChromeCopy = {
       },
       {
         q: 'Versturen winkels in Lapland cadeaus naar het buitenland?',
-        a: 'Veel winkels doen dat, en daar draait deze site op: elk product hier wordt verkocht en verstuurd door de Finse of Noordse winkel die het maakt of op voorraad heeft, nooit door ons. Elke kaart noemt het bezorggebied van die winkel en de landen die eraf vallen, en bij levensmiddelen zijn de regels strenger: gedroogd rendiervlees reist binnen de Europese Unie, maar niet naar het Verenigd Koninkrijk, de Verenigde Staten of Japan. Online bestellen tijdens de reis betekent dat breekbare dingen apart reizen in plaats van in uw koffer. Onze eigen #LaplandVibes-merch is nog niet te koop.',
+        a: 'Sommige wel, andere niet. Op elke kaart staat naar welke landen de winkel verzendt. Voor eten zijn de regels strenger: gedroogd rendiervlees mag niet naar het Verenigd Koninkrijk, de VS of Japan worden gestuurd.',
       },
       {
         q: 'Wat neemt u mee naar huis vanuit Rovaniemi?',
@@ -170,7 +170,7 @@ const nl: ChromeCopy = {
       },
       {
         q: 'Hoe ver van tevoren moet u kerstcadeaus uit Lapland bestellen?',
-        a: 'Voor levering in december bestelt u ruim vóór de uiterste verzenddata van vervoerders medio december, internationale verzending vertraagt in de weken vóór Kerst, en handgemaakte stukken worden in kleine series gemaakt. Bezoekt u Lapland in de herfst of vroege winter, dan is bestellen tijdens uw reis de eenvoudigste manier om de cadeaus op tijd thuis te hebben. Schrijf u in voor de nieuwsbrief, dan melden wij de seizoensdeadlines.',
+        a: 'Bestel voor bezorging in het buitenland uiterlijk in november. De exacte uiterste besteldatum staat op de site van de winkel.',
       },
     ],
   },

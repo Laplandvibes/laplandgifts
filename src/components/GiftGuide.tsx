@@ -51,6 +51,13 @@ function money(n: number, currency: string, lang: Lang) {
   }).format(n)
 }
 
+/** Tilaisuuksien järjestys: joulu ensin marraskuun alusta jouluun, muuten syntymäpäivä, häät, yrityslahjat ja joulu viimeisenä.
+ *  Numero on tilaisuuden paikka copyssa ja occasions.ts:ssä, joten tekstit ja tuotteet pysyvät samassa parissa. */
+function jarjestys(nyt = new Date()): number[] {
+  const joulu = nyt.getMonth() === 10 || (nyt.getMonth() === 11 && nyt.getDate() < 26)
+  return joulu ? [0, 1, 2, 3] : [2, 1, 3, 0]
+}
+
 function GiftGuide() {
   const lang = useLang()
   const to = useLocalePath()
@@ -64,7 +71,9 @@ function GiftGuide() {
           <Link to={to('/gift-guides')} className="ev-nappi">{s.nav.guides} <Nuoli /></Link>
         </OsionOtsikko>
         <ol className="lg-tilaisuudet">
-          {t.occasions.map((occasion, i) => {
+          {jarjestys().map((i) => {
+            const occasion = t.occasions[i]
+            if (!occasion) return null
             /* Etusivulla neljä ensimmäistä ehdotusta, sivulla kaikki kuusi. */
             const picks = productsForOccasion(i).slice(0, 4)
             if (picks.length === 0) return null

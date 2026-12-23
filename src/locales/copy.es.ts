@@ -12,7 +12,7 @@ const es: ChromeCopy = {
     badge: '',
     title: 'Regale un trozo del',
     titleAccent: 'Ártico',
-    lead: 'Diseño y artesanía de Finlandia, dulces y bayas en polvo, enviados hasta la puerta de su casa. Cada producto lo vende y lo envía una tienda finlandesa o nórdica.',
+    lead: 'Elija un país y verá solo los regalos que se envían allí. Cada uno lo vende y lo envía una tienda finlandesa o nórdica.',
     ctaExplore: 'Ver regalos',
     ctaGuide: 'Guía de regalos',
   },
@@ -70,8 +70,8 @@ const es: ChromeCopy = {
     catArtisan: 'artesanía',
   },
   giftGuide: {
-    h2: 'Guía de regalos',
-    sub: '¿No sabe qué elegir? Le ayudamos a encontrar el regalo perfecto para cada ocasión',
+    h2: '¿Para qué ocasión?',
+    sub: 'Ideas para cada ocasión, con fotos y precios.',
     suggested: 'Regalos sugeridos',
     occasions: [
       {
@@ -98,20 +98,20 @@ const es: ChromeCopy = {
   },
   guides: {
     kicker: 'Guías gratuitas',
-    h2: 'Guías árticas',
-    sub: 'Todo lo que sabemos sobre Laponia, recopilado en dos guías gratuitas. Deje su correo electrónico abajo y descárguelas al instante.',
+    h2: 'Dos guías gratuitas de Laponia',
+    sub: 'Deje su correo y reciba las dos enseguida.',
     guides: [
       {
         title: 'El oficio secreto',
         subtitle: 'Una guía de iniciado a la auténtica artesanía de Laponia',
-        description: 'Aprenda a distinguir los cuchillos puukko hechos a mano de las imitaciones de fábrica, comprenda el significado cultural del duodji sami, descubra las temporadas de bayas silvestres y domine las 5 reglas de oro para comprar artesanía genuina de Laponia.',
+        description: 'Cómo reconocer un cuchillo puukko y una taza kuksa hechos a mano, y qué significa duodji.',
         topics: ['Cuchillos puukko', 'Copas kuksa', 'Sami duodji', 'Bayas silvestres', 'Reglas del comprador'],
         pages: 9,
       },
       {
         title: '7 días de magia en Laponia',
         subtitle: 'Un plan día a día para su semana',
-        description: 'Una ruta completa día a día desde Rovaniemi hasta Inari y de vuelta. Incluye consejos para ver auroras boreales, safaris de huskys, cruceros rompehielos, planificador de presupuesto realista y una lista de equipaje ártica completa.',
+        description: 'Una semana de Rovaniemi a Inari y vuelta, con presupuesto y lista de equipaje.',
         topics: ['Itinerario de 7 días', 'Planificador de presupuesto', 'Lista de equipaje', 'Guía estacional', 'Consejos locales'],
         pages: 13,
       },
@@ -145,8 +145,8 @@ const es: ChromeCopy = {
   },
   faq: {
     kicker: 'Bueno saberlo',
-    h2: 'Regalos de Laponia, sus preguntas',
-    sub: 'Qué llevarse a casa, cómo comprar de forma ética y qué se envía realmente a otros países.',
+    h2: 'Preguntas sobre los regalos de Laponia',
+    sub: 'Qué merece la pena comprar y qué puede llevarse a casa.',
     items: [
       {
         q: '¿Cuáles son los recuerdos auténticos para comprar en Laponia?',
@@ -158,7 +158,7 @@ const es: ChromeCopy = {
       },
       {
         q: '¿Las tiendas de Laponia envían regalos al extranjero?',
-        a: 'Muchas lo hacen, y en eso se basa este sitio: cada producto de aquí lo vende y lo envía la tienda finlandesa o nórdica que lo fabrica o lo tiene en stock, nunca nosotros. Cada ficha nombra la zona de entrega de esa tienda y los países que deja fuera, y con los alimentos las normas son más estrictas: la cecina de reno viaja dentro de la Unión Europea pero no al Reino Unido, Estados Unidos ni Japón. Comprar por internet durante el viaje hace que lo frágil viaje aparte en vez de en la maleta. Nuestra propia merch estampada #LaplandVibes todavía no está a la venta.',
+        a: 'Algunas sí y otras no. Cada ficha indica a qué países envía la tienda. Con la comida las normas son más estrictas: la carne seca de reno no se puede enviar al Reino Unido, a Estados Unidos ni a Japón.',
       },
       {
         q: '¿Qué llevarse a casa desde Rovaniemi?',
@@ -170,7 +170,7 @@ const es: ChromeCopy = {
       },
       {
         q: '¿Con cuánta antelación debo pedir regalos de Navidad desde Laponia?',
-        a: 'Para una entrega en diciembre, haga el pedido bastante antes de las fechas límite de los transportistas a mediados de diciembre: el envío internacional se ralentiza en las semanas previas a la Navidad y las piezas artesanales se elaboran en lotes pequeños. Si visita Laponia en otoño o a principios del invierno, pedir durante el viaje es la forma más fácil de tener los regalos en casa a tiempo. Suscríbase al boletín y le avisaremos de las fechas límite de temporada.',
+        a: 'Para envíos al extranjero, haga el pedido como muy tarde en noviembre. La fecha límite exacta está en la web de la tienda.',
       },
     ],
   },
