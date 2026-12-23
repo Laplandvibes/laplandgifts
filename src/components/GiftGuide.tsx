@@ -7,7 +7,7 @@ import { COPY } from '../locales/copy'
 import { SHOP_COPY } from '../locales/shopCopy'
 import { productName } from '../locales/productCopy'
 import { imgSrcSet } from '../lib/img'
-import { sidoYhdysmerkki } from '../lib/nimiRivitys'
+import { naytolle } from '../lib/nimiRivitys'
 import { onLoppu, hintaNakyy, loppuViimeiseksi } from '../lib/saatavuus'
 import { Nuoli, OsionOtsikko, taustat } from './evOsat'
 
@@ -104,7 +104,7 @@ function GiftGuide() {
                     <li key={p.slug} className="min-w-0">
                       <Link to={to(`/product/${p.slug}`)}>
                         <img src={`/images/${p.image}.webp`} srcSet={imgSrcSet(p.image, 'webp')} sizes="(min-width: 768px) 20vw, 42vw" alt="" loading="lazy" decoding="async" width={640} height={640} className={onLoppu(p) ? 'opacity-50 grayscale' : undefined} />
-                        <span className="lg-osuma-nimi">{sidoYhdysmerkki(productName(p, lang))}</span>
+                        <span className="lg-osuma-nimi">{naytolle(productName(p, lang))}</span>
                         {onLoppu(p) ? <span className="lg-osuma-hinta">{s.product.outOfStock}</span> : hintaNakyy(p) && <span className="lg-osuma-hinta">{money(p.priceFrom, p.currency, lang)}</span>}
                       </Link>
                     </li>

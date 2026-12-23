@@ -2,16 +2,16 @@ import { BrowserRouter, useLocation } from 'react-router-dom'
 import { AppPromoNudge } from './components/AppPromo'
 import NewsletterPopup from './components/NewsletterPopup'
 import { useEffect, useReducer, Suspense, type ReactNode } from 'react'
-import CookieBanner from './shared/CookieBanner'
+import Evastelippu from './shared/evasteet/Evastelippu';
+import { EVASTEET } from './evasteasetukset';
 import AppRoutes from './routes'
 import SkipLink from './components/SkipLink'
 import { ShippingCountryProvider } from './context/ShippingCountry'
 import { trackPageView } from './lib/analytics'
-import { initConsent } from './lib/consent'
 import LocaleAutoRedirect from './i18n/LocaleAutoRedirect'
 import Hreflang from './i18n/Hreflang'
 import StructuredData from './i18n/StructuredData'
-import { useHtmlLang, useLang, useLocalePath } from './i18n/useLang'
+import { useHtmlLang, useLang } from './i18n/useLang'
 import { COPY, loadCopy } from './locales/copy'
 
 /**
@@ -32,12 +32,6 @@ function CopyGate({ children }: { children: ReactNode }) {
   return <>{children}</>
 }
 
-/** Kumppaniskriptit ladataan vasta suostumuksen jälkeen. Ks. lib/consent.ts. */
-function ConsentGate() {
-  useEffect(() => initConsent(), [])
-  return null
-}
-
 function ScrollToTop() {
   const { pathname } = useLocation()
   useEffect(() => {
@@ -55,12 +49,6 @@ function LocaleSync() {
   return null
 }
 
-function LocalisedCookieBanner() {
-  const lang = useLang()
-  const to = useLocalePath()
-  return <CookieBanner consentKey="laplandgifts_cookie_consent" lang={lang} policyHref={to('/cookie-policy')} />
-}
-
 /**
  * 🔴 Murupolku ei asu enää täällä. Se renderöitiin <Routes>-puun YLÄPUOLELLA,
  * eli sivun ensimmäisenä elementtinä kiinteän navin yläpuolelle, ja katosi heti
@@ -75,7 +63,6 @@ function App() {
     <BrowserRouter>
       {/* Ensimmäisenä tab-järjestyksessä, muuten se ei ohita mitään. */}
       <SkipLink />
-      <ConsentGate />
       <ScrollToTop />
       <LocaleAutoRedirect />
       <LocaleSync />
@@ -93,7 +80,7 @@ function App() {
           </Suspense>
         </CopyGate>
       </ShippingCountryProvider>
-      <LocalisedCookieBanner />
+      <Evastelippu asetukset={EVASTEET} />
       <NewsletterPopup />
     <AppPromoNudge />
     </BrowserRouter>

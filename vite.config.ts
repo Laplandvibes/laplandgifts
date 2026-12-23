@@ -4,8 +4,10 @@ import tailwindcss from '@tailwindcss/vite'
 
 import { trailingSlashLinks } from "./src/shared/router/trailingSlashPlugin";
 import { cjkOtsikot } from "./src/shared/cjk/cjkOtsikotPlugin";
+import { evasteet } from './src/shared/evasteet/evasteetPlugin'
+import { EVASTEET } from './src/evasteasetukset'
 export default defineConfig({
-  plugins: [cjkOtsikot(), trailingSlashLinks(), react(), tailwindcss()],
+  plugins: [evasteet(EVASTEET), cjkOtsikot(), trailingSlashLinks(), react(), tailwindcss()],
   resolve: {
     dedupe: ['react', 'react-dom', 'react-router', 'react-router-dom'],
   },
