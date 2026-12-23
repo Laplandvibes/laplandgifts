@@ -1,4 +1,7 @@
+import { useState } from 'react'
 import type { CSSProperties, ReactNode } from 'react'
+import { useLang } from '../i18n/useLang'
+import type { Lang } from '../i18n/useLang'
 import { johdantoPitka } from '../shared/uusiIlme/johdanto'
 
 /**
@@ -29,5 +32,26 @@ export function OsionOtsikko({ otsikko, johdanto, id, children }: { otsikko: Rea
       </div>
       {children && <div className="ev-ots-oikea">{children}</div>}
     </header>
+  )
+}
+
+const NAYTA_KAIKKI: Record<Lang, string> = {
+  en: 'Show all', fi: 'Näytä kaikki', sv: 'Visa alla', de: 'Alle anzeigen', fr: 'Tout afficher', es: 'Ver todo', it: 'Mostra tutto',
+  'pt-BR': 'Ver tudo', nl: 'Alles tonen', ja: 'すべて表示', 'zh-CN': '显示全部', ko: '모두 보기',
+}
+
+/** Tuoteruudukko: puhelimella neljä ensimmäistä ja nappi (SAANNOT 53), muualla kaikki. Tuotteet ja linkit ovat sivulla koko ajan. */
+export function Tuotelista({ children, className = '' }: { children: ReactNode; className?: string }) {
+  const lang = useLang()
+  const [kaikki, setKaikki] = useState(false)
+  return (
+    <>
+      <div className={`lg-lista ${className}`} data-kaikki={kaikki ? '' : undefined}>{children}</div>
+      {!kaikki && (
+        <button type="button" onClick={() => setKaikki(true)} className="ev-nappi ev-nappi--toinen lg-nayta-kaikki">
+          {NAYTA_KAIKKI[lang]}
+        </button>
+      )}
+    </>
   )
 }

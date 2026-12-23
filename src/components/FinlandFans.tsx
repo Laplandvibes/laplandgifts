@@ -3,7 +3,7 @@ import { PRODUCTS } from '../data/products'
 import { subgroupLabel, subgroupOf } from '../data/subgroups'
 import { byShippingBreadth } from '../data/sortProducts'
 import { FINLAND_FAN_COPY } from '../locales/finlandFanCopy'
-import { OsionOtsikko, taustat } from './evOsat'
+import { OsionOtsikko, Tuotelista, taustat } from './evOsat'
 import ProductGridSection from './shop/ProductGridSection'
 
 /** Hyllyn tuotteet etusivulle: vaatesivun finlandtheme-hylly kokonaan. */
@@ -26,9 +26,9 @@ export default function FinlandFans() {
       <div className="ev-sisus">
         <OsionOtsikko id="finland-fans-h2" otsikko={subgroupLabel('finlandtheme', lang)} johdanto={FINLAND_FAN_COPY[lang].lead} />
         {/* Tabletilla 6 korttia kolmessa palstassa (8 jättäisi viimeiselle riville tyhjän paikan), ks. ProductGrid. */}
-        <div className="md:max-xl:[&_.grid>*:nth-child(n+7)]:hidden">
+        <Tuotelista className="md:max-xl:[&_.grid>*:nth-child(n+7)]:hidden">
           <ProductGridSection products={items} lang={lang} emptyMessage="" />
-        </div>
+        </Tuotelista>
       </div>
     </section>
   )

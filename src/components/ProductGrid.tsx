@@ -76,8 +76,8 @@ export default function ProductGrid() {
             kuin kategoriasivun ruudukossa ja kortin `sizes`-attribuutissa:
             2 / 3 (768 px) / 4 (1280 px). */}
         {/* Tabletilla (768–1279) kolme palstaa: 8 korttia jättäisi viimeiselle riville tyhjän paikan, joten näkyvissä 6
-            (Vesa 7.11.2026 tabletilla). Puhelimessa 8 = 4 × 2 ja xl:stä 8 = 2 × 4. */}
-        <div className="lg-tuotteet grid grid-cols-2 gap-3 sm:gap-5 md:grid-cols-3 xl:grid-cols-4 md:max-xl:[&>*:nth-child(n+7)]:hidden">
+            (Vesa 7.11.2026 tabletilla). Puhelimessa 4 = 2 × 2 (SAANNOT 53, loput linkistä) ja xl:stä 8 = 2 × 4. */}
+        <div className="lg-tuotteet grid grid-cols-2 gap-3 sm:gap-5 md:grid-cols-3 xl:grid-cols-4 max-sm:[&>*:nth-child(n+5)]:hidden md:max-xl:[&>*:nth-child(n+7)]:hidden">
           {products.map((p) => (
             <ProductCard key={p.slug} product={p} lang={lang} />
           ))}

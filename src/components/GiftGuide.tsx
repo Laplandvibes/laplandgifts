@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { productsForOccasion } from '../data/occasions'
 import { useLang, useLocalePath } from '../i18n/useLang'
@@ -61,6 +62,8 @@ function jarjestys(nyt = new Date()): number[] {
 function GiftGuide() {
   const lang = useLang()
   const to = useLocalePath()
+  // Puhelimella yksi tilaisuus on auki ja muut avautuvat napauttamalla (SAANNOT 53). Tuotteet ovat sivulla koko ajan.
+  const [auki, setAuki] = useState(() => jarjestys()[0])
   const t = COPY[lang].giftGuide
   const s = SHOP_COPY[lang]
   const prices = PRICES[lang] ?? PRICES.en
@@ -82,8 +85,8 @@ function GiftGuide() {
             const priceList = picks.filter((p) => hintaNakyy(p)).map((p) => p.priceFrom)
             const cur = picks[0].currency
             return (
-              <li key={occasion.name} className="ev-paneeli lg-tilaisuus">
-                <div>
+              <li key={occasion.name} className="ev-paneeli lg-tilaisuus" data-auki={auki === i ? '' : undefined}>
+                <div className="lg-tilaisuus-alku">
                   <h3>{occasion.name}</h3>
                   {/* "6–140 €", ei "6 €–140 €": haarukka kattaa kaikki tuotteet, ala alas ja yläraja ylös kokonaiseen euroon. */}
                   {priceList.length > 0 && (
@@ -91,6 +94,9 @@ function GiftGuide() {
                       {prices(String(Math.floor(Math.min(...priceList))), money(Math.ceil(Math.max(...priceList)), cur, lang))}
                     </p>
                   )}
+                  <button type="button" className="lg-tilaisuus-nuoli" aria-expanded={auki === i} aria-label={occasion.name} onClick={() => setAuki(auki === i ? -1 : i)}>
+                    <svg viewBox="0 0 24 24" width={22} height={22} fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+                  </button>
                 </div>
                 <ul className="lg-osumat">
                   {picks.map((p) => (
