@@ -11,7 +11,7 @@ import { imgSrcSet } from '../../lib/img'
 import { SHOP_COPY } from '../../locales/shopCopy'
 import { THEME_COPY } from '../../locales/themeCopy'
 import { productName, productDescription } from '../../locales/productCopy'
-import { sidoYhdysmerkki } from '../../lib/nimiRivitys'
+import { naytolle } from '../../lib/nimiRivitys'
 import { hintaNakyy, onLoppu } from '../../lib/saatavuus'
 
 /** Nostokuva on puolet leveydestä työpöydällä, koko leveys kapealla. */
@@ -75,7 +75,7 @@ export default function BrandSpotlight({
             to={to(`/product/${product.slug}`)}
             className="font-body text-2xl font-semibold leading-tight text-gray hover:text-pink md:text-3xl"
           >
-            {sidoYhdysmerkki(name)}
+            {naytolle(name)}
           </Link>
           {blurb && <p className="text-sm leading-relaxed text-muted">{blurb}</p>}
           <div className="flex flex-wrap items-center gap-3">

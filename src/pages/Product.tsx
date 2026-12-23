@@ -22,7 +22,7 @@ import { lukupaiva } from '../lib/lukupaiva'
 import { SHOP_COPY } from '../locales/shopCopy'
 import NotFound from './NotFound'
 import { productName, productDescription, specValue, specLabel } from '../locales/productCopy'
-import { sidoYhdysmerkki } from '../lib/nimiRivitys'
+import { naytolle } from '../lib/nimiRivitys'
 import { onLoppu, hintaNakyy, loppuViimeiseksi } from '../lib/saatavuus'
 import { subgroupOf } from '../data/subgroups'
 
@@ -104,7 +104,7 @@ export default function Product() {
                     spec.key as keyof typeof t.product.specLabels
                   ]}
             </dt>
-            <dd className="min-w-0 break-words text-gray/90">{specValue(product, i, lang)}</dd>
+            <dd className="min-w-0 break-words text-gray/90">{naytolle(specValue(product, i, lang))}</dd>
           </div>
         ))}
       </dl>
@@ -113,7 +113,7 @@ export default function Product() {
         <div className="mt-6">
           <h3 className="font-semibold text-gray">{t.product.ingredientsH3}</h3>
           <p className="mt-1 break-words text-sm text-gray/90" lang={supplierLang}>
-            {pick(details.ingredients)}
+            {naytolle(pick(details.ingredients))}
           </p>
         </div>
       )}
@@ -124,7 +124,7 @@ export default function Product() {
         <div className="mt-4 rounded-xl border border-amber/40 bg-amber/10 p-4">
           <h3 className="font-semibold text-gray">{t.product.allergensH3}</h3>
           <p className="mt-1 break-words text-sm text-gray" lang={supplierLang}>
-            {pick(details.allergens)}
+            {naytolle(pick(details.allergens))}
           </p>
         </div>
       )}
@@ -211,8 +211,8 @@ export default function Product() {
               {/* Tuotenimi leipatekstifontilla: Bebas Neue on pelkkia versaaleja, ja
                   "MARTTIINI LAPINLEUKU 255" on kaupassa huonompi kuin sekakirjaimet.
                   Sama ratkaisu kuin tuotekortissa. */}
-              <h1 className="font-body text-3xl font-semibold leading-tight tracking-normal text-gray md:text-4xl">{sidoYhdysmerkki(name)}</h1>
-              <p className="text-lg leading-relaxed text-gray/90">{description}</p>
+              <h1 className="font-body text-3xl font-semibold leading-tight tracking-normal text-gray md:text-4xl">{naytolle(name)}</h1>
+              <p className="text-lg leading-relaxed text-gray/90">{naytolle(description)}</p>
 
               {loppu ? (
                 // Loppunut kaupasta (lib/saatavuus): ei hintaa eikä ostonappia, jotka veisivät kaupan loppu-sivulle.
