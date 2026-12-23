@@ -6,7 +6,7 @@ import type { Product } from './types'
 /**
  * Vajaan hyllyn täydennys (Vesa 23.12.2026: loppunutta tuotetta ei näytetä, ja 26.11.: "hyllyt täysinä 4 kortin
  * riveinä"). Kun loppunut tuote katoaa, hylly täydennetään seuraavaan täyteen neljän kortin riviin SAMAN AIHEEN
- * tuotteilla. Järjestys: ensin tuotteet, joita sivulla ei vielä ole, sitten sivun muilta hyllyiltä.
+ * tuotteilla. Järjestys: nimetyt tuotteet, sitten ne, joita sivulla ei vielä ole, viimeiseksi sivun muut hyllyt.
  *
  * Lista on hyllyjä ja yksittäisiä tuotteita tärkeysjärjestyksessä. Saman hyllyn tuote toisesta kategoriasta (tekstiilit
  * ovat sekä designissa että käsitöissä) tulee ilman listaa. Brändihylly täydentyy vain saman brändin tuotteilla:
@@ -23,7 +23,7 @@ const LAHELLA: Record<SubgroupId, string[]> = {
   specialties: ['berry', 'savoury'],
   novelties: ['sk-fazer-omar-chocolate-bar', 'chocolate'],
   chocolate: ['sk-karl-fazer-collection-chocolates', 'sk-karl-fazer-gingerbread-bar', 'novelties'],
-  christmastreats: ['rj-christmas-coffee', 'kaino-spruce-sprout-sparkling', 'rj-kaino-spruce-sprout-sparkling-075', 'rj-korpihilla-spruce-sprout-sparkling-750', 'chocolate'],
+  christmastreats: ['rj-christmas-coffee', 'nordqvist-cranberry-toffee-tea', 'rj-kaino-spruce-sprout-sparkling-075', 'chocolate'],
   salmiakki: ['novelties'],
   savoury: ['specialties'],
   drinks: ['herbal'],
@@ -55,6 +55,9 @@ export function taytaHylly(id: SubgroupId, items: Product[], sivunTuotteet: Prod
   } else {
     for (const avain of LAHELLA[id] ?? []) lisaa(byShippingBreadth(PRODUCTS.filter((p) => p.slug === avain || subgroupOf(p.slug) === avain)))
   }
-  const jarjestys = [...ehdokkaat.filter((p) => !sivulla.has(p.slug)), ...ehdokkaat.filter((p) => sivulla.has(p.slug))]
+  // Nimetty tuote on valittu käsin, joten se pitää paikkansa. Muista tulevat ensin ne, joita sivulla ei vielä ole.
+  const nimetyt = new Set(LAHELLA[id] ?? [])
+  const sija = (p: Product) => (nimetyt.has(p.slug) ? 0 : sivulla.has(p.slug) ? 2 : 1)
+  const jarjestys = [0, 1, 2].flatMap((n) => ehdokkaat.filter((p) => sija(p) === n))
   return [...items, ...jarjestys.slice(0, puuttuu)]
 }

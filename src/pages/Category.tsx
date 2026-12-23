@@ -352,7 +352,7 @@ export default function Category() {
                           {label}
                         </h2>
                       )}
-                      {note && <p className="mx-auto w-fit lg:mx-0 lg:w-auto mb-5 max-w-2xl text-sm text-muted">{note}</p>}
+                      {note && <p className="mx-auto w-fit lg:mx-0 lg:w-auto mb-5 max-w-2xl text-sm text-muted">{naytolle(note)}</p>}
                       <ProductGridSection
                         products={g.items}
                         lang={lang}

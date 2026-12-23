@@ -62,23 +62,29 @@ export function sidoNimet(text: string): string {
     koko.length <= SIDO_ENINTAAN
       ? `${alku.replaceAll(' ', NBSP)}${viimeinen}${NBSP}-${WJ}${tuote}`
       : `${alku}${viimeinen}${viimeinen.length + tuote.length + 2 <= SIDO_ENINTAAN ? NBSP : ' '}-${WJ}${tuote}`)
-  return t.replace(/\p{L}+-\p{L}+/gu, (sana) => (sana.length <= SIDO_ENINTAAN ? sana.replace('-', `-${WJ}`) : sana))
+  t = t.replace(/\p{L}+-\p{L}+/gu, (sana) => (sana.length <= SIDO_ENINTAAN ? sana.replace('-', `-${WJ}`) : sana))
+  return sidoLuvut(t)
 }
 
-/** Kuvausteksti ja tuotetiedot näytölle: merkki ja tuote samalla rivillä, pitkä sana katkeaa osien välistä. */
-export function naytolle(text: string): string {
-  return tavutaPitkat(sidoNimet(text))
+/** "180 g" ja "EU 36-42" eivät katkea luvun ja yksikön tai lukujen välistä. */
+function sidoLuvut(text: string): string {
+  return text.replace(/(\d) (?=(?:g|kg|mg|ml|cl|dl|l|cm|mm|m|kpl|x|×|€|%)(?![\p{L}\d]))/gu, `$1${NBSP}`).replace(/([x×]) (?=\d)/gu, `$1${NBSP}`).replace(/(\d)-(?=\d)/g, `$1-${WJ}`)
 }
+
+/** Kuvausteksti ja tuotetiedot näytölle: merkki ja tuote, luku ja yksikkö samalla rivillä. */
+export const naytolle = sidoNimet
 
 /**
  * Nimi osiin: merkki ja tuote (components/shop/Tuotenimi.tsx). "Karl Fazer -piparkakkusuklaalevy 200 g" ja "Muurla
  * Muumi-lasipullo 1 l" jakautuvat, "Marttiini Lapinleuku 255" ei. `tiivis` = viivan edessä ei ole välilyöntiä.
+ * Muu viiva sanan sisällä ei katkea, jos sana mahtuu kapeimmankin kortin riville (18 merkkiä).
  */
 export function jaaNimi(nimi: string): { merkki: string; tuote?: string; tiivis?: boolean } {
-  const siisti = (x: string) => tavutaPitkat(x.replace(/([ ,])-(?=\p{L})/gu, '$1').replace(/(\p{L})-(?=\p{L})/gu, (_, a: string) => `${a}-${x.length > 20 ? '' : WJ}`))
+  const siisti = (x: string) =>
+    tavutaPitkat(sidoLuvut(x.replace(/([ ,])-(?=\p{L})/gu, '$1').replaceAll(' - ', ', ').replace(/[\p{L}\d]+(?:-[\p{L}\d]+)+/gu, (s) => (s.length <= 18 ? s.replaceAll('-', `-${WJ}`) : s))))
   const vali = nimi.match(/^(.+?) -(\p{L}.*)$/u)
-  if (vali) return { merkki: tavutaPitkat(vali[1]), tuote: siisti(vali[2]) }
-  const kiinni = nimi.match(/^((?:.* )?\p{Lu}\p{L}{2,})-(\p{Ll}{4,}.*)$/u)
-  if (kiinni) return { merkki: tavutaPitkat(kiinni[1]), tuote: siisti(kiinni[2]), tiivis: true }
-  return { merkki: tavutaPitkat(nimi) }
+  if (vali) return { merkki: siisti(vali[1]), tuote: siisti(vali[2]) }
+  const kiinni = nimi.match(/^(.*\p{L}{3,})-(\p{Ll}{4,}.*)$/u)
+  if (kiinni) return { merkki: siisti(kiinni[1]), tuote: siisti(kiinni[2]), tiivis: true }
+  return { merkki: siisti(nimi) }
 }

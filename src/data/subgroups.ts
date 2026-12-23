@@ -840,7 +840,14 @@ export const SUBGROUP_THEME: Partial<Record<SubgroupId, ThemeId>> = {
   christmastreats: 'christmas',
 }
 
+/** Jouluherkkujen otsikko, kun kaikki joulukalenterit ovat loppu: otsikko ei lupaa tuotetta, jota hyllyssä ei ole. */
+const ILMAN_KALENTEREITA: Record<Lang, string> = {
+  en: 'Christmas treats', fi: 'Joulun herkut', sv: 'Julgodsaker', de: 'Weihnachtliche Leckereien', fr: 'Douceurs de Noël', es: 'Dulces navideños',
+  it: 'Dolci natalizi', 'pt-BR': 'Doces de Natal', nl: 'Kerstlekkernijen', ja: 'クリスマスのお菓子', ko: '크리스마스 간식', 'zh-CN': '圣诞零食',
+}
+
 export function subgroupLabel(id: SubgroupId, lang: Lang): string {
+  if (id === 'christmastreats' && !PRODUCTS.some((p) => /calendar/.test(p.slug))) return ILMAN_KALENTEREITA[lang]
   return LABELS[lang]?.[id] ?? LABELS.en?.[id] ?? ''
 }
 

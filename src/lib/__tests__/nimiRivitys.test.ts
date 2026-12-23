@@ -8,11 +8,11 @@ const nakyva = (s: string) => s.replace(/[\u00ad\u2060]/g, '').replaceAll(NB, ' 
 
 describe('sidoNimet: merkki ja tuote samalla rivillä (sääntö 116)', () => {
   it('sitoo enintään 34 merkin nimen kokonaan', () => {
-    expect(sidoNimet('Karl Fazer -piparkakkusuklaalevy 200 g')).toBe(`Karl${NB}Fazer${NB}-${WJ}piparkakkusuklaalevy 200 g`)
-    expect(sidoNimet('Dumle Winter Mix -toffeesekoitus 180 g')).toBe(`Dumle${NB}Winter${NB}Mix${NB}-${WJ}toffeesekoitus 180 g`)
+    expect(sidoNimet('Karl Fazer -piparkakkusuklaalevy 200 g')).toBe(`Karl${NB}Fazer${NB}-${WJ}piparkakkusuklaalevy 200${NB}g`)
+    expect(sidoNimet('Dumle Winter Mix -toffeesekoitus 180 g')).toBe(`Dumle${NB}Winter${NB}Mix${NB}-${WJ}toffeesekoitus 180${NB}g`)
     expect(sidoNimet('Remix Xmas + Choco -makeissekoitus 300 g')).toContain(`Remix${NB}Xmas${NB}+${NB}Choco${NB}-${WJ}makeissekoitus`)
     expect(sidoNimet('Vihreät kuulat -päärynämarmeladit')).toBe(`Vihreät${NB}kuulat${NB}-${WJ}päärynämarmeladit`)
-    expect(sidoNimet('Marianne-minttusuklaapiparkakut 175 g')).toBe(`Marianne-${WJ}minttusuklaapiparkakut 175 g`)
+    expect(sidoNimet('Marianne-minttusuklaapiparkakut 175 g')).toBe(`Marianne-${WJ}minttusuklaapiparkakut 175${NB}g`)
   })
 
   it('virkkeen alku ei sitoudu nimeen', () => {
@@ -20,13 +20,13 @@ describe('sidoNimet: merkki ja tuote samalla rivillä (sääntö 116)', () => {
   })
 
   it('merkki pysyy koossa muillakin kielillä', () => {
-    expect(sidoNimet('Karl Fazer Pralinen 250 g')).toBe(`Karl${NB}Fazer Pralinen 250 g`)
+    expect(sidoNimet('Karl Fazer Pralinen 250 g')).toBe(`Karl${NB}Fazer Pralinen 250${NB}g`)
     expect(sidoNimet('Karl Fazer-konfekt')).toBe(`Karl${NB}Fazer-${WJ}konfekt`)
   })
 
   it('näkyvä teksti ei muutu eikä numeroväliin kosketa', () => {
     for (const s of ['Hattivatit Celebration -aktiivisukat, naisten', 'Karl Fazer -suklaakonvehdit, Villasukkatehdas', 'EU 36 - 42']) expect(nakyva(naytolle(s))).toBe(s)
-    expect(sidoNimet('EU 36 - 42')).toBe('EU 36 - 42')
+    expect(sidoNimet('EU 36-42')).toBe(`EU 36-${WJ}42`)
   })
 
   it('yksikään rivi ei voi alkaa viivalla, ja sidottu osa on enintään 34 merkkiä', () => {
@@ -41,13 +41,18 @@ describe('sidoNimet: merkki ja tuote samalla rivillä (sääntö 116)', () => {
 
 describe('jaaNimi: merkki ja tuote kortissa', () => {
   it('jakaa nimen merkin ja tuotteen välistä', () => {
-    expect(jaaNimi('Karl Fazer Winter Edition -piparkakkusuklaalevy 200 g')).toEqual({ merkki: 'Karl Fazer Winter Edition', tuote: `piparkakku${SHY}suklaa${SHY}levy 200 g` })
-    expect(jaaNimi('Muurla Muumi-lasipullo 1 l, Omenat')).toEqual({ merkki: 'Muurla Muumi', tuote: 'lasipullo 1 l, Omenat', tiivis: true })
+    expect(jaaNimi('Karl Fazer Winter Edition -piparkakkusuklaalevy 200 g')).toEqual({ merkki: 'Karl Fazer Winter Edition', tuote: `piparkakku${SHY}suklaa${SHY}levy 200${NB}g` })
+    expect(jaaNimi('Muurla Muumi-lasipullo 1 l, Omenat')).toEqual({ merkki: 'Muurla Muumi', tuote: `lasipullo 1${NB}l, Omenat`, tiivis: true })
+    expect(jaaNimi('KAINO Drinks kuusenkerkkä-kuohujuoma 0,2 l')).toEqual({ merkki: 'KAINO Drinks kuusenkerkkä', tuote: `kuohujuoma 0,2${NB}l`, tiivis: true })
+    expect(jaaNimi('Nordqvist Karpalo-Suolakinuski-pussitee, 20 pussia').tuote).toBe('pussitee, 20 pussia')
     expect(jaaNimi('Arabia Muumi Ystävät ikuisesti -muki ja -lautanen, 2 osaa').tuote).toBe('muki ja lautanen, 2 osaa')
   })
 
   it('jättää muut nimet ennalleen', () => {
-    for (const s of ['Marttiini Lapinleuku 255', 'Karl Fazer milk chocolate 180 g', 'EU 36 - 42']) expect(jaaNimi(s)).toEqual({ merkki: s })
+    for (const s of ['Marttiini Lapinleuku 255', 'Karl Fazer milk chocolate 180 g', 'Miesten sukat, EU 36-42']) {
+      expect(jaaNimi(s).tuote).toBeUndefined()
+      expect(nakyva(jaaNimi(s).merkki)).toBe(s)
+    }
   })
 
   it('yksikään osa ei ala viivalla eikä pääty siihen, millään kielellä', () => {

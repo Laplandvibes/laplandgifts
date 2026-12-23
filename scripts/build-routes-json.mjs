@@ -24,6 +24,7 @@
 import { readFileSync, writeFileSync } from 'node:fs'
 import { CATEGORIES } from '../src/data/categories.ts'
 import { THEMES } from '../src/data/themes.ts'
+import { themeIntro } from '../src/data/themeIntro.ts'
 import { BRANDS } from '../src/data/brands.ts'
 import { BRAND_COPY } from '../src/locales/brandCopy.ts'
 import { LUXURY_COPY } from '../src/locales/luxuryCopy.ts'
@@ -558,7 +559,7 @@ const themeRoutes = THEMES.map((theme) => {
     const localized = themeTitleBase(name, lang, theme.id)
     return {
       title: fitTitle([localized, name]),
-      description: fitDescription(c.intro[theme.id], CATEGORY_TAILS[lang]),
+      description: fitDescription(themeIntro(theme.id, lang), CATEGORY_TAILS[lang]),
     }
   }
   return route(`/theme/${theme.id}`, build)

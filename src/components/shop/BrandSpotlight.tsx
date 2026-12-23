@@ -12,6 +12,7 @@ import { SHOP_COPY } from '../../locales/shopCopy'
 import { THEME_COPY } from '../../locales/themeCopy'
 import { productName, productDescription } from '../../locales/productCopy'
 import Tuotenimi from './Tuotenimi'
+import { naytolle } from '../../lib/nimiRivitys'
 import { hintaNakyy } from '../../lib/saatavuus'
 
 /** Nostokuva on puolet leveydestä työpöydällä, koko leveys kapealla. */
@@ -76,7 +77,7 @@ export default function BrandSpotlight({
           >
             <Tuotenimi nimi={name} />
           </Link>
-          {blurb && <p className="text-sm leading-relaxed text-muted">{blurb}</p>}
+          {blurb && <p className="text-sm leading-relaxed text-muted">{naytolle(blurb)}</p>}
           <div className="flex flex-wrap items-center gap-3">
             {hintaNakyy(product) ? (
               <span className="font-heading text-2xl text-gray">

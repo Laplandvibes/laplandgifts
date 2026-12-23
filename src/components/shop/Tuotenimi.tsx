@@ -1,4 +1,14 @@
+import { Fragment } from 'react'
 import { jaaNimi } from '../../lib/nimiRivitys'
+
+/** Pitkä yhdyssana siirtyy kokonaan seuraavalle riville ja katkeaa osien välistä vain, jos se ei mahdu yhdelle riville. */
+const sanat = (teksti: string) =>
+  teksti.split(' ').map((s, i) => (
+    <Fragment key={i}>
+      {i > 0 && ' '}
+      {s.includes('\u00ad') ? <span className="inline-block max-w-full">{s}</span> : s}
+    </Fragment>
+  ))
 
 /**
  * Tuotenimi kortissa, nostossa ja tuotesivun otsikossa (Vesa 23.12.2026, sääntö 116: "karl fazer
@@ -11,14 +21,14 @@ import { jaaNimi } from '../../lib/nimiRivitys'
  */
 export default function Tuotenimi({ nimi }: { nimi: string }) {
   const osat = jaaNimi(nimi)
-  if (!osat.tuote) return <>{osat.merkki}</>
+  if (!osat.tuote) return <>{sanat(osat.merkki)}</>
   return (
     <span className="lv-nimi" data-tiivis={osat.tiivis || undefined}>
-      <span>{osat.merkki}</span>
+      <span>{sanat(osat.merkki)}</span>
       {osat.tiivis ? '' : ' '}
       <span>
         <span className="lv-nimi-viiva">-</span>
-        {osat.tuote}
+        {sanat(osat.tuote)}
       </span>
     </span>
   )

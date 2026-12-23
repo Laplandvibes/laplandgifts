@@ -122,7 +122,8 @@ describe('katalogin eheys', () => {
   const shareCheck = (label: string, keyOf: (p: (typeof PRODUCTS)[number]) => string) => {
     const isPartnerCheck = label === 'kumppani'
     for (const c of CATEGORY_IDS) {
-      const items = productsByCategory(c)
+      // Koko luettelo: valikoiman monipuolisuus on kuraattorin valinta, eikä kaupan päivän varasto muuta sitä.
+      const items = PRODUCTS.filter((p) => p.category === c)
       if (!items.length) continue
       const counts = new Map<string, number>()
       const brandsPerKey = new Map<string, Set<string>>()
