@@ -166,3 +166,8 @@ a.ev-kortti:hover .ev-kortti-kuva img { transform: scale(1.035); }
 .ev-luvut b { color: var(--ev-muste); }
 @media (min-width: 1024px) { .ev-ala { flex-direction: row; justify-content: space-between; padding: 20px 28px; } .ev-luvut { justify-content: flex-start; } }
 
+/* Sovellusmainoksen sanamerkki uutena logona, kuten hubissa (src/index.css, origin/main 23.12.2026). */
+:root .lvap-wm.notranslate { display: flex; align-items: flex-end; gap: 7px; font-size: 0; --lvap-merkki: 148px; }
+:root .lvap-wm.notranslate::before { content: ""; flex: none; width: var(--lvap-merkki); aspect-ratio: 1179.4 / 141.8; background: url(/brand/logo-tummalle.svg) left center / contain no-repeat; }
+:root .lvap-wm.notranslate::after { content: "APP"; font-size: 19px; line-height: .86; }
+:root .lvap-wm.notranslate > b { display: none; }
