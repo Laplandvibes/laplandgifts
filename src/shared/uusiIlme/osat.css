@@ -171,3 +171,5 @@ a.ev-kortti:hover .ev-kortti-kuva img { transform: scale(1.035); }
 :root .lvap-wm.notranslate::before { content: ""; flex: none; width: var(--lvap-merkki); aspect-ratio: 1179.4 / 141.8; background: url(/brand/logo-tummalle.svg) left center / contain no-repeat; }
 :root .lvap-wm.notranslate::after { content: "APP"; font-size: 19px; line-height: .86; }
 :root .lvap-wm.notranslate > b { display: none; }
+/* Pienin teksti etusivun osioissa on 14 px, myös vanhojen luokkien korteissa. */
+.ev-osio :is(.text-xs, [class*="text-[10px]"], [class*="text-[11px]"], [class*="text-[12px]"], [class*="text-[12.5px]"], [class*="text-[13px]"]):not(.lvm *, .lvap *) { font-size: 14px; line-height: 1.35; }
