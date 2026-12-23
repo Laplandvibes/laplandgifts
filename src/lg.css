@@ -104,3 +104,5 @@ body { background: var(--ev-lumi); color: var(--ev-teksti); }
 .lg-mainokset { display: grid; gap: calc(var(--ev-vali) / 2); }
 .lg-sovellus { overflow-x: clip; }
 .lg-raja { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; }
+/* Kumppanikortit alkavat samasta linjasta kuin muu sisältö (Vesan näyttö 2560 px). */
+.lg-mainokset [class~="max-w-7xl"] { max-width: none; padding-inline: 0; }

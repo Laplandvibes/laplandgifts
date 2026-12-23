@@ -55,10 +55,10 @@ export default function ShippingBadge({
       ? 'bg-card text-muted border-line'
       : 'bg-amber/10 text-gray border-amber/40'
   const scale = compact
-    ? 'px-1.5 py-0.5 text-[10px]'
+    ? 'px-1.5 py-0.5 text-[13px]'
     : size === 'sm'
-      ? 'gap-1 px-2 py-0.5 text-[11px]'
-      : 'gap-1.5 px-2.5 py-1 text-xs'
+      ? 'gap-1 px-2 py-0.5 text-[13px]'
+      : 'gap-1.5 px-2.5 py-1 text-[13px]'
   return (
     <span
       className={`inline-flex max-w-full items-center rounded-full border font-medium [overflow-wrap:anywhere] ${scale} ${tone}`}

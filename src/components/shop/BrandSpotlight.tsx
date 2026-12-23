@@ -68,7 +68,7 @@ export default function BrandSpotlight({
           </picture>
         </div>
         <div className="flex flex-col justify-center gap-4 p-6 md:p-8">
-          <p className="font-body text-xs uppercase tracking-[0.18em] text-muted">
+          <p className="font-body text-[13px] uppercase tracking-[0.18em] text-muted">
             {THEME_COPY[lang].eyebrow}
           </p>
           <Link
@@ -84,7 +84,7 @@ export default function BrandSpotlight({
                 {t.product.priceFrom(product.priceFrom, product.currency)}
               </span>
             ) : loppu ? (
-              <span className="rounded-full bg-gray px-2.5 py-1 text-xs font-semibold text-white">{t.product.outOfStock}</span>
+              <span className="rounded-full bg-gray px-2.5 py-1 text-[13px] font-semibold text-white">{t.product.outOfStock}</span>
             ) : null}
             <ShippingBadge zone={partner.shipsTo} lang={lang} exceptCount={except.length} />
           </div>

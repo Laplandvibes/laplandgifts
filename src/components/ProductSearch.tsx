@@ -196,7 +196,7 @@ export default function ProductSearch({
                     }`}
                   >
                     <span className="text-sm font-medium text-gray">{h.name}</span>
-                    <span className="text-xs text-muted">
+                    <span className="text-[13px] text-muted">
                       {h.brand}, {h.catLabel}
                     </span>
                   </button>

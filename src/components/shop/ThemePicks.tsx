@@ -45,7 +45,7 @@ export default function ThemePicks({
 
   return (
     <section className="mb-12">
-      <p className="mb-1 font-body text-xs uppercase tracking-[0.18em] text-muted text-center lg:text-left">{tt.eyebrow}</p>
+      <p className="mb-1 font-body text-[13px] uppercase tracking-[0.18em] text-muted text-center lg:text-left">{tt.eyebrow}</p>
       <h2 className="mb-5 font-heading text-3xl tracking-wide text-gray text-center lg:text-left">{name}</h2>
       <div className="grid grid-cols-2 gap-5 lg:grid-cols-4">
         {picks.map((p) => (

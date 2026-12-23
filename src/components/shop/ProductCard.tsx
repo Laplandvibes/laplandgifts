@@ -94,7 +94,7 @@ export default function ProductCard({ product, lang }: { product: Product; lang:
           {/* Hinta vain tuoreena (lib/hinnanTuoreus): luettu enintään 10 päivää sitten. Loppunut kaupasta
               (lib/saatavuus): hinnan tilalla merkki, kuva harmaana ja kehote vie tuotesivun vaihtoehtoihin. */}
           {loppu ? (
-            <span className="rounded-full bg-gray px-2.5 py-1 text-xs font-semibold text-white">{t.outOfStock}</span>
+            <span className="rounded-full bg-gray px-2.5 py-1 text-[13px] font-semibold text-white">{t.outOfStock}</span>
           ) : hintaNakyy(product) ? (
             <span className="text-base font-bold text-gray sm:text-lg">
               {t.priceFrom(product.priceFrom, product.currency)}

@@ -22,18 +22,18 @@ export default function BoutiqueCard({ boutique }: { boutique: Boutique }) {
     >
       <div className="flex flex-wrap gap-1.5">
         {boutique.hasOnlineStore && (
-          <span className="rounded bg-finland/10 px-2 py-0.5 text-[11px] font-semibold uppercase tracking-widest text-finland">
+          <span className="rounded bg-finland/10 px-2 py-0.5 text-[13px] font-semibold uppercase tracking-widest text-finland">
             {t.onlineBadge}
           </span>
         )}
         {boutique.hasPhysicalStore && (
-          <span className="rounded bg-night/10 px-2 py-0.5 text-[11px] font-semibold uppercase tracking-widest text-night">
+          <span className="rounded bg-night/10 px-2 py-0.5 text-[13px] font-semibold uppercase tracking-widest text-night">
             {t.physicalBadge}
           </span>
         )}
       </div>
 
-      <span className="text-[11px] font-semibold uppercase tracking-widest text-muted">
+      <span className="text-[13px] font-semibold uppercase tracking-widest text-muted">
         {t.townNames[boutique.town]}
         {boutique.district ? `, ${boutique.district}` : ''}
       </span>
@@ -49,7 +49,7 @@ export default function BoutiqueCard({ boutique }: { boutique: Boutique }) {
 
       <div className="mt-1 flex flex-wrap gap-1.5">
         {c.tags.map((tag) => (
-          <span key={tag} className="rounded-full bg-sand-deep px-2.5 py-0.5 text-xs text-gray">
+          <span key={tag} className="rounded-full bg-sand-deep px-2.5 py-0.5 text-[13px] text-gray">
             {tag}
           </span>
         ))}

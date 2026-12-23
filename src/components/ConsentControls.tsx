@@ -148,7 +148,7 @@ export default function ConsentControls({ lang }: { lang: Lang }) {
           >
             {c.withdraw}
           </button>
-          <p className="mt-2 text-xs text-muted">{c.note}</p>
+          <p className="mt-2 text-[13px] text-muted">{c.note}</p>
         </>
       )}
     </section>

@@ -50,7 +50,7 @@ export default function ExperienceCard({ pick, lang }: { pick: GiftExperience; l
         <PhotoMark image={pick.image} />
       </div>
       <div className="flex flex-1 flex-col gap-3 p-5">
-        <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-muted">
+        <span className="inline-flex items-center gap-1.5 text-[13px] font-semibold uppercase tracking-widest text-muted">
           <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
           {experiencePlace(pick, lang)}
         </span>
