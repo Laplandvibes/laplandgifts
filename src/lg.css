@@ -97,16 +97,6 @@ body { background: var(--ev-lumi); color: var(--ev-teksti); }
 .lg-verkosto .ev-kortti-teksti { padding: 20px; }
 
 /* ── Uutiskirje ja kuvien tekijät ── */
-.lg-kirje-paneeli { display: grid; gap: 22px; padding: 26px 18px; }
-.lg-kirje .ev-h2 { text-align: left; font-size: clamp(28px, 22px + 1.6vw, 46px); }
-.lg-kirje .ev-h2::after { margin-inline: 0; }
-.lg-kirje-teksti p { margin-top: 16px; font-size: 16.5px; line-height: 1.6; }
-.lg-kirje-teksti > div { justify-content: flex-start !important; margin: 20px 0 0 !important; }
-.lg-kirje-teksti > div p { margin-top: 0; }
-.lg-kirje-valmis { display: grid; gap: 14px; padding: 22px; border: 1px solid var(--ev-reunaviiva); border-radius: 18px; background: #F1F6FC; }
-.lg-kirje-valmis .ev-nappi { white-space: normal; text-align: center; }
-.lg-kirje-pieni { margin-top: 16px; font-size: 14px; line-height: 1.45; color: var(--ev-sivu); }
-@media (min-width: 1024px) { .lg-kirje-paneeli { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 56px; padding: 44px 48px; } }
 .lg-tekijat { font-size: 14px; line-height: 1.5; color: var(--ev-sivu); }
 .lg-tekijat summary { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; color: var(--ev-sini); cursor: pointer; }
 /* Alaosan lumihanki nousee sivun päälle, joten viimeisen osan alla on tilaa. */

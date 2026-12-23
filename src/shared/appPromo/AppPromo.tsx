@@ -472,78 +472,6 @@ const SCREEN_ICON: Record<Screen, LucideIcon> = {
   outdoors: TreePine, activities: Ticket, events: CalendarDays, aurora: Sun,
 };
 
-const KIINTEA_CSS = `
-.lvn.lvn-kiintea{position:static;z-index:auto;width:auto;max-width:none;padding:0;animation:none;pointer-events:auto;container-type:inline-size}
-.lvn.lvn-kiintea .lvn-card{max-width:none;padding:18px 16px;border-radius:22px;box-shadow:0 2px 6px rgba(0,47,108,.08),0 18px 40px -22px rgba(0,47,108,.4)}
-.lvn.lvn-kiintea .lvn-top{padding-right:0}
-.lvn.lvn-kiintea .lvn-ikoni{display:none}
-.lvn.lvn-kiintea .lvn-logo{display:block;height:20px;margin:0 0 12px}
-.lvn.lvn-kiintea .lvn-ots{font-size:22px;line-height:1.16;letter-spacing:-.022em}
-.lvn.lvn-kiintea .lvn-puhelimet{display:grid;grid-template-columns:repeat(2,minmax(0,132px));justify-content:center;gap:14px;margin:0 0 16px}
-.lvn.lvn-kiintea .lvn-puh{display:block;padding:3px;border-radius:15%/7%;border:1px solid #9DB4D2;background:#F3F7FC}
-.lvn.lvn-kiintea .lvn-puh img{display:block;width:100%;height:auto;aspect-ratio:480/1039;border-radius:12.5%/6%;margin:0;max-width:none}
-.lvn.lvn-kiintea .lvn-hyodyt{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin-top:14px;justify-content:start}
-.lvn.lvn-kiintea .lvn-hyodyt li{align-items:flex-start;gap:9px;font-size:16px;line-height:1.35;font-weight:700}
-.lvn.lvn-kiintea .lvn-hyodyt li small{display:block;font-size:15px;font-weight:450;color:#334155}
-.lvn.lvn-kiintea .lvn-hyodyt svg{width:20px;height:20px;margin-top:1px}
-.lvn.lvn-kiintea .lvn-cta{min-height:50px;margin-top:16px}
-.lvn.lvn-kiintea .lvn-note{display:block;font-size:14px;color:#334155}
-@container (min-width:600px){
- .lvn.lvn-kiintea .lvn-card{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:28px;padding:26px 28px}
- .lvn.lvn-kiintea .lvn-puhelimet{grid-row:1;grid-column:2;grid-template-columns:repeat(2,132px);margin:0}
- .lvn.lvn-kiintea .lvn-ots{font-size:27px}
- .lvn.lvn-kiintea .lvn-logo{height:22px}
-}
-@container (min-width:900px){
- .lvn.lvn-kiintea .lvn-card{gap:56px;padding:34px 56px 34px 44px}
- .lvn.lvn-kiintea .lvn-puhelimet{grid-template-columns:repeat(2,168px);gap:20px}
- .lvn.lvn-kiintea .lvn-ots{font-size:36px;max-width:16em}
- .lvn.lvn-kiintea .lvn-logo{height:26px;margin-bottom:16px}
- .lvn.lvn-kiintea .lvn-hyodyt{margin-top:18px;gap:10px}
- .lvn.lvn-kiintea .lvn-cta{display:inline-flex;width:auto;margin-top:22px;padding-inline:32px}
-}
-`;
-
-/**
- * Kiinteä sovellusmainos sivun sisällä: sama vaalea malli B kuin kelluvassa kortissa (Vesa 20.12.2026), ilman sulkunappia.
- * `kuvat` = näkymät, joista on nykyisen sovelluksen kuvat. Hyödyt tulevat aiheesta (focus).
- */
-export function AppPromoVaalea({ focus, kuvat, placement = 'hero' }: { focus: TextFocus; kuvat: readonly [Screen, Screen]; placement?: string }) {
-  const { pathname } = useLocation();
-  const lang = localeFromPath(pathname);
-  const c = copyFor(lang);
-  return (
-    <section aria-label={plain(c.title[focus])} data-v="b" className={`lvn lvn-kiintea not-prose${CJK.has(lang) ? ' lvn-cjk' : ''}`}>
-      <style>{NUDGE_CSS + KIINTEA_CSS}</style>
-      <div className="lvn-card">
-        <div className="lvn-puhelimet">
-          {kuvat.map((s) => (
-            <span key={s} className="lvn-puh">
-              <img src={shotSrc(s, lang)} alt={`${c.alt}: ${plain(c.screens[s as Exclude<Screen, 'aurora'>][0])}`} width={480} height={1039} loading="lazy" decoding="async" />
-            </span>
-          ))}
-        </div>
-        <div>
-          <img className="lvn-logo" src="/lv-logo-vaalea.svg" alt="LaplandVibes" width={137} height={17} loading="lazy" decoding="async" />
-          <h2 className="lvn-ots"><Phr text={c.title[focus]} /></h2>
-          <ul className="lvn-hyodyt">
-            {FOCUS_SCREENS[focus].filter((s) => s !== 'aurora').map((s) => {
-              const Ikoni = SCREEN_ICON[s];
-              const [nimi, rivi] = c.screens[s as Exclude<Screen, 'aurora'>];
-              return <li key={s}><Ikoni aria-hidden /><span>{plain(nimi)}<small>{fill(rivi)}</small></span></li>;
-            })}
-          </ul>
-          <a href={appUrl('', 'cta')} data-umami-event="app_cta" data-umami-event-surface="promo" onClick={() => track(placement)} className="lvn-cta">
-            <Download aria-hidden />
-            {c.cta}
-          </a>
-          <p className="lvn-note">{c.note}</p>
-        </div>
-      </div>
-    </section>
-  );
-}
-
 type NudgeProps = { v: 'a' | 'b'; lang: string; c: Copy; focus: TextFocus; onClose?: () => void; onCta?: () => void };
 /** Kortti ilman ajoitusta, jotta sen voi piirtää sellaisenaan (esikatselu, testit). */
 export function NudgeCard({ v, lang, c, focus, onClose, onCta }: NudgeProps) {
@@ -613,7 +541,7 @@ export function AppPromoNudge({ focus }: Props) {
       if (done) return;
       // Sivulla on jo kiinteä lohko (revontuli- tai hätäyksikkö): sama sääntö kuin etusivulla, yksi pyyntö per ruutu.
       // Laukaisijat jäävät kuuntelemaan, joten kortti voi tulla, kun lukija siirtyy sivulle jolla lohkoa ei ole.
-      if (document.querySelector('.lvap, .lvn-kiintea')) return;
+      if (document.querySelector('.lvap')) return;
       if (modalUp()) {
         if (retry++ > 20) return cleanup();
         window.setTimeout(fire, 6_000);

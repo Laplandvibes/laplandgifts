@@ -1,10 +1,10 @@
 import { useEffect, useRef, useState } from 'react'
-import { Mail, ArrowRight, BookOpen, Map } from 'lucide-react'
+import { BookOpen, Map } from 'lucide-react'
 import { trackNewsletterSignup } from '../lib/analytics'
 import { useLang, useLocalePath } from '../i18n/useLang'
 import type { Lang } from '../i18n/useLang'
 import { COPY } from '../locales/copy'
-import { taustat } from './evOsat'
+import KirjeKortti from '../shared/uusiIlme/KirjeKortti'
 import FounderByline from '../shared/FounderByline';
 
 // Uutiskirjeen kieliohje sivun kielestä (ei <html lang>:sta, joka on esirenderöinnissä aina 'en').
@@ -188,103 +188,31 @@ function Newsletter() {
   }
 
   return (
-    <section id="newsletter" ref={sectionRef} className="ev-osio lg-kirje scroll-mt-20" style={taustat('lumi', 'lumi')} aria-labelledby="lg-kirje">
-      <div className="ev-sisus">
-      <div className="ev-paneeli lg-kirje-paneeli">
-        <div className="lg-kirje-teksti">
-          <h2 id="lg-kirje" className="ev-h2">{t.h2}</h2>
-          <p>{t.body}</p>
-          <FounderByline tone="light" lang={lang} />
-        </div>
-        <div>
-        {status === 'success' ? (
-          <div className="lg-kirje-valmis">
-            <p className="text-lg font-bold">{t.successHeading}</p>
+    <section id="newsletter" ref={sectionRef} className="ev-osio ev-kirje scroll-mt-20" aria-labelledby="ev-kirje-otsikko">
+      <KirjeKortti
+        otsikko={t.h2} johdanto={t.body} perustaja={<FounderByline tone="light" lang={lang} />}
+        valmis={status === 'success' ? (
+          <>
+            <p><strong>{t.successHeading}</strong></p>
             <a href="/guides/The-Secret-Craft-Guide-2026.pdf" download className="ev-nappi"><BookOpen className="ev-nuoli" aria-hidden="true" /> {t.btnSecret}</a>
             <a href="/guides/7-Days-of-Lapland-Magic-2026a.pdf" download className="ev-nappi ev-nappi--teko"><Map className="ev-nuoli" aria-hidden="true" /> {t.btnSeven}</a>
             <p>{t.successFootnote}</p>
-          </div>
-        ) : (
-          <>
-          {/* 4.11.2026 (Vesa: kenttä "leijuu" eikä "anna esimerkkiä taustalle"): Codexin 28.10. tumma laatikko pois, otsikko kentän yllä, kenttä ja nappi samalla rivillä, esimerkkiosoite kentässä. */}
-          <form onSubmit={handleSubmit}
-            onInvalidCapture={(e) => {
-              if (blockedTracked.current) return
-              blockedTracked.current = true
-              window.setTimeout(() => { blockedTracked.current = false; }, 400)
-              const el = e.target as HTMLInputElement
-              track('nl_blocked', { ...funnelData, reason: el.type === 'checkbox' ? 'consent' : 'email' })
-            }}
-            className="text-left"
-          >
-            <label htmlFor="nl-inline-email" className="block font-bold text-base mb-2">
-              {NL_EMAIL_LABEL[nlLang(lang)] ?? NL_EMAIL_LABEL.en}
-            </label>
-            {NL_LANG_NOTICE[nlLang(lang)] && (
-              <p id="nl-inline-email-lang" className="text-[#334155] text-[15px] leading-relaxed -mt-1 mb-2">
-                {NL_LANG_NOTICE[nlLang(lang)]}
-              </p>
-            )}
-            <div className="flex flex-col sm:flex-row gap-3">
-              <div className="relative flex-1 min-w-0">
-                <Mail aria-hidden className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-500 pointer-events-none" />
-                <input
-                  id="nl-inline-email"
-                  aria-describedby={NL_LANG_NOTICE[nlLang(lang)] ? 'nl-inline-email-lang' : undefined} autoComplete="email"
-                  type="email"
-                  value={email}
-                  placeholder={NL_EMAIL_EXAMPLE[nlLang(lang)] ?? NL_EMAIL_EXAMPLE.en}
-                  onFocus={trackStart}
-                  onChange={(e) => setEmail(e.target.value)}
-                  required
-                  className="w-full h-14 bg-white text-slate-900 border-[1.5px] border-[#7C93B2] rounded-full pl-11 pr-4 text-base placeholder:text-slate-500 focus:outline-none focus:ring-4 focus:ring-[#002F6C]/25 transition-shadow disabled:opacity-60"
-                />
-              </div>
-              <button
-                type="submit"
-                disabled={status === 'loading'}
-                className="h-14 shrink-0 bg-[#DB2777] hover:bg-[#BE185D] text-white font-bold px-7 rounded-full shadow-lg transition-colors text-base whitespace-nowrap inline-flex items-center justify-center gap-2 disabled:opacity-50"
-              >
-                {status === 'loading' ? t.submitting : t.submit}
-                <ArrowRight className="w-5 h-5" />
-              </button>
-            </div>
-            {/* Suostumus kysytään erikseen eikä johdeta tilaamisesta:
-                esivalittu ruutu ei ole GDPR:n tarkoittama suostumus. */}
-            <label className="mt-4 flex items-start gap-2.5 text-left text-[15px] leading-relaxed cursor-pointer">
-              <input
-                type="checkbox"
-                checked={consented}
-                onFocus={trackStart}
-                onChange={(e) => setConsented(e.target.checked)}
-                required
-                className="mt-0.5 w-5 h-5 shrink-0 accent-[#002F6C]"
-              />
-              <span>
-                {c.consent}{' '}
-                <a
-                  href={to('/privacy/')}
-                  target="_blank"
-                  rel="noopener"
-                  className="font-semibold text-[#002F6C] underline underline-offset-2"
-                >
-                  {c.privacy}
-                </a>
-              </span>
-            </label>
-          </form></>
-        )}
-
-        {status === 'error' && (
-          <p className="text-[#B91C1C] mt-3 text-base">{t.errorMsg}</p>
-        )}
-
-        {/* Tietosuoja-asetuksen 13 art.: käsittelystä kerrotaan keruuhetkellä suostumusrivin linkillä;
-            tässä toistettu "Näin käsittelemme tietojasi" -linkki poistettu 1.11.2026. */}
-        <p className="lg-kirje-pieni">{t.spamNote}</p>
-        </div>
-      </div>
-      </div>
+          </>
+        ) : undefined}
+        onSubmit={handleSubmit}
+        onEstetty={(e) => {
+          if (blockedTracked.current) return
+          blockedTracked.current = true
+          window.setTimeout(() => { blockedTracked.current = false; }, 400)
+          track('nl_blocked', { ...funnelData, reason: (e.target as HTMLInputElement).type === 'checkbox' ? 'consent' : 'email' })
+        }}
+        onAloitus={trackStart}
+        sahkoposti={email} onSahkoposti={setEmail}
+        kentanNimi={NL_EMAIL_LABEL[nlLang(lang)] ?? NL_EMAIL_LABEL.en} esimerkki={NL_EMAIL_EXAMPLE[nlLang(lang)] ?? NL_EMAIL_EXAMPLE.en} kielihuomautus={NL_LANG_NOTICE[nlLang(lang)]}
+        suostumus={consented} onSuostumus={setConsented} suostumusTeksti={c.consent} tietosuoja={{ href: to('/privacy/'), teksti: c.privacy }}
+        nappi={t.submit} odotus={t.submitting} lahettaa={status === 'loading'} alarivi={t.spamNote}
+        virhe={status === 'error' ? t.errorMsg : undefined}
+      />
     </section>
   )
 }

@@ -99,10 +99,10 @@ export default function Home() {
             <div className="ev-sisus"><AppPromoHero /></div>
           </section>
 
-          <Newsletter />
           <div className="lg-loppu">
             <PageCredits images={HOME_PHOTOS} />
           </div>
+          <Newsletter />
         </main>
 
         <Footer />
