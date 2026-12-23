@@ -15,9 +15,7 @@ import { ArrowRight } from 'lucide-react'
 import { groupProducts, subgroupLabel, subgroupNote, SUBGROUP_THEME } from '../data/subgroups'
 import { THEME_COPY } from '../locales/themeCopy'
 import { themesForCategory } from '../data/themeProducts'
-import { byShippingBreadth, pickHighlights } from '../data/sortProducts'
-import { PARTNERS } from '../data/partners'
-import { mergeExcept, shipsTo } from '../data/shipping'
+import { pickHighlights } from '../data/sortProducts'
 import ThemePicks from '../components/shop/ThemePicks'
 import { useShippingCountry } from '../context/ShippingCountry'
 import { countryName } from '../data/countryNames'
@@ -27,6 +25,8 @@ import { useHashScroll } from '../lib/useHashScroll'
 import PhotoMark from '../components/PhotoMark'
 import PageCredits from '../components/PageCredits'
 import { SHOP_COPY } from '../locales/shopCopy'
+import { LAHJAHAKU_COPY } from '../locales/lahjahakuCopy'
+import { lahjahaku, rajaOsoitteesta } from '../data/lahjahaku'
 import NotFound from './NotFound'
 import ProductRail, { type RailPartner } from '../shared/ads/ProductRail'
 import type { PartnerSnapshot } from '../shared/ads/data/partnerTypes'
@@ -126,7 +126,7 @@ const PAKURI_TEASER: Record<Lang, { lead: string; link: string; tail: string }> 
 export default function Category() {
   const lang = useLang()
   const to = useLocalePath()
-  const { pathname } = useLocation()
+  const { pathname, search } = useLocation()
   const { country, setCountry } = useShippingCountry()
   // Hyllyankkuri (#layers …) vierittää hyllyyn hydraation jälkeen; ennen varhaista paluuta (hookien järjestys).
   useHashScroll(pathname)
@@ -151,12 +151,9 @@ export default function Category() {
   // toimittavat ensin. Kärjessä oli 159 euron maljakko, jota ei lähetetä
   // Suomen ulkopuolelle (Vesa 12.8.: "joka turisti lähtee pois heti").
   // Järjestys ei piilota mitään — ks. data/sortProducts.ts.
-  const visible = country
-    ? all.filter((p) => {
-        const partner = PARTNERS[p.partnerId]
-        return shipsTo(partner.shipsTo, country, mergeExcept(partner.shipsExcept, p.shipsExcept))
-      })
-    : byShippingBreadth(all)
+  // Hintaraja tulee etusivun lahjahausta (?max=50): sama suodatus, joten määrä on sama kuin haun napissa.
+  const raja = rajaOsoitteesta(search)
+  const visible = lahjahaku({ category: category.id, max: raja, country })
 
   // Kaksi eri tyhjää tilaa: kategoria odottaa vielä tuotteita (merch odottaa
   // Fourthwallia), tai tuotteita on mutta yksikään ei toimita valittuun maahan.
@@ -166,7 +163,7 @@ export default function Category() {
 
   // Teemanostot (enintään kaksi) ja niiden kortit. Samat kortit, jotka ThemePicks
   // piirtää, joten hylly osaa siirtää ne loppuunsa.
-  const lifts = country ? [] : themesForCategory(category.id).slice(0, 2)
+  const lifts = country || raja ? [] : themesForCategory(category.id).slice(0, 2)
   const lifted = new Set(lifts.flatMap(({ items }) => pickHighlights(items, 4).map((p) => p.slug)))
   /**
    * Hyllyn järjestys (Vesa 7.11.2026: "miksi on samoja kuvia ja samoja aiheita
@@ -236,7 +233,12 @@ export default function Category() {
           {/* Suodatin näkyviin (Vesa 5.9.: "superfoodeja on 3?" — selaimessa oli
               US valittuna, 17 muuta olivat piilossa eikä sivu sanonut sitä). */}
           <p className="mb-6 text-sm text-muted text-center lg:text-left">
-            {country && !isExperiences && visible.length < all.length ? (
+            {raja > 0 ? (
+              <span className="lg-raja">
+                {t.productCount(visible.length)}, {LAHJAHAKU_COPY[lang].upTo(new Intl.NumberFormat(lang, { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 }).format(raja))}
+                <Link to={to(category.slug)} className="font-semibold text-amber underline underline-offset-2">{t.showAll}</Link>
+              </span>
+            ) : country && !isExperiences && visible.length < all.length ? (
               <>
                 {t.filteredCount(visible.length, all.length, countryName(country, lang))}
                 {' · '}
@@ -266,12 +268,13 @@ export default function Category() {
               {/* GetYourGuiden suosikit (6.11.2026): GYG:n oma upotus näyttää
                   järjestäjien kuvat, arvosanat ja päivän hinnat. Piilossa kunnes
                   upotus on piirtynyt (evästesuostumus), ks. GygTopRated. */}
-              <GygTopRated tourIds={TOP_RATED_TOUR_IDS} lang={lang} />
+              {/* Hintarajan kanssa vain lahjakortit: retkien hinnat tulevat GetYourGuidesta, joten ne eivät kuulu rajattuun määrään. */}
+              {!raja && <GygTopRated tourIds={TOP_RATED_TOUR_IDS} lang={lang} />}
               {/* 🔴 Ryhmitelty, ei yhtenä listana (Vesa 2.8.: "kyllä pitää olla
                   ihan useita kymmeniä täällä ja kategorioittain"). 24 korttia
                   peräkkäin on luettelo; kahdeksan otsikoitua ryhmää on
                   valikoima, josta lahjan etsijä löytää haluamansa. */}
-              {EXPERIENCE_GROUPS.map((g) => {
+              {!raja && EXPERIENCE_GROUPS.map((g) => {
                 const rows = experiencesByGroup(g)
                 if (!rows.length) return null
                 return (
@@ -292,7 +295,7 @@ export default function Category() {
                   hinta luettu 2026-07-29", mikä on asiakkaalle kohinaa. */}
               {/* Vain kun jokin kortti näyttää hinnan: yli 7 vrk vanha hinta ei näy
                   (Vesa 4.10.2026), eikä lukupäivää kerrota hinnoille joita ei ole. */}
-              {GIFT_EXPERIENCES.some((p) => gygFreshPrice(p)) && (
+              {!raja && GIFT_EXPERIENCES.some((p) => gygFreshPrice(p)) && (
                 <p className="mt-10 border-t border-line pt-5 text-xs text-muted">
                   {tx.priceAsOf(GYG_PRICE_AS_OF)}
                 </p>
@@ -318,7 +321,7 @@ export default function Category() {
                   valikoiman kahden ruudun päähän. Suodatettua listaa ei
                   nosteta, koska maavalinnan tehnyt lukija näkee jo pelkkää
                   itselleen toimitettavaa. */}
-              {!country &&
+              {!country && !raja &&
                 lifts.map(({ theme, items }) => (
                     <ThemePicks key={theme.id} themeId={theme.id} items={items} lang={lang} />
                   ))}

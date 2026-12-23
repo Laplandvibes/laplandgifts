@@ -116,7 +116,7 @@ const nl: ChromeCopy = {
         pages: 13,
       },
     ],
-    pagesPdf: (pages) => `${pages} pagina's · PDF`,
+    pagesPdf: (pages) => `${pages} pagina's, PDF`,
     cta: 'Vul uw e-mail in en ontvang beide gidsen gratis',
   },
   newsletter: {

@@ -116,7 +116,7 @@ const ptBR: ChromeCopy = {
         pages: 13,
       },
     ],
-    pagesPdf: (pages) => `${pages} páginas · PDF`,
+    pagesPdf: (pages) => `${pages} páginas, PDF`,
     cta: 'Digite seu e-mail e receba os dois guias grátis',
   },
   newsletter: {

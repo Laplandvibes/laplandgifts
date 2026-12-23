@@ -47,19 +47,10 @@ export default function ProductCard({ product, lang }: { product: Product; lang:
   return (
     <Link
       to={to(`/product/${product.slug}`)}
-      className="group flex flex-col overflow-hidden rounded-2xl border border-line bg-sand-deep transition-shadow hover:shadow-lg"
+      className="group flex flex-col overflow-hidden rounded-2xl border border-line bg-white shadow-[var(--ev-varjo)] transition-[transform,box-shadow,border-color] duration-200 hover:-translate-y-[3px] hover:border-[#7F9CBF] hover:shadow-[var(--ev-varjo-iso)] motion-reduce:transition-none"
     >
-      {/* 🔴 Kuvalava on valkoinen, mutta KORTTI on hiekkaa (Vesa 12.8.: "monet
-          taustat on liian valkoisia että itse tuote ei näytä kiinnostavalta
-          ollenkaan"). Mitattuna 93 kuvaa 114:stä oli reunaväriltään lähempänä
-          kuin 40 yksikköä korttitaustaa, ja 77 niistä oli pikselintarkasti
-          samaa #FFFFFF:ää: tuote kellui kortissa ilman mitään rajaa.
-
-          Lava pysyy valkoisena eikä hiekkana, koska kumppanien tuotekuvat on
-          kuvattu valkoista vasten: hiekkaisella lavalla kuvan oma valkoinen
-          suorakaide näkyisi kehyksenä `contain`in jättämien palkkien sisällä.
-          Raja tulee nyt lavan ympäriltä — valkoinen lava lämpimän kortin
-          päällä — eikä kuvan reunasta. */}
+      {/* Kuvalava ja kortti ovat valkoisia, koska kumppanien tuotekuvat on kuvattu valkoista vasten. Kortin rajaa sininen reuna ja
+          varjo vaaleansinisellä sivulla (uusi ilme 23.12.2026), joten tuote ei kellu ilman rajaa (Vesa 12.8.). */}
       <div className="product-media m-2 mb-0 overflow-hidden rounded-xl bg-card p-3">
         {/* 🔴 srcSet + sizes. Mitattuna kortin kuvapaikka on 147 CSS-pikseliä
             390 pikselin ruudulla, mutta selain latasi 800 pikselin tiedoston,
@@ -85,7 +76,7 @@ export default function ProductCard({ product, lang }: { product: Product; lang:
           kapeimmillaan 138 px leveä, jolloin jokainen ylimääräinen pistekoko
           tuottaa kokonaisen rivin lisää korkeutta. */}
       <div className="flex flex-1 flex-col gap-1 p-3 sm:gap-1.5 sm:p-4">
-        <span className="text-[11px] font-semibold uppercase tracking-widest text-muted">
+        <span className="text-[14px] font-semibold text-muted">
           {product.brand}
         </span>
         {/* 🔴 Tuotenimi EI ole otsikkofontilla. Otsikkofontti on Bebas Neue eli
@@ -93,7 +84,7 @@ export default function ProductCard({ product, lang }: { product: Product; lang:
             numeroineen: "Marttiini Lapinleuku 255" muuttuisi muotoon
             "MARTTIINI LAPINLEUKU 255", josta ei enää erota mikä on brändi ja
             mikä mallinumero. Nimi tulee siis leipätekstifontilla. */}
-        <h3 className="font-body text-sm font-semibold leading-snug tracking-normal text-gray sm:text-base lg:text-lg">
+        <h3 className="font-body text-[15px] font-bold leading-snug tracking-normal text-gray sm:text-base lg:text-[17px]">
           {sidoYhdysmerkki(name)}
         </h3>
         <div className="mt-auto flex flex-col items-start gap-1.5 pt-1.5">
@@ -101,7 +92,7 @@ export default function ProductCard({ product, lang }: { product: Product; lang:
               punnissa), joten €-merkkiä ei kirjoiteta mihinkään käsin. */}
           {/* Hinta vain tuoreena (lib/hinnanTuoreus): luettu enintään 10 päivää sitten. */}
           {hintaTuore(product.priceCheckedAt) ? (
-            <span className="text-sm font-semibold text-gray sm:text-base">
+            <span className="text-base font-bold text-gray sm:text-lg">
               {t.priceFrom(product.priceFrom, product.currency)}
             </span>
           ) : null}

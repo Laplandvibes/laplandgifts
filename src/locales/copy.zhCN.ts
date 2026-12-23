@@ -116,7 +116,7 @@ const zhCN: ChromeCopy = {
         pages: 13,
       },
     ],
-    pagesPdf: (pages) => `${pages} 页 · PDF`,
+    pagesPdf: (pages) => `${pages} 页, PDF`,
     cta: '填写邮箱，免费获取两份指南',
   },
   newsletter: {

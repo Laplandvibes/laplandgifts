@@ -1,9 +1,10 @@
 import { useEffect, useRef, useState } from 'react'
-import { Mail, ArrowRight, Download, BookOpen, Map } from 'lucide-react'
+import { Mail, ArrowRight, BookOpen, Map } from 'lucide-react'
 import { trackNewsletterSignup } from '../lib/analytics'
 import { useLang, useLocalePath } from '../i18n/useLang'
 import type { Lang } from '../i18n/useLang'
 import { COPY } from '../locales/copy'
+import { taustat } from './evOsat'
 import FounderByline from '../shared/FounderByline';
 
 // Uutiskirjeen kieliohje sivun kielestä (ei <html lang>:sta, joka on esirenderöinnissä aina 'en').
@@ -187,47 +188,25 @@ function Newsletter() {
   }
 
   return (
-    <section id="newsletter" ref={sectionRef} className="py-20 bg-gradient-to-br from-amber/10 via-pink/5 to-amber/10">
-      <div className="max-w-2xl mx-auto px-4 text-center">
-        <span className="text-[#BE185D] font-medium uppercase tracking-widest text-sm">{t.kicker}</span>
-        <h2 className="font-heading text-5xl md:text-6xl tracking-wide text-gray mt-2 mb-4">
-          {t.h2}
-        </h2>
-        <p className="text-gray/80 text-lg mb-10 max-w-xl mx-auto leading-relaxed max-lg:w-fit max-lg:text-left">
-          {t.body}
-        </p>
-
+    <section id="newsletter" ref={sectionRef} className="ev-osio lg-kirje scroll-mt-20" style={taustat('lumi', 'lumi')} aria-labelledby="lg-kirje">
+      <div className="ev-sisus">
+      <div className="ev-paneeli lg-kirje-paneeli">
+        <div className="lg-kirje-teksti">
+          <h2 id="lg-kirje" className="ev-h2">{t.h2}</h2>
+          <p>{t.body}</p>
+          <FounderByline tone="light" lang={lang} />
+        </div>
+        <div>
         {status === 'success' ? (
-          <div className="bg-white rounded-2xl border border-gray/10 p-8 shadow-xl shadow-amber/5">
-            <p className="text-gray font-medium text-lg mb-6">{t.successHeading}</p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a
-                href="/guides/The-Secret-Craft-Guide-2026.pdf"
-                download
-                className="inline-flex items-center justify-center gap-2 bg-night text-white px-6 py-3 rounded-full font-medium hover:bg-night/90 transition-colors"
-              >
-                <BookOpen className="w-4 h-4" />
-                {t.btnSecret}
-                <Download className="w-4 h-4" />
-              </a>
-              <a
-                href="/guides/7-Days-of-Lapland-Magic-2026a.pdf"
-                download
-                className="inline-flex items-center justify-center gap-2 bg-amber text-white px-6 py-3 rounded-full font-medium hover:bg-amber/90 transition-colors"
-              >
-                <Map className="w-4 h-4" />
-                {t.btnSeven}
-                <Download className="w-4 h-4" />
-              </a>
-            </div>
-            <p className="text-gray/85 text-sm mt-6">{t.successFootnote}</p>
+          <div className="lg-kirje-valmis">
+            <p className="text-lg font-bold">{t.successHeading}</p>
+            <a href="/guides/The-Secret-Craft-Guide-2026.pdf" download className="ev-nappi"><BookOpen className="ev-nuoli" aria-hidden="true" /> {t.btnSecret}</a>
+            <a href="/guides/7-Days-of-Lapland-Magic-2026a.pdf" download className="ev-nappi ev-nappi--teko"><Map className="ev-nuoli" aria-hidden="true" /> {t.btnSeven}</a>
+            <p>{t.successFootnote}</p>
           </div>
         ) : (
-          <><FounderByline tone="light" />
+          <>
           {/* 4.11.2026 (Vesa: kenttä "leijuu" eikä "anna esimerkkiä taustalle"): Codexin 28.10. tumma laatikko pois, otsikko kentän yllä, kenttä ja nappi samalla rivillä, esimerkkiosoite kentässä. */}
-          {/* 🔴 Tämän osion tausta on VAALEA (#F9FAFB + 10 % pinkki sävy), toisin kuin muiden sivustojen pinkki
-              liukuväri: otsikko, kieliohje ja suostumus ovat sivuston omaa tummaa mustetta (text-gray #1F2937),
-              kentän reuna slate-500 (4,8:1 valkoista vasten) ja Tilaa-nappi tumma deep-night. */}
           <form onSubmit={handleSubmit}
             onInvalidCapture={(e) => {
               if (blockedTracked.current) return
@@ -236,13 +215,13 @@ function Newsletter() {
               const el = e.target as HTMLInputElement
               track('nl_blocked', { ...funnelData, reason: el.type === 'checkbox' ? 'consent' : 'email' })
             }}
-            className="max-w-lg mx-auto text-left"
+            className="text-left"
           >
-            <label htmlFor="nl-inline-email" className="block text-gray font-semibold text-sm mb-2">
+            <label htmlFor="nl-inline-email" className="block font-bold text-base mb-2">
               {NL_EMAIL_LABEL[nlLang(lang)] ?? NL_EMAIL_LABEL.en}
             </label>
             {NL_LANG_NOTICE[nlLang(lang)] && (
-              <p id="nl-inline-email-lang" className="text-gray text-[13px] leading-relaxed -mt-1 mb-2">
+              <p id="nl-inline-email-lang" className="text-[#334155] text-[15px] leading-relaxed -mt-1 mb-2">
                 {NL_LANG_NOTICE[nlLang(lang)]}
               </p>
             )}
@@ -258,13 +237,13 @@ function Newsletter() {
                   onFocus={trackStart}
                   onChange={(e) => setEmail(e.target.value)}
                   required
-                  className="w-full h-14 bg-white text-slate-900 border border-slate-500 rounded-full pl-11 pr-4 text-base placeholder:text-slate-500 focus:outline-none focus:border-amber focus:ring-4 focus:ring-amber/20 transition-shadow disabled:opacity-60"
+                  className="w-full h-14 bg-white text-slate-900 border-[1.5px] border-[#7C93B2] rounded-full pl-11 pr-4 text-base placeholder:text-slate-500 focus:outline-none focus:ring-4 focus:ring-[#002F6C]/25 transition-shadow disabled:opacity-60"
                 />
               </div>
               <button
                 type="submit"
                 disabled={status === 'loading'}
-                className="h-14 shrink-0 bg-deep-night hover:bg-[#1E293B] text-white font-bold px-7 rounded-full shadow-lg transition-colors text-base whitespace-nowrap inline-flex items-center justify-center gap-2 disabled:opacity-50"
+                className="h-14 shrink-0 bg-[#DB2777] hover:bg-[#BE185D] text-white font-bold px-7 rounded-full shadow-lg transition-colors text-base whitespace-nowrap inline-flex items-center justify-center gap-2 disabled:opacity-50"
               >
                 {status === 'loading' ? t.submitting : t.submit}
                 <ArrowRight className="w-5 h-5" />
@@ -272,14 +251,14 @@ function Newsletter() {
             </div>
             {/* Suostumus kysytään erikseen eikä johdeta tilaamisesta:
                 esivalittu ruutu ei ole GDPR:n tarkoittama suostumus. */}
-            <label className="mt-4 flex items-start gap-2.5 text-left text-xs text-gray leading-relaxed cursor-pointer">
+            <label className="mt-4 flex items-start gap-2.5 text-left text-[15px] leading-relaxed cursor-pointer">
               <input
                 type="checkbox"
                 checked={consented}
                 onFocus={trackStart}
                 onChange={(e) => setConsented(e.target.checked)}
                 required
-                className="mt-0.5 w-4 h-4 shrink-0 rounded border-gray/30 accent-amber focus:outline-none focus:ring-2 focus:ring-amber/20"
+                className="mt-0.5 w-5 h-5 shrink-0 accent-[#002F6C]"
               />
               <span>
                 {c.consent}{' '}
@@ -287,7 +266,7 @@ function Newsletter() {
                   href={to('/privacy/')}
                   target="_blank"
                   rel="noopener"
-                  className="font-semibold text-gray underline underline-offset-2"
+                  className="font-semibold text-[#002F6C] underline underline-offset-2"
                 >
                   {c.privacy}
                 </a>
@@ -297,14 +276,14 @@ function Newsletter() {
         )}
 
         {status === 'error' && (
-          <p className="text-red-500 mt-3 text-sm">{t.errorMsg}</p>
+          <p className="text-[#B91C1C] mt-3 text-base">{t.errorMsg}</p>
         )}
 
         {/* Tietosuoja-asetuksen 13 art.: käsittelystä kerrotaan keruuhetkellä suostumusrivin linkillä;
             tässä toistettu "Näin käsittelemme tietojasi" -linkki poistettu 1.11.2026. */}
-        <p className="text-gray/85 text-xs mt-4">
-          {t.spamNote}
-        </p>
+        <p className="lg-kirje-pieni">{t.spamNote}</p>
+        </div>
+      </div>
       </div>
     </section>
   )

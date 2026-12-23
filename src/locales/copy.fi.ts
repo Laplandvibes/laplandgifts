@@ -116,7 +116,7 @@ const fi: ChromeCopy = {
         pages: 13,
       },
     ],
-    pagesPdf: (pages) => `${pages} sivua · PDF`,
+    pagesPdf: (pages) => `${pages} sivua, PDF`,
     cta: 'Jätä sähköposti ja saat molemmat oppaat ilmaiseksi',
   },
   newsletter: {

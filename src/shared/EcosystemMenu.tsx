@@ -135,7 +135,7 @@ const appShot = (L: string) => `/images/app-promo/now-${APP_SHOT_LANGS.has(L) ? 
  * that site's own heading font (`--font-heading`), then to a condensed sans.
  */
 const WORDMARK_FONT = "'Bebas Neue', var(--font-heading, 'Arial Narrow'), sans-serif";
-const BODY_FONT = "'DM Sans', var(--font-body, system-ui), sans-serif";
+const BODY_FONT = "var(--font-body, 'Schibsted Grotesk'), system-ui, sans-serif";
 
 export type Cat = 'stay' | 'activity' | 'food' | 'transport' | 'season' | 'shopping' | 'guide' | 'hub';
 

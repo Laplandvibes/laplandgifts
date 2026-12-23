@@ -1,7 +1,8 @@
-import { HelpCircle, Plus, ArrowRight } from 'lucide-react'
+import { Plus } from 'lucide-react'
 import { useLang, type Lang } from '../i18n/useLang'
 import { COPY } from '../locales/copy'
 import { SHOP_COPY } from '../locales/shopCopy'
+import { Nuoli, OsionOtsikko, taustat } from './evOsat'
 
 /**
  * Source of truth for the FAQ Q&A pairs per locale. Consumed both by the
@@ -72,46 +73,22 @@ function FAQ() {
   const c = COPY[lang]
   const items = faqItemsFor(lang)
   return (
-    <section id="faq" className="py-14 md:py-20 bg-sand">
-      <div className="mx-auto grid max-w-7xl gap-8 px-4 lg:grid-cols-3 lg:gap-10">
-        <div className="lg:pt-2">
-          <div className="flex items-center justify-center gap-2 mb-3 lg:justify-start">
-            <HelpCircle className="w-5 h-5 text-[#BE185D]" />
-            <span className="text-[#BE185D] font-medium uppercase tracking-widest text-sm">{t.kicker}</span>
-          </div>
-          <h2 className="font-heading text-3xl md:text-5xl leading-none tracking-wide text-gray mb-3 text-center lg:text-left">{t.h2}</h2>
-          <p className="text-muted text-[15px] md:text-base leading-relaxed max-w-xl mx-auto w-fit lg:mx-0 lg:w-auto">{t.sub}</p>
-        </div>
-
-        <div className="space-y-4 lg:col-span-2">
+    <section id="faq" className="ev-osio scroll-mt-20" style={taustat('jaa', 'lumi')} aria-labelledby="lg-ukk">
+      <div className="ev-sisus">
+        <OsionOtsikko id="lg-ukk" otsikko={t.h2} johdanto={t.sub} />
+        <div className="lg-kysymykset">
           {items.map((item, index) => (
-            <details
-              key={item.q}
-              className="group bg-card rounded-2xl border border-line open:border-gray/25 transition-colors"
-            >
-              <summary className="flex items-center justify-between gap-4 cursor-pointer list-none p-6">
-                {/* FAQ-kysymys on kokonainen kysymyslause, ei osion otsikko.
-                    Versaalilla Bebas Neuella se huutaisi ja luettavuus romahtaisi
-                    juuri siinä kohtaa, jossa lukija etsii vastausta omaan
-                    kysymykseensä, joten kysymykset ovat leipätekstifontilla. */}
-                <h3 className="font-body text-lg font-semibold tracking-normal text-gray md:text-xl">
-                  {item.q}
-                </h3>
-                <Plus className="w-5 h-5 text-gray/60 shrink-0 transition-transform duration-200 group-open:rotate-45" />
+            <details key={item.q}>
+              <summary>
+                <h3>{item.q}</h3>
+                <Plus aria-hidden="true" />
               </summary>
-              <div className="px-6 pb-6 -mt-1">
-                <p className="text-gray/75 leading-relaxed">{item.a}</p>
+              <div className="lg-vastaus">
+                <p>{item.a}</p>
                 {(FAQ_LINKS[index] ?? []).length > 0 && (
-                  <div className="flex flex-wrap gap-x-5 gap-y-2 mt-4">
+                  <div className="lg-vastaus-linkit">
                     {FAQ_LINKS[index].map((l) => (
-                      <a
-                        key={l.href}
-                        href={l.href}
-                        {...(l.external ? { rel: 'noopener' } : {})}
-                        className="lv-tap inline-flex items-center gap-1.5 text-sm font-semibold uppercase tracking-wider text-[#BE185D] hover:text-gray transition-colors"
-                      >
-                        {l.label(c)} <ArrowRight className="w-3.5 h-3.5 shrink-0" />
-                      </a>
+                      <a key={l.href} href={l.href} {...(l.external ? { rel: 'noopener' } : {})} className="ev-linkki">{l.label(c)} <Nuoli /></a>
                     ))}
                   </div>
                 )}

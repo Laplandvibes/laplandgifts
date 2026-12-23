@@ -6,6 +6,9 @@ export const EU_COUNTRIES = [
   'IE','IT','LT','LU','LV','MT','NL','PL','PT','RO','SE','SI','SK',
 ]
 
+/** Toimitusmaavalitsimen maat (yläpalkki ja etusivun lahjahaku): EU ja tärkeimmät kaukomarkkinat. */
+export const VALITTAVAT_MAAT = [...EU_COUNTRIES, 'GB', 'US', 'CA', 'JP', 'KR', 'AU', 'CH', 'NO'].sort()
+
 /**
  * Toimittaako tämän vyöhykkeen kumppani annettuun maahan.
  *

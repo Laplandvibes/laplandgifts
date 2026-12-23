@@ -1,6 +1,5 @@
-import { ArrowRight, FileText } from 'lucide-react'
 import { useLang } from '../i18n/useLang'
-import PhotoMark from './PhotoMark'
+import { Nuoli, OsionOtsikko, taustat } from './evOsat'
 import { COPY } from '../locales/copy'
 
 /**
@@ -60,72 +59,23 @@ function Guides() {
   }
 
   return (
-    <section id="guides" className="bg-sand py-14 md:py-20">
-      <div className="mx-auto grid max-w-7xl gap-8 px-4 lg:grid-cols-3 lg:gap-10">
-        <div className="lg:pt-2">
-          <div className="mb-3 flex items-center justify-center gap-2 lg:justify-start">
-            <FileText className="h-5 w-5 text-[#BE185D]" />
-            <span className="text-sm font-medium uppercase tracking-widest text-[#BE185D]">{t.kicker}</span>
-          </div>
-          <h2 className="mb-3 font-heading text-3xl leading-none tracking-wide text-gray text-center lg:text-left md:text-5xl">{t.h2}</h2>
-          <p className="mx-auto w-fit lg:mx-0 lg:w-auto max-w-xl text-[15px] leading-relaxed text-muted md:text-base">{t.sub}</p>
-        </div>
-
-        <div className="grid grid-cols-1 gap-5 md:grid-cols-2 md:gap-6 lg:col-span-2">
+    <section id="guides" className="ev-osio scroll-mt-20" style={taustat('lumi', 'jaa')} aria-labelledby="lg-oppaat">
+      <div className="ev-sisus">
+        <OsionOtsikko id="lg-oppaat" otsikko={t.h2} johdanto={t.sub} />
+        <div className="lg-kaksi">
           {t.guides.map((guide, i) => (
-            <article
-              key={guide.title}
-              className="group flex flex-col overflow-hidden rounded-2xl border border-line bg-card shadow-[0_1px_2px_rgba(15,23,42,0.04),0_16px_32px_-20px_rgba(15,23,42,0.25)] transition-all hover:border-amber/40"
-            >
-              {/* Kansi. 8:5 pitää kortit samankorkuisina riippumatta siitä
-                  kuinka pitkä kuvausteksti on. */}
-              <div className="relative aspect-[8/5] overflow-hidden bg-sand-deep">
+            <article key={guide.title} className="ev-kortti">
+              <div className="ev-kortti-kuva">
                 <picture>
                   <source type="image/avif" srcSet={`/images/${COVERS[i]}.avif`} />
-                  <img
-                    src={`/images/${COVERS[i]}.webp`}
-                    alt=""
-                    loading="lazy"
-                    decoding="async"
-                    width={800}
-                    height={500}
-                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-                  />
+                  <img src={`/images/${COVERS[i]}.webp`} alt="" loading="lazy" decoding="async" width={800} height={500} />
                 </picture>
-                <PhotoMark image={COVERS[i]} />
               </div>
-
-              <div className="flex flex-1 flex-col p-5 md:p-7">
-                <p className="mb-2 text-xs font-semibold uppercase tracking-widest text-[#BE185D]">
-                  {t.pagesPdf(guide.pages)}
-                </p>
-                <h3 className="font-heading text-2xl leading-tight tracking-wide text-gray md:text-3xl">
-                  {guide.title}
-                </h3>
-                <p className="mb-3 mt-1 text-sm font-medium text-[#BE185D]">{guide.subtitle}</p>
-                <p className="mb-5 line-clamp-3 text-sm leading-relaxed text-gray/75 md:line-clamp-none">{guide.description}</p>
-
-                <div className="mb-6 hidden flex-wrap gap-2 sm:flex">
-                  {guide.topics.map((topic) => (
-                    <span
-                      key={topic}
-                      className="rounded-full border border-line bg-sand-deep px-3 py-1 text-xs text-gray/75"
-                    >
-                      {topic}
-                    </span>
-                  ))}
-                </div>
-
-                {/* `mt-auto` pitää napit samalla korkeudella vaikka
-                    kuvaustekstit ovat eri mittaisia. */}
-                <a
-                  href="#newsletter"
-                  onClick={toNewsletter}
-                  className="mt-auto inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-deep-night px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#1E293B]"
-                >
-                  {buttonLabel}
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </a>
+              <div className="ev-kortti-teksti">
+                <h3>{guide.title}</h3>
+                <p className="ev-fakta">{t.pagesPdf(guide.pages)}</p>
+                <p>{guide.description}</p>
+                <a href="#newsletter" onClick={toNewsletter} className="ev-nappi">{buttonLabel} <Nuoli /></a>
               </div>
             </article>
           ))}

@@ -116,7 +116,7 @@ const ko: ChromeCopy = {
         pages: 13,
       },
     ],
-    pagesPdf: (pages) => `${pages}쪽 · PDF`,
+    pagesPdf: (pages) => `${pages}쪽, PDF`,
     cta: '이메일을 입력하시면 두 가이드 모두 무료로 받으실 수 있습니다',
   },
   newsletter: {

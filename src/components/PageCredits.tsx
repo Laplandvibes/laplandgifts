@@ -1,10 +1,11 @@
 import { PHOTO_CREDITS, CREDIT_WORDS } from '../data/photoCredits'
 import { useLang } from '../i18n/useLang'
+import { LAHJAHAKU_COPY } from '../locales/lahjahakuCopy'
 
 /**
  * One credit line per page for every open-licence / stock photograph shown on it. The marks on the pictures are text
  * only, so the links CC BY / BY-SA require live here: each title links to the file page at the source, each licence
- * to its deed. Titles are the source's own, so the line needs no translation beyond the prefix. Grouped by author +
+ * to its deed. The list opens from one line at the end of the page (Vesa 18.12.2026). Titles are the source's own, so the line needs no translation beyond the prefix. Grouped by author +
  * licence + cropped. A cropped file says so (CC BY §3(a)(1)(B)). Receipts: data/photoCredits.ts.
  */
 export default function PageCredits({ images, className = '' }: { images: string[]; className?: string }) {
@@ -22,11 +23,12 @@ export default function PageCredits({ images, className = '' }: { images: string
     else groups.push({ author: c.author, license: c.license, licenseUrl: c.licenseUrl, cropped: !!c.cropped, rows: [row] })
   }
   if (!groups.length) return null
-  const link = 'underline decoration-gray/30 underline-offset-2 hover:text-gray'
+  const link = 'underline decoration-[#9DB4D2] underline-offset-2 hover:text-[#002F6C]'
   return (
-    <div className={`mx-auto max-w-7xl px-4 py-6 text-sm leading-relaxed text-gray/75 ${className}`} data-photo-credits>
+    <div className={`mx-auto max-w-7xl px-4 py-6 ${className}`} data-photo-credits>
+      <details className="lg-tekijat">
+      <summary>{LAHJAHAKU_COPY[lang].credits}</summary>
       <p>
-        {w.photos}:{' '}
         {groups.map((g, i) => (
           <span key={g.author + g.license + g.cropped}>
             {i > 0 && '; '}
@@ -46,6 +48,7 @@ export default function PageCredits({ images, className = '' }: { images: string
           </span>
         ))}
       </p>
+      </details>
     </div>
   )
 }

@@ -116,7 +116,7 @@ const ja: ChromeCopy = {
         pages: 13,
       },
     ],
-    pagesPdf: (pages) => `${pages}ページ · PDF`,
+    pagesPdf: (pages) => `${pages}ページ, PDF`,
     cta: 'メールアドレスを入力して、両方のガイドを無料で受け取る',
   },
   newsletter: {

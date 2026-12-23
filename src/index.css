@@ -89,7 +89,7 @@
      site, even palette variants. */
   --font-logo: 'Bebas Neue', 'Arial Narrow', sans-serif;
   --color-pink: #EC4899;
-  --color-gray: #1F2937;
+  --color-gray: #0F172A;
   /* 🔴 BRANDIVARIT (Vesa 6.8.2026: "kyllä tämä pitää saada meidän brändi
    * väreihin, og kuva on jo sitä, mutta tämä ei"). Sivun korostus oli amber
    * #F59E0B, joka ei ole verkoston väri. Token kantaa yhä nimeä `amber`,
@@ -100,18 +100,16 @@
    * (`text-vibe-pink`), syvä #DB2777 pienessä tekstissä ja nappien
    * täytöissä. Nimen vaihto `pink-deep`iksi on erillinen mekaaninen työ. */
   --color-amber: #DB2777;
-  --color-white: #F9FAFB;
+  --color-white: #FFFFFF;
   --color-night: #0F172A;
-  /* Kaupalliset pinnat: tuotekuva on sivun kirkkain elementti, joten
-     taustojen on oltava sitä vaaleampia ja rajojen hiuksenohuita. */
-  --color-sand: #FBF9F5;
-  --color-sand-deep: #F3EEE6;
-  /* Korttipinta. Ei bg-white: --color-white on viileä murrettu valkoinen
-     (#F9FAFB), joka lämpimän hiekan päällä lukee kylmempänä eikä kirkkaampana
-     kuin sivu. Kortit ja navin taustat käyttävät tätä puhdasta valkoista. */
+  /* Verkoston vaalea pohja (uusi ilme, Vesa 18.12.2026: ei beigeä). Nimet sand, line ja muted säilyvät, koska niitä käyttää
+     koko kauppa: arvot ovat samat kuin hubissa (shared/uusiIlme/osat.css, --ev-*). */
+  --color-sand: #F4F8FD;
+  --color-sand-deep: #EAF2FB;
+  /* Korttipinta. */
   --color-card: #FFFFFF;
-  --color-line: #E7E1D8;
-  --color-muted: #6B7280;
+  --color-line: #B4C7DD;
+  --color-muted: #334155;
   --color-finland: #002F6C;
 
   /* Lahjaoppaan tilaisuusvärit.
@@ -273,12 +271,12 @@
   outline-offset: 2px;
 }
 
-/* Yläpalkin valitsimissa rengas on valkoinen. Chrome merkitsee valitsimen
+/* Yläpalkin valitsimissa rengas on tummansininen. Chrome merkitsee valitsimen
    :focus-visible-tilaan myös kosketuksesta, ja puhelimessa rengas jää näkyviin
    valintalistan sulkeuduttua. Pinkki rengas toimitusmaan ympärillä näytti
    virheeltä (Vesa 1.10.2026). Näppäimistön käyttäjälle rengas näkyy yhä. */
 header select:focus-visible {
-  outline-color: rgb(255 255 255 / 0.85);
+  outline-color: #002F6C;
 }
 
 /* Tuotekuvien vakiosuhde, jotta grid ei hypi latauksen aikana.
@@ -316,7 +314,7 @@ header select:focus-visible {
   /* Sisältöhashin pakotus: pelkkä kommentti ei riitä, minifioija poistaa sen.
      Custom property säilyy, joten tiedosto saa uuden nimen. Nosta päivää jos
      reunavälimuisti myrkyttyy uudelleen. */
-  --lv-build: 2026080101;
+  --lv-build: 2026122301;
 }
 
 /* ── Ylellisyys-hero: liike ilman kirjastoa (Vesa 5.9.: "emotion graphics").

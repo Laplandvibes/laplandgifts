@@ -21,7 +21,7 @@ export default function CookiePolicy() {
 
       <header className="bg-white shadow-sm sticky top-0 z-50">
         <div className="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
-          <Logo />
+          <Logo pohja="vaalea" />
           <Link to={to('/')} className="text-gray hover:text-amber transition-colors font-medium text-sm">{t.backHome}</Link>
         </div>
       </header>

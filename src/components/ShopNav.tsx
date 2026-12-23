@@ -8,15 +8,13 @@ import LangSwitcher from './LangSwitcher'
 import ProductSearch from './ProductSearch'
 import Breadcrumbs from '../shared/Breadcrumbs'
 import EcosystemMenu from '../shared/EcosystemMenu'
+import '../shared/uusiIlme/ylapalkki.css'
 import { CATEGORIES } from '../data/categories'
-import { EU_COUNTRIES } from '../data/shipping'
+import { VALITTAVAT_MAAT } from '../data/shipping'
 import { useShippingCountry } from '../context/ShippingCountry'
 import { stripLocale, useLang, useLocalePath } from '../i18n/useLang'
 import { SHOP_COPY } from '../locales/shopCopy'
 import { NAV_COPY } from '../locales/navCopy'
-
-/** Toimitusmaavalitsimen maat: EU + tärkeimmät kaukomarkkinat. */
-const COUNTRIES = [...EU_COUNTRIES, 'GB', 'US', 'CA', 'JP', 'KR', 'AU', 'CH', 'NO'].sort()
 
 /**
  * Kaupan yläosa. YKSI header, jossa on kaksi riviä samalla vaalealla pinnalla,
@@ -106,7 +104,7 @@ export default function ShopNav() {
   const countrySelect = (wrapClass: string, selectClass: string, visibleLabel = false, boxClass = '') => (
     <label className={`min-w-0 items-center gap-2 ${wrapClass}`}>
       {visibleLabel ? (
-        <span className="shrink-0 text-sm font-semibold text-white/60">{t.shipping.selectorLabel}</span>
+        <span className="shrink-0 text-[15px] font-semibold text-[#334155]">{t.shipping.selectorLabel}</span>
       ) : (
         <span className="sr-only">{t.shipping.selectorLabel}</span>
       )}
@@ -114,22 +112,22 @@ export default function ShopNav() {
         {/* Maapallo pillerin SISÄLLÄ (7.11.2026): pillerin vieressä se oli 24 px:n irrallinen kuvake sanamerkin ja
             valitsimen välissä, ja sanamerkki jäi tabletilla 12 px välinsä keskeltä (gate:nav-sanamerkki). */}
         {!visibleLabel && (
-          <Globe className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-white/70" aria-hidden="true" />
+          <Globe className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#002F6C]" aria-hidden="true" />
         )}
         <select
           value={country}
           onChange={(e) => setCountry(e.target.value)}
-          className={`min-w-0 appearance-none truncate rounded-full border border-white/20 bg-white/10 ${visibleLabel ? 'pl-4 pr-10' : 'pl-9 pr-9'} text-white ${selectClass}`}
+          className={`min-w-0 appearance-none truncate rounded-full border border-[#9DB4D2] bg-[#F1F6FC] font-semibold ${visibleLabel ? 'pl-4 pr-10' : 'pl-9 pr-9'} text-[#002F6C] ${selectClass}`}
         >
           <option value="">
             {visibleLabel ? t.shipping.selectorAll : t.shipping.selectorLabel}
           </option>
-          {COUNTRIES.map((c) => (
+          {VALITTAVAT_MAAT.map((c) => (
             <option key={c} value={c}>{c}</option>
           ))}
         </select>
         <ChevronDown
-          className="pointer-events-none absolute right-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-white/70"
+          className="pointer-events-none absolute right-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#002F6C]"
           aria-hidden="true"
         />
       </span>
@@ -179,16 +177,9 @@ export default function ShopNav() {
 
   return (
     <>
-      {/* ── 1. APUPALKKI ──────────────────────────────────────────────────
-          Tumma kaista verkoston omalla deep-night-sävyllä: kauppa on muuten
-          hiekkainen ja vaalea, joten yläreunan tumma viiva erottaa selaimen
-          kehyksen sivusta ja sitoo kaupan verkoston ilmeeseen. */}
-      {/* `relative z-[60]`: verkostovalikon pudotusvalikko avautuu tästä
-          palkista alaspäin pääpalkin päälle. Ilman omaa pinoutuskontekstia
-          pääpalkki (z-50) jäi sen päälle ja söi valikon ylimmän rivin.
-          Palkit eivät voi peittää toisiaan: apupalkki on virtauksessa ennen
-          headeria, joten se on jo rullautunut pois kun header kiinnittyy. */}
-      <header className="sticky top-0 z-50 border-b border-white/10 bg-night/95 text-white backdrop-blur">
+      {/* Valkoinen yläpalkki verkoston mallista (shared/uusiIlme/ylapalkki.css, luokka .yp): sininen logolevy vasemmalla,
+          valkoinen palkki ja sininen alaviiva. Kategoriat ovat samalla pinnalla toisella rivillä. */}
+      <header className="yp sticky top-0 z-50">
         {/* ── RIVI 1: sanamerkki, haku, toimitusmaa ja kieli ─────────────── */}
         <div className="lv-navrivi mx-auto flex h-16 max-w-screen-2xl items-center gap-x-4 px-4 xl:px-8">
           {/* Logo sisältää jo oman Linkin etusivulle. Ylimääräinen Link-kääre
@@ -207,10 +198,10 @@ export default function ShopNav() {
             {/* Verkostonappi sanamerkin vasemmalla myös työpöydällä, kuten verkoston muilla sivustoilla (ennen xl:stä
                 kategoriarivin oikeassa reunassa). */}
             <div className="lv-eco-nohint">
-              <EcosystemMenu lang={lang} currentDomain="laplandgifts.com" variant="dark" />
+              <EcosystemMenu lang={lang} currentDomain="laplandgifts.com" variant="light" />
             </div>
             <div className="lv-wm-paikka">
-              <Logo nav />
+              <Logo />
             </div>
           </div>
 
@@ -230,7 +221,7 @@ export default function ShopNav() {
                 se on omalla nauhallaan palkin alla (ks. alla), koska ylärivillä ei ole sille tilaa. */}
             {/* max-w 13rem: 11rem katkaisi tabletilla "Toimitusm…" (7.11.2026); pisin nimi on saksan "Lieferung nach". */}
             {countrySelect('hidden md:flex md:flex-none', 'h-11 w-auto max-w-[13rem] text-base lg:h-9 lg:max-w-none')}
-            <LangSwitcher />
+            <LangSwitcher tone="light" />
             {/* 🔴 Napissa lukee "Valikko". Pelkkä hampurilaisikoni ei kerro, että sen takana ovat kategoriat ja
                 oppaat. Näkyy xl:ään asti: 1024–1279 pikselissä toissijaiset linkit eivät mahdu kategoriariville. */}
             <button
@@ -239,7 +230,7 @@ export default function ShopNav() {
               aria-expanded={open}
               aria-controls="shop-menu"
               aria-label={open ? n.closeMenu : n.openMenu}
-              className="inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center gap-2 rounded-full border border-white/25 px-3 text-sm font-semibold text-white sm:px-4 xl:hidden"
+              className="inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center gap-2 rounded-full px-3 text-sm font-semibold sm:px-4 xl:hidden yp-nappi"
             >
               {open ? <X className="h-5 w-5" aria-hidden="true" /> : <Menu className="h-5 w-5" aria-hidden="true" />}
               {/* Alle 640 px:n pelkkä kuvake: kielivalitsin tuli ylöriville, eikä 390 px:n ruudulle mahdu
@@ -253,8 +244,9 @@ export default function ShopNav() {
             Vesa 1.8.: toimitusmaa näkyy joka leveydellä, koska se suodattaa katalogin (EU-rajatut kumppanit).
             Ennen se oli nimetön pilleri vasemmassa reunassa ja kieli oikeassa ("outo ja epäselvä"); nyt
             lukija näkee mitä valitsee: "Toimitusmaa  [Kaikki maat ▾]" keskellä. */}
-        {countrySelect(
-          'flex justify-center border-t border-white/10 px-4 py-1.5 md:hidden',
+        {/* Etusivulla sama valinta on heti alla lahjahaussa, joten nauhaa ei toisteta. */}
+        {here !== '/' && countrySelect(
+          'flex justify-center border-t border-[#D5E2F0] px-4 py-1.5 md:hidden',
           'h-11 w-auto max-w-[13rem] text-base',
           true,
         )}
@@ -262,7 +254,7 @@ export default function ShopNav() {
         {/* ── RIVI 2: kategoriat 768 px:stä (ennen 1024), toissijaiset linkit xl+ ──────────────────────
             Tabletilla kategoriat olivat vain Valikon takana, joten kaupan ainoa reitti tuotteisiin oli
             piilossa (Vesa 7.11.2026). Rivi mahtuu 768 px:iin jokaisella kielellä: väli 20 px alle xl:n. */}
-        <div className="hidden border-t border-white/10 md:block">
+        <div className="hidden border-t border-[#D5E2F0] bg-white md:block">
           {/* Tabletilla rivi keskelle sanamerkin akselille; lg:stä vasen reuna kuten ennen. */}
           <div className="mx-auto flex max-w-screen-2xl items-center justify-center gap-x-6 px-4 lg:justify-start xl:px-8">
             <nav
@@ -277,8 +269,8 @@ export default function ShopNav() {
                   to={c.to}
                   aria-current={active ? 'page' : undefined}
                   title={c.full}
-                  className={`relative inline-flex min-h-11 items-center whitespace-nowrap text-sm font-medium transition-colors hover:text-vibe-pink ${
-                    active ? 'text-vibe-pink' : 'text-white/85'
+                  className={`relative inline-flex min-h-11 items-center whitespace-nowrap text-[15px] font-semibold transition-colors hover:text-[#002F6C] ${
+                    active ? 'text-[#002F6C]' : 'text-[#1E3557]'
                   }`}
                 >
                   {c.short}
@@ -287,7 +279,7 @@ export default function ShopNav() {
                       harmaasta (väri ei saa olla ainoa erottava tekijä). */}
                   <span
                     aria-hidden="true"
-                    className={`absolute inset-x-0 -bottom-px h-0.5 rounded-full bg-vibe-pink transition-opacity ${
+                    className={`absolute inset-x-0 -bottom-px h-[3px] rounded-full bg-amber transition-opacity ${
                       active ? 'opacity-100' : 'opacity-0'
                     }`}
                   />
@@ -324,8 +316,8 @@ export default function ShopNav() {
                     // 44 pikselin rivin sisään kahdelle 12 pikselin riville,
                     // jotka asettuvat lähes kiinni toisiinsa. Juuri se luki
                     // päällekkäisyytenä (Vesa 16.8.).
-                    className={`inline-flex min-h-11 items-center whitespace-nowrap text-sm font-medium transition-colors hover:text-vibe-pink ${
-                      here === s.slug ? 'text-vibe-pink' : 'text-white/55'
+                    className={`inline-flex min-h-11 items-center whitespace-nowrap text-sm font-medium transition-colors hover:text-[#002F6C] ${
+                      here === s.slug ? 'text-[#002F6C] underline decoration-amber decoration-2 underline-offset-8' : 'text-[#334155]'
                     }`}
                   >
                     {s.short}
@@ -351,12 +343,12 @@ export default function ShopNav() {
             id="shop-menu"
             // LV-VALIKKO-VAAKA (8.10.2026): ylärivi on alle xl:n kaksirivinen (120 px), ei 112: paneelin alareuna
             // jäi vaakapuhelimessa 8 px ruudun alle. dvh seuraa selaimen palkkeja; z-[45] verkostovihjeen yli.
-            className="max-h-[calc(100vh_-_7.5rem)] supports-[height:100dvh]:max-h-[calc(100dvh_-_7.5rem)] overflow-y-auto overscroll-contain relative z-[45] border-t border-white/10 bg-night xl:hidden"
+            className="max-h-[calc(100vh_-_7.5rem)] supports-[height:100dvh]:max-h-[calc(100dvh_-_7.5rem)] overflow-y-auto overscroll-contain relative z-[45] border-t border-[#D5E2F0] bg-gradient-to-b from-white to-[#F1F6FC] text-[#0F172A] shadow-[0_30px_50px_-20px_rgba(0,47,108,0.5)] xl:hidden"
           >
             {/* Haku on paneelin ensimmäinen elementti: mobiilissa kategorian
                 arvaaminen on työläämpää kuin työpöydällä, koska koko listaa ei
                 näe kerralla. */}
-            <div className="mx-auto max-w-7xl border-b border-white/10 px-4 py-3 lg:hidden">
+            <div className="mx-auto max-w-7xl border-b border-[#D5E2F0] px-4 py-3 lg:hidden">
               <ProductSearch variant="panel" onNavigate={() => setOpen(false)} />
             </div>
             <nav aria-label={n.shopNavLabel} className="mx-auto max-w-7xl px-4 py-2 sm:grid sm:grid-cols-2 sm:gap-x-6 md:hidden">
@@ -368,8 +360,8 @@ export default function ShopNav() {
                   // avatun sivun päälle eikä sisällöstä näkynyt mitään.
                   onClick={() => setOpen(false)}
                   aria-current={here === c.slug ? 'page' : undefined}
-                  className={`flex min-h-12 items-center border-b border-white/10 text-base font-medium last:border-0 ${
-                    here === c.slug ? 'text-vibe-pink' : 'text-white/85'
+                  className={`flex min-h-12 items-center border-b border-[#D5E2F0] text-base font-semibold last:border-0 ${
+                    here === c.slug ? 'text-[#BE185D]' : 'text-[#14325C]'
                   }`}
                 >
                   {c.full}
@@ -380,7 +372,7 @@ export default function ShopNav() {
                 jolloin tämä tulee haun alle (sillä on oma alaviiva) tai lg:stä paneelin ensimmäiseksi. */}
             <nav
               aria-label={n.utilityNavLabel}
-              className="mx-auto max-w-7xl border-t border-white/10 px-4 py-2 sm:grid sm:grid-cols-2 sm:gap-x-6 md:border-t-0"
+              className="mx-auto max-w-7xl border-t border-[#D5E2F0] px-4 py-2 sm:grid sm:grid-cols-2 sm:gap-x-6 md:border-t-0"
             >
               {secondary.map((s) => (
                 <Link
@@ -391,8 +383,8 @@ export default function ShopNav() {
                   // Sama sävy kuin kategorialinkeillä: `text-muted` sai nämä
                   // kaksi näyttämään pois käytöstä olevilta vaikka ne ovat
                   // mobiilin ainoa reitti lahjaopas- ja toimitussivulle.
-                  className={`flex min-h-12 items-center text-base font-medium ${
-                    here === s.slug ? 'text-vibe-pink' : 'text-white/85'
+                  className={`flex min-h-12 items-center text-base font-semibold ${
+                    here === s.slug ? 'text-[#BE185D]' : 'text-[#14325C]'
                   }`}
                 >
                   {s.label}
@@ -423,7 +415,7 @@ export default function ShopNav() {
           etusivulle ja tuote-/lakisivuille jäisi tyhjä kaistale, jolla on
           alareunan viiva mutta ei sisältöä. */}
       {crumbLabels[here] && (
-        <div className="border-b border-line bg-sand">
+        <div className="border-b border-[#D5E2F0] bg-sand">
           <Breadcrumbs
             lang={lang}
             to={to}

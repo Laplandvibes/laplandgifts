@@ -129,7 +129,7 @@ export default function ProductSearch({
     <div ref={boxRef} className={`relative ${wide ? 'w-full' : 'w-full max-w-xs'}`}>
       <div className="relative">
         <Search
-          className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-white/60"
+          className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#002F6C]"
           aria-hidden="true"
         />
         <input
@@ -149,7 +149,7 @@ export default function ProductSearch({
           aria-autocomplete="list"
           // 16 px estää iOS Safaria zoomaamasta koko sivua kenttään
           // kosketettaessa, sama sääntö kuin toimitusmaavalitsimessa.
-          className="min-h-11 w-full rounded-full border border-white/20 bg-white/10 pl-9 pr-9 text-base text-white placeholder:text-white/50 focus:border-vibe-pink focus:outline-none focus:ring-2 focus:ring-vibe-pink/40 md:min-h-9 md:text-sm"
+          className="min-h-11 w-full rounded-full border border-[#9DB4D2] bg-[#F1F6FC] pl-9 pr-9 text-base text-[#0F172A] placeholder:text-[#475569] focus:border-[#002F6C] focus:outline-none focus:ring-2 focus:ring-[#002F6C]/30"
         />
         {q && (
           <button
@@ -159,7 +159,7 @@ export default function ProductSearch({
               setOpen(false)
             }}
             aria-label={n.searchClear}
-            className="absolute right-2 top-1/2 inline-flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full text-white/60 hover:text-white"
+            className="absolute right-2 top-1/2 inline-flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full text-[#334155] hover:text-[#002F6C]"
           >
             <X className="h-4 w-4" aria-hidden="true" />
           </button>
@@ -194,7 +194,7 @@ export default function ProductSearch({
                   >
                     <span className="text-sm font-medium text-gray">{h.name}</span>
                     <span className="text-xs text-muted">
-                      {h.brand} · {h.catLabel}
+                      {h.brand}, {h.catLabel}
                     </span>
                   </button>
                 </li>

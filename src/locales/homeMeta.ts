@@ -34,12 +34,12 @@ export const HOME_META: Record<Lang, { title: string; description: string }> = {
   fi: {
     title: 'Lapin tuliaiset ja suomalaiset lahjat',
     description:
-      'Muumi- ja Arabia-designia, Marttiinin puukkoja, suomalaisia herkkuja, arktisia marjajauheita ja Lapin elämyslahjoja niistä kaupoista, jotka myös lähettävät ne.',
+      'Tuliaiset Lapista ja lahjat Suomesta kotiin tilattuna. Muumit, Arabia, Marttiinin puukot, herkut, marjajauheet ja elämyslahjat kaupoista, jotka toimittavat ne.',
   },
   de: {
     title: 'Finnisches Design und Geschenke aus Lappland',
     description:
-      'Finnisches Design, Handwerk aus Lappland, Delikatessen, Superfoods und Erlebnisgeschenke. Bestellt wird bei Partnershops, die nach Hause liefern.',
+      'Souvenirs aus Finnland und Geschenke aus Lappland online bestellen. Design, Handwerk, Delikatessen und Erlebnisse aus Shops, die nach Hause liefern.',
   },
   // 🔴 ja, pt-BR, ko ja fr kirjoitettiin uusiksi 15.8.2026 GSC-datan pohjalta:
   // kaikki neljä kielijuurta olivat top-10-tuntumassa 0 klikillä, ja otsikko
@@ -52,43 +52,43 @@ export const HOME_META: Record<Lang, { title: string; description: string }> = {
       'フィンランドのお土産をオンラインで。ムーミンやイッタラのデザイン、ラップランドの手工芸品、フィンランドのお菓子、スーパーフード、体験ギフト。提携ショップからご自宅の国へ届きます。',
   },
   es: {
-    title: 'Diseño finlandés y artesanía de Laponia',
+    title: 'Souvenirs de Laponia y regalos finlandeses',
     description:
-      'Diseño finlandés seleccionado, artesanía de Laponia, delicias, superalimentos y regalos de experiencias. Compre en tiendas asociadas que envían a su país.',
+      'Souvenirs de Finlandia y regalos de Laponia para comprar en línea. Diseño, artesanía, delicias y experiencias de tiendas asociadas que envían a su país.',
   },
   'pt-BR': {
     title: 'Presentes finlandeses e souvenirs da Lapônia',
     description:
-      'Souvenirs da Lapônia e presentes finlandeses: Moomin e Iittala, facas Marttiini, doces e superalimentos. Compre em lojas parceiras que entregam no seu país.',
+      'Souvenirs da Lapônia e presentes finlandeses para comprar online. Moomin, Iittala, facas Marttiini e doces de lojas parceiras que entregam no seu país.',
   },
   'zh-CN': {
-    title: '芬兰设计与拉普兰手工艺，直送到家',
+    title: '芬兰礼物与拉普兰纪念品，直送到家',
     description:
-      '精选芬兰设计、拉普兰手工艺品、特色食品、超级食物和体验礼物。在合作商店下单，商品直接寄送到您所在的国家，行李里不必再挤出空间。',
+      '在线选购芬兰礼物与拉普兰纪念品。芬兰设计、手工艺品、特色食品、超级食物和体验礼物，在合作商店下单，商品直接寄送到您所在的国家。',
   },
   ko: {
     title: '핀란드 기념품과 라플란드 선물',
     description:
-      '핀란드 기념품과 라플란드 선물: 무민과 아라비아 디자인, 수공예품, 핀란드 과자, 슈퍼푸드, 체험 선물까지. 제휴 상점에서 주문하면 사는 나라로 배송됩니다.',
+      '핀란드 기념품과 라플란드 선물을 온라인으로 만나 보세요. 무민과 아라비아 디자인, 수공예품, 핀란드 과자, 슈퍼푸드, 체험 선물을 제휴 상점에서 주문하면 사는 나라로 배송됩니다.',
   },
   fr: {
     title: 'Souvenirs de Laponie et artisanat finlandais',
     description:
-      'Que ramener de Laponie ? Souvenirs et artisanat finlandais : Moomin, Iittala, Marttiini, gourmandises, dans des boutiques en ligne qui livrent chez vous.',
+      'Que ramener de Laponie ? Souvenirs et artisanat finlandais, Moomin, Iittala, Marttiini et gourmandises, dans des boutiques en ligne qui livrent chez vous.',
   },
   it: {
-    title: 'Design finlandese e artigianato della Lapponia',
+    title: 'Souvenir dalla Lapponia e regali finlandesi',
     description:
-      'Design finlandese selezionato, artigianato della Lapponia, specialità, superfood e regali esperienza. Ordini dai negozi partner che spediscono a casa Sua.',
+      'Souvenir dalla Finlandia e regali dalla Lapponia da ordinare online. Design, artigianato, specialità ed esperienze da negozi che spediscono a casa Sua.',
   },
   nl: {
     title: 'Fins design en Laplands ambacht thuisbezorgd',
     description:
-      'Geselecteerd Fins design, Laplands ambacht, lekkernijen, superfoods en beleveniscadeaus. Bestel bij partnerwinkels die naar uw eigen land bezorgen.',
+      'Souvenirs uit Lapland en Finse cadeaus online bestellen. Design, ambacht, lekkernijen, superfoods en belevenissen van partnerwinkels die in uw land bezorgen.',
   },
   sv: {
-    title: 'Finsk design och lappländskt hantverk',
+    title: 'Finsk design och presenter från Lappland',
     description:
-      'Utvald finsk design, lappländskt hantverk, delikatesser, superfoods och upplevelsepresenter. Beställ från partnerbutiker som levererar till ditt hemland.',
+      'Finska presenter och souvenirer från Lappland på nätet. Design, hantverk, godis, superfoods och upplevelser från partnerbutiker som levererar till ditt hemland.',
   },
 }
