@@ -10,6 +10,7 @@ import Breadcrumbs from '../shared/Breadcrumbs'
 import EcosystemMenu from '../shared/EcosystemMenu'
 import '../shared/uusiIlme/ylapalkki.css'
 import { CATEGORIES } from '../data/categories'
+import { countryName } from '../data/countryNames'
 import { VALITTAVAT_MAAT } from '../data/shipping'
 import { useShippingCountry } from '../context/ShippingCountry'
 import { stripLocale, useLang, useLocalePath } from '../i18n/useLang'
@@ -97,6 +98,10 @@ export default function ShopNav() {
    * silmälle mistä on kyse. Kaikki kentät ovat 16 pikselin tekstiä: pienempi
    * saa iOS Safarin zoomaamaan koko sivun kenttään kosketettaessa.
    */
+  // Maat nimillä ja lukijan aakkosissa (23.12.2026): ennen listassa oli vain maakoodeja (AT, AU, BE).
+  const maat = VALITTAVAT_MAAT.map((koodi) => ({ koodi, nimi: countryName(koodi, lang) }))
+    .sort((a, b) => a.nimi.localeCompare(b.nimi, lang))
+
   // 🔴 Oma nuoli, ei selaimen (Vesa 28.9.2026: "v väkänen miten sattuu"):
   // selaimen oma nuoli istui täysleveän kentän oikeassa reunassa kaukana
   // tekstistä, ja sen paikka vaihtui selaimen mukaan. `appearance-none` +
@@ -117,13 +122,13 @@ export default function ShopNav() {
         <select
           value={country}
           onChange={(e) => setCountry(e.target.value)}
-          className={`min-w-0 appearance-none truncate rounded-full border border-[#9DB4D2] bg-[#F1F6FC] font-semibold ${visibleLabel ? 'pl-4 pr-10' : 'pl-9 pr-9'} text-[#002F6C] ${selectClass}`}
+          className={`min-w-0 [field-sizing:content] appearance-none truncate rounded-full border border-[#9DB4D2] bg-[#F1F6FC] font-semibold ${visibleLabel ? 'pl-4 pr-10' : 'pl-9 pr-9'} text-[#002F6C] ${selectClass}`}
         >
           <option value="">
             {visibleLabel ? t.shipping.selectorAll : t.shipping.selectorLabel}
           </option>
-          {VALITTAVAT_MAAT.map((c) => (
-            <option key={c} value={c}>{c}</option>
+          {maat.map(({ koodi, nimi }) => (
+            <option key={koodi} value={koodi}>{nimi}</option>
           ))}
         </select>
         <ChevronDown
@@ -220,7 +225,7 @@ export default function ShopNav() {
             {/* Toimitusmaa on sisältönsä levyinen (Vesa 28.9.2026: "toimitusmaa osio on aika leveä"). Alle 768 px:n
                 se on omalla nauhallaan palkin alla (ks. alla), koska ylärivillä ei ole sille tilaa. */}
             {/* max-w 13rem: 11rem katkaisi tabletilla "Toimitusm…" (7.11.2026); pisin nimi on saksan "Lieferung nach". */}
-            {countrySelect('hidden md:flex md:flex-none', 'h-11 w-auto max-w-[13rem] text-base lg:h-9 lg:max-w-none')}
+            {countrySelect('hidden md:flex md:flex-none', 'h-11 w-auto max-w-[13rem] text-base lg:h-9')}
             <LangSwitcher tone="light" />
             {/* 🔴 Napissa lukee "Valikko". Pelkkä hampurilaisikoni ei kerro, että sen takana ovat kategoriat ja
                 oppaat. Näkyy xl:ään asti: 1024–1279 pikselissä toissijaiset linkit eivät mahdu kategoriariville. */}

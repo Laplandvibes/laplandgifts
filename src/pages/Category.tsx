@@ -10,6 +10,7 @@ import { categoryBySlug } from '../data/categories'
 import { categoryPageProducts } from '../data/gear'
 import { GIFT_EXPERIENCES, EXPERIENCE_GROUPS, experiencesByGroup, TOP_RATED_TOUR_IDS } from '../data/experiences'
 import GygTopRated from '../components/shop/GygTopRated'
+import { lukupaiva } from '../lib/lukupaiva'
 import { GYG_PRICE_AS_OF, gygFreshPrice } from '../shared/gyg/picks'
 import { ArrowRight } from 'lucide-react'
 import { groupProducts, subgroupLabel, subgroupNote, SUBGROUP_THEME } from '../data/subgroups'
@@ -297,7 +298,7 @@ export default function Category() {
                   (Vesa 4.10.2026), eikä lukupäivää kerrota hinnoille joita ei ole. */}
               {!raja && GIFT_EXPERIENCES.some((p) => gygFreshPrice(p)) && (
                 <p className="mt-10 border-t border-line pt-5 text-xs text-muted">
-                  {tx.priceAsOf(GYG_PRICE_AS_OF)}
+                  {tx.priceAsOf(lukupaiva(GYG_PRICE_AS_OF, lang))}
                 </p>
               )}
             </>
