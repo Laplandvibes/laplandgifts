@@ -37,7 +37,7 @@
 
 /* Lisäys hubin sääntöihin: sivuston oma lahja on pidempi otsikko kuin hubin "Tilaa uutiskirje", joten koko tulee palstan leveydestä ja otsikko pysyy yhdellä rivillä. */
 .ev-kirje-vasen { container-type: inline-size; }
-.ev-kirje-vasen > * { width: 100%; }
+.ev-kirje-vasen > .ev-h2 { width: 100%; }
 .ev-kirje-vasen .ev-h2 { font-size: min(clamp(26px, 20px + 1.7vw, 52px), var(--kirje-koko, 7cqi)); }
-.ev-kirje .ev-sanamerkki { width: 8.3em; max-width: 100%; height: auto; }
+.ev-kirje .ev-sanamerkki { width: 5.17em; max-width: 100%; height: auto; }
 @media (max-width: 1023.98px) { .ev-kirje .ev-sanamerkki { margin-inline: auto; } .ev-kirje-vasen > p { width: fit-content; } }

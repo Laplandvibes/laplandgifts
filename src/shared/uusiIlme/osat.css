@@ -53,7 +53,7 @@
 @media (min-width: 1024px) {
   .ev-ots { flex-direction: row; align-items: flex-end; justify-content: space-between; gap: 48px; margin-bottom: 36px; text-align: left; }
   .ev-ots h2::after, .ev-h2::after { margin-inline: 0; margin-top: 16px; }
-  .ev-ots-johdanto { margin-inline: 0; margin-top: 16px; font-size: 18px; text-align: left; text-wrap: pretty; }
+  .ev-ots-johdanto { margin-inline: 0; margin-top: 16px; max-width: 78ch; font-size: 18px; text-align: left; text-wrap: pretty; }
   /* Tietokone (Vesa 23.12.2026: "tekstit on miten sattuu, ihan irrallaan"): otsikko koko säiliön leveydeltä yhdellä rivillä ja johdanto
      heti sen alla samassa vasemmassa reunassa, kuten hubissa. Ei omaa palstaa oikealla. */
   .ev-ots > div:first-child { flex: 1 1 auto; min-width: 0; }
