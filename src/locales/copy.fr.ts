@@ -104,8 +104,8 @@ const fr: ChromeCopy = {
     guides: [
       {
         title: "L'artisanat secret",
-        subtitle: "Le guide d'initié de l'artisanat authentique de Laponie",
-        description: 'Reconnaître un couteau puukko et une tasse kuksa faits main, et comprendre le duodji sámi.',
+        subtitle: "Un guide pour reconnaître l'artisanat authentique de Laponie",
+        description: 'Comment reconnaître un couteau puukko et une tasse kuksa faits main, et ce que signifie le duodji sami.',
         topics: ['Couteaux puukko', 'Kuksas', 'Duodji sami', 'Baies sauvages', "Règles d'achat"],
         pages: 9,
       },
@@ -155,11 +155,11 @@ const fr: ChromeCopy = {
       },
       {
         q: "Puis-je acheter de l'artisanat sami de façon éthique, et qu'est-ce que le label Sámi Duodji ?",
-        a: 'Oui. Duodji est le mot sami qui désigne l’artisanat traditionnel, et la marque ronde « Sámi Duodji » est un label d’authenticité accordé aux ouvrages réalisés par des artisans samis selon des méthodes et des matériaux traditionnels. Choisir une pièce qui porte ce label, ou acheter directement auprès d’un artisan sami nommé ou d’un revendeur autorisé, garde l’argent dans la communauté et le travail authentique plutôt qu’imité en usine. LaplandGifts ne propose aucun artisanat sami : nous préférons vous indiquer un vendeur duodji plutôt que vous vendre une copie.',
+        a: 'Oui. Duodji est le mot sami qui désigne l’artisanat traditionnel, et la marque ronde « Sámi Duodji » est un label d’authenticité accordé aux ouvrages réalisés par des artisans samis selon des méthodes et des matériaux traditionnels. Choisir une pièce qui porte ce label, ou acheter directement auprès d’un artisan sami nommé ou d’un revendeur autorisé, garde l’argent dans la communauté et le travail authentique plutôt qu’imité en usine. LaplandGifts ne propose aucun artisanat sami. Nous préférons vous indiquer un vendeur duodji plutôt que vous vendre une copie.',
       },
       {
         q: "Les boutiques de Laponie expédient-elles des cadeaux à l'étranger ?",
-        a: 'Certaines oui, d’autres non. Chaque fiche indique les pays livrés. Les règles sont plus strictes pour la nourriture : la viande de renne séchée ne peut pas être envoyée au Royaume-Uni, aux États-Unis ni au Japon.',
+        a: 'Certaines oui, d’autres non. Chaque fiche indique les pays livrés. Les règles sont plus strictes pour la nourriture. La viande de renne séchée, par exemple, ne peut pas être envoyée au Royaume-Uni, aux États-Unis ni au Japon.',
       },
       {
         q: 'Que rapporter de Rovaniemi ?',

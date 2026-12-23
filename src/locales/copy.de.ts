@@ -103,8 +103,8 @@ const de: ChromeCopy = {
     guides: [
       {
         title: 'Das geheime Handwerk',
-        subtitle: 'Ein Insider-Leitfaden zu echtem lappländischem Handwerk',
-        description: 'So erkennen Sie ein handgefertigtes Puukko-Messer und eine Kuksa, und was samisches Duodji bedeutet.',
+        subtitle: 'Ein Leitfaden zu echtem Handwerk aus Lappland',
+        description: 'So erkennen Sie ein handgefertigtes Puukko-Messer und eine Kuksa und erfahren, was samisches Duodji bedeutet.',
         topics: ['Puukko-Messer', 'Kuksa-Becher', 'Sámi-Duodji', 'Wilde Beeren', 'Käuferregeln'],
         pages: 9,
       },
@@ -154,11 +154,11 @@ const de: ChromeCopy = {
       },
       {
         q: 'Kann ich Sámi-Handwerk fair kaufen, und was ist das Sámi-Duodji-Zeichen?',
-        a: 'Ja. Duodji ist das samische Wort für traditionelles Handwerk, und die runde Marke „Sámi Duodji“ ist ein Echtheitszeichen, das für Arbeiten samischer Handwerkerinnen und Handwerker mit traditionellen Methoden und Materialien vergeben wird. Wer ein Stück mit diesem Zeichen wählt oder direkt bei einer namentlich genannten samischen Werkstatt oder einem autorisierten Händler kauft, lässt das Geld in der Gemeinschaft und bekommt echte Arbeit statt einer Fabrikimitation. LaplandGifts führt überhaupt kein samisches Handwerk: Wir verweisen lieber auf einen Duodji-Händler, als Ihnen eine Nachahmung zu verkaufen.',
+        a: 'Ja. Duodji ist das samische Wort für traditionelles Handwerk, und die runde Marke „Sámi Duodji“ ist ein Echtheitszeichen, das für Arbeiten samischer Handwerkerinnen und Handwerker mit traditionellen Methoden und Materialien vergeben wird. Wer ein Stück mit diesem Zeichen wählt oder direkt bei einer namentlich genannten samischen Werkstatt oder einem autorisierten Händler kauft, lässt das Geld in der Gemeinschaft und bekommt echte Arbeit statt einer Fabrikimitation. LaplandGifts führt überhaupt kein samisches Handwerk. Wir verweisen lieber auf einen Duodji-Händler, als Ihnen eine Nachahmung zu verkaufen.',
       },
       {
         q: 'Versenden Geschäfte in Lappland Geschenke ins Ausland?',
-        a: 'Manche ja, manche nicht. Auf jeder Karte steht, in welche Länder der Shop liefert. Für Lebensmittel gelten strengere Regeln, getrocknetes Rentierfleisch darf zum Beispiel nicht nach Großbritannien, in die USA oder nach Japan geschickt werden.',
+        a: 'Manche ja, manche nicht. Auf jeder Produktkarte steht, in welche Länder der Shop liefert. Für Lebensmittel gelten strengere Regeln, getrocknetes Rentierfleisch darf zum Beispiel nicht nach Großbritannien, in die USA oder nach Japan geschickt werden.',
       },
       {
         q: 'Was sollte man aus Rovaniemi mitbringen?',

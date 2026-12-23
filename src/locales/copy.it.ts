@@ -12,7 +12,7 @@ const it: ChromeCopy = {
     badge: '',
     title: 'Regala un pezzo di',
     titleAccent: 'Artico',
-    lead: 'Scelga un paese e vedrà solo i regali che vi vengono spediti. Ognuno è venduto e spedito da un negozio finlandese o nordico.',
+    lead: 'Scelga un paese e vedrà solo i regali che vengono spediti lì. Ognuno è venduto e spedito da un negozio finlandese o nordico.',
     ctaExplore: 'Scopri i regali',
     ctaGuide: 'Guida ai regali',
   },
@@ -99,12 +99,12 @@ const it: ChromeCopy = {
   guides: {
     kicker: 'Guide gratuite',
     h2: 'Due guide gratuite sulla Lapponia',
-    sub: 'Lasci la Sua e-mail e le riceve subito entrambe.',
+    sub: 'Lasci la Sua e-mail e le riceverà subito entrambe.',
     guides: [
       {
         title: "L'artigianato segreto",
         subtitle: "La guida dell'esperto all'autentico artigianato della Lapponia",
-        description: 'Come riconoscere un coltello puukko e una tazza kuksa fatti a mano, e che cosa significa duodji.',
+        description: 'Come riconoscere un coltello puukko e una tazza kuksa fatti a mano, e che cosa significa il duodji sami.',
         topics: ['Coltelli puukko', 'Kuksa', 'Duodji sami', 'Bacche selvatiche', "Regole d'acquisto"],
         pages: 9,
       },
@@ -154,11 +154,11 @@ const it: ChromeCopy = {
       },
       {
         q: "Posso acquistare artigianato sami in modo etico, e cos'è il marchio Sámi Duodji?",
-        a: 'Sì. Duodji è la parola sami per l’artigianato tradizionale, e il marchio rotondo «Sámi Duodji» è un’etichetta di autenticità concessa ai manufatti realizzati da artigiani sami con metodi e materiali tradizionali. Scegliere un pezzo che porta quel marchio, o comprare direttamente da un artigiano sami con nome e cognome o da un rivenditore autorizzato, lascia il denaro nella comunità e mantiene il lavoro autentico invece di un’imitazione industriale. LaplandGifts non vende alcun artigianato sami: preferiamo indicarti un venditore duodji piuttosto che venderti una copia.',
+        a: 'Sì. Duodji è la parola sami per l’artigianato tradizionale, e il marchio rotondo «Sámi Duodji» è un’etichetta di autenticità concessa ai manufatti realizzati da artigiani sami con metodi e materiali tradizionali. Scegliere un pezzo che porta quel marchio, o comprare direttamente da un artigiano sami con nome e cognome o da un rivenditore autorizzato, lascia il denaro nella comunità e mantiene il lavoro autentico invece di un’imitazione industriale. LaplandGifts non vende alcun artigianato sami. Preferiamo indicarLe un venditore duodji piuttosto che venderLe una copia.',
       },
       {
         q: "I negozi della Lapponia spediscono regali all'estero?",
-        a: 'Alcuni sì, altri no. Ogni scheda indica in quali paesi spedisce il negozio. Per gli alimenti le regole sono più severe: la carne di renna essiccata non si può spedire nel Regno Unito, negli Stati Uniti o in Giappone.',
+        a: 'Alcuni sì, altri no. Ogni scheda indica in quali paesi spedisce il negozio. Per gli alimenti le regole sono più severe. Per esempio, la carne di renna essiccata non si può spedire nel Regno Unito, negli Stati Uniti o in Giappone.',
       },
       {
         q: 'Cosa portare a casa da Rovaniemi?',

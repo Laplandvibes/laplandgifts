@@ -360,7 +360,7 @@ const en: ShopCopy = {
     detailsSource: (partner, date) => `Details from ${partner}, read ${date}`,
   },
   faqAnswerFixes: {
-    1: 'Yes. Duodji is the Sámi word for traditional handicraft, and the round “Sámi Duodji” trademark is a label of authenticity granted to crafts made by Sámi makers using traditional methods and materials. Choosing an item that carries the mark, or buying directly from a named Sámi artisan or an authorised seller, keeps the money with the community and the work genuine rather than a factory imitation. LaplandGifts lists no Sámi crafts at all: we would rather point you to a duodji seller than sell you a lookalike.',
+    1: 'Yes. Duodji is the Sámi word for traditional handicraft, and the round “Sámi Duodji” trademark is a label of authenticity granted to crafts made by Sámi makers using traditional methods and materials. Choosing an item that carries the mark, or buying directly from a named Sámi artisan or an authorised seller, keeps the money with the community and the work genuine rather than a factory imitation. LaplandGifts lists no Sámi crafts at all. We would rather point you to a duodji seller than sell you a lookalike.',
     2: 'Some do, some don’t. Every card says which countries the shop ships to. Food rules are stricter, and dried reindeer meat can’t be posted to the UK, the US or Japan.',
     5: 'For delivery abroad, order in November at the latest. The shop’s own site has the exact last order date.',
   },
@@ -525,7 +525,7 @@ const fi: ShopCopy = {
     detailsSource: (partner, date) => `Tuotetiedot: ${partner}, luettu ${date}`,
   },
   faqAnswerFixes: {
-    1: 'Kyllä. Duodji on saamenkielinen sana perinteiselle käsityölle, ja pyöreä Sámi Duodji -tavaramerkki on aitoustakuu: se myönnetään saamelaisten tekijöiden perinteisin menetelmin ja materiaalein valmistamille tuotteille. Kun valitset merkillä varustetun tuotteen tai ostat suoraan nimetyltä saamelaiselta käsityöläiseltä tai valtuutetulta myyjältä, tuki menee yhteisölle ja työ on aitoa, ei tehtaassa jäljiteltyä. LaplandGiftsin valikoimassa ei ole yhtään saamelaiskäsityötä: ohjaamme mieluummin duodji-myyjän luo kuin myymme jäljitelmän.',
+    1: 'Kyllä. Duodji on saamenkielinen sana perinteiselle käsityölle, ja pyöreä Sámi Duodji -tavaramerkki on aitoustakuu, joka myönnetään saamelaisten tekijöiden perinteisin menetelmin ja materiaalein valmistamille tuotteille. Kun valitset merkillä varustetun tuotteen tai ostat suoraan nimetyltä saamelaiselta käsityöläiseltä tai valtuutetulta myyjältä, tuki menee yhteisölle ja työ on aitoa, ei tehtaassa jäljiteltyä. LaplandGiftsin valikoimassa ei ole yhtään saamelaiskäsityötä. Ohjaamme mieluummin duodji-myyjän luo kuin myymme jäljitelmän.',
     2: 'Osa lähettää, osa ei. Jokaisessa kortissa lukee, mihin maihin kauppa toimittaa. Ruoassa säännöt ovat tiukemmat, esimerkiksi poron kuivalihaa ei saa postittaa Britanniaan, Yhdysvaltoihin eikä Japaniin.',
     5: 'Tilaa ulkomaille viimeistään marraskuussa. Tarkka viimeinen tilauspäivä lukee kaupan omilla sivuilla.',
   },
@@ -652,7 +652,7 @@ const de: ShopCopy = over({
       sub: 'Wir suchen und prüfen die Produkte. Sie kaufen direkt im Shop.',
       steps: [
         { title: 'Geschenk auswählen', description: 'Preis, Material und Größe stehen auf einer Seite.' },
-        { title: 'Lieferland prüfen', description: 'Die Karte zeigt, ob der Shop in Ihr Land liefert.' },
+        { title: 'Lieferland prüfen', description: 'Auf der Produktkarte steht, ob der Shop in Ihr Land liefert.' },
         { title: 'Im Shop kaufen', description: 'Sie bezahlen beim Shop, und er verschickt das Paket. Es gelten seine Liefer-, Rückgabe- und Garantiebedingungen.' },
       ],
     },
@@ -661,7 +661,7 @@ const de: ShopCopy = over({
       sub: '',
       items: [
         { title: 'Wir erhalten eine Provision', description: 'Der Shop zahlt sie an uns.' },
-        { title: 'Wir verkaufen kein samisches Handwerk', description: 'Kaufen Sie es direkt beim Hersteller oder bei autorisierten Händlern, und achten Sie auf das Zeichen Sámi Duodji.' },
+        { title: 'Wir verkaufen kein samisches Handwerk', description: 'Kaufen Sie es direkt in der Werkstatt oder bei autorisierten Händlern, und achten Sie auf das Zeichen Sámi Duodji.' },
       ],
     },
   },
@@ -723,8 +723,8 @@ const de: ShopCopy = over({
     detailsSource: (partner, date) => `Produktdaten: ${partner}, gelesen ${date}`,
   },
   faqAnswerFixes: {
-    1: 'Ja. Duodji ist das samische Wort für traditionelles Handwerk, und die runde Marke „Sámi Duodji“ ist ein Echtheitszeichen, das für Arbeiten samischer Handwerkerinnen und Handwerker mit traditionellen Methoden und Materialien vergeben wird. Wer ein Stück mit diesem Zeichen wählt oder direkt bei einer namentlich genannten samischen Werkstatt oder einem autorisierten Händler kauft, lässt das Geld in der Gemeinschaft und bekommt echte Arbeit statt einer Fabrikimitation. LaplandGifts führt überhaupt kein samisches Handwerk: Wir verweisen lieber auf einen Duodji-Händler, als Ihnen eine Nachahmung zu verkaufen.',
-    2: 'Manche ja, manche nicht. Auf jeder Karte steht, in welche Länder der Shop liefert. Für Lebensmittel gelten strengere Regeln, getrocknetes Rentierfleisch darf zum Beispiel nicht nach Großbritannien, in die USA oder nach Japan geschickt werden.',
+    1: 'Ja. Duodji ist das samische Wort für traditionelles Handwerk, und die runde Marke „Sámi Duodji“ ist ein Echtheitszeichen, das für Arbeiten samischer Handwerkerinnen und Handwerker mit traditionellen Methoden und Materialien vergeben wird. Wer ein Stück mit diesem Zeichen wählt oder direkt bei einer namentlich genannten samischen Werkstatt oder einem autorisierten Händler kauft, lässt das Geld in der Gemeinschaft und bekommt echte Arbeit statt einer Fabrikimitation. LaplandGifts führt überhaupt kein samisches Handwerk. Wir verweisen lieber auf einen Duodji-Händler, als Ihnen eine Nachahmung zu verkaufen.',
+    2: 'Manche ja, manche nicht. Auf jeder Produktkarte steht, in welche Länder der Shop liefert. Für Lebensmittel gelten strengere Regeln, getrocknetes Rentierfleisch darf zum Beispiel nicht nach Großbritannien, in die USA oder nach Japan geschickt werden.',
     5: 'Bestellen Sie für den Versand ins Ausland spätestens im November. Den genauen letzten Bestelltag nennt der Shop auf seiner Seite.',
   },
   experience: {
@@ -817,7 +817,7 @@ const sv: ShopCopy = over({
       sub: 'Vi letar upp och kontrollerar produkterna. Du köper dem direkt i butiken.',
       steps: [
         { title: 'Välj en present', description: 'Du ser pris, material och storlek på samma sida.' },
-        { title: 'Kolla landet', description: 'Kortet visar om butiken skickar till ditt land.' },
+        { title: 'Kolla landet', description: 'Produktkortet visar om butiken skickar till ditt land.' },
         { title: 'Köp i butiken', description: 'Du betalar till butiken, och den skickar paketet. Butikens villkor för leverans, retur och garanti gäller.' },
       ],
     },
@@ -826,7 +826,7 @@ const sv: ShopCopy = over({
       sub: '',
       items: [
         { title: 'Vi får provision på köpet', description: 'Butiken betalar den till oss.' },
-        { title: 'Vi säljer inte samiskt hantverk', description: 'Köp det direkt av tillverkaren eller en auktoriserad säljare och leta efter märket Sámi Duodji.' },
+        { title: 'Vi säljer inte samiskt hantverk', description: 'Köp det direkt av hantverkaren eller en auktoriserad säljare och leta efter märket Sámi Duodji.' },
       ],
     },
   },
@@ -888,8 +888,8 @@ const sv: ShopCopy = over({
     detailsSource: (partner, date) => `Produktuppgifter: ${partner}, avlästa ${date}`,
   },
   faqAnswerFixes: {
-    1: 'Ja. Duodji är det samiska ordet för traditionellt hantverk, och det runda varumärket Sámi Duodji är ett äkthetsmärke som ges till hantverk gjort av samiska hantverkare med traditionella metoder och material. Att välja en vara med märket, eller att köpa direkt av en namngiven samisk hantverkare eller en auktoriserad återförsäljare, håller pengarna kvar i samhället och arbetet äkta i stället för en fabriksimitation. LaplandGifts har inget samiskt hantverk alls i sortimentet: vi hänvisar hellre till en duodji-säljare än säljer dig en efterapning.',
-    2: 'En del gör det, andra inte. På varje kort står vilka länder butiken skickar till. Reglerna för mat är strängare, och torkat renkött får till exempel inte skickas till Storbritannien, USA eller Japan.',
+    1: 'Ja. Duodji är det samiska ordet för traditionellt hantverk, och det runda varumärket Sámi Duodji är ett äkthetsmärke som ges till hantverk gjort av samiska hantverkare med traditionella metoder och material. Att välja en vara med märket, eller att köpa direkt av en namngiven samisk hantverkare eller en auktoriserad återförsäljare, håller pengarna kvar i samhället och arbetet äkta i stället för en fabriksimitation. LaplandGifts har inget samiskt hantverk alls i sortimentet. Vi hänvisar hellre till en duodji-säljare än säljer dig en efterapning.',
+    2: 'En del gör det, andra inte. På varje produktkort står vilka länder butiken skickar till. Reglerna för mat är strängare, och torkat renkött får till exempel inte skickas till Storbritannien, USA eller Japan.',
     5: 'Beställ senast i november om paketet ska utomlands. Den exakta sista beställningsdagen står på butikens egen sida.',
   },
   experience: {
@@ -992,7 +992,7 @@ const fr: ShopCopy = over({
       sub: '',
       items: [
         { title: 'Nous touchons une commission', description: 'C’est la boutique qui nous la verse.' },
-        { title: 'Nous ne vendons pas d’artisanat sámi', description: 'Achetez-le directement au créateur ou chez un vendeur agréé, et cherchez la marque Sámi Duodji.' },
+        { title: 'Nous ne vendons pas d’artisanat sami', description: 'Achetez-le directement à l’artisan ou chez un vendeur agréé, et cherchez la marque Sámi Duodji.' },
       ],
     },
   },
@@ -1054,8 +1054,8 @@ const fr: ShopCopy = over({
     detailsSource: (partner, date) => `Informations produit : ${partner}, relevées le ${date}`,
   },
   faqAnswerFixes: {
-    1: 'Oui. Duodji est le mot sami qui désigne l’artisanat traditionnel, et la marque ronde « Sámi Duodji » est un label d’authenticité accordé aux ouvrages réalisés par des artisans samis selon des méthodes et des matériaux traditionnels. Choisir une pièce qui porte ce label, ou acheter directement auprès d’un artisan sami nommé ou d’un revendeur autorisé, garde l’argent dans la communauté et le travail authentique plutôt qu’imité en usine. LaplandGifts ne propose aucun artisanat sami : nous préférons vous indiquer un vendeur duodji plutôt que vous vendre une copie.',
-    2: 'Certaines oui, d’autres non. Chaque fiche indique les pays livrés. Les règles sont plus strictes pour la nourriture : la viande de renne séchée ne peut pas être envoyée au Royaume-Uni, aux États-Unis ni au Japon.',
+    1: 'Oui. Duodji est le mot sami qui désigne l’artisanat traditionnel, et la marque ronde « Sámi Duodji » est un label d’authenticité accordé aux ouvrages réalisés par des artisans samis selon des méthodes et des matériaux traditionnels. Choisir une pièce qui porte ce label, ou acheter directement auprès d’un artisan sami nommé ou d’un revendeur autorisé, garde l’argent dans la communauté et le travail authentique plutôt qu’imité en usine. LaplandGifts ne propose aucun artisanat sami. Nous préférons vous indiquer un vendeur duodji plutôt que vous vendre une copie.',
+    2: 'Certaines oui, d’autres non. Chaque fiche indique les pays livrés. Les règles sont plus strictes pour la nourriture. La viande de renne séchée, par exemple, ne peut pas être envoyée au Royaume-Uni, aux États-Unis ni au Japon.',
     5: 'Pour une livraison à l’étranger, commandez en novembre au plus tard. La date limite exacte figure sur le site de la boutique.',
   },
   experience: {
@@ -1142,7 +1142,7 @@ const es: ShopCopy = over({
     categoriesH2: 'Qué comprar en Laponia',
     categoriesSub: 'Diseño, ropa, artesanía, dulces, polvos de bayas y experiencias para regalar.',
     featuredH2: 'Regalos y souvenirs de tiendas asociadas',
-    featuredSub: 'Los precios se leen en las páginas de las tiendas.',
+    featuredSub: 'Los precios proceden de las páginas de las propias tiendas.',
     valueProp: {
       h2: 'Cómo comprar un regalo',
       sub: 'Buscamos y comprobamos los productos. Usted los compra directamente en la tienda.',
@@ -1219,8 +1219,8 @@ const es: ShopCopy = over({
     detailsSource: (partner, date) => `Información del producto: ${partner}, leída el ${date}`,
   },
   faqAnswerFixes: {
-    1: 'Sí. Duodji es la palabra sami para la artesanía tradicional, y la marca redonda «Sámi Duodji» es un sello de autenticidad que se concede a las piezas hechas por artesanos samis con métodos y materiales tradicionales. Elegir una pieza con ese sello, o comprar directamente a un artesano sami con nombre propio o a un vendedor autorizado, deja el dinero en la comunidad y mantiene el trabajo auténtico en lugar de una imitación de fábrica. LaplandGifts no vende ninguna artesanía sami: preferimos indicarle un vendedor duodji antes que venderle una copia.',
-    2: 'Algunas sí y otras no. Cada ficha indica a qué países envía la tienda. Con la comida las normas son más estrictas: la carne seca de reno no se puede enviar al Reino Unido, a Estados Unidos ni a Japón.',
+    1: 'Sí. Duodji es la palabra sami para la artesanía tradicional, y la marca redonda «Sámi Duodji» es un sello de autenticidad que se concede a las piezas hechas por artesanos samis con métodos y materiales tradicionales. Elegir una pieza con ese sello, o comprar directamente a un artesano sami con nombre propio o a un vendedor autorizado, deja el dinero en la comunidad y mantiene el trabajo auténtico en lugar de una imitación de fábrica. LaplandGifts no vende ninguna artesanía sami. Preferimos indicarle un vendedor duodji antes que venderle una copia.',
+    2: 'Algunas sí y otras no. Cada ficha indica a qué países envía la tienda. Con la comida las normas son más estrictas. Por ejemplo, la carne seca de reno no se puede enviar al Reino Unido, a Estados Unidos ni a Japón.',
     5: 'Para envíos al extranjero, haga el pedido como muy tarde en noviembre. La fecha límite exacta está en la web de la tienda.',
   },
   experience: {
@@ -1303,17 +1303,17 @@ const it: ShopCopy = over({
   home: {
     heroTitle: 'Regali finlandesi e',
     heroTitleAccent: 'souvenir dalla Lapponia',
-    heroLead: 'Scelga un paese e vedrà solo i regali che vi vengono spediti. Ognuno è venduto e spedito da un negozio finlandese o nordico.',
+    heroLead: 'Scelga un paese e vedrà solo i regali che vengono spediti lì. Ognuno è venduto e spedito da un negozio finlandese o nordico.',
     categoriesH2: 'Cosa comprare in Lapponia',
     categoriesSub: 'Design, abbigliamento, artigianato, dolci, polveri di bacche ed esperienze da regalare.',
     featuredH2: 'Regali e souvenir dai negozi partner',
-    featuredSub: 'I prezzi sono letti sulle pagine dei negozi.',
+    featuredSub: 'I prezzi provengono dalle pagine dei negozi.',
     valueProp: {
       h2: 'Come acquistare un regalo',
       sub: 'Noi cerchiamo e controlliamo i prodotti. Lei li compra direttamente dal negozio.',
       steps: [
         { title: 'Scelga un regalo', description: 'Prezzo, materiali e misure sono in un’unica pagina.' },
-        { title: 'Controlli il paese', description: 'La scheda indica se il negozio spedisce da Lei.' },
+        { title: 'Controlli il paese', description: 'La scheda indica se il negozio spedisce nel Suo paese.' },
         { title: 'Compri dal negozio', description: 'Lei paga il negozio, che spedisce il pacco. Valgono le sue condizioni di consegna, reso e garanzia.' },
       ],
     },
@@ -1384,8 +1384,8 @@ const it: ShopCopy = over({
     detailsSource: (partner, date) => `Informazioni sul prodotto: ${partner}, lette il ${date}`,
   },
   faqAnswerFixes: {
-    1: 'Sì. Duodji è la parola sami per l’artigianato tradizionale, e il marchio rotondo «Sámi Duodji» è un’etichetta di autenticità concessa ai manufatti realizzati da artigiani sami con metodi e materiali tradizionali. Scegliere un pezzo che porta quel marchio, o comprare direttamente da un artigiano sami con nome e cognome o da un rivenditore autorizzato, lascia il denaro nella comunità e mantiene il lavoro autentico invece di un’imitazione industriale. LaplandGifts non vende alcun artigianato sami: preferiamo indicarti un venditore duodji piuttosto che venderti una copia.',
-    2: 'Alcuni sì, altri no. Ogni scheda indica in quali paesi spedisce il negozio. Per gli alimenti le regole sono più severe: la carne di renna essiccata non si può spedire nel Regno Unito, negli Stati Uniti o in Giappone.',
+    1: 'Sì. Duodji è la parola sami per l’artigianato tradizionale, e il marchio rotondo «Sámi Duodji» è un’etichetta di autenticità concessa ai manufatti realizzati da artigiani sami con metodi e materiali tradizionali. Scegliere un pezzo che porta quel marchio, o comprare direttamente da un artigiano sami con nome e cognome o da un rivenditore autorizzato, lascia il denaro nella comunità e mantiene il lavoro autentico invece di un’imitazione industriale. LaplandGifts non vende alcun artigianato sami. Preferiamo indicarLe un venditore duodji piuttosto che venderLe una copia.',
+    2: 'Alcuni sì, altri no. Ogni scheda indica in quali paesi spedisce il negozio. Per gli alimenti le regole sono più severe. Per esempio, la carne di renna essiccata non si può spedire nel Regno Unito, negli Stati Uniti o in Giappone.',
     5: 'Per la consegna all’estero ordini al più tardi a novembre. La data limite esatta è sul sito del negozio.',
   },
   experience: {
@@ -1478,7 +1478,7 @@ const nl: ShopCopy = over({
       sub: 'Wij zoeken en controleren de producten. U koopt ze rechtstreeks bij de winkel.',
       steps: [
         { title: 'Kies een cadeau', description: 'Prijs, materiaal en maat staan op één pagina.' },
-        { title: 'Controleer het land', description: 'Op de kaart staat of de winkel naar uw land verzendt.' },
+        { title: 'Controleer het land', description: 'Op de productkaart staat of de winkel naar uw land verzendt.' },
         { title: 'Koop bij de winkel', description: 'U betaalt de winkel en die verstuurt het pakket. De voorwaarden van de winkel voor levering, retour en garantie gelden.' },
       ],
     },
@@ -1549,8 +1549,8 @@ const nl: ShopCopy = over({
     detailsSource: (partner, date) => `Productgegevens: ${partner}, gelezen op ${date}`,
   },
   faqAnswerFixes: {
-    1: 'Ja. Duodji is het Samische woord voor traditioneel ambacht, en het ronde merk ‘Sámi Duodji’ is een echtheidskeurmerk dat wordt toegekend aan werk van Samische makers volgens traditionele methoden en met traditionele materialen. Kiest u een stuk met dat merk, of koopt u rechtstreeks bij een met naam genoemde Samische maker of een erkende verkoper, dan blijft het geld in de gemeenschap en is het werk echt in plaats van een fabrieksimitatie. LaplandGifts voert helemaal geen Samisch ambacht: we verwijzen u liever naar een duodji-verkoper dan dat we u een namaakstuk verkopen.',
-    2: 'Sommige wel, andere niet. Op elke kaart staat naar welke landen de winkel verzendt. Voor eten zijn de regels strenger: gedroogd rendiervlees mag niet naar het Verenigd Koninkrijk, de VS of Japan worden gestuurd.',
+    1: 'Ja. Duodji is het Samische woord voor traditioneel ambacht, en het ronde merk ‘Sámi Duodji’ is een echtheidskeurmerk dat wordt toegekend aan werk van Samische makers volgens traditionele methoden en met traditionele materialen. Kiest u een stuk met dat merk, of koopt u rechtstreeks bij een met naam genoemde Samische maker of een erkende verkoper, dan blijft het geld in de gemeenschap en is het werk echt in plaats van een fabrieksimitatie. LaplandGifts voert helemaal geen Samisch ambacht. We verwijzen u liever naar een duodji-verkoper dan dat we u een namaakstuk verkopen.',
+    2: 'Sommige wel, andere niet. Op elke productkaart staat naar welke landen de winkel verzendt. Voor eten zijn de regels strenger. Gedroogd rendiervlees mag bijvoorbeeld niet naar het Verenigd Koninkrijk, de VS of Japan worden gestuurd.',
     5: 'Bestel voor bezorging in het buitenland uiterlijk in november. De exacte uiterste besteldatum staat op de site van de winkel.',
   },
   experience: {
@@ -1635,15 +1635,15 @@ const ptBR: ShopCopy = over({
     heroTitleAccent: 'souvenires da Lapônia',
     heroLead: 'Escolha um país e veja só os presentes que são entregues lá. Cada um é vendido e enviado por uma loja finlandesa ou nórdica.',
     categoriesH2: 'O que comprar na Lapônia',
-    categoriesSub: 'Design, roupas, artesanato, doces, pós de frutas e experiências para presentear.',
+    categoriesSub: 'Design, roupas, artesanato, doces, pós de frutas silvestres e experiências para presentear.',
     featuredH2: 'Presentes e souvenires das lojas parceiras',
-    featuredSub: 'Os preços são lidos nas páginas das próprias lojas.',
+    featuredSub: 'Os preços vêm das páginas das próprias lojas.',
     valueProp: {
       h2: 'Como comprar um presente',
       sub: 'Nós procuramos e conferimos os produtos. Você compra direto na loja.',
       steps: [
         { title: 'Escolha um presente', description: 'Preço, materiais e tamanho ficam na mesma página.' },
-        { title: 'Confira o país', description: 'O cartão diz se a loja envia para o seu país.' },
+        { title: 'Confira o país', description: 'A ficha do produto mostra se a loja envia para o seu país.' },
         { title: 'Compre na loja', description: 'Você paga à loja, e ela envia o pacote. Valem as condições de entrega, devolução e garantia dela.' },
       ],
     },
@@ -1714,9 +1714,9 @@ const ptBR: ShopCopy = over({
     detailsSource: (partner, date) => `Informações do produto: ${partner}, lidas em ${date}`,
   },
   faqAnswerFixes: {
-    1: 'Sim. Duodji é a palavra sami para o artesanato tradicional, e a marca redonda «Sámi Duodji» é um selo de autenticidade concedido a peças feitas por artesãos sami com métodos e materiais tradicionais. Escolher uma peça com esse selo, ou comprar direto de um artesão sami identificado pelo nome ou de um vendedor autorizado, mantém o dinheiro na comunidade e o trabalho autêntico em vez de uma imitação de fábrica. A LaplandGifts não vende nenhum artesanato sami: preferimos indicar um vendedor duodji a vender uma cópia.',
-    2: 'Algumas enviam, outras não. Cada cartão diz para quais países a loja envia. Para comida as regras são mais rígidas: a carne seca de rena não pode ser enviada ao Reino Unido, aos EUA nem ao Japão.',
-    5: 'Para entrega no exterior, peça até novembro. A data limite exata está no site da loja.',
+    1: 'Sim. Duodji é a palavra sámi para o artesanato tradicional, e a marca redonda «Sámi Duodji» é um selo de autenticidade concedido a peças feitas por artesãos sámi com métodos e materiais tradicionais. Escolher uma peça com esse selo, ou comprar direto de um artesão sámi identificado pelo nome ou de um vendedor autorizado, mantém o dinheiro na comunidade e o trabalho autêntico em vez de uma imitação de fábrica. A LaplandGifts não vende nenhum artesanato sámi. Preferimos indicar um vendedor duodji a vender uma cópia.',
+    2: 'Algumas enviam, outras não. Cada ficha de produto mostra para quais países a loja envia. Para comida as regras são mais rígidas. Por exemplo, a carne seca de rena não pode ser enviada ao Reino Unido, aos EUA nem ao Japão.',
+    5: 'Para entrega no exterior, faça o pedido no máximo em novembro. A data limite exata está no site da loja.',
   },
   experience: {
     voucherH2: 'Cartões-presente de experiências',
@@ -1808,7 +1808,7 @@ const ja: ShopCopy = over({
       sub: '商品を探して確認するのは私たち、購入はショップで直接。',
       steps: [
         { title: 'ギフトを選ぶ', description: '価格、素材、サイズを1ページで確認できます。' },
-        { title: '配送先を確認する', description: 'お住まいの国へ発送できるかがカードに表示されます。' },
+        { title: '配送先を確認する', description: 'お住まいの国へ発送できるかが商品カードに表示されます。' },
         { title: 'ショップで購入する', description: 'お支払いはショップへ。発送もショップが行い、配送、返品、保証はショップの条件に従います。' },
       ],
     },
@@ -1880,7 +1880,7 @@ const ja: ShopCopy = over({
   },
   faqAnswerFixes: {
     1: 'はい。ドゥオッジ（duodji）はサーミ語で伝統的な手仕事を指す言葉で、丸い「Sámi Duodji」の商標は、サーミの作り手が伝統的な技法と材料でつくった品に与えられる真正性の証です。この商標のある品を選ぶこと、あるいは名前の分かるサーミの作り手や正規販売者から直接買うことで、対価は地域に残り、工場でつくられた模倣品ではなく本物の仕事が手に入ります。LaplandGifts はサーミの手仕事をひとつも扱っていません。似せた品を売るより、ドゥオッジの販売者をご案内したいからです。',
-    2: '発送する店もあれば、しない店もあります。発送先の国は各カードに書かれています。食品の規則はより厳しく、たとえば乾燥トナカイ肉はイギリス、アメリカ、日本へは送れません。',
+    2: '発送する店もあれば、しない店もあります。発送先の国は各商品カードに書かれています。食品の規則はより厳しく、たとえば乾燥トナカイ肉はイギリス、アメリカ、日本へは送れません。',
     5: '海外へ送る場合は、遅くとも11月中にご注文ください。正確な最終注文日は各ショップのサイトに書かれています。',
   },
   experience: {
@@ -1973,7 +1973,7 @@ const zhCN: ShopCopy = over({
       sub: '我们寻找并核对商品，您直接在商店购买。',
       steps: [
         { title: '选择礼物', description: '价格、材质和尺寸都在同一页。' },
-        { title: '查看配送国家', description: '卡片会显示商店是否寄到您的国家。' },
+        { title: '查看配送国家', description: '商品卡片会显示商店是否寄到您的国家。' },
         { title: '在商店购买', description: '您付款给商店，由商店寄出包裹。配送、退货和保修以商店条款为准。' },
       ],
     },
@@ -2044,8 +2044,8 @@ const zhCN: ShopCopy = over({
     detailsSource: (partner, date) => `商品信息：${partner}，于 ${date} 读取`,
   },
   faqAnswerFixes: {
-    1: '是的。Duodji 是萨米语中传统手工艺的说法，圆形的「Sámi Duodji」商标是真品标识，只授予由萨米工匠以传统技法和材料制作的作品。选择带有该标识的作品，或直接向具名的萨米工匠或授权卖家购买，可以让钱留在社区里，买到的是真正的手艺而不是工厂仿制品。LaplandGifts 完全不销售萨米手工艺品：我们宁愿把你指给一位 duodji 卖家，也不卖给你一件仿制品。',
-    2: '有的寄，有的不寄。每张卡片都写明商店寄往哪些国家。食品规定更严格，例如驯鹿肉干不能寄往英国、美国和日本。',
+    1: '是的。Duodji 是萨米语中传统手工艺的说法，圆形的「Sámi Duodji」商标是真品标识，只授予由萨米工匠以传统技法和材料制作的作品。选择带有该标识的作品，或直接向具名的萨米工匠或授权卖家购买，可以让钱留在社区里，买到的是真正的手艺而不是工厂仿制品。LaplandGifts 完全不销售萨米手工艺品。我们宁愿为您推荐 duodji 卖家，也不卖给您仿制品。',
+    2: '有的寄，有的不寄。每张商品卡片都写明商店寄往哪些国家。食品规定更严格，例如驯鹿肉干不能寄往英国、美国和日本。',
     5: '寄往海外请最晚在 11 月下单。准确的截止日期见商店自己的网站。',
   },
   experience: {
@@ -2138,7 +2138,7 @@ const ko: ShopCopy = over({
       sub: '저희는 상품을 찾아 확인하고, 구매는 상점에서 직접 하시면 됩니다.',
       steps: [
         { title: '선물 고르기', description: '가격, 소재, 크기를 한 페이지에서 볼 수 있습니다.' },
-        { title: '배송 국가 확인하기', description: '카드에 그 상점이 거주 국가로 배송하는지 나와 있습니다.' },
+        { title: '배송 국가 확인하기', description: '상품 카드에 그 상점이 거주 국가로 배송하는지 나와 있습니다.' },
         { title: '상점에서 구매하기', description: '결제는 상점에 하고, 상점이 소포를 보냅니다. 배송, 반품, 보증은 상점의 조건을 따릅니다.' },
       ],
     },
@@ -2210,7 +2210,7 @@ const ko: ShopCopy = over({
   },
   faqAnswerFixes: {
     1: '그렇습니다. 두오지(duodji)는 전통 수공예를 뜻하는 사미어이며, 둥근 「Sámi Duodji」 상표는 사미 장인이 전통적인 방식과 재료로 만든 물건에만 주어지는 진품 표시입니다. 이 표시가 있는 물건을 고르거나 이름이 알려진 사미 장인 또는 공인 판매처에서 직접 사면, 돈은 그 공동체에 남고 공장에서 흉내 낸 물건이 아니라 진짜 작업물을 얻게 됩니다. LaplandGifts는 사미 수공예를 하나도 취급하지 않습니다. 모조품을 파느니 두오지 판매처를 알려드리는 편이 낫다고 보기 때문입니다.',
-    2: '보내는 곳도 있고 아닌 곳도 있습니다. 카드마다 배송 국가가 적혀 있습니다. 식품 규정은 더 엄격해서, 말린 순록 고기는 영국, 미국, 일본으로 보낼 수 없습니다.',
+    2: '보내는 곳도 있고 아닌 곳도 있습니다. 상품 카드마다 배송 국가가 적혀 있습니다. 식품 규정은 더 엄격해서, 말린 순록 고기는 영국, 미국, 일본으로 보낼 수 없습니다.',
     5: '해외 배송은 늦어도 11월에는 주문하세요. 정확한 마감일은 상점 사이트에 나와 있습니다.',
   },
   experience: {

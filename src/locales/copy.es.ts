@@ -103,9 +103,9 @@ const es: ChromeCopy = {
     guides: [
       {
         title: 'El oficio secreto',
-        subtitle: 'Una guía de iniciado a la auténtica artesanía de Laponia',
-        description: 'Cómo reconocer un cuchillo puukko y una taza kuksa hechos a mano, y qué significa duodji.',
-        topics: ['Cuchillos puukko', 'Copas kuksa', 'Sami duodji', 'Bayas silvestres', 'Reglas del comprador'],
+        subtitle: 'Una guía para conocer la auténtica artesanía de Laponia',
+        description: 'Cómo reconocer un cuchillo puukko y una taza kuksa hechos a mano, y qué significa el duodji sami.',
+        topics: ['Cuchillos puukko', 'Tazas kuksa', 'Duodji sami', 'Bayas silvestres', 'Reglas del comprador'],
         pages: 9,
       },
       {
@@ -154,11 +154,11 @@ const es: ChromeCopy = {
       },
       {
         q: '¿Puedo comprar artesanía sami de forma ética y qué es la marca Sámi Duodji?',
-        a: 'Sí. Duodji es la palabra sami para la artesanía tradicional, y la marca redonda «Sámi Duodji» es un sello de autenticidad que se concede a las piezas hechas por artesanos samis con métodos y materiales tradicionales. Elegir una pieza con ese sello, o comprar directamente a un artesano sami con nombre propio o a un vendedor autorizado, deja el dinero en la comunidad y mantiene el trabajo auténtico en lugar de una imitación de fábrica. LaplandGifts no vende ninguna artesanía sami: preferimos indicarle un vendedor duodji antes que venderle una copia.',
+        a: 'Sí. Duodji es la palabra sami para la artesanía tradicional, y la marca redonda «Sámi Duodji» es un sello de autenticidad que se concede a las piezas hechas por artesanos samis con métodos y materiales tradicionales. Elegir una pieza con ese sello, o comprar directamente a un artesano sami con nombre propio o a un vendedor autorizado, deja el dinero en la comunidad y mantiene el trabajo auténtico en lugar de una imitación de fábrica. LaplandGifts no vende ninguna artesanía sami. Preferimos indicarle un vendedor duodji antes que venderle una copia.',
       },
       {
         q: '¿Las tiendas de Laponia envían regalos al extranjero?',
-        a: 'Algunas sí y otras no. Cada ficha indica a qué países envía la tienda. Con la comida las normas son más estrictas: la carne seca de reno no se puede enviar al Reino Unido, a Estados Unidos ni a Japón.',
+        a: 'Algunas sí y otras no. Cada ficha indica a qué países envía la tienda. Con la comida las normas son más estrictas. Por ejemplo, la carne seca de reno no se puede enviar al Reino Unido, a Estados Unidos ni a Japón.',
       },
       {
         q: '¿Qué llevarse a casa desde Rovaniemi?',

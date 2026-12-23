@@ -18,7 +18,7 @@ export const FINLAND_FAN_COPY: Record<Lang, { lead: string }> = {
   it: { lead: 'Blu e bianco per le sere delle partite o per chi ama la Finlandia. Tutto arriva da Suomikauppa, che spedisce anche all’estero.' },
   'pt-BR': { lead: 'Azul e branco para a noite de jogo ou para quem ama a Finlândia. Tudo vem da Suomikauppa, que também envia para o exterior.' },
   nl: { lead: 'Blauw-wit voor de wedstrijdavond of voor een vriend die van Finland houdt. Alles komt van Suomikauppa, dat ook naar het buitenland verzendt.' },
-  ja: { lead: '試合観戦の夜にも、フィンランド好きの方への贈り物にも。商品はすべてSuomikauppaの取り扱いで、海外にも発送しています。' },
-  ko: { lead: '경기가 있는 밤에도, 핀란드를 좋아하는 친구에게도. 모든 상품은 Suomikauppa에서 판매하며 해외로도 배송합니다.' },
-  'zh-CN': { lead: '为比赛之夜，或送给喜爱芬兰的朋友。所有商品均来自 Suomikauppa，该店也寄往海外。' },
+  ja: { lead: '青と白のアイテムは、試合観戦の夜にも、フィンランド好きの方への贈り物にもぴったりです。商品はすべてSuomikauppaの取り扱いで、海外にも発送しています。' },
+  ko: { lead: '파란색과 흰색 아이템은 경기가 있는 밤에도, 핀란드를 좋아하는 친구에게 주는 선물로도 좋습니다. 모든 상품은 Suomikauppa에서 판매하며 해외로도 배송합니다.' },
+  'zh-CN': { lead: '蓝白色的单品，适合看比赛的夜晚，也适合送给喜爱芬兰的朋友。所有商品均来自 Suomikauppa，该店也寄往海外。' },
 }

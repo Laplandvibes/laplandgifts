@@ -103,9 +103,9 @@ const ptBR: ChromeCopy = {
     guides: [
       {
         title: 'O ofício secreto',
-        subtitle: 'Um guia interno da autêntica artesania da Lapônia',
-        description: 'Como reconhecer uma faca puukko e uma caneca kuksa feitas à mão, e o que significa duodji.',
-        topics: ['Facas puukko', 'Kuksas', 'Sámi duodji', 'Frutas silvestres', 'Regras do comprador'],
+        subtitle: 'Um guia para conhecer o autêntico artesanato da Lapônia',
+        description: 'Como reconhecer uma faca puukko e uma caneca kuksa feitas à mão, e o que significa o duodji sámi.',
+        topics: ['Facas puukko', 'Kuksas', 'Duodji sámi', 'Frutas silvestres', 'Regras do comprador'],
         pages: 9,
       },
       {
@@ -154,11 +154,11 @@ const ptBR: ChromeCopy = {
       },
       {
         q: 'Posso comprar artesanato sámi de forma ética e o que é o selo Sámi Duodji?',
-        a: 'Sim. Duodji é a palavra sami para o artesanato tradicional, e a marca redonda «Sámi Duodji» é um selo de autenticidade concedido a peças feitas por artesãos sami com métodos e materiais tradicionais. Escolher uma peça com esse selo, ou comprar direto de um artesão sami identificado pelo nome ou de um vendedor autorizado, mantém o dinheiro na comunidade e o trabalho autêntico em vez de uma imitação de fábrica. A LaplandGifts não vende nenhum artesanato sami: preferimos indicar um vendedor duodji a vender uma cópia.',
+        a: 'Sim. Duodji é a palavra sámi para o artesanato tradicional, e a marca redonda «Sámi Duodji» é um selo de autenticidade concedido a peças feitas por artesãos sámi com métodos e materiais tradicionais. Escolher uma peça com esse selo, ou comprar direto de um artesão sámi identificado pelo nome ou de um vendedor autorizado, mantém o dinheiro na comunidade e o trabalho autêntico em vez de uma imitação de fábrica. A LaplandGifts não vende nenhum artesanato sámi. Preferimos indicar um vendedor duodji a vender uma cópia.',
       },
       {
         q: 'As lojas da Lapônia enviam presentes para o exterior?',
-        a: 'Algumas enviam, outras não. Cada cartão diz para quais países a loja envia. Para comida as regras são mais rígidas: a carne seca de rena não pode ser enviada ao Reino Unido, aos EUA nem ao Japão.',
+        a: 'Algumas enviam, outras não. Cada ficha de produto mostra para quais países a loja envia. Para comida as regras são mais rígidas. Por exemplo, a carne seca de rena não pode ser enviada ao Reino Unido, aos EUA nem ao Japão.',
       },
       {
         q: 'O que levar para casa de Rovaniemi?',
@@ -170,7 +170,7 @@ const ptBR: ChromeCopy = {
       },
       {
         q: 'Com quanta antecedência devo pedir presentes de Natal da Lapônia?',
-        a: 'Para entrega no exterior, peça até novembro. A data limite exata está no site da loja.',
+        a: 'Para entrega no exterior, faça o pedido no máximo em novembro. A data limite exata está no site da loja.',
       },
     ],
   },

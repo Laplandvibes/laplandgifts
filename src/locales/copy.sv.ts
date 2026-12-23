@@ -104,7 +104,7 @@ const sv: ChromeCopy = {
       {
         title: 'Det hemliga hantverket',
         subtitle: 'En insiderguide till äkta lappländskt hantverk',
-        description: 'Så känner du igen en handgjord puukkokniv och en kuksa, och vad samisk duodji betyder.',
+        description: 'Så känner du igen en handgjord puukkokniv och en kuksa och får veta vad samisk duodji betyder.',
         topics: ['Puukkoknivar', 'Kuksakoppar', 'Sámi duodji', 'Vilda bär', 'Köpregler'],
         pages: 9,
       },
@@ -154,11 +154,11 @@ const sv: ChromeCopy = {
       },
       {
         q: 'Kan jag köpa samiskt hantverk etiskt, och vad är märket Sámi Duodji?',
-        a: 'Ja. Duodji är det samiska ordet för traditionellt hantverk, och det runda varumärket Sámi Duodji är ett äkthetsmärke som ges till hantverk gjort av samiska hantverkare med traditionella metoder och material. Att välja en vara med märket, eller att köpa direkt av en namngiven samisk hantverkare eller en auktoriserad återförsäljare, håller pengarna kvar i samhället och arbetet äkta i stället för en fabriksimitation. LaplandGifts har inget samiskt hantverk alls i sortimentet: vi hänvisar hellre till en duodji-säljare än säljer dig en efterapning.',
+        a: 'Ja. Duodji är det samiska ordet för traditionellt hantverk, och det runda varumärket Sámi Duodji är ett äkthetsmärke som ges till hantverk gjort av samiska hantverkare med traditionella metoder och material. Att välja en vara med märket, eller att köpa direkt av en namngiven samisk hantverkare eller en auktoriserad återförsäljare, håller pengarna kvar i samhället och arbetet äkta i stället för en fabriksimitation. LaplandGifts har inget samiskt hantverk alls i sortimentet. Vi hänvisar hellre till en duodji-säljare än säljer dig en efterapning.',
       },
       {
         q: 'Skickar butiker i Lappland presenter utomlands?',
-        a: 'En del gör det, andra inte. På varje kort står vilka länder butiken skickar till. Reglerna för mat är strängare, och torkat renkött får till exempel inte skickas till Storbritannien, USA eller Japan.',
+        a: 'En del gör det, andra inte. På varje produktkort står vilka länder butiken skickar till. Reglerna för mat är strängare, och torkat renkött får till exempel inte skickas till Storbritannien, USA eller Japan.',
       },
       {
         q: 'Vad ska jag ta med hem från Rovaniemi?',

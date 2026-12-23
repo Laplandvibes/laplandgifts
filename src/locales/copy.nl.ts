@@ -103,9 +103,9 @@ const nl: ChromeCopy = {
     guides: [
       {
         title: 'Het geheime ambacht',
-        subtitle: 'Een insidergids voor authentiek Laplands vakmanschap',
-        description: 'Zo herkent u een handgemaakt puukko-mes en een kuksa, en wat Samisch duodji betekent.',
-        topics: ['Puukko-messen', 'Kuksa-bekers', 'Sami duodji', 'Wilde bessen', 'Kopersregels'],
+        subtitle: 'Een gids over echt ambacht uit Lapland',
+        description: 'Zo herkent u een handgemaakt puukko-mes en een kuksa en leest u wat Samisch duodji betekent.',
+        topics: ['Puukko-messen', 'Kuksa-bekers', 'Samisch duodji', 'Wilde bessen', 'Kopersregels'],
         pages: 9,
       },
       {
@@ -154,11 +154,11 @@ const nl: ChromeCopy = {
       },
       {
         q: 'Kan ik Sami-ambacht ethisch kopen, en wat is het Sámi Duodji-keurmerk?',
-        a: 'Ja. Duodji is het Samische woord voor traditioneel ambacht, en het ronde merk ‘Sámi Duodji’ is een echtheidskeurmerk dat wordt toegekend aan werk van Samische makers volgens traditionele methoden en met traditionele materialen. Kiest u een stuk met dat merk, of koopt u rechtstreeks bij een met naam genoemde Samische maker of een erkende verkoper, dan blijft het geld in de gemeenschap en is het werk echt in plaats van een fabrieksimitatie. LaplandGifts voert helemaal geen Samisch ambacht: we verwijzen u liever naar een duodji-verkoper dan dat we u een namaakstuk verkopen.',
+        a: 'Ja. Duodji is het Samische woord voor traditioneel ambacht, en het ronde merk ‘Sámi Duodji’ is een echtheidskeurmerk dat wordt toegekend aan werk van Samische makers volgens traditionele methoden en met traditionele materialen. Kiest u een stuk met dat merk, of koopt u rechtstreeks bij een met naam genoemde Samische maker of een erkende verkoper, dan blijft het geld in de gemeenschap en is het werk echt in plaats van een fabrieksimitatie. LaplandGifts voert helemaal geen Samisch ambacht. We verwijzen u liever naar een duodji-verkoper dan dat we u een namaakstuk verkopen.',
       },
       {
         q: 'Versturen winkels in Lapland cadeaus naar het buitenland?',
-        a: 'Sommige wel, andere niet. Op elke kaart staat naar welke landen de winkel verzendt. Voor eten zijn de regels strenger: gedroogd rendiervlees mag niet naar het Verenigd Koninkrijk, de VS of Japan worden gestuurd.',
+        a: 'Sommige wel, andere niet. Op elke productkaart staat naar welke landen de winkel verzendt. Voor eten zijn de regels strenger. Gedroogd rendiervlees mag bijvoorbeeld niet naar het Verenigd Koninkrijk, de VS of Japan worden gestuurd.',
       },
       {
         q: 'Wat neemt u mee naar huis vanuit Rovaniemi?',
