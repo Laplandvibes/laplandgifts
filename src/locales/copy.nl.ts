@@ -9,10 +9,10 @@ const nl: ChromeCopy = {
   },
   hero: {
     kicker: 'Vanuit het hart van Fins Lapland',
-    badge: 'Winkel opent binnenkort',
+    badge: '',
     title: 'Geef een stukje',
     titleAccent: 'Arctis',
-    lead: 'Binnenkort bestelt u authentieke cadeaus uit Lapland tijdens uw vakantie en staan ze thuis op u te wachten voordat u terug bent. Handgemaakte schatten, eigen merk-artikelen en arctische ervaringen, rechtstreeks vanuit Fins Lapland. De eerste collectie wordt nu samengesteld.',
+    lead: 'Fins design en handwerk, snoep en bessenpoeder, tot aan uw voordeur bezorgd. Elk product wordt verkocht en verstuurd door een Finse of Noordse winkel.',
     ctaExplore: 'Bekijk cadeaus',
     ctaGuide: 'Cadeaugids',
   },
@@ -154,11 +154,11 @@ const nl: ChromeCopy = {
       },
       {
         q: 'Kan ik Sami-ambacht ethisch kopen, en wat is het Sámi Duodji-keurmerk?',
-        a: 'Ja. Duodji is het Samische woord voor traditioneel ambacht, en het ronde ‘Sámi Duodji’-handelsmerk is een echtheidskeurmerk dat wordt toegekend aan werk dat door Sami-makers met traditionele methoden en materialen is vervaardigd. Kiest u een artikel met dat keurmerk of koopt u rechtstreeks bij een met naam genoemde Sami-ambachtsman of een erkende verkoper, dan steunt het geld de gemeenschap en is het stuk echt, geen fabrieksimitatie van Sami-ontwerpen. Wij betrekken Sami-ambacht alleen via erkende verkopers.',
+        a: 'Ja. Duodji is het Samische woord voor traditioneel ambacht, en het ronde merk ‘Sámi Duodji’ is een echtheidskeurmerk dat wordt toegekend aan werk van Samische makers volgens traditionele methoden en met traditionele materialen. Kiest u een stuk met dat merk, of koopt u rechtstreeks bij een met naam genoemde Samische maker of een erkende verkoper, dan blijft het geld in de gemeenschap en is het werk echt in plaats van een fabrieksimitatie. LaplandGifts voert helemaal geen Samisch ambacht: we verwijzen u liever naar een duodji-verkoper dan dat we u een namaakstuk verkopen.',
       },
       {
         q: 'Versturen winkels in Lapland cadeaus naar het buitenland?',
-        a: 'Veel winkels doen dat. Onze eigen #LaplandVibes-artikelen (winkel opent binnenkort) zullen print-on-demand zijn en wereldwijd worden verzonden vanuit EU-productiepartners. Ambachtelijke stukken worden vanuit Finland verzonden; levertijd en kosten hangen af van uw land en de vervoerder. Het praktische voordeel van online bestellen tijdens uw reis is dat u geen breekbare spullen in uw bagage hoeft te proppen, ze reizen apart en staan thuis op u te wachten.',
+        a: 'Veel winkels doen dat, en daar draait deze site op: elk product hier wordt verkocht en verstuurd door de Finse of Noordse winkel die het maakt of op voorraad heeft, nooit door ons. Elke kaart noemt het bezorggebied van die winkel en de landen die eraf vallen, en bij levensmiddelen zijn de regels strenger: gedroogd rendiervlees reist binnen de Europese Unie, maar niet naar het Verenigd Koninkrijk, de Verenigde Staten of Japan. Online bestellen tijdens de reis betekent dat breekbare dingen apart reizen in plaats van in uw koffer. Onze eigen #LaplandVibes-merch is nog niet te koop.',
       },
       {
         q: 'Wat neemt u mee naar huis vanuit Rovaniemi?',

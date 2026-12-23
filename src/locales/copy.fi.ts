@@ -9,10 +9,10 @@ const fi: ChromeCopy = {
   },
   hero: {
     kicker: 'Suomen Lapin sydämestä',
-    badge: 'Kauppa avataan pian',
+    badge: '',
     title: 'Lahjoita pala',
     titleAccent: 'Arktista',
-    lead: 'Pian tilaat aidot Lapin lahjat jo lomalla, ja ne odottavat kotona ennen kuin itse ehdit perille. Käsintehtyjä aarteita, omaa mallistoa ja arktisia elämyksiä suoraan Suomen Lapista. Ensimmäistä mallistoa valikoidaan parhaillaan.',
+    lead: 'Suomalaista designia ja käsitöitä, herkkuja ja marjajauheita suoraan kotiovellesi. Jokaisen tuotteen myy ja lähettää suomalainen tai pohjoismainen kauppa.',
     ctaExplore: 'Tutustu lahjoihin',
     ctaGuide: 'Lahjaopas',
   },
@@ -154,11 +154,11 @@ const fi: ChromeCopy = {
       },
       {
         q: 'Voinko ostaa saamelaista käsityötä eettisesti, ja mikä on Sámi Duodji -merkki?',
-        a: 'Kyllä. Duodji on saamenkielinen sana perinteiselle käsityölle, ja pyöreä Sámi Duodji -tavaramerkki on aitoustakuu: se myönnetään saamelaisten tekijöiden perinteisin menetelmin ja materiaalein valmistamille tuotteille. Kun valitset merkillä varustetun tuotteen, tai ostat suoraan nimetyltä saamelaiselta käsityöläiseltä tai valtuutetulta myyjältä, tuki menee yhteisölle ja työ on aitoa, ei tehtaassa jäljiteltyä. Me hankimme saamelaiskäsityöt vain valtuutetuilta myyjiltä.',
+        a: 'Kyllä. Duodji on saamenkielinen sana perinteiselle käsityölle, ja pyöreä Sámi Duodji -tavaramerkki on aitoustakuu: se myönnetään saamelaisten tekijöiden perinteisin menetelmin ja materiaalein valmistamille tuotteille. Kun valitset merkillä varustetun tuotteen tai ostat suoraan nimetyltä saamelaiselta käsityöläiseltä tai valtuutetulta myyjältä, tuki menee yhteisölle ja työ on aitoa, ei tehtaassa jäljiteltyä. LaplandGiftsin valikoimassa ei ole yhtään saamelaiskäsityötä: ohjaamme mieluummin duodji-myyjän luo kuin myymme jäljitelmän.',
       },
       {
         q: 'Lähettävätkö Lapin kaupat lahjoja ulkomaille?',
-        a: 'Monet lähettävät. Oma #LaplandVibes-mallistomme (kauppa avautuu pian) tulee olemaan print-on-demand ja lähtee maailmanlaajuisesti EU:n painopartnereilta. Käsityötuotteet lähetetään Suomesta; toimitusaika ja -hinta riippuvat maasta ja kuljetusliikkeestä. Verkkotilauksen etu matkan aikana on se, ettei hauraita esineitä tarvitse ahtaa matkalaukkuun, ne matkaavat erikseen ja odottavat kotona.',
+        a: 'Moni lähettää, ja koko tämä sivusto perustuu siihen: jokaisen tuotteen myy ja postittaa se suomalainen tai pohjoismainen kauppa, joka sen tekee tai varastoi, emme me. Kortti kertoo kaupan toimitusalueen ja ne maat, jotka jäävät ulkopuolelle. Elintarvikkeissa säännöt ovat tiukemmat: poron kuivaliha kulkee EU:n sisällä mutta ei Britanniaan, Yhdysvaltoihin eikä Japaniin. Matkan aikana tilaamisen etu on se, että hauraat esineet matkaavat erikseen eivätkä matkalaukussa. Oma #LaplandVibes-painomallistomme ei ole vielä myynnissä.',
       },
       {
         q: 'Mitä kannattaa tuoda kotiin Rovaniemeltä?',
