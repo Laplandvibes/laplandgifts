@@ -68,7 +68,7 @@ export function sidoNimet(text: string): string {
 
 /** "180 g" ja "EU 36-42" eivät katkea luvun ja yksikön tai lukujen välistä. */
 function sidoLuvut(text: string): string {
-  return text.replace(/(\d) (?=(?:g|kg|mg|ml|cl|dl|l|cm|mm|m|kpl|x|×|€|%)(?![\p{L}\d]))/gu, `$1${NBSP}`).replace(/([x×]) (?=\d)/gu, `$1${NBSP}`).replace(/(\d)-(?=\d)/g, `$1-${WJ}`)
+  return text.replace(/(\d) (?=(?:g|kg|mg|ml|cl|dl|l|cm|mm|m|kpl|x|×|€|%)(?![\p{L}\d]))/gu, `$1${NBSP}`).replace(/([x×]) (?=\d)/gu, `$1${NBSP}`).replace(/(\d)-(?=\d)/g, `$1-${WJ}`).replace(/(^|\s)(EU|UK|US) (?=\d)/g, `$1$2${NBSP}`)
 }
 
 /** Kuvausteksti ja tuotetiedot näytölle: merkki ja tuote, luku ja yksikkö samalla rivillä. */

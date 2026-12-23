@@ -26,7 +26,7 @@ describe('sidoNimet: merkki ja tuote samalla rivillä (sääntö 116)', () => {
 
   it('näkyvä teksti ei muutu eikä numeroväliin kosketa', () => {
     for (const s of ['Hattivatit Celebration -aktiivisukat, naisten', 'Karl Fazer -suklaakonvehdit, Villasukkatehdas', 'EU 36 - 42']) expect(nakyva(naytolle(s))).toBe(s)
-    expect(sidoNimet('EU 36-42')).toBe(`EU 36-${WJ}42`)
+    expect(sidoNimet('EU 36-42')).toBe(`EU${NB}36-${WJ}42`)
   })
 
   it('yksikään rivi ei voi alkaa viivalla, ja sidottu osa on enintään 34 merkkiä', () => {
