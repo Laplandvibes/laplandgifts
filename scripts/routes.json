@@ -522,7 +522,7 @@
   {
     "path": "/luxury",
     "fallbackTitle": "Lapland luxury",
-    "fallbackDescription": "Lapland's most expensive gifts on one page, 11 items from €80 to €1,490. Each price is read from the partner shop and dated. The delivery area is on every card.",
+    "fallbackDescription": "Lapland's most expensive gifts on one page, 11 items from €120 to €1,490. Every price is read from the partner shop on the date shown. Delivery areas are shown.",
     "fallbackTitleByLang": {
       "en": "Lapland luxury",
       "fi": "Lapin luxus",
@@ -538,18 +538,18 @@
       "sv": "Lyx från Lappland"
     },
     "fallbackDescriptionByLang": {
-      "en": "Lapland's most expensive gifts on one page, 11 items from €80 to €1,490. Each price is read from the partner shop and dated. The delivery area is on every card.",
-      "fi": "Lapin kalleimmat lahjat yhdellä sivulla, 11 tuotetta, hinnat 80 €–1 490 €. Ensin elämykset eli kullanhuuhdonta Inarissa, yö lasi-iglussa ja aamu porojen kanssa.",
-      "de": "Lapplands teuerste Geschenke auf einer Seite, 11 Produkte von 80 € bis 1.490 €. Jeder Preis stammt aus dem Partnershop und ist datiert. Liefergebiete angegeben.",
-      "ja": "ラップランドで最も高価なギフトを1ページに集めました。全11点、€80〜€1,490です。まずはイナリでの砂金採り、グラスイグルーでの一夜、トナカイと過ごす朝といった体験。続いて、Kalevalaのジュエリーと、何十年も同じ作り方で作られてきた4つの定番。価格はパートナーショップのものです。配送エリアを表示しています。",
-      "es": "Los regalos más caros de Laponia en una sola página, 11 productos de 80 € a 1490 €. Cada precio se consulta en la tienda asociada en la fecha indicada.",
-      "pt-BR": "Os presentes mais caros da Lapônia em uma só página, 11 produtos de € 80 a € 1.490. Todos os preços são consultados na loja parceira na data indicada.",
-      "zh-CN": "拉普兰最贵的礼物集中在这一页，共 11 件，价格 €80–€1,490。先是体验，有在伊纳里淘金、玻璃冰屋的一夜和与驯鹿共度的早晨。然后是 Kalevala 珠宝和四件几十年来做法不变的经典之作。价格以合作商店为准。每件商品的价格均取自合作商店，并注明读取日期。每张卡片上都标注了配送区域。",
-      "ko": "라플란드에서 가장 비싼 선물을 한 페이지에 모았습니다. 모두 11개, 가격은 €80–€1,490입니다. 먼저 이나리 사금 채취, 유리 이글루에서의 하룻밤, 순록과 함께하는 아침 같은 체험이 나옵니다. 모든 가격은 표시된 날짜에 제휴 상점에서 확인한 것입니다. 배송 지역이 표시됩니다.",
-      "fr": "Les cadeaux les plus chers de Laponie sur une seule page, 11 produits de 80 € à 1 490 €. Chaque prix est relevé auprès de la boutique partenaire et daté.",
-      "it": "I regali più costosi della Lapponia in una sola pagina, 11 prodotti da 80 € a 1490 €. Ogni prezzo è rilevato dal negozio partner ed è datato. Aree di consegna.",
-      "nl": "De duurste cadeaus van Lapland op één pagina, 11 producten van € 80 tot € 1.490. Elke prijs is overgenomen van de partnerwinkel. Bezorggebieden staan vermeld.",
-      "sv": "Lapplands dyraste presenter på en sida, 11 produkter från 80 € till 1 490 €. Varje pris är hämtat från partnerbutiken det datum som visas. Leveransområde anges."
+      "en": "Lapland's most expensive gifts on one page, 11 items from €120 to €1,490. Every price is read from the partner shop on the date shown. Delivery areas are shown.",
+      "fi": "Lapin kalleimmat lahjat yhdellä sivulla, 11 tuotetta, hinnat 120 €–1 490 €. Jokainen hinta on luettu kumppanin kaupasta. Toimitusalue näkyy jokaisessa kortissa.",
+      "de": "Lapplands teuerste Geschenke auf einer Seite, 11 Produkte von 120 € bis 1.490 €. Jeder Preis stammt aus dem Partnershop. Das Liefergebiet steht auf jeder Karte.",
+      "ja": "ラップランドで最も高価なギフトを1ページに集めました。全11点、€120〜€1,490です。まずはイナリでの砂金採り、グラスイグルーでの一夜、トナカイと過ごす朝といった体験。続いて、Kalevalaのジュエリーと、何十年も同じ作り方で作られてきた4つの定番。価格はパートナーショップのものです。価格はショップから取得。",
+      "es": "Los regalos más caros de Laponia en una sola página, 11 productos de 120 € a 1490 €. Cada precio se consulta en la tienda asociada en la fecha indicada.",
+      "pt-BR": "Os presentes mais caros da Lapônia em uma só página, 11 produtos de € 120 a € 1.490. Todos os preços são consultados na loja parceira na data indicada.",
+      "zh-CN": "拉普兰最贵的礼物集中在这一页，共 11 件，价格 €120–€1,490。先是体验，有在伊纳里淘金、玻璃冰屋的一夜和与驯鹿共度的早晨。然后是 Kalevala 珠宝和四件几十年来做法不变的经典之作。价格以合作商店为准。每件商品的价格均取自合作商店，并注明读取日期。每张卡片上都标注了配送区域。",
+      "ko": "라플란드에서 가장 비싼 선물을 한 페이지에 모았습니다. 모두 11개, 가격은 €120–€1,490입니다. 먼저 이나리 사금 채취, 유리 이글루에서의 하룻밤, 순록과 함께하는 아침 같은 체험이 나옵니다. 모든 가격은 표시된 날짜에 제휴 상점에서 확인한 것입니다. 배송 지역이 표시됩니다.",
+      "fr": "Les cadeaux les plus chers de Laponie sur une seule page, 11 produits de 120 € à 1 490 €. Chaque prix est relevé auprès de la boutique partenaire et daté.",
+      "it": "I regali più costosi della Lapponia in una sola pagina, 11 prodotti da 120 € a 1490 €. Ogni prezzo è rilevato dal negozio partner nella data indicata.",
+      "nl": "De duurste cadeaus van Lapland op één pagina, 11 producten van € 120 tot € 1.490. Elke prijs is op de vermelde datum overgenomen van de partnerwinkel.",
+      "sv": "Lapplands dyraste presenter på en sida, 11 produkter från 120 € till 1 490 €. Varje pris hämtas från partnerbutiken och dateras. Leveransområde på varje kort."
     }
   },
   {
