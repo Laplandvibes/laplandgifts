@@ -436,16 +436,16 @@ h1 > span, h2 > span, h3 > span, h4 > span, button > span, summary > span {
 }
 /* LV-NAV-SANAMERKKI:loppu */
 
-/* Tuotenimi (components/shop/Tuotenimi.tsx, sääntö 116): merkki ja tuote samalla rivillä, kun ne mahtuvat. Viiva on
-   tuotteen edessä, ja kun tuote alkaa uuden rivin, viiva jää säiliön vasemman reunan ulkopuolelle ja leikkautuu. */
+/* Tuotenimi (components/shop/Tuotenimi.tsx, sääntö 116): merkki ja tuote samalla rivillä, kun ne mahtuvat. Sanaväli on
+   sanan vasemmassa reunassa, ja säiliö on sen verran vasemmalla. Viiva on tuotteen edessä: rivin alussa se leikkautuu. */
 .lv-nimi {
-  --lv-nimi-vali: 0.72em;
+  --lv-vali: 0.26em;
   display: flex;
   flex-wrap: wrap;
-  margin-left: calc(-1 * var(--lv-nimi-vali));
-  clip-path: inset(-0.3em 0 -0.3em var(--lv-nimi-vali));
+  margin-left: calc(-1 * var(--lv-vali));
+  clip-path: inset(-0.3em 0 -0.3em var(--lv-vali));
 }
-.lv-nimi[data-tiivis] { --lv-nimi-vali: 0.48em; }
-.lv-nimi > span { position: relative; min-width: 0; padding-left: var(--lv-nimi-vali); }
-.lv-nimi-viiva { position: absolute; left: 0.22em; }
-.lv-nimi[data-tiivis] .lv-nimi-viiva { left: 0; }
+.lv-nimi > span { position: relative; min-width: 0; max-width: 100%; padding-left: var(--lv-vali); }
+.lv-nimi > [data-ennen-viivaa="vali"] { padding-right: 0.5em; }
+.lv-nimi > [data-ennen-viivaa="kiinni"] { padding-right: 0.22em; }
+.lv-nimi-viiva { position: absolute; right: 100%; margin-right: calc(-1 * var(--lv-vali) + 0.02em); }

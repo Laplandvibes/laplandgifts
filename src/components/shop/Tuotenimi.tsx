@@ -15,23 +15,33 @@ const sanat = (teksti: string) =>
  * Tuotenimi kortissa, nostossa ja tuotesivun otsikossa (Vesa 23.12.2026, sääntö 116: "karl fazer
  * -piparkakkusuklaalevy pitää olla samalla rivillä, muuten näyttää sekavalta").
  *
- * Nimi on kaksi osaa, merkki ja tuote. Kun ne mahtuvat, ne ovat samalla rivillä: "Karl Fazer -piparkakkusuklaalevy".
- * Kun eivät (puhelimen kaksipalstainen kortti on 134 px), rivi vaihtuu merkin ja tuotteen välissä, eikä kumpikaan rivi
- * ala tai pääty viivaan. Viiva on tuotteen edessä säiliön reunan ulkopuolella, joten se näkyy vain samalla rivillä
- * (index.css .lv-nimi). DOMissa on koko nimi viivoineen, joten haku ja ruudunlukija saavat oikean kirjoitusasun.
+ * Merkki ja tuotteen ensimmäinen sana ovat samalla rivillä aina, kun ne mahtuvat: "Iittala Kivi -kynttilälyhty". Kun
+ * eivät (puhelimen kaksipalstainen kortti on 134 px), rivi vaihtuu niiden välissä eikä kumpikaan rivi ala tai pääty
+ * viivaan. Sanat ovat rivittyviä laatikoita, ja viiva on tuotteen edessä: rivin alussa se jää säiliön vasemman reunan
+ * ulkopuolelle ja leikkautuu (index.css .lv-nimi). DOMissa on koko nimi viivoineen hakua ja ruudunlukijaa varten.
  */
 export default function Tuotenimi({ nimi, lang }: { nimi: string; lang: Lang }) {
-  const osat = jaaNimi(nimi, lang)
+  const { merkki, tuote, tiivis } = jaaNimi(nimi, lang)
   // Selaimen oma tavutus pois: se katkoi lyhyetkin sanat (saksa, "Salmiakki-ruutu"), vaikka ne mahtuvat seuraavalle riville.
-  if (!osat.tuote) return <span className="hyphens-manual">{sanat(osat.merkki)}</span>
+  if (!tuote) return <span className="hyphens-manual">{sanat(merkki)}</span>
+  const alku = merkki.split(' ')
   return (
-    <span className="lv-nimi hyphens-manual" data-tiivis={osat.tiivis || undefined}>
-      <span>{sanat(osat.merkki)}</span>
-      {osat.tiivis ? '' : ' '}
-      <span>
-        <span className="lv-nimi-viiva">-</span>
-        {sanat(osat.tuote)}
-      </span>
+    <span className="lv-nimi hyphens-manual">
+      {alku.map((s, i) => (
+        <Fragment key={i}>
+          <span data-ennen-viivaa={i === alku.length - 1 ? (tiivis ? 'kiinni' : 'vali') : undefined}>{s}</span>
+          {i < alku.length - 1 || !tiivis ? ' ' : ''}
+        </Fragment>
+      ))}
+      {tuote.split(' ').map((s, i) => (
+        <Fragment key={i}>
+          {i > 0 && ' '}
+          <span>
+            {i === 0 && <span className="lv-nimi-viiva">-</span>}
+            {s}
+          </span>
+        </Fragment>
+      ))}
     </span>
   )
 }
