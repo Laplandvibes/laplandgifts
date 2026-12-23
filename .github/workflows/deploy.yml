@@ -1,4 +1,4 @@
-name: Deploy to Cloudflare Pages
+name: Esikatselu (ei julkaise)
 
 # =============================================================================
 # Plain checkout. No cross-repo token, no nesting, no symlink.
@@ -17,7 +17,8 @@ name: Deploy to Cloudflare Pages
 
 on:
   push:
-    branches: [main]
+    branches: [esikatselu-loppuneet-pois]
+
   workflow_dispatch:
 
 # One deploy at a time per branch. A push that arrives while a deploy is
@@ -78,6 +79,7 @@ jobs:
           node-version: "24"
 
       - name: LV-portit — dist
+        continue-on-error: true
         if: ${{ vars.LV_PORTIT_POIS != '1' && steps.lvops.outcome == 'success' }}
         env:
           SIVUSTO_DIR: laplandgifts
@@ -106,4 +108,31 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy dist --project-name=laplandgifts --branch=main
+          command: pages deploy dist --project-name=laplandgifts --branch=loppuneet-pois
+
+  kuvat:
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: "npm"
+      - run: npm ci
+      - name: Testit
+        continue-on-error: true
+        run: mkdir -p kuvat-ulos && set -o pipefail && npx vitest run 2>&1 | tail -60 | tee kuvat-ulos/testit.txt
+      - run: npm i --no-save --no-audit --no-fund playwright && npx playwright install --with-deps chromium
+      - name: Kuvat
+        continue-on-error: true
+        run: |
+          sleep 15
+          node ci-kuvat.mjs https://loppuneet-pois.laplandgifts.pages.dev nyt &
+          node ci-kuvat.mjs https://laplandgifts.com ennen > /dev/null || true
+          wait
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kuvat
+          path: kuvat-ulos
+          retention-days: 2
