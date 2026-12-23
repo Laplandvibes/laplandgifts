@@ -9,10 +9,10 @@ const sv: ChromeCopy = {
   },
   hero: {
     kicker: 'Från hjärtat av finska Lappland',
-    badge: 'Butiken öppnar snart',
+    badge: '',
     title: 'Ge en bit av',
     titleAccent: 'Arktis',
-    lead: 'Snart kan du beställa äkta Lapplandspresenter medan du är på semester och hitta dem hemma innan du själv är tillbaka. Handgjorda skatter, egen merch och arktiska upplevelser, skickade direkt från finska Lappland. Den första kollektionen handplockas just nu.',
+    lead: 'Finsk design och finskt hantverk, godis och bärpulver direkt hem till dörren. Varje produkt säljs och skickas av en finsk eller nordisk butik.',
     ctaExplore: 'Utforska presenter',
     ctaGuide: 'Presentguide',
   },
@@ -154,11 +154,11 @@ const sv: ChromeCopy = {
       },
       {
         q: 'Kan jag köpa samiskt hantverk etiskt, och vad är märket Sámi Duodji?',
-        a: 'Ja. Duodji är det samiska ordet för traditionellt hantverk, och det runda varumärket ”Sámi Duodji” är en äkthetsmärkning som ges till hantverk gjort av samiska tillverkare med traditionella metoder och material. Att välja varor med det märket, eller att köpa direkt av en namngiven samisk hantverkare eller en auktoriserad säljare, gör att pengarna stöttar samhället och att arbetet är äkta, inte en fabriksimitation av samisk formgivning. Vi köper endast in samiskt hantverk via auktoriserade säljare.',
+        a: 'Ja. Duodji är det samiska ordet för traditionellt hantverk, och det runda varumärket Sámi Duodji är ett äkthetsmärke som ges till hantverk gjort av samiska hantverkare med traditionella metoder och material. Att välja en vara med märket, eller att köpa direkt av en namngiven samisk hantverkare eller en auktoriserad återförsäljare, håller pengarna kvar i samhället och arbetet äkta i stället för en fabriksimitation. LaplandGifts har inget samiskt hantverk alls i sortimentet: vi hänvisar hellre till en duodji-säljare än säljer dig en efterapning.',
       },
       {
         q: 'Skickar butiker i Lappland presenter utomlands?',
-        a: 'Många gör det. Vår egen #LaplandVibes-merch (butiken öppnar snart) blir print-on-demand och skickas världen över från produktionspartner i EU. Hantverk skickas från Finland; leveranstid och kostnad beror på ditt land och transportören. Den praktiska fördelen med att beställa online under resan är att du slipper trycka in ömtåliga saker i bagaget, de reser separat och väntar när du kommer hem.',
+        a: 'Många gör det, och hela den här sajten bygger på det: varje produkt här säljs och postas av den finska eller nordiska butik som tillverkar eller lagerhåller den, aldrig av oss. Varje kort namnger butikens leveransområde och de länder den lämnar utanför, och för livsmedel är reglerna strängare, så torkat renkött reser inom EU men inte till Storbritannien, USA eller Japan. Att beställa på nätet under resan betyder att ömtåliga saker reser för sig i stället för i bagaget. Vår egen #LaplandVibes-merch är ännu inte till salu.',
       },
       {
         q: 'Vad ska jag ta med hem från Rovaniemi?',

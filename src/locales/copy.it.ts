@@ -9,10 +9,10 @@ const it: ChromeCopy = {
   },
   hero: {
     kicker: 'Dal cuore della Lapponia finlandese',
-    badge: 'Il negozio apre presto',
+    badge: '',
     title: 'Regala un pezzo di',
     titleAccent: 'Artico',
-    lead: "Presto potrà ordinare autentici regali della Lapponia mentre è in vacanza e ritrovarli a casa prima del Suo ritorno. Tesori artigianali, oggetti di design ed esperienze artiche, direttamente dalla Lapponia finlandese. La prima collezione è in fase di selezione.",
+    lead: 'Design e artigianato finlandesi, dolci e bacche in polvere, consegnati direttamente a casa Sua. Ogni prodotto è venduto e spedito da un negozio finlandese o nordico.',
     ctaExplore: 'Scopri i regali',
     ctaGuide: 'Guida ai regali',
   },
@@ -154,11 +154,11 @@ const it: ChromeCopy = {
       },
       {
         q: "Posso acquistare artigianato sami in modo etico, e cos'è il marchio Sámi Duodji?",
-        a: "Sì. Duodji è la parola sami per l'artigianato tradizionale, e il marchio circolare «Sámi Duodji» è un'etichetta di autenticità concessa ai manufatti realizzati da artigiani sami con metodi e materiali tradizionali. Scegliere articoli con quel marchio o acquistare direttamente da un artigiano sami identificato o da un venditore autorizzato, garantisce che il denaro sostenga la comunità e che il pezzo sia autentico, non un'imitazione industriale dei disegni sami. Noi ci riforniamo di artigianato sami solo tramite venditori autorizzati.",
+        a: 'Sì. Duodji è la parola sami per l’artigianato tradizionale, e il marchio rotondo «Sámi Duodji» è un’etichetta di autenticità concessa ai manufatti realizzati da artigiani sami con metodi e materiali tradizionali. Scegliere un pezzo che porta quel marchio, o comprare direttamente da un artigiano sami con nome e cognome o da un rivenditore autorizzato, lascia il denaro nella comunità e mantiene il lavoro autentico invece di un’imitazione industriale. LaplandGifts non vende alcun artigianato sami: preferiamo indicarti un venditore duodji piuttosto che venderti una copia.',
       },
       {
         q: "I negozi della Lapponia spediscono regali all'estero?",
-        a: "Molti lo fanno. I nostri articoli #LaplandVibes (il negozio apre presto) saranno in stampa su richiesta, spediti in tutto il mondo da partner di produzione nell'UE. I pezzi artigianali partono dalla Finlandia; tempi e costi dipendono dal Suo Paese e dal corriere. Il vantaggio pratico di ordinare online durante il viaggio è che non deve incastrare oggetti fragili in valigia, viaggiano separatamente e La aspettano a casa.",
+        a: 'Molti lo fanno, ed è su questo che si regge tutto il sito: ogni prodotto qui è venduto e spedito dal negozio finlandese o nordico che lo produce o lo tiene a magazzino, mai da noi. Ogni scheda nomina la zona di consegna di quel negozio e i paesi che restano fuori, e per gli alimenti le regole sono più severe: la carne di renna essiccata viaggia dentro l’Unione europea ma non verso il Regno Unito, gli Stati Uniti o il Giappone. Ordinare online durante il viaggio significa che gli oggetti fragili viaggiano a parte invece che in valigia. Il nostro merch stampato #LaplandVibes non è ancora in vendita.',
       },
       {
         q: 'Cosa portare a casa da Rovaniemi?',

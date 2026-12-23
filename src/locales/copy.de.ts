@@ -9,10 +9,10 @@ const de: ChromeCopy = {
   },
   hero: {
     kicker: 'Aus dem Herzen Finnisch-Lapplands',
-    badge: 'Shop öffnet bald',
+    badge: '',
     title: 'Verschenken Sie ein Stück',
     titleAccent: 'Arktis',
-    lead: 'Bald bestellen Sie authentische Lappland-Geschenke schon im Urlaub, und sie warten zu Hause, bevor Sie ankommen. Handgefertigte Schätze, eigene Marke und arktische Erlebnisse, direkt aus Finnisch-Lappland. Die erste Kollektion wird gerade zusammengestellt.',
+    lead: 'Finnisches Design und Handwerk, Süßigkeiten und Beerenpulver bis an Ihre Haustür. Jedes Produkt wird von einem finnischen oder nordischen Shop verkauft und verschickt.',
     ctaExplore: 'Geschenke entdecken',
     ctaGuide: 'Geschenke-Ratgeber',
   },
@@ -154,11 +154,11 @@ const de: ChromeCopy = {
       },
       {
         q: 'Kann ich Sámi-Handwerk fair kaufen, und was ist das Sámi-Duodji-Zeichen?',
-        a: 'Ja. Duodji ist das samische Wort für traditionelles Handwerk, und das runde „Sámi Duodji“-Warenzeichen ist ein Echtheitssiegel: Es wird für Arbeiten vergeben, die von Sámi-Handwerkern mit traditionellen Methoden und Materialien gefertigt werden. Wenn Sie ein Stück mit diesem Zeichen wählen oder direkt bei einem namentlich genannten Sámi-Kunsthandwerker bzw. einem autorisierten Händler kaufen, kommt das Geld der Gemeinschaft zugute und die Arbeit ist echt, keine fabrikmäßige Nachahmung samischer Muster. Wir beziehen Sámi-Handwerk ausschließlich über autorisierte Anbieter.',
+        a: 'Ja. Duodji ist das samische Wort für traditionelles Handwerk, und die runde Marke „Sámi Duodji“ ist ein Echtheitszeichen, das für Arbeiten samischer Handwerkerinnen und Handwerker mit traditionellen Methoden und Materialien vergeben wird. Wer ein Stück mit diesem Zeichen wählt oder direkt bei einer namentlich genannten samischen Werkstatt oder einem autorisierten Händler kauft, lässt das Geld in der Gemeinschaft und bekommt echte Arbeit statt einer Fabrikimitation. LaplandGifts führt überhaupt kein samisches Handwerk: Wir verweisen lieber auf einen Duodji-Händler, als Ihnen eine Nachahmung zu verkaufen.',
       },
       {
         q: 'Versenden Geschäfte in Lappland Geschenke ins Ausland?',
-        a: 'Viele tun das. Unsere eigene #LaplandVibes-Kollektion (Shop öffnet bald) wird Print-on-Demand sein und weltweit von EU-Produktionspartnern verschickt. Handwerksstücke werden aus Finnland versendet; Lieferzeit und -kosten hängen von Ihrem Land und dem Zusteller ab. Der praktische Vorteil einer Online-Bestellung während der Reise: Sie müssen zerbrechliche Stücke nicht in den Koffer packen, sie reisen separat und warten zu Hause auf Sie.',
+        a: 'Viele tun das, und genau darauf baut diese Seite: Jedes Produkt hier wird von dem finnischen oder nordischen Shop verkauft und verschickt, der es herstellt oder führt, nie von uns. Jede Karte nennt dessen Liefergebiet und die Länder, die ausgelassen werden. Bei Lebensmitteln sind die Regeln strenger, deshalb reist getrocknetes Rentierfleisch innerhalb der EU, aber nicht ins Vereinigte Königreich, in die Vereinigten Staaten oder nach Japan. Wenn Sie während der Reise online bestellen, reisen zerbrechliche Stücke getrennt statt im Koffer. Unser eigenes #LaplandVibes-Merch ist noch nicht im Verkauf.',
       },
       {
         q: 'Was sollte man aus Rovaniemi mitbringen?',
