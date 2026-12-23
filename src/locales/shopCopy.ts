@@ -1532,7 +1532,7 @@ const it: ShopCopy = over({
     heroTitle: 'Regali finlandesi e',
     heroTitleAccent: 'souvenir dalla Lapponia',
     heroLead:
-      'Design e artigianato finlandesi, dolci e bacche in polvere, consegnati direttamente a casa tua. Ogni prodotto è venduto e spedito da un negozio finlandese o nordico.',
+      'Design e artigianato finlandesi, dolci e bacche in polvere, consegnati direttamente a casa Sua. Ogni prodotto è venduto e spedito da un negozio finlandese o nordico.',
     categoriesH2: 'Cosa comprare in Lapponia',
     categoriesSub:
       'Design finlandese, abbigliamento, artigianato, dolci, polveri di bacche, il nostro merch e le esperienze da regalare. Ogni categoria apre il negozio che spedisce davvero l’articolo.',

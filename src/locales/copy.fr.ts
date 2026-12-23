@@ -9,10 +9,10 @@ const fr: ChromeCopy = {
   },
   hero: {
     kicker: 'Au cœur de la Laponie finlandaise',
-    badge: 'Boutique bientôt ouverte',
+    badge: '',
     title: 'Offrez un morceau de',
     titleAccent: "l'Arctique",
-    lead: "Bientôt, vous pourrez commander d'authentiques cadeaux de Laponie pendant vos vacances et les retrouver chez vous avant votre retour. Trésors artisanaux, articles griffés et expériences arctiques, directement depuis la Laponie finlandaise. La première collection est en cours de sélection.",
+    lead: 'Design et artisanat finlandais, confiseries et poudres de baies, livrés jusqu’à votre porte. Chaque produit est vendu et expédié par une boutique finlandaise ou nordique.',
     ctaExplore: 'Voir les cadeaux',
     ctaGuide: 'Guide des cadeaux',
   },
@@ -155,11 +155,11 @@ const fr: ChromeCopy = {
       },
       {
         q: "Puis-je acheter de l'artisanat sami de façon éthique, et qu'est-ce que le label Sámi Duodji ?",
-        a: "Oui. Duodji est le mot sami pour l'artisanat traditionnel, et la marque circulaire « Sámi Duodji » est un label d'authenticité accordé aux pièces réalisées par des artisans samis selon des méthodes et des matériaux traditionnels. Choisir un article portant ce label ou acheter directement auprès d'un artisan sami identifié ou d'un vendeur agréé, garantit que l'argent soutient la communauté et que la pièce est authentique, et non une imitation industrielle des motifs samis. Nous nous procurons l'artisanat sami uniquement auprès de vendeurs agréés.",
+        a: 'Oui. Duodji est le mot sami qui désigne l’artisanat traditionnel, et la marque ronde « Sámi Duodji » est un label d’authenticité accordé aux ouvrages réalisés par des artisans samis selon des méthodes et des matériaux traditionnels. Choisir une pièce qui porte ce label, ou acheter directement auprès d’un artisan sami nommé ou d’un revendeur autorisé, garde l’argent dans la communauté et le travail authentique plutôt qu’imité en usine. LaplandGifts ne propose aucun artisanat sami : nous préférons vous indiquer un vendeur duodji plutôt que vous vendre une copie.',
       },
       {
         q: "Les boutiques de Laponie expédient-elles des cadeaux à l'étranger ?",
-        a: "Beaucoup le font. Nos propres articles #LaplandVibes (boutique bientôt ouverte) seront en impression à la demande, expédiés dans le monde entier depuis des partenaires de production de l'UE. Les pièces artisanales partent de Finlande ; le délai et le coût dépendent de votre pays et du transporteur. L'avantage pratique de commander en ligne pendant votre voyage est que vous n'avez pas à caser d'objets fragiles dans vos bagages, ils voyagent séparément et vous attendent à la maison.",
+        a: 'Beaucoup le font, et c’est ce qui fait tourner ce site : chaque produit présenté ici est vendu et posté par la boutique finlandaise ou nordique qui le fabrique ou le stocke, jamais par nous. Chaque fiche nomme la zone de livraison de cette boutique et les pays qu’elle laisse de côté, et les denrées alimentaires sont plus strictes : la viande de renne séchée circule dans l’Union européenne mais pas vers le Royaume-Uni, les États-Unis ni le Japon. Commander en ligne pendant le voyage permet aux objets fragiles de voyager à part plutôt que dans la valise. Notre propre merch imprimé #LaplandVibes n’est pas encore en vente.',
       },
       {
         q: 'Que rapporter de Rovaniemi ?',

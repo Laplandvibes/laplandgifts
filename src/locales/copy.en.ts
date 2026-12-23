@@ -9,10 +9,10 @@ const en: ChromeCopy = {
   },
   hero: {
     kicker: 'From the Heart of Finnish Lapland',
-    badge: 'Shop opening soon',
+    badge: '',
     title: 'Give a Piece of the',
     titleAccent: 'Arctic',
-    lead: "Soon you'll be able to order authentic Lapland gifts while you're on holiday and find them waiting for you at home before you get there. Handcrafted treasures, branded merch and Arctic experiences, shipped directly from Finnish Lapland. The first collection is being hand-picked now.",
+    lead: 'Finnish design and handicrafts, sweets and berry powders, delivered to your door. Each product is sold and shipped by a Finnish or Nordic shop.',
     ctaExplore: 'Explore Gifts',
     ctaGuide: 'Gift Guide',
   },
@@ -154,11 +154,11 @@ const en: ChromeCopy = {
       },
       {
         q: 'Can I buy Sámi crafts ethically, and what is the Sámi Duodji mark?',
-        a: 'Yes. Duodji is the Sámi word for traditional handicraft, and the round “Sámi Duodji” trademark is a label of authenticity granted to crafts made by Sámi makers using traditional methods and materials. Buying items carrying that mark, or purchasing directly from a named Sámi artisan or an authorized seller, ensures the money supports the community and the work is genuine, not a factory imitation of Sámi designs. We source Sámi crafts only through authorized sellers.',
+        a: 'Yes. Duodji is the Sámi word for traditional handicraft, and the round “Sámi Duodji” trademark is a label of authenticity granted to crafts made by Sámi makers using traditional methods and materials. Choosing an item that carries the mark, or buying directly from a named Sámi artisan or an authorised seller, keeps the money with the community and the work genuine rather than a factory imitation. LaplandGifts lists no Sámi crafts at all: we would rather point you to a duodji seller than sell you a lookalike.',
       },
       {
         q: 'Do Lapland shops ship gifts internationally?',
-        a: 'Many do. Our own #LaplandVibes merchandise (shop opening soon) will be print-on-demand, shipping worldwide from EU production partners. Artisan pieces ship from Finland; delivery time and cost depend on your country and the courier. The practical advantage of ordering online during your trip is that you don’t have to fit fragile items into your luggage, they travel separately and are waiting when you get home.',
+        a: 'Many do, and that is what this site runs on: every product here is sold and posted by the Finnish or Nordic shop that makes or stocks it, never by us. Each card names that shop’s delivery area and the countries it leaves out, and food is stricter than the rest, so dried reindeer travels inside the EU but not to the UK, the United States or Japan. Ordering online during your trip means fragile items travel separately instead of in your luggage. Our own #LaplandVibes print merchandise is not on sale yet.',
       },
       {
         q: 'What should I bring home from Rovaniemi?',
