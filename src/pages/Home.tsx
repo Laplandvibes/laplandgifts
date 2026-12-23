@@ -20,6 +20,7 @@ import { SuomikauppaKortti } from '../shared/ads/KampanjaKortti'
 import { SUOMIKAUPPA_COPY_BY_LANG } from '../data/suomikauppaAd'
 import ivaloRail from '../shared/ads/rails/ivalo'
 import ivaloPicks from '../shared/ads/data/ivaloPicks'
+import { saatavillaOlevat } from '../data/mainosrivit'
 import KalevalaRail from '../shared/ads/KalevalaRail'
 import { trackAffiliateClick } from '../lib/analytics'
 import HomeAdSlots from '../shared/HomeAdSlots'
@@ -27,6 +28,9 @@ import { AD_SLOTS } from '../data/adSlots'
 import { AppPromoHero } from '../components/AppPromo'
 import PageCredits from '../components/PageCredits'
 import { CATEGORIES } from '../data/categories'
+
+/** Ivalo.comin rivi näkyy vain, kun vähintään neljä sen tuotteista on myynnissä. */
+const ivalo = saatavillaOlevat(ivaloPicks)
 
 /** Open-licence photographs shown on the home page: hero, the seven category cards, the two guide covers. */
 const HOME_PHOTOS = ['hero-lahjat', ...CATEGORIES.map((c) => c.image), 'hero-teno', 'guide-craft', 'guide-itinerary']
@@ -114,10 +118,12 @@ export default function Home() {
 
           <GiftGuide />
 
-          <div className={rail}>
-            <ProductRail partner={ivaloRail} snapshot={ivaloPicks} lang={lang} sid="home_gifts_ivalo" variant="light"
-              onCtaClick={(k, sid, url) => trackAffiliateClick(k, `ad_unit:${sid}`, url)} />
-          </div>
+          {ivalo && (
+            <div className={rail}>
+              <ProductRail partner={ivaloRail} snapshot={ivalo} lang={lang} sid="home_gifts_ivalo" variant="light"
+                onCtaClick={(k, sid, url) => trackAffiliateClick(k, `ad_unit:${sid}`, url)} />
+            </div>
+          )}
           <div className={rail}>
             <KalevalaRail
               lang={lang}

@@ -32,8 +32,9 @@ export default function ProductGridSection({
      Orpokortti 640–1023 px (gate:tabletti laaja 9.11.2026): kolmessa palstassa (768+) yksin jäävä viimeinen
      tuote keskipalstaan (3n+1 ⇒ col-start-2), kahdessa palstassa (640–767) keskelle muiden levyisenä, ei
      venytetä. Puhelin ja tietokone (≥ 1024 px) ennallaan. */
-  // Kolme tai kuusi tuotetta: kolme palstaa myös tietokoneella, muuten alarivi jäisi vajaaksi (4 + 2).
-  const kolme = products.length === 3 || products.length === 6
+  // Kun tuotteet eivät jakaudu neljään mutta jakautuvat kolmeen (6, 9, 15, 18), myös tietokoneella on kolme palstaa:
+  // muuten alarivi jäisi vajaaksi.
+  const kolme = products.length % 4 !== 0 && products.length % 3 === 0
   return (
     <div className={`grid grid-cols-2 gap-3 sm:gap-5 md:grid-cols-3 ${kolme ? '' : 'xl:grid-cols-4'} md:max-lg:[&>*:last-child:nth-child(3n+1)]:col-start-2 sm:max-md:[&>*:last-child:nth-child(odd)]:col-span-2 sm:max-md:[&>*:last-child:nth-child(odd)]:justify-self-center sm:max-md:[&>*:last-child:nth-child(odd)]:w-[calc(50%_-_0.625rem)]`}>
       {products.map((p) => (

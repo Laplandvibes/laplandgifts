@@ -33,6 +33,7 @@ import ProductRail, { type RailPartner } from '../shared/ads/ProductRail'
 import type { PartnerSnapshot } from '../shared/ads/data/partnerTypes'
 import nordicbuddiesRail from '../shared/ads/rails/nordicbuddies'
 import nordicbuddiesPicks from '../shared/ads/data/nordicbuddiesPicks'
+import { saatavillaOlevat } from '../data/mainosrivit'
 import { trackAffiliateClick } from '../lib/analytics'
 import { naytolle } from '../lib/nimiRivitys'
 
@@ -398,7 +399,7 @@ export default function Category() {
           <div className="mx-auto max-w-7xl px-4 pb-12">
             <ProductRail
               partner={CATEGORY_RAIL[category.id].partner}
-              snapshot={CATEGORY_RAIL[category.id].snapshot}
+              snapshot={saatavillaOlevat(CATEGORY_RAIL[category.id].snapshot) ?? CATEGORY_RAIL[category.id].snapshot}
               lang={lang}
               sid={`category_${category.id}_rail`}
               variant="light"
