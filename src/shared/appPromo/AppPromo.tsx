@@ -99,7 +99,8 @@ const SEEN_KEY = 'lv_app_promo_seen';
 const NUDGE_VARIANT: 'a' | 'b' = 'b';
 
 const copyFor = (locale: string): Copy => COPY[locale] ?? COPY.en;
-const plain = (s: string): string => s.split('|').join('');
+/** Ruudunlukijalle ja listoille: ilman | -merkkejä ja pehmeitä tavuviivoja (\u00AD: pitkän sanan katkokohta kapeassa kortissa). */
+const plain = (s: string): string => s.replace(/[|\u00AD]/g, '');
 /** CJK-fraasirajat: | ⇒ <wbr>, ja otsikolle keep-all (cjk_otsikot_rivitys_20260927). Muilla kielillä | ei esiinny. */
 function Phr({ text }: { text: string }) {
   const osat = text.split('|');
