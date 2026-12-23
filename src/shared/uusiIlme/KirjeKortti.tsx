@@ -40,10 +40,10 @@ export default function KirjeKortti(p: {
     <div className="ev-sisus">
       <div className="ev-paneeli ev-kirje-jako">
         <div className="ev-kirje-vasen" style={{ "--kirje-koko": `${(98 / leveys).toFixed(2)}cqi` } as CSSProperties}>
-          <h2 className="ev-h2" id="ev-kirje-otsikko">
+          <div className="ev-kirje-otsikko">
             <img src={merkki} alt="" width={1179} height={147} className="ev-sanamerkki" />
-            {p.otsikko}
-          </h2>
+            <h2 className="ev-h2" id="ev-kirje-otsikko">{p.otsikko}</h2>
+          </div>
           <p>{p.johdanto}</p>
           <div className="ev-perustaja">{p.perustaja}</div>
         </div>
