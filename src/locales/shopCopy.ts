@@ -551,7 +551,7 @@ const fi: ShopCopy = {
       superfoods: 'Arktista marjajauhetta, pakuria ja Rovaniemellä valmistettuja Arctic Warriorsin yrttivalmisteita suomalaisilta tuottajilta.',
       merch: 'Oma #LAPLANDVIBES-painatuksemme t-paidoissa, huppareissa ja lippiksissä. Painokauppa ei ole vielä auki, joten täältä ei voi tänään ostaa mitään. Uutiskirje kertoo, kun se avautuu.',
       experiences: 'Revontuliretkiä, huskysafareita ja Joulupukin Pajakylää lahjaksi ostettuna, varattavaksi silloin, kun saaja itse valitsee päivän.',
-      gear: 'Mitä tarvitset safariyrityksen lainahaalarin ja -\u2060kenkien lisäksi: merinokerrastot, laskettelulasit, otsalamput, nastakengät ja lasten talvivarusteet.',
+      gear: 'Mitä tarvitset safariyrityksen lainahaalarin ja\u00a0-\u2060kenkien lisäksi: merinokerrastot, laskettelulasit, otsalamput, nastakengät ja lasten talvivarusteet.',
     },
     productCount: (n) => (n === 1 ? '1 tuote' : `${n} tuotetta`),
     filteredCount: (shown, total, country) => `${shown} / ${total} tuotetta toimitetaan maahan ${country}`,
