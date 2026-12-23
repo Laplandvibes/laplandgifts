@@ -58,7 +58,7 @@ const NBSP = '\u00a0', WJ = '\u2060'
 export function sidoNimet(text: string): string {
   let t = text
   for (const m of MERKIT) t = t.replaceAll(m, m.replaceAll(' ', NBSP))
-  t = t.replace(/((?:(?:\p{Lu}[\p{L}\d.’']*|\+|\d+)[ \u00a0]){0,5})([^\s]+)[ \u00a0]-(\p{L}+)/gu, (koko, alku: string, viimeinen: string, tuote: string) =>
+  t = t.replace(/((?:(?:\p{Lu}[\p{L}\d.’']*|\+|\d+)[ \u00a0]){0,5})([^\s]+)[ \u00a0]-\u2060?(\p{L}+)/gu, (koko, alku: string, viimeinen: string, tuote: string) =>
     koko.length <= SIDO_ENINTAAN
       ? `${alku.replaceAll(' ', NBSP)}${viimeinen}${NBSP}-${WJ}${tuote}`
       : `${alku}${viimeinen}${viimeinen.length + tuote.length + 2 <= SIDO_ENINTAAN ? NBSP : ' '}-${WJ}${tuote}`)
@@ -79,12 +79,13 @@ export const naytolle = sidoNimet
  * Muumi-lasipullo 1 l" jakautuvat, "Marttiini Lapinleuku 255" ei. `tiivis` = viivan edessä ei ole välilyöntiä.
  * Muu viiva sanan sisällä ei katkea, jos sana mahtuu kapeimmankin kortin riville (18 merkkiä).
  */
-export function jaaNimi(nimi: string): { merkki: string; tuote?: string; tiivis?: boolean } {
+export function jaaNimi(nimi: string, lang = 'fi'): { merkki: string; tuote?: string; tiivis?: boolean } {
   const siisti = (x: string) =>
     tavutaPitkat(sidoLuvut(x.replace(/([ ,])-(?=\p{L})/gu, '$1').replaceAll(' - ', ', ').replace(/[\p{L}\d]+(?:-[\p{L}\d]+)+/gu, (s) => (s.length <= 18 ? s.replaceAll('-', `-${WJ}`) : s))))
   const vali = nimi.match(/^(.+?) -(\p{L}.*)$/u)
   if (vali) return { merkki: siisti(vali[1]), tuote: siisti(vali[2]) }
-  const kiinni = nimi.match(/^(.*\p{L}{3,})-(\p{Ll}{4,}.*)$/u)
+  // Vain suomessa yhdysmerkki erottaa merkin tuotteesta. Portugalin "amora-ártica" ja saksan "Rentier-Trockenfleisch" ovat yksi sana.
+  const kiinni = lang === 'fi' ? nimi.match(/^(.*\p{L}{3,})-(\p{Ll}{4,}.*)$/u) : null
   if (kiinni) return { merkki: siisti(kiinni[1]), tuote: siisti(kiinni[2]), tiivis: true }
   return { merkki: siisti(nimi) }
 }

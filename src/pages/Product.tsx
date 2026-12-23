@@ -214,7 +214,7 @@ export default function Product() {
               {/* Tuotenimi leipatekstifontilla: Bebas Neue on pelkkia versaaleja, ja
                   "MARTTIINI LAPINLEUKU 255" on kaupassa huonompi kuin sekakirjaimet.
                   Sama ratkaisu kuin tuotekortissa. */}
-              <h1 className="font-body text-3xl font-semibold leading-tight tracking-normal text-gray md:text-4xl"><Tuotenimi nimi={name} /></h1>
+              <h1 className="font-body text-3xl font-semibold leading-tight tracking-normal text-gray md:text-4xl"><Tuotenimi nimi={name} lang={lang} /></h1>
               <p className="text-lg leading-relaxed text-gray/90">{naytolle(description)}</p>
 
               <div className="flex flex-wrap items-center gap-3">

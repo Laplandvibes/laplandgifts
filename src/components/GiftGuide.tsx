@@ -141,7 +141,7 @@ function GiftGuide() {
                         </div>
                         <div className="flex flex-1 flex-col gap-1.5 px-3.5 pb-3.5 pt-1">
                           <span className="text-[10.5px] font-semibold uppercase tracking-[0.14em] text-muted">{p.brand}</span>
-                          <span className="text-[12.5px] font-semibold leading-snug text-gray"><Tuotenimi nimi={productName(p, lang)} /></span>
+                          <span className="text-[12.5px] font-semibold leading-snug text-gray"><Tuotenimi nimi={productName(p, lang)} lang={lang} /></span>
                           {hintaNakyy(p) ? (
                             <span className="mt-auto text-[14px] font-bold text-gray">{money(p.priceFrom, p.currency, lang)}</span>
                           ) : null}

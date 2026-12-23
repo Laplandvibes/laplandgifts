@@ -75,7 +75,7 @@ export default function BrandSpotlight({
             to={to(`/product/${product.slug}`)}
             className="font-body text-2xl font-semibold leading-tight text-gray hover:text-pink md:text-3xl"
           >
-            <Tuotenimi nimi={name} />
+            <Tuotenimi nimi={name} lang={lang} />
           </Link>
           {blurb && <p className="text-sm leading-relaxed text-muted">{naytolle(blurb)}</p>}
           <div className="flex flex-wrap items-center gap-3">

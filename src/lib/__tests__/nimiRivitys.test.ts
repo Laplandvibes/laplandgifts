@@ -55,10 +55,15 @@ describe('jaaNimi: merkki ja tuote kortissa', () => {
     }
   })
 
+  it('muissa kielissä yhdysmerkki ei jaa nimeä', () => {
+    expect(jaaNimi('Geleia de amora-ártica Finnish Flavours', 'pt-BR').tuote).toBeUndefined()
+    expect(jaaNimi('Kuivalihakundi Rentier-Trockenfleisch', 'de').tuote).toBeUndefined()
+  })
+
   it('yksikään osa ei ala viivalla eikä pääty siihen, millään kielellä', () => {
     for (const lang of ['en', 'fi', 'de', 'ja', 'es', 'pt-BR', 'zh-CN', 'ko', 'fr', 'it', 'nl', 'sv'] as const)
       for (const p of PRODUCTS) {
-        const o = jaaNimi(productName(p, lang))
+        const o = jaaNimi(productName(p, lang), lang)
         for (const osa of [o.merkki, o.tuote]) if (osa) expect(osa, `${lang} ${p.slug}`).not.toMatch(/^-|-$| -\p{L}/u)
       }
   })
