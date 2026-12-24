@@ -84,7 +84,10 @@ describe('teemat', () => {
 
   it('teeman kuva on olemassa kuvamanifestissa', async () => {
     const { IMAGE_VARIANTS } = await import('../imageVariants')
+    const { CATEGORIES } = await import('../categories')
     for (const t of THEMES) {
+      if (!t.image) continue
+      expect(CATEGORIES.some((c) => c.image === t.image), `${t.id}: sama kuva kuin kategoriassa`).toBe(false)
       expect(IMAGE_VARIANTS[t.image], `${t.id}: kuva ${t.image}`).toBeTruthy()
     }
   })

@@ -6,7 +6,7 @@ import type { SuomikauppaCopy } from '../shared/ads/KampanjaKortti'
 
 export const SUOMIKAUPPA_COPY_BY_LANG: Partial<Record<RailLang, SuomikauppaCopy>> = {
   "en": {
-    "headline": "Finland, by post.",
+    "headline": "Finland by post",
     "body": "Cloudberry jam is what our readers click most. Suomikauppa, a Finnish online grocer, ships it abroad, and the chocolate fits in the same box.",
     "cta": "Fill your box",
     "note": "Minimum order 35 €. DHL Express takes 1 to 3 working days within Europe. We earn a commission if you order through this link.",
@@ -42,7 +42,7 @@ export const SUOMIKAUPPA_COPY_BY_LANG: Partial<Record<RailLang, SuomikauppaCopy>
     ]
   },
   "de": {
-    "headline": "Finnland per Post.",
+    "headline": "Finnland per Post",
     "body": "Moltebeermarmelade klicken unsere Leser am häufigsten. Suomikauppa, ein finnischer Online-Lebensmittelhändler, verschickt sie ins Ausland, und die Schokolade passt in dasselbe Paket.",
     "cta": "Kiste füllen",
     "note": "Mindestbestellwert 35 €. DHL Express braucht innerhalb Europas 1 bis 3 Werktage. Wir erhalten eine Provision, wenn Sie über diesen Link bestellen.",
@@ -78,7 +78,7 @@ export const SUOMIKAUPPA_COPY_BY_LANG: Partial<Record<RailLang, SuomikauppaCopy>
     ]
   },
   "ja": {
-    "headline": "フィンランドを、郵便で。",
+    "headline": "フィンランドを郵便で",
     "body": "読者が最もよくクリックするのはクラウドベリージャムです。フィンランドのオンライン食品店Suomikauppaが海外へお届けし、チョコレートも同じ箱に入ります。",
     "cta": "箱に詰める",
     "note": "最低注文額は35 €です。DHL Expressならヨーロッパ内に1〜3営業日で届きます。このリンクからご注文いただくと、私たちに手数料が入ります。",
@@ -114,7 +114,7 @@ export const SUOMIKAUPPA_COPY_BY_LANG: Partial<Record<RailLang, SuomikauppaCopy>
     ]
   },
   "es": {
-    "headline": "Finlandia por correo.",
+    "headline": "Finlandia por correo",
     "body": "La mermelada de mora ártica es el producto en el que más hacen clic nuestros lectores. Suomikauppa, una tienda de alimentación finlandesa en línea, la envía al extranjero y el chocolate cabe en la misma caja.",
     "cta": "Llene su caja",
     "note": "Pedido mínimo 35 €. DHL Express tarda de 1 a 3 días laborables dentro de Europa. Ganamos una comisión si hace el pedido a través de este enlace.",
@@ -150,7 +150,7 @@ export const SUOMIKAUPPA_COPY_BY_LANG: Partial<Record<RailLang, SuomikauppaCopy>
     ]
   },
   "pt-BR": {
-    "headline": "Finlândia pelo correio.",
+    "headline": "Finlândia pelo correio",
     "body": "A geleia de cloudberry é o produto em que nossos leitores mais clicam. A Suomikauppa, uma mercearia finlandesa online, envia para o exterior, e o chocolate cabe na mesma caixa.",
     "cta": "Monte sua caixa",
     "note": "Pedido mínimo de 35 €. A DHL Express leva de 1 a 3 dias úteis dentro da Europa. Recebemos uma comissão se você fizer o pedido por este link.",
@@ -186,7 +186,7 @@ export const SUOMIKAUPPA_COPY_BY_LANG: Partial<Record<RailLang, SuomikauppaCopy>
     ]
   },
   "zh-CN": {
-    "headline": "把芬兰寄到家。",
+    "headline": "把芬兰寄到家",
     "body": "读者点得最多的是云莓果酱。芬兰网上食品店 Suomikauppa 可以寄到国外，巧克力也能一起装进同一个箱子。",
     "cta": "装满箱子",
     "note": "最低订单金额 35 €。DHL Express 在欧洲境内 1 至 3 个工作日送达。通过此链接下单，我们会获得佣金。",
@@ -222,7 +222,7 @@ export const SUOMIKAUPPA_COPY_BY_LANG: Partial<Record<RailLang, SuomikauppaCopy>
     ]
   },
   "ko": {
-    "headline": "핀란드를 우편으로.",
+    "headline": "핀란드를 우편으로",
     "body": "독자들이 가장 많이 클릭하는 것은 클라우드베리 잼입니다. 핀란드 온라인 식료품점 Suomikauppa가 해외로 보내며, 초콜릿도 같은 상자에 담깁니다.",
     "cta": "상자 채우기",
     "note": "최소 주문 금액 35 €. DHL Express는 유럽 내에서 1~3영업일이 걸립니다. 이 링크로 주문하시면 저희가 수수료를 받습니다.",
@@ -258,7 +258,7 @@ export const SUOMIKAUPPA_COPY_BY_LANG: Partial<Record<RailLang, SuomikauppaCopy>
     ]
   },
   "fr": {
-    "headline": "La Finlande par la poste.",
+    "headline": "La Finlande par la poste",
     "body": "La confiture de plaquebières est le produit que nos lecteurs cliquent le plus. Suomikauppa, une épicerie finlandaise en ligne, l'envoie à l'étranger, et le chocolat tient dans le même colis.",
     "cta": "Remplir ma boîte",
     "note": "Commande minimale 35 €. DHL Express livre en 1 à 3 jours ouvrés en Europe. Nous recevons une commission si vous commandez via ce lien.",
@@ -294,7 +294,7 @@ export const SUOMIKAUPPA_COPY_BY_LANG: Partial<Record<RailLang, SuomikauppaCopy>
     ]
   },
   "it": {
-    "headline": "La Finlandia via posta.",
+    "headline": "La Finlandia via posta",
     "body": "La marmellata di camemori è il prodotto più cliccato dai nostri lettori. Suomikauppa, una drogheria finlandese online, la spedisce all'estero, e il cioccolato trova posto nella stessa scatola.",
     "cta": "Riempia la scatola",
     "note": "Ordine minimo 35 €. DHL Express consegna in 1–3 giorni lavorativi in Europa. Riceviamo una commissione se ordina tramite questo link.",
@@ -330,7 +330,7 @@ export const SUOMIKAUPPA_COPY_BY_LANG: Partial<Record<RailLang, SuomikauppaCopy>
     ]
   },
   "nl": {
-    "headline": "Finland per post.",
+    "headline": "Finland per post",
     "body": "Onze lezers klikken het meest op jam van kruipbramen. Suomikauppa, een Finse online supermarkt, verstuurt de jam naar het buitenland, en de chocolade past in dezelfde doos.",
     "cta": "Vul uw doos",
     "note": "Minimale bestelling 35 €. DHL Express doet er binnen Europa 1 tot 3 werkdagen over. Wij ontvangen een commissie als u via deze link bestelt.",
@@ -366,7 +366,7 @@ export const SUOMIKAUPPA_COPY_BY_LANG: Partial<Record<RailLang, SuomikauppaCopy>
     ]
   },
   "sv": {
-    "headline": "Finland med posten.",
+    "headline": "Finland med posten",
     "body": "Hjortronsylt är det våra läsare klickar mest på. Suomikauppa, en finländsk matbutik på nätet, skickar den utomlands, och chokladen får plats i samma låda.",
     "cta": "Fyll din låda",
     "note": "Minsta order 35 €. DHL Express tar 1 till 3 arbetsdagar inom Europa. Vi får en provision om du beställer via den här länken.",

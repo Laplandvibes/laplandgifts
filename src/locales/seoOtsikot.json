@@ -1,30 +1,36 @@
 {
   "/": {
     "fi": {
-      "h1": "Lapin tuliaiset ja suomalaiset lahjat"
+      "h1": "Lapin tuliaiset ja suomalaiset lahjat",
+      "d": "Muumi- ja Arabia-designia, Marttiinin puukkoja, suomalaisia herkkuja, arktisia marjajauheita ja Lapin elämyslahjoja niistä kaupoista, jotka myös lähettävät ne."
     },
     "en": {
       "h1": "Finnish gifts and Lapland souvenirs"
     },
     "sv": {
-      "h1": "Finsk design och souvenirer från Lappland"
+      "h1": "Finsk design och souvenirer från Lappland",
+      "d": "Utvald finsk design, lappländskt hantverk, delikatesser, superfoods och upplevelsepresenter. Beställ från partnerbutiker som levererar till ditt hemland."
     },
     "de": {
-      "h1": "Finnische Geschenke und Souvenirs aus Lappland"
+      "h1": "Finnische Geschenke und Souvenirs aus Lappland",
+      "d": "Finnisches Design, Handwerk aus Lappland, Delikatessen, Superfoods und Erlebnisgeschenke. Bestellt wird bei Partnershops, die nach Hause liefern."
     },
     "es": {
       "t": "Souvenirs de Laponia, diseño finlandés y artesanía",
-      "h1": "Regalos finlandeses y souvenirs de Laponia"
+      "h1": "Regalos finlandeses y souvenirs de Laponia",
+      "d": "Diseño finlandés seleccionado, artesanía de Laponia, delicias, superalimentos y regalos de experiencias. Compre en tiendas asociadas que envían a su país."
     },
     "fr": {
       "d": "Que ramener de Laponie ? Souvenirs et artisanat finlandais. Moomin, Iittala, Marttiini, gourmandises, dans des boutiques en ligne qui livrent chez vous.",
       "h1": "Cadeaux finlandais et souvenirs de Laponie"
     },
     "it": {
-      "h1": "Regali finlandesi e souvenir dalla Lapponia"
+      "h1": "Regali finlandesi e souvenir dalla Lapponia",
+      "d": "Design finlandese selezionato, artigianato della Lapponia, specialità, superfood e regali esperienza. Ordini dai negozi partner che spediscono a casa Sua."
     },
     "nl": {
-      "h1": "Finse cadeaus en souvenirs uit Lapland"
+      "h1": "Finse cadeaus en souvenirs uit Lapland",
+      "d": "Geselecteerd Fins design, Laplands ambacht, lekkernijen, superfoods en beleveniscadeaus. Bestel bij partnerwinkels die naar uw eigen land bezorgen."
     },
     "pt-BR": {
       "d": "Souvenirs da Lapônia e presentes finlandeses. Moomin e Iittala, facas Marttiini, doces e superalimentos. Compre em lojas parceiras que entregam no seu país.",
@@ -39,7 +45,8 @@
     },
     "zh-CN": {
       "t": "芬兰纪念品与礼物，芬兰设计和拉普兰手工艺",
-      "h1": "芬兰纪念品与拉普兰礼物"
+      "h1": "芬兰纪念品与拉普兰礼物",
+      "d": "精选芬兰设计、拉普兰手工艺品、特色食品、超级食物和体验礼物。在合作商店下单，商品直接寄送到您所在的国家，行李里不必再挤出空间。"
     }
   },
   "/finnish-specialties": {
@@ -179,15 +186,18 @@
     },
     "es": {
       "t": "Ropa finlandesa y prendas de punto",
-      "h1": "Ropa finlandesa y prendas de punto"
+      "h1": "Ropa finlandesa y prendas de punto",
+      "d": "Chaquetas técnicas de Halti, streetwear de Makia desde Helsinki y punto de merino de North Outdoor, tejido en su propia fábrica de Oulu. Precios de las tiendas."
     },
     "fr": {
       "t": "Vêtements finlandais et tricots",
-      "h1": "Vêtements finlandais et tricots"
+      "h1": "Vêtements finlandais et tricots",
+      "d": "Vestes coupe-vent Halti, streetwear Makia venu d’Helsinki et tricots mérinos North Outdoor, tricotés dans leur propre filature à Oulu."
     },
     "it": {
       "t": "Abbigliamento finlandese e maglieria",
-      "h1": "Abbigliamento finlandese e maglieria"
+      "h1": "Abbigliamento finlandese e maglieria",
+      "d": "Giacche guscio Halti, streetwear Makia da Helsinki e maglieria in merino North Outdoor, lavorata nel proprio maglificio a Oulu. Area di consegna su ogni scheda."
     },
     "nl": {
       "t": "Finse kleding en breigoed",
@@ -195,7 +205,8 @@
     },
     "pt-BR": {
       "t": "Roupas finlandesas e tricô",
-      "h1": "Roupas finlandesas e tricô"
+      "h1": "Roupas finlandesas e tricô",
+      "d": "Jaquetas técnicas da Halti, streetwear da Makia vindo de Helsinque e tricô de merino da North Outdoor, feito na própria malharia em Oulu. Com área de entrega."
     },
     "ja": {
       "t": "フィンランドブランドの服とニット",
@@ -251,7 +262,8 @@
       "h1": "Finnish Flavours 프리미엄 클라우드베리 잼 250 g"
     },
     "zh-CN": {
-      "h1": "Finnish Flavours 优质云莓果酱 250 g"
+      "h1": "Finnish Flavours 优质云莓果酱 250 g",
+      "t": "Finnish Flavours 优质云莓果酱 250 g｜甜食与美食礼品"
     }
   },
   "/boutique/kuukkeli-shop": {
@@ -394,7 +406,8 @@
       "h1": "T-shirt e souvenir della Lapponia"
     },
     "nl": {
-      "h1": "Lapland-shirts en merch"
+      "h1": "Lapland-shirts en merch",
+      "d": "Onze eigen #LAPLANDVIBES-print op T-shirts, hoodies en petten. De drukkerij is nog niet open, dus hier valt vandaag nog niets te kopen."
     },
     "pt-BR": {
       "h1": "Camisetas e souvenirs da Lapônia"
@@ -406,7 +419,8 @@
       "h1": "라플란드 티셔츠와 굿즈"
     },
     "zh-CN": {
-      "h1": "拉普兰T恤与周边"
+      "h1": "拉普兰T恤与周边",
+      "d": "我们自己的 #LAPLANDVIBES 印花，用在T恤、连帽衫和帽子上。印制商店尚未开张，所以今天这里还没有可买的东西。开张时会在电子报中通知。每件商品的价格均取自合作商店，并注明读取日期。"
     }
   },
   "/product/kuivalihakundi-poro-jerky": {
@@ -453,7 +467,8 @@
       "h1": "Kuivalihakundi 순록 육포 오리지널 2 x 20 g"
     },
     "zh-CN": {
-      "h1": "Kuivalihakundi 驯鹿肉干 原味 2 x 20 g"
+      "h1": "Kuivalihakundi 驯鹿肉干 原味 2 x 20 g",
+      "t": "Kuivalihakundi 驯鹿肉干 原味 2 x 20 g｜甜食与美食礼品"
     }
   },
   "/brands": {
@@ -550,13 +565,16 @@
       "h1": "Lapland experience gifts"
     },
     "sv": {
-      "h1": "Upplevelsepresenter från Lappland"
+      "h1": "Upplevelsepresenter från Lappland",
+      "d": "Norrskensturer, hundspann och Jultomtens by, köpta som present nu och bokade när mottagaren väljer ett datum. Varje pris hämtas från partnerbutiken och dateras."
     },
     "de": {
-      "h1": "Erlebnisgeschenke aus Lappland"
+      "h1": "Erlebnisgeschenke aus Lappland",
+      "d": "Nordlichttouren, Huskyschlitten und das Dorf des Weihnachtsmanns, jetzt als Geschenk gekauft und dann gebucht, wenn die beschenkte Person ein Datum wählt."
     },
     "es": {
-      "h1": "Experiencias de Laponia para regalar"
+      "h1": "Experiencias de Laponia para regalar",
+      "d": "Salidas a ver auroras boreales, trineos de huskies y el pueblo de Papá Noel, comprados como regalo ahora y reservados cuando la persona elija la fecha."
     },
     "fr": {
       "h1": "Expériences à offrir en Laponie"
@@ -565,7 +583,8 @@
       "h1": "Esperienze in Lapponia da regalare"
     },
     "nl": {
-      "h1": "Beleveniscadeaus uit Lapland"
+      "h1": "Beleveniscadeaus uit Lapland",
+      "d": "Noorderlichttochten, huskysleeën en het dorp van de Kerstman, nu als cadeau gekocht en geboekt wanneer de ontvanger een datum kiest. Bezorggebied op elke kaart."
     },
     "pt-BR": {
       "h1": "Experiências da Lapônia para presentear"
@@ -939,14 +958,16 @@
       "h1": "Pão de centeio Vaasan Ruispalat 660 g, 12 unidades"
     },
     "ja": {
-      "h1": "Vaasan Ruispalat ライ麦パン 660 g"
+      "h1": "Vaasan Ruispalat ライ麦パン 660 g",
+      "t": "Vaasan Ruispalat ライ麦パン 660 g｜お菓子と食の贈り物"
     },
     "ko": {
       "t": "Vaasan Ruispalat 호밀빵 660 g 12개, 과자와 식품 선물",
       "h1": "Vaasan Ruispalat 호밀빵 660 g 12개"
     },
     "zh-CN": {
-      "h1": "Vaasan Ruispalat 黑麦面包 660 g"
+      "h1": "Vaasan Ruispalat 黑麦面包 660 g",
+      "t": "Vaasan Ruispalat 黑麦面包 660 g｜甜食与美食礼品"
     }
   },
   "/brand/finlayson": {
@@ -1265,7 +1286,8 @@
     },
     "ja": {
       "t": "ラップランドの高級ギフト",
-      "h1": "ラップランドの高級ギフト"
+      "h1": "ラップランドの高級ギフト",
+      "d": "ラップランドで最も高価なギフトを1ページに：10点、€120–€1,490。まずは体験。イナリでの砂金採り、グラスイグルーでの一夜、トナカイと過ごす朝。"
     },
     "ko": {
       "t": "라플란드 고급 선물",
@@ -1520,15 +1542,18 @@
       "h1": "Rovaniemi Souvenirs Shop"
     },
     "ja": {
-      "h1": "Rovaniemi Souvenirs Shop（ロヴァニエミ）"
+      "h1": "Rovaniemi Souvenirs Shop（ロヴァニエミ）",
+      "d": "自社工房で手作りするトナカイの角の製品。刻印サービス無料。北極圏。 ロヴァニエミ, Joulupukin Pajakylä. ラップランドの工芸品を買える店を、店ごとに。"
     },
     "ko": {
       "t": "Rovaniemi Souvenirs Shop, Rovaniemi | 기프트숍",
-      "h1": "Rovaniemi Souvenirs Shop"
+      "h1": "Rovaniemi Souvenirs Shop",
+      "d": "자체 공방에서 손으로 만드는 순록 뿔 제품. 각인 무료. 북극권. Rovaniemi, Joulupukin Pajakylä. 라플란드 공예품을 사는 곳, 가게에서 직접."
     },
     "zh-CN": {
       "t": "Rovaniemi Souvenirs Shop（Rovaniemi），礼品店",
-      "h1": "Rovaniemi Souvenirs Shop（Rovaniemi）"
+      "h1": "Rovaniemi Souvenirs Shop（Rovaniemi）",
+      "d": "在自家工作坊手工制作的驯鹿角制品。免费刻字。北极圈。 Rovaniemi, Joulupukin Pajakylä. 在店里买到拉普兰手工艺品。"
     }
   },
   "/boutique/mailan-putiikki": {
@@ -1569,7 +1594,8 @@
       "h1": "Mailan Putiikki"
     },
     "ja": {
-      "h1": "Mailan Putiikki（ユッラス）"
+      "h1": "Mailan Putiikki（ユッラス）",
+      "d": "アカスロンポロの交差点にあるギフト・土産の専門店。ユッラス最大規模で、1970年創業です。 ユッラス, Äkäslompolo. ラップランドの工芸品を買える店を、店ごとに。"
     },
     "ko": {
       "t": "Mailan Putiikki, Ylläs | 기프트숍",
@@ -1724,15 +1750,18 @@
       "h1": "Piece of Lapland"
     },
     "ja": {
-      "h1": "Piece of Lapland（ロヴァニエミ）"
+      "h1": "Piece of Lapland（ロヴァニエミ）",
+      "d": "北欧グッズ、サーミ工芸品、木彫り、オーロラをテーマにした商品。 ロヴァニエミ. ラップランドの工芸品を買える店を、店ごとに。 このページの店はすべてラップランドの企業です。"
     },
     "ko": {
       "t": "Piece of Lapland, Rovaniemi | 기프트숍",
-      "h1": "Piece of Lapland"
+      "h1": "Piece of Lapland",
+      "d": "기념품, 사미 공예품, 목각, 그리고 오로라 테마 상품. Rovaniemi. 라플란드 공예품을 사는 곳, 가게에서 직접. 이 페이지의 모든 가게는 라플란드 기업입니다."
     },
     "zh-CN": {
       "t": "Piece of Lapland（Rovaniemi），礼品店",
-      "h1": "Piece of Lapland（Rovaniemi）"
+      "h1": "Piece of Lapland（Rovaniemi）",
+      "d": "纪念品、萨米工艺品、木雕，以及极光主题商品。 Rovaniemi. 在店里买到拉普兰手工艺品。 本页每一家店都是拉普兰本地企业。 有的可以寄到家，有的需要到店，每个链接都通向企业自己的网站。"
     }
   },
   "/brand/north-outdoor": {
@@ -1889,15 +1918,18 @@
       "h1": "Duodji Shop"
     },
     "ja": {
-      "h1": "Duodji Shop（イナリ）"
+      "h1": "Duodji Shop（イナリ）",
+      "d": "Sajos文化センター内、フィンランド最大規模の本格的なサーミ工芸品セレクション。 イナリ, Sajos. ラップランドの工芸品を買える店を、店ごとに。"
     },
     "ko": {
       "t": "Duodji Shop, Inari | 기프트숍",
-      "h1": "Duodji Shop"
+      "h1": "Duodji Shop",
+      "d": "Sajos 문화 센터에 위치. 핀란드에서 가장 폭넓은 정통 사미 공예품 셀렉션. Inari, Sajos. 라플란드 공예품을 사는 곳, 가게에서 직접."
     },
     "zh-CN": {
       "t": "Duodji Shop（Inari），礼品店",
-      "h1": "Duodji Shop（Inari）"
+      "h1": "Duodji Shop（Inari）",
+      "d": "位于 Sajos 文化中心。芬兰种类最齐全的正宗萨米手工艺品。 Inari, Sajos. 在店里买到拉普兰手工艺品。 本页每一家店都是拉普兰本地企业。"
     }
   },
   "/boutique/siida-shop": {
@@ -2497,14 +2529,16 @@
       "h1": "Pedaços de alcaçuz Kouvolan Lakritsi 500 g"
     },
     "ja": {
-      "h1": "Kouvolan Lakritsi リコリスピース 500 g"
+      "h1": "Kouvolan Lakritsi リコリスピース 500 g",
+      "t": "Kouvolan Lakritsi リコリスピース 500 g｜お菓子と食の贈り物"
     },
     "ko": {
       "t": "Kouvolan Lakritsi 감초 조각 500 g, 과자와 식품 선물",
       "h1": "Kouvolan Lakritsi 감초 조각 500 g"
     },
     "zh-CN": {
-      "h1": "Kouvolan Lakritsi 甘草糖块 500 g"
+      "h1": "Kouvolan Lakritsi 甘草糖块 500 g",
+      "t": "Kouvolan Lakritsi 甘草糖块 500 g｜甜食与美食礼品"
     }
   },
   "/product/rj-raitaniemi-crowberry-powder": {
@@ -2648,7 +2682,8 @@
       "h1": "Barra de chocolate Fazer Omar 180 g"
     },
     "ja": {
-      "h1": "Fazer Omar チョコレートバー 180 g"
+      "h1": "Fazer Omar チョコレートバー 180 g",
+      "t": "Fazer Omar チョコレートバー 180 g｜お菓子と食の贈り物"
     },
     "ko": {
       "t": "Fazer Omar 초콜릿 바 180 g, 과자와 식품 선물",
@@ -2657,7 +2692,8 @@
     },
     "zh-CN": {
       "d": "为Omar六十周年推出的限量180克巧克力排。自1966年起销售的温和奶香Omar太妃糖，裹在可可含量至少30%的Fazer牛奶巧克力中。限时销售。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "h1": "Fazer Omar 巧克力排 180 g"
+      "h1": "Fazer Omar 巧克力排 180 g",
+      "t": "Fazer Omar 巧克力排 180 g｜甜食与美食礼品"
     }
   },
   "/product/sk-marianne-toffee-rae": {
@@ -2711,7 +2747,8 @@
     },
     "zh-CN": {
       "d": "Marianne巧克力豆系列的太妃版。光亮酥脆的外壳包着可可含量至少28%的牛奶巧克力芯，装在可重封的150克袋中。也可用于烘焙，前提是能留到那时候。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "h1": "Fazer Marianne Toffee 巧克力豆 150 g"
+      "h1": "Fazer Marianne Toffee 巧克力豆 150 g",
+      "t": "Fazer Marianne Toffee 巧克力豆 150 g｜甜食与美食礼品"
     }
   },
   "/brand/arabia": {
@@ -2805,7 +2842,8 @@
       "h1": "Halti 할티 Hossa II 메리노 베이스레이어 세트, 여성"
     },
     "zh-CN": {
-      "h1": "Halti Hossa II 美利奴内层套装，女款"
+      "h1": "Halti Hossa II 美利奴内层套装，女款",
+      "t": "Halti Hossa II 美利奴内层套装，女款｜服装与针织"
     }
   },
   "/product/halti-hossa-baselayer-men": {
@@ -2848,7 +2886,8 @@
       "h1": "Halti 할티 Hossa II 메리노 베이스레이어 세트, 남성"
     },
     "zh-CN": {
-      "h1": "Halti Hossa II 美利奴内层套装，男款"
+      "h1": "Halti Hossa II 美利奴内层套装，男款",
+      "t": "Halti Hossa II 美利奴内层套装，男款｜服装与针织"
     }
   },
   "/product/makia-form-jacket": {
@@ -2889,14 +2928,16 @@
       "h1": "Jaqueta de inverno Makia Form"
     },
     "ja": {
-      "h1": "Makia Form ウィンタージャケット"
+      "h1": "Makia Form ウィンタージャケット",
+      "t": "Makia Form ウィンタージャケット｜衣類とニット"
     },
     "ko": {
       "t": "Makia Form 겨울 재킷, 의류와 니트",
       "h1": "Makia Form 겨울 재킷"
     },
     "zh-CN": {
-      "h1": "Makia Form 冬季外套"
+      "h1": "Makia Form 冬季外套",
+      "t": "Makia Form 冬季外套｜服装与针织"
     }
   },
   "/product/sk-rento-sauna-hat": {
@@ -2987,7 +3028,8 @@
       "h1": "Mariellen Vaatehuone"
     },
     "ja": {
-      "h1": "Mariellen Vaatehuone（エノンテキオ）"
+      "h1": "Mariellen Vaatehuone（エノンテキオ）",
+      "d": "エノンテキオの衣料品店。Anar、Nanso、Rukka、Luhtaに加え、ジュエリーやプリント作品も扱います。 エノンテキオ. ラップランドの工芸品を買える店を、店ごとに。"
     },
     "ko": {
       "t": "Mariellen Vaatehuone, Enontekiö | 기프트숍",
@@ -2995,7 +3037,8 @@
     },
     "zh-CN": {
       "t": "Mariellen Vaatehuone（Enontekiö），礼品店",
-      "h1": "Mariellen Vaatehuone（Enontekiö）"
+      "h1": "Mariellen Vaatehuone（Enontekiö）",
+      "d": "Enontekiö 的服装店，经营 Anar、Nanso、Rukka 与 Luhta，另有饰品与版画。 Enontekiö. 在店里买到拉普兰手工艺品。"
     }
   },
   "/brand/omega7": {
@@ -3280,14 +3323,16 @@
       "h1": "Bota de inverno Halti Metso Mid DX, masculina"
     },
     "ja": {
-      "h1": "Halti Metso Mid DX スノーブーツ メンズ"
+      "h1": "Halti Metso Mid DX スノーブーツ メンズ",
+      "t": "Halti Metso Mid DX スノーブーツ メンズ｜衣類とニット"
     },
     "ko": {
       "t": "Halti 할티 Metso Mid DX 남성 윈터 부츠, 의류와 니트",
       "h1": "Halti 할티 Metso Mid DX 남성 윈터 부츠"
     },
     "zh-CN": {
-      "h1": "Halti Metso Mid DX 男款冬靴"
+      "h1": "Halti Metso Mid DX 男款冬靴",
+      "t": "Halti Metso Mid DX 男款冬靴｜服装与针织"
     }
   },
   "/boutique/korundi-shop": {
@@ -3328,15 +3373,18 @@
       "h1": "Korundi Shop"
     },
     "ja": {
-      "h1": "Korundi Shop（ロヴァニエミ）"
+      "h1": "Korundi Shop（ロヴァニエミ）",
+      "d": "Korundi文化センターで北極のアートとデザインを。世界に一つの贈り物と上質な商品。 ロヴァニエミ. ラップランドの工芸品を買える店を、店ごとに。"
     },
     "ko": {
       "t": "Korundi Shop, Rovaniemi | 기프트숍",
-      "h1": "Korundi Shop"
+      "h1": "Korundi Shop",
+      "d": "Korundi 문화 센터의 북극 예술과 디자인. 독특한 선물과 고급 상품. Rovaniemi. 라플란드 공예품을 사는 곳, 가게에서 직접."
     },
     "zh-CN": {
       "t": "Korundi Shop（Rovaniemi），礼品店",
-      "h1": "Korundi Shop（Rovaniemi）"
+      "h1": "Korundi Shop（Rovaniemi）",
+      "d": "在 Korundi 文化中心欣赏并选购北极艺术与设计。独特礼物与高端商品。 Rovaniemi. 在店里买到拉普兰手工艺品。 本页每一家店都是拉普兰本地企业。"
     }
   },
   "/brand/novita": {
@@ -3434,7 +3482,8 @@
       "h1": "North Outdoor 노스아웃도어 Huuru 메리노 비니"
     },
     "zh-CN": {
-      "h1": "North Outdoor Huuru 美利奴帽"
+      "h1": "North Outdoor Huuru 美利奴帽",
+      "t": "North Outdoor Huuru 美利奴帽｜服装与针织"
     }
   },
   "/brand/kaapa-mushrooms": {
@@ -3587,15 +3636,18 @@
       "h1": "Lauri Handicrafts"
     },
     "ja": {
-      "h1": "Lauri Handicrafts（ロヴァニエミ）"
+      "h1": "Lauri Handicrafts（ロヴァニエミ）",
+      "d": "1924年創業の手作りナイフ、ジュエリー、フェルト製品。トナカイの骨、カーリーバーチ、フィンランドの鋼を使用。 ロヴァニエミ. ラップランドの工芸品を買える店を、店ごとに。"
     },
     "ko": {
       "t": "Lauri Handicrafts, Rovaniemi | 기프트숍",
-      "h1": "Lauri Handicrafts"
+      "h1": "Lauri Handicrafts",
+      "d": "1924년부터 손으로 만든 칼, 장신구, 펠트 제품. 순록 뼈, 컬리 자작나무, 핀란드 강철. Rovaniemi. 라플란드 공예품을 사는 곳, 가게에서 직접."
     },
     "zh-CN": {
       "t": "Lauri Handicrafts（Rovaniemi），礼品店",
-      "h1": "Lauri Handicrafts（Rovaniemi）"
+      "h1": "Lauri Handicrafts（Rovaniemi）",
+      "d": "自 1924 年以来手工制作的刀具、饰品和毛毡制品。驯鹿骨、卷纹桦木与芬兰钢。 Rovaniemi. 在店里买到拉普兰手工艺品。 本页每一家店都是拉普兰本地企业。"
     }
   },
   "/product/iittala-kivi-candleholder": {
@@ -3685,14 +3737,16 @@
       "h1": "Gorro de merino Makia Martin"
     },
     "ja": {
-      "h1": "Makia Martin メリノビーニー"
+      "h1": "Makia Martin メリノビーニー",
+      "t": "Makia Martin メリノビーニー｜衣類とニット"
     },
     "ko": {
       "t": "Makia Martin 메리노 비니, 의류와 니트",
       "h1": "Makia Martin 메리노 비니"
     },
     "zh-CN": {
-      "h1": "Makia Martin 美利奴毛线帽"
+      "h1": "Makia Martin 美利奴毛线帽",
+      "t": "Makia Martin 美利奴毛线帽｜服装与针织"
     }
   },
   "/product/sk-fazer-glogg-balls": {
@@ -3730,14 +3784,16 @@
       "h1": "Balas de goma Fazer Glögikuulat 260 g"
     },
     "ja": {
-      "h1": "Fazer Glögikuulat ゼリー菓子 260 g"
+      "h1": "Fazer Glögikuulat ゼリー菓子 260 g",
+      "t": "Fazer Glögikuulat ゼリー菓子 260 g｜お菓子と食の贈り物"
     },
     "ko": {
       "t": "Fazer 파제르 Glögikuulat 젤리 260 g, 과자와 식품 선물",
       "h1": "Fazer 파제르 Glögikuulat 젤리 260 g"
     },
     "zh-CN": {
-      "h1": "Fazer Glögikuulat 软糖 260 g"
+      "h1": "Fazer Glögikuulat 软糖 260 g",
+      "t": "Fazer Glögikuulat 软糖 260 g｜甜食与美食礼品"
     }
   },
   "/brand/puhdistamo": {
@@ -3881,7 +3937,7 @@
       "h1": "Golden Crown Levin Iglut"
     },
     "es": {
-      "t": "Golden Crown Levin Iglut",
+      "t": "Golden Crown Levin Iglut. Experiencias de Laponia para regalar",
       "h1": "Golden Crown Levin Iglut"
     },
     "fr": {
@@ -3960,7 +4016,8 @@
     },
     "zh-CN": {
       "d": "芬兰人称之为 Fazerin Sininen 的巧克力排，也就是 Fazer Blue。自 1922 年起用真正的牛奶制作的牛奶巧克力，蓝色包装上印着 Karl Fazer 的金色签名。Fazer 按照 Fazer Cocoa Vision 计划采购可可。",
-      "h1": "Karl Fazer 牛奶巧克力 180 g，Fazer Blue"
+      "h1": "Karl Fazer 牛奶巧克力 180 g，Fazer Blue",
+      "t": "Karl Fazer 牛奶巧克力 180 g，Fazer Blue｜甜食与美食礼品"
     }
   },
   "/boutique/samekki": {
@@ -4109,7 +4166,8 @@
       "h1": "Parka Makia Helsinki"
     },
     "ja": {
-      "h1": "Makia Helsinki ウィンターコート"
+      "h1": "Makia Helsinki ウィンターコート",
+      "t": "Makia Helsinki ウィンターコート｜衣類とニット"
     },
     "ko": {
       "t": "Makia 마키아 Helsinki 파카, 의류와 니트",
@@ -4117,7 +4175,8 @@
       "h1": "Makia 마키아 Helsinki 파카"
     },
     "zh-CN": {
-      "h1": "Makia Helsinki 派克大衣"
+      "h1": "Makia Helsinki 派克大衣",
+      "t": "Makia Helsinki 派克大衣｜服装与针织"
     }
   },
   "/product/makia-mari-balaclava": {
@@ -4157,14 +4216,16 @@
       "h1": "Balaclava de tricô Makia Mari"
     },
     "ja": {
-      "h1": "Makia Mari ニットバラクラバ"
+      "h1": "Makia Mari ニットバラクラバ",
+      "t": "Makia Mari ニットバラクラバ｜衣類とニット"
     },
     "ko": {
       "t": "Makia Mari 니트 바라클라바, 의류와 니트",
       "h1": "Makia Mari 니트 바라클라바"
     },
     "zh-CN": {
-      "h1": "Makia Mari 针织头套"
+      "h1": "Makia Mari 针织头套",
+      "t": "Makia Mari 针织头套｜服装与针织"
     }
   },
   "/boutique/tankavaaran-kultakyla": {
@@ -4205,15 +4266,18 @@
       "h1": "Tankavaaran Kultakylä"
     },
     "ja": {
-      "h1": "Tankavaaran Kultakylä（ソダンキュラ）"
+      "h1": "Tankavaaran Kultakylä（ソダンキュラ）",
+      "d": "ラップランドの砂金採取の伝統の中心地から、金のジュエリー、本物の金、鉱物をお届け。 ソダンキュラ, Tankavaara. ラップランドの工芸品を買える店を、店ごとに。"
     },
     "ko": {
       "t": "Tankavaaran Kultakylä, Sodankylä | 기프트숍",
-      "h1": "Tankavaaran Kultakylä"
+      "h1": "Tankavaaran Kultakylä",
+      "d": "라플란드 사금 채취 전통의 중심지에서 만드는 금 장신구, 진짜 금과 광물. Sodankylä, Tankavaara. 라플란드 공예품을 사는 곳, 가게에서 직접."
     },
     "zh-CN": {
       "t": "Tankavaaran Kultakylä（Sodankylä），礼品店",
-      "h1": "Tankavaaran Kultakylä（Sodankylä）"
+      "h1": "Tankavaaran Kultakylä（Sodankylä）",
+      "d": "来自拉普兰淘金传统中心的金饰、真金与矿石。 Sodankylä, Tankavaara. 在店里买到拉普兰手工艺品。 本页每一家店都是拉普兰本地企业。"
     }
   },
   "/product/nb-kunnas-kalevala-beanie": {
@@ -4254,14 +4318,16 @@
       "h1": "Nordicbuddies Gorro O Kalevala dos cães"
     },
     "ja": {
-      "h1": "Nordicbuddies 「犬たちのカレワラ」ニット帽"
+      "h1": "Nordicbuddies 「犬たちのカレワラ」ニット帽",
+      "t": "Nordicbuddies 「犬たちのカレワラ」ニット帽｜衣類とニット"
     },
     "ko": {
       "t": "Nordicbuddies 《개들의 칼레발라》 비니, 의류와 니트",
       "h1": "Nordicbuddies 《개들의 칼레발라》 비니"
     },
     "zh-CN": {
-      "h1": "Nordicbuddies 《狗狗的卡勒瓦拉》针织帽"
+      "h1": "Nordicbuddies 《狗狗的卡勒瓦拉》针织帽",
+      "t": "Nordicbuddies 《狗狗的卡勒瓦拉》针织帽｜服装与针织"
     }
   },
   "/product/kuivalihakundi-poro-jerky-200g": {
@@ -4285,18 +4351,18 @@
       "h1": "Cecina de reno Original 200 g"
     },
     "fr": {
-      "t": "Viande de renne séchée Original 200 g",
+      "t": "Viande de renne séchée Original 200 g. Douceurs et gourmandises",
       "h1": "Viande de renne séchée Original 200 g"
     },
     "it": {
       "h1": "Kuivalihakundi Carne di renna essiccata Original 200 g"
     },
     "nl": {
-      "t": "Gedroogd rendiervlees Original 200 g",
+      "t": "Gedroogd rendiervlees Original 200 g. Lekkers en eetbare cadeaus",
       "h1": "Gedroogd rendiervlees Original 200 g"
     },
     "pt-BR": {
-      "t": "Carne seca de rena Original 200 g",
+      "t": "Carne seca de rena Original 200 g. Doces e presentes gastronômicos",
       "h1": "Carne seca de rena Original 200 g"
     },
     "ja": {
@@ -4308,7 +4374,8 @@
       "h1": "Kuivalihakundi 순록 육포 오리지널 200 g"
     },
     "zh-CN": {
-      "h1": "Kuivalihakundi 驯鹿肉干 原味 200 g"
+      "h1": "Kuivalihakundi 驯鹿肉干 原味 200 g",
+      "t": "Kuivalihakundi 驯鹿肉干 原味 200 g｜甜食与美食礼品"
     }
   },
   "/product/halti-skene-winter-boots-women": {
@@ -4347,7 +4414,8 @@
     },
     "ja": {
       "d": "Halti の女性用スノーブーツで、内側のファスナーで履きやすく、靴ひもでフィットを調節できます。",
-      "h1": "Halti Skene DX スノーブーツ 女性用"
+      "h1": "Halti Skene DX スノーブーツ 女性用",
+      "t": "Halti Skene DX スノーブーツ 女性用｜衣類とニット"
     },
     "ko": {
       "t": "Halti 할티 Skene DX 여성 윈터 부츠, 의류와 니트",
@@ -4355,7 +4423,8 @@
       "h1": "Halti 할티 Skene DX 여성 윈터 부츠"
     },
     "zh-CN": {
-      "h1": "Halti Skene DX 女款冬靴"
+      "h1": "Halti Skene DX 女款冬靴",
+      "t": "Halti Skene DX 女款冬靴｜服装与针织"
     }
   },
   "/product/nb-pippi-tee": {
@@ -4396,14 +4465,16 @@
       "h1": "Nordicbuddies Camiseta da Píppi Meialonga"
     },
     "ja": {
-      "h1": "Nordicbuddies 長くつ下のピッピ Tシャツ"
+      "h1": "Nordicbuddies 長くつ下のピッピ Tシャツ",
+      "t": "Nordicbuddies 長くつ下のピッピ Tシャツ｜衣類とニット"
     },
     "ko": {
       "t": "Nordicbuddies 말괄량이 삐삐 티셔츠, 의류와 니트",
       "h1": "Nordicbuddies 말괄량이 삐삐 티셔츠"
     },
     "zh-CN": {
-      "h1": "Nordicbuddies 长袜子皮皮T恤"
+      "h1": "Nordicbuddies 长袜子皮皮T恤",
+      "t": "Nordicbuddies 长袜子皮皮T恤｜服装与针织"
     }
   },
   "/product/marttiini-napapiirin-puukko": {
@@ -4497,7 +4568,8 @@
       "h1": "North Outdoor 노스아웃도어 Arctic 250 메리노 발라클라바"
     },
     "zh-CN": {
-      "h1": "North Outdoor Arctic 250 美利奴头套"
+      "h1": "North Outdoor Arctic 250 美利奴头套",
+      "t": "North Outdoor Arctic 250 美利奴头套｜服装与针织"
     }
   },
   "/product/halti-tokoi-dx-jacket": {
@@ -4536,14 +4608,16 @@
       "h1": "Jaqueta shell Halti Tokoi DX, masculina"
     },
     "ja": {
-      "h1": "Halti ハルティ Tokoi DX シェルジャケット メンズ"
+      "h1": "Halti ハルティ Tokoi DX シェルジャケット メンズ",
+      "t": "Halti ハルティ Tokoi DX シェルジャケット メンズ｜衣類とニット"
     },
     "ko": {
       "t": "Halti 할티 Tokoi DX 셸 재킷, 남성 | 의류와 니트",
       "h1": "Halti 할티 Tokoi DX 셸 재킷, 남성"
     },
     "zh-CN": {
-      "h1": "Halti Tokoi DX 冲锋衣，男款"
+      "h1": "Halti Tokoi DX 冲锋衣，男款",
+      "t": "Halti Tokoi DX 冲锋衣，男款｜服装与针织"
     }
   },
   "/brand/rento": {
@@ -4634,7 +4708,8 @@
       "h1": "Karl Fazer Salty Suffeli Puffi 초콜릿 바 160 g"
     },
     "zh-CN": {
-      "h1": "Karl Fazer Salty Suffeli Puffi 巧克力排 160 g"
+      "h1": "Karl Fazer Salty Suffeli Puffi 巧克力排 160 g",
+      "t": "Karl Fazer Salty Suffeli Puffi 巧克力排 160 g｜甜食与美食礼品"
     }
   },
   "/brand/kaino-drinks": {
@@ -4725,15 +4800,18 @@
       "h1": "Pentik, Posio. Loja de presentes"
     },
     "ja": {
-      "h1": "Pentik（ポシオ）"
+      "h1": "Pentik（ポシオ）",
+      "d": "1971年創業、ポシオにある世界最北の陶器工房。陶器、インテリア、デザインアイテム。 ポシオ. ラップランドの工芸品を買える店を、店ごとに。"
     },
     "ko": {
       "t": "Pentik, Posio | 기프트숍",
-      "h1": "Pentik, Posio | 기프트숍"
+      "h1": "Pentik, Posio | 기프트숍",
+      "d": "1971년부터 포시오에서 운영 중인 세계 최북단 도자기 공방. 도자기, 인테리어, 디자인. Posio. 라플란드 공예품을 사는 곳, 가게에서 직접."
     },
     "zh-CN": {
       "t": "Pentik（Posio），礼品店",
-      "h1": "Pentik（Posio）"
+      "h1": "Pentik（Posio）",
+      "d": "自 1971 年起在波西奥运营的世界最北陶瓷工厂。陶瓷、家居装饰与设计。 Posio. 在店里买到拉普兰手工艺品。 本页每一家店都是拉普兰本地企业。"
     }
   },
   "/product/rj-arctic-warriors-blueberry-powder": {
@@ -4828,7 +4906,8 @@
       "h1": "Fazer 파제르 슈퍼 살미아키 정과 80 g"
     },
     "zh-CN": {
-      "h1": "Fazer Super Salmiakki 含片 80 g"
+      "h1": "Fazer Super Salmiakki 含片 80 g",
+      "t": "Fazer Super Salmiakki 含片 80 g｜甜食与美食礼品"
     }
   },
   "/product/aurora-tour-kilpisjarvi": {
@@ -5022,7 +5101,8 @@
       "h1": "North Outdoor 노스아웃도어 Pyry 메리노 스카프"
     },
     "zh-CN": {
-      "h1": "North Outdoor Pyry 美利奴围巾"
+      "h1": "North Outdoor Pyry 美利奴围巾",
+      "t": "North Outdoor Pyry 美利奴围巾｜服装与针织"
     }
   },
   "/theme/sauna": {
@@ -5037,15 +5117,18 @@
     },
     "de": {
       "t": "Sauna-Geschenke und Sauna-Zubehör",
-      "h1": "Sauna-Geschenke und Sauna-Zubehör"
+      "h1": "Sauna-Geschenke und Sauna-Zubehör",
+      "d": "Quasten, Hüte, Düfte und Kissen. Was auf die Bank gehört, aus den Läden, die es in Finnland führen. Jeder Preis stammt aus dem Partnershop und ist datiert."
     },
     "es": {
       "t": "Regalos y accesorios para sauna",
-      "h1": "Regalos y accesorios para sauna"
+      "h1": "Regalos y accesorios para sauna",
+      "d": "Ramos, gorros, aromas y cojines. Lo que hace falta en el banco, de las tiendas que lo tienen en Finlandia. Cada precio se consulta en la tienda asociada."
     },
     "fr": {
       "t": "Cadeaux et accessoires de sauna",
-      "h1": "Cadeaux et accessoires de sauna"
+      "h1": "Cadeaux et accessoires de sauna",
+      "d": "Balais, bonnets, parfums et coussins. Ce qu’il faut sur le banc, venu des boutiques qui le vendent en Finlande. La zone de livraison figure sur chaque fiche."
     },
     "it": {
       "t": "Accessori sauna e idee regalo",
@@ -5053,19 +5136,23 @@
     },
     "nl": {
       "t": "Sauna-accessoires en cadeau-ideeën",
-      "h1": "Sauna-accessoires en cadeau-ideeën"
+      "h1": "Sauna-accessoires en cadeau-ideeën",
+      "d": "Twijgbundels, mutsen, geuren en kussens. Wat u op de bank nodig hebt, van de winkels die het in Finland voeren. Elke prijs is overgenomen van de partnerwinkel."
     },
     "pt-BR": {
       "t": "Presentes e acessórios para sauna",
-      "h1": "Presentes e acessórios para sauna"
+      "h1": "Presentes e acessórios para sauna",
+      "d": "Feixes de bétula, chapéus, aromas e almofadas. O que se usa no banco, das lojas que têm isso na Finlândia. A área de entrega é indicada em cada cartão."
     },
     "ja": {
       "t": "サウナグッズとギフト",
-      "h1": "サウナグッズとギフト"
+      "h1": "サウナグッズとギフト",
+      "d": "ヴィヒタ、帽子、香り、座布。ベンチに必要なものを、フィンランドで実際に扱っている店から。価格はすべて提携ショップから取得したもので、取得日を併記しています。配送エリアは各カードに記載しています。"
     },
     "ko": {
       "t": "사우나 용품과 선물",
-      "h1": "사우나 용품과 선물"
+      "h1": "사우나 용품과 선물",
+      "d": "자작나무 다발, 모자, 향, 방석. 벤치에 필요한 것들을, 핀란드에서 실제로 파는 가게에서. 모든 가격은 표시된 날짜에 제휴 상점에서 확인한 것입니다. 배송 지역은 모든 상품 카드에 표시됩니다."
     },
     "zh-CN": {
       "t": "桑拿用品与礼物",
@@ -5110,14 +5197,16 @@
       "h1": "Luva mitene Halti Kroka II"
     },
     "ja": {
-      "h1": "Halti ハルティ Kroka II ミトン"
+      "h1": "Halti ハルティ Kroka II ミトン",
+      "t": "Halti ハルティ Kroka II ミトン｜衣類とニット"
     },
     "ko": {
       "t": "Halti 할티 Kroka II 벙어리장갑, 의류와 니트",
       "h1": "Halti 할티 Kroka II 벙어리장갑"
     },
     "zh-CN": {
-      "h1": "Halti Kroka II 连指手套"
+      "h1": "Halti Kroka II 连指手套",
+      "t": "Halti Kroka II 连指手套｜服装与针织"
     }
   },
   "/product/halti-taival-dx-jacket": {
@@ -5163,7 +5252,8 @@
     },
     "zh-CN": {
       "d": "三层结构外壳，防水 20 000 mm，透气 30 000 g。这两个数字管的是相反的方向。前者把雨夹雪挡在外面，后者让爬坡时的汗排出去，而不是在里面结冰。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "h1": "Halti Taival DX 3L 冲锋衣，男款"
+      "h1": "Halti Taival DX 3L 冲锋衣，男款",
+      "t": "Halti Taival DX 3L 冲锋衣，男款｜服装与针织"
     }
   },
   "/brand/marttiini": {
@@ -5261,7 +5351,8 @@
       "h1": "Fazer 파제르 야파 오렌지 케이크 300 g"
     },
     "zh-CN": {
-      "h1": "Fazer Jaffa 香橙蛋糕 300 g"
+      "h1": "Fazer Jaffa 香橙蛋糕 300 g",
+      "t": "Fazer Jaffa 香橙蛋糕 300 g｜甜食与美食礼品"
     }
   },
   "/product/katka-snowmobile-levi": {
@@ -5644,7 +5735,8 @@
       "h1": "Halva Salmiakkikalat 짠 감초 물고기 230 g"
     },
     "zh-CN": {
-      "h1": "Halva Salmiakkikalat 咸甘草鱼 230 g"
+      "h1": "Halva Salmiakkikalat 咸甘草鱼 230 g",
+      "t": "Halva Salmiakkikalat 咸甘草鱼 230 g｜甜食与美食礼品"
     }
   },
   "/product/rj-kaino-spruce-sprout-sparkling-075": {
@@ -5728,15 +5820,18 @@
       "h1": "Marttiini"
     },
     "ja": {
-      "h1": "Marttiini（ロヴァニエミ）"
+      "h1": "Marttiini（ロヴァニエミ）",
+      "d": "1928年創業の世界的に有名なナイフ。工場直営アウトレットとブランドストア。刻印サービス無料。 ロヴァニエミ. ラップランドの工芸品を買える店を、店ごとに。"
     },
     "ko": {
       "t": "Marttiini, Rovaniemi | 기프트숍",
-      "h1": "Marttiini"
+      "h1": "Marttiini",
+      "d": "1928년부터 세계적으로 유명한 칼. 공장 직영점과 브랜드 매장. 각인 무료. Rovaniemi. 라플란드 공예품을 사는 곳, 가게에서 직접."
     },
     "zh-CN": {
       "t": "Marttiini（Rovaniemi），礼品店",
-      "h1": "Marttiini（Rovaniemi）"
+      "h1": "Marttiini（Rovaniemi）",
+      "d": "自 1928 年以来享誉世界的刀具。工厂直销店与品牌专卖店。免费刻字。 Rovaniemi. 在店里买到拉普兰手工艺品。 本页每一家店都是拉普兰本地企业。"
     }
   },
   "/brand/kilpissafarit": {
@@ -5880,7 +5975,8 @@
       "h1": "Fazer 파제르 판테리 살미아키 캔디 210 g"
     },
     "zh-CN": {
-      "h1": "Fazer Pantteri 咸甘草软糖 210 g"
+      "h1": "Fazer Pantteri 咸甘草软糖 210 g",
+      "t": "Fazer Pantteri 咸甘草软糖 210 g｜甜食与美食礼品"
     }
   },
   "/product/makia-freja-mittens": {
@@ -5921,14 +6017,16 @@
       "h1": "Luva mitene acolchoada Makia Freja"
     },
     "ja": {
-      "h1": "Makia Freja キルティングミトン"
+      "h1": "Makia Freja キルティングミトン",
+      "t": "Makia Freja キルティングミトン｜衣類とニット"
     },
     "ko": {
       "t": "Makia 마키아 Freja 퀼팅 벙어리장갑, 의류와 니트",
       "h1": "Makia 마키아 Freja 퀼팅 벙어리장갑"
     },
     "zh-CN": {
-      "h1": "Makia Freja 绗缝连指手套"
+      "h1": "Makia Freja 绗缝连指手套",
+      "t": "Makia Freja 绗缝连指手套｜服装与针织"
     }
   },
   "/theme/moomin": {
@@ -5940,7 +6038,8 @@
       "h1": "Moomin gifts"
     },
     "sv": {
-      "h1": "Muminmuggar"
+      "h1": "Muminmuggar",
+      "d": "Muggar, vantar, sängkläder och affischer. Moominsakerna finns här i fyra kategorier, den här sidan samlar dem. Varje pris är hämtat från partnerbutiken."
     },
     "de": {
       "t": "Mumin-Geschenke. Tassen, Fäustlinge und Poster",
@@ -5956,7 +6055,8 @@
     },
     "it": {
       "t": "Regali Moomin. Tazze, muffole e poster",
-      "h1": "Regali Moomin"
+      "h1": "Regali Moomin",
+      "d": "Tazze, muffole, biancheria e poster. Le cose Moomin qui stanno in quattro categorie; questa pagina le mette insieme. Ogni prezzo è rilevato dal negozio partner."
     },
     "nl": {
       "t": "Moomin-cadeaus. Mokken, wanten en posters",
@@ -6025,7 +6125,8 @@
       "h1": "Finnish Flavours 프리미엄 팔라라쿠 살미아키 150 g"
     },
     "zh-CN": {
-      "h1": "Finnish Flavours 优选 Palalaku 咸甘草糖 150 g"
+      "h1": "Finnish Flavours 优选 Palalaku 咸甘草糖 150 g",
+      "t": "Finnish Flavours 优选 Palalaku 咸甘草糖 150 g｜甜食与美食礼品"
     }
   },
   "/product/halti-crostie-merino-beanie": {
@@ -6066,14 +6167,16 @@
       "h1": "Gorro de merino Halti Crostie"
     },
     "ja": {
-      "h1": "Halti Crostie メリノビーニー"
+      "h1": "Halti Crostie メリノビーニー",
+      "t": "Halti Crostie メリノビーニー｜衣類とニット"
     },
     "ko": {
       "t": "Halti 할티 Crostie 메리노 비니, 의류와 니트",
       "h1": "Halti 할티 Crostie 메리노 비니"
     },
     "zh-CN": {
-      "h1": "Halti Crostie 美利奴毛线帽"
+      "h1": "Halti Crostie 美利奴毛线帽",
+      "t": "Halti Crostie 美利奴毛线帽｜服装与针织"
     }
   },
   "/product/husky-farm-safari-rovaniemi": {
@@ -6159,7 +6262,8 @@
     },
     "zh-CN": {
       "d": "100% 美利奴的高领拉链衫，厚到在室内可以单穿，在户外可以当中层。拉链才是重点。走路时拉开，停下来时拉上。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "h1": "North Outdoor Arctic 260 美利奴拉链高领衫"
+      "h1": "North Outdoor Arctic 260 美利奴拉链高领衫",
+      "t": "North Outdoor Arctic 260 美利奴拉链高领衫｜服装与针织"
     }
   },
   "/product/north-outdoor-kaisla-beanie": {
@@ -6206,7 +6310,8 @@
       "h1": "North Outdoor 노스아웃도어 Kaisla 메리노 비니, 커피"
     },
     "zh-CN": {
-      "h1": "North Outdoor Kaisla 美利奴帽，咖啡色"
+      "h1": "North Outdoor Kaisla 美利奴帽，咖啡色",
+      "t": "North Outdoor Kaisla 美利奴帽，咖啡色｜服装与针织"
     }
   },
   "/product/rento-tar-sauna-soap": {
@@ -6295,14 +6400,16 @@
       "h1": "Gorro de merino Makia Alvar"
     },
     "ja": {
-      "h1": "Makia Alvar メリノビーニー"
+      "h1": "Makia Alvar メリノビーニー",
+      "t": "Makia Alvar メリノビーニー｜衣類とニット"
     },
     "ko": {
       "t": "Makia 마키아 Alvar 메리노 비니, 의류와 니트",
       "h1": "Makia 마키아 Alvar 메리노 비니"
     },
     "zh-CN": {
-      "h1": "Makia Alvar 美利奴毛线帽"
+      "h1": "Makia Alvar 美利奴毛线帽",
+      "t": "Makia Alvar 美利奴毛线帽｜服装与针织"
     }
   },
   "/product/sk-lapin-puukko-gift-box": {
@@ -6383,14 +6490,16 @@
       "h1": "Gorro de merino Halti Pehmee"
     },
     "ja": {
-      "h1": "Halti Pehmee メリノビーニー"
+      "h1": "Halti Pehmee メリノビーニー",
+      "t": "Halti Pehmee メリノビーニー｜衣類とニット"
     },
     "ko": {
       "t": "Halti Pehmee 메리노 비니, 의류와 니트",
       "h1": "Halti Pehmee 메리노 비니"
     },
     "zh-CN": {
-      "h1": "Halti Pehmee 美利奴毛线帽"
+      "h1": "Halti Pehmee 美利奴毛线帽",
+      "t": "Halti Pehmee 美利奴毛线帽｜服装与针织"
     }
   },
   "/product/halti-ascale-ii-ski-jacket-men": {
@@ -6426,14 +6535,16 @@
     },
     "ja": {
       "d": "160 g の Microtherm® Arcty 中綿を入れた、Halti のメンズスキージャケットです。",
-      "h1": "Halti Ascale II 中綿スキージャケット メンズ"
+      "h1": "Halti Ascale II 中綿スキージャケット メンズ",
+      "t": "Halti Ascale II 中綿スキージャケット メンズ｜衣類とニット"
     },
     "ko": {
       "t": "Halti 할티 Ascale II 남성 스키 패딩 재킷, 의류와 니트",
       "h1": "Halti 할티 Ascale II 남성 스키 패딩 재킷"
     },
     "zh-CN": {
-      "h1": "Halti Ascale II 男款滑雪棉服"
+      "h1": "Halti Ascale II 男款滑雪棉服",
+      "t": "Halti Ascale II 男款滑雪棉服｜服装与针织"
     }
   },
   "/product/nb-moomin-christmas-sockbox": {
@@ -6474,7 +6585,8 @@
       "h1": "Nordicbuddies 무민 크리스마스 양말 박스, EU 36-42"
     },
     "zh-CN": {
-      "h1": "Nordicbuddies 姆明圣诞袜礼盒，EU 36-42"
+      "h1": "Nordicbuddies 姆明圣诞袜礼盒，EU 36-42",
+      "t": "Nordicbuddies 姆明圣诞袜礼盒，EU 36-42｜服装与针织"
     }
   },
   "/product/nordqvist-cranberry-toffee-tea": {
@@ -6516,7 +6628,8 @@
       "h1": "노르드크비스트 크랜베리와 솔티드 토피 티, 20 티백"
     },
     "zh-CN": {
-      "h1": "Nordqvist 蔓越莓咸太妃茶，20 包"
+      "h1": "Nordqvist 蔓越莓咸太妃茶，20 包",
+      "t": "Nordqvist 蔓越莓咸太妃茶，20 包｜甜食与美食礼品"
     }
   },
   "/brand/fiskars": {
@@ -6604,14 +6717,16 @@
       "h1": "Calça de esqui Halti Carvey II DX, feminina"
     },
     "ja": {
-      "h1": "Halti Carvey II DX スキーパンツ 女性用"
+      "h1": "Halti Carvey II DX スキーパンツ 女性用",
+      "t": "Halti Carvey II DX スキーパンツ 女性用｜衣類とニット"
     },
     "ko": {
       "t": "Halti 할티 Carvey II DX 여성 스키 팬츠, 의류와 니트",
       "h1": "Halti 할티 Carvey II DX 여성 스키 팬츠"
     },
     "zh-CN": {
-      "h1": "Halti Carvey II DX 女款滑雪裤"
+      "h1": "Halti Carvey II DX 女款滑雪裤",
+      "t": "Halti Carvey II DX 女款滑雪裤｜服装与针织"
     }
   },
   "/product/halti-rockmoon-fleece-hoodie": {
@@ -6649,14 +6764,16 @@
       "h1": "Fleece com capuz Halti Rockmoon, masculino"
     },
     "ja": {
-      "h1": "Halti Rockmoon フード付きフリース メンズ"
+      "h1": "Halti Rockmoon フード付きフリース メンズ",
+      "t": "Halti Rockmoon フード付きフリース メンズ｜衣類とニット"
     },
     "ko": {
       "t": "Halti Rockmoon 남성 후드 플리스, 의류와 니트",
       "h1": "Halti Rockmoon 남성 후드 플리스"
     },
     "zh-CN": {
-      "h1": "Halti Rockmoon 男款连帽抓绒衣"
+      "h1": "Halti Rockmoon 男款连帽抓绒衣",
+      "t": "Halti Rockmoon 男款连帽抓绒衣｜服装与针织"
     }
   },
   "/product/sisu-xylitol-salmiakki": {
@@ -6701,7 +6818,8 @@
       "h1": "Sisu 시수 자일리톨 살미아키 정과 36 g"
     },
     "zh-CN": {
-      "h1": "Sisu 木糖醇咸甘草含片 36 g"
+      "h1": "Sisu 木糖醇咸甘草含片 36 g",
+      "t": "Sisu 木糖醇咸甘草含片 36 g｜甜食与美食礼品"
     }
   },
   "/product/sk-muurla-moomin-bottle": {
@@ -6786,14 +6904,16 @@
       "h1": "Boné de hélice de torcedor Suomi"
     },
     "ja": {
-      "h1": "Happy Orange Suomi 応援プロペラキャップ"
+      "h1": "Happy Orange Suomi 応援プロペラキャップ",
+      "t": "Happy Orange Suomi 応援プロペラキャップ｜衣類とニット"
     },
     "ko": {
       "t": "Happy Orange Suomi 응원 프로펠러 모자, 의류와 니트",
       "h1": "Happy Orange Suomi 응원 프로펠러 모자"
     },
     "zh-CN": {
-      "h1": "Happy Orange Suomi 球迷螺旋桨帽"
+      "h1": "Happy Orange Suomi 球迷螺旋桨帽",
+      "t": "Happy Orange Suomi 球迷螺旋桨帽｜服装与针织"
     }
   },
   "/product/sk-novita-wonder-wool": {
@@ -6861,7 +6981,8 @@
       "h1": "Polvos de bayas árticas"
     },
     "fr": {
-      "h1": "Poudres de baies arctiques"
+      "h1": "Poudres de baies arctiques",
+      "d": "Poudres de baies arctiques, chaga et produits à base de plantes Arctic Warriors fabriqués à Rovaniemi, chez des producteurs finlandais."
     },
     "it": {
       "h1": "Polveri di bacche artiche"
@@ -6922,7 +7043,8 @@
       "h1": "Nordicbuddies 마우리 쿤나스 개들의 칼레발라 토트백"
     },
     "zh-CN": {
-      "h1": "Nordicbuddies Mauri Kunnas 犬之卡勒瓦拉手提袋"
+      "h1": "Nordicbuddies Mauri Kunnas 犬之卡勒瓦拉手提袋",
+      "t": "Nordicbuddies Mauri Kunnas 犬之卡勒瓦拉手提袋｜服装与针织"
     }
   },
   "/product/north-outdoor-honka-jumper": {
@@ -6967,7 +7089,8 @@
       "h1": "North Outdoor 노스아웃도어 Honka 메리노 스웨터, 남성"
     },
     "zh-CN": {
-      "h1": "North Outdoor Honka 美利奴毛衣，男款"
+      "h1": "North Outdoor Honka 美利奴毛衣，男款",
+      "t": "North Outdoor Honka 美利奴毛衣，男款｜服装与针织"
     }
   },
   "/product/sk-halva-christmas-liquorice": {
@@ -7005,14 +7128,16 @@
       "h1": "Mix de alcaçuz de Natal Halva 250 g"
     },
     "ja": {
-      "h1": "Halva クリスマス リコリスミックス 250 g"
+      "h1": "Halva クリスマス リコリスミックス 250 g",
+      "t": "Halva クリスマス リコリスミックス 250 g｜お菓子と食の贈り物"
     },
     "ko": {
       "t": "Halva 할바 크리스마스 감초 믹스 250 g, 과자와 식품 선물",
       "h1": "Halva 할바 크리스마스 감초 믹스 250 g"
     },
     "zh-CN": {
-      "h1": "Halva 圣诞甘草糖什锦 250 g"
+      "h1": "Halva 圣诞甘草糖什锦 250 g",
+      "t": "Halva 圣诞甘草糖什锦 250 g｜甜食与美食礼品"
     }
   },
   "/product/sk-rento-birch-whisk": {
@@ -7200,7 +7325,8 @@
       "h1": "Fazer Tyrkisk Peber Sour Foams 폼 캔디 150 g"
     },
     "zh-CN": {
-      "h1": "Fazer Tyrkisk Peber Sour Foams 棉花软糖 150 g"
+      "h1": "Fazer Tyrkisk Peber Sour Foams 棉花软糖 150 g",
+      "t": "Fazer Tyrkisk Peber Sour Foams 棉花软糖 150 g｜甜食与美食礼品"
     }
   },
   "/theme/winter": {
@@ -7349,14 +7475,16 @@
       "h1": "Moletom com capuz Makia Aurora"
     },
     "ja": {
-      "h1": "Makia マキア オーロラ フーディー"
+      "h1": "Makia マキア オーロラ フーディー",
+      "t": "Makia マキア オーロラ フーディー｜衣類とニット"
     },
     "ko": {
       "t": "Makia 마키아 오로라 후드 스웨트셔츠, 의류와 니트",
       "h1": "Makia 마키아 오로라 후드 스웨트셔츠"
     },
     "zh-CN": {
-      "h1": "Makia Aurora 连帽卫衣"
+      "h1": "Makia Aurora 连帽卫衣",
+      "t": "Makia Aurora 连帽卫衣｜服装与针织"
     }
   },
   "/product/makia-frost-knit": {
@@ -7397,14 +7525,16 @@
       "h1": "Suéter de tricô Makia Frost"
     },
     "ja": {
-      "h1": "Makia Frost ニットセーター"
+      "h1": "Makia Frost ニットセーター",
+      "t": "Makia Frost ニットセーター｜衣類とニット"
     },
     "ko": {
       "t": "Makia 마키아 Frost 니트 스웨터, 의류와 니트",
       "h1": "Makia 마키아 Frost 니트 스웨터"
     },
     "zh-CN": {
-      "h1": "Makia Frost 针织毛衣"
+      "h1": "Makia Frost 针织毛衣",
+      "t": "Makia Frost 针织毛衣｜服装与针织"
     }
   },
   "/product/omega7-sea-buckthorn-olive-oil": {
@@ -7672,14 +7802,16 @@
       "h1": "Nordicbuddies Gorro Moomin Classics"
     },
     "ja": {
-      "h1": "Nordicbuddies ムーミン Classics ビーニー"
+      "h1": "Nordicbuddies ムーミン Classics ビーニー",
+      "t": "Nordicbuddies ムーミン Classics ビーニー｜衣類とニット"
     },
     "ko": {
       "t": "Nordicbuddies 무민 Classics 비니, 의류와 니트",
       "h1": "Nordicbuddies 무민 Classics 비니"
     },
     "zh-CN": {
-      "h1": "Nordicbuddies 姆明 Classics 毛线帽"
+      "h1": "Nordicbuddies 姆明 Classics 毛线帽",
+      "t": "Nordicbuddies 姆明 Classics 毛线帽｜服装与针织"
     }
   },
   "/product/fl-elefantti-duvet-set": {
@@ -7924,7 +8056,8 @@
       "h1": "Moletom com capuz Makia Trademark"
     },
     "ja": {
-      "h1": "Makia Trademark フーデッドスウェット"
+      "h1": "Makia Trademark フーデッドスウェット",
+      "t": "Makia Trademark フーデッドスウェット｜衣類とニット"
     },
     "ko": {
       "t": "Makia Trademark 후드 스웨트셔츠, 의류와 니트",
@@ -7933,7 +8066,8 @@
     },
     "zh-CN": {
       "d": "Makia最素净的连帽衫。常规版型，100%有机棉，胸前一枚小小的商标。适合带去小木屋过一周，同一件卫衣从清晨的篝火穿到傍晚的桑拿门廊。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "h1": "Makia Trademark 连帽卫衣"
+      "h1": "Makia Trademark 连帽卫衣",
+      "t": "Makia Trademark 连帽卫衣｜服装与针织"
     }
   },
   "/product/nb-little-my-mittens": {
@@ -7974,14 +8108,16 @@
       "h1": "Nordicbuddies Luvas Pequena My"
     },
     "ja": {
-      "h1": "Nordicbuddies リトルミイ ミトン"
+      "h1": "Nordicbuddies リトルミイ ミトン",
+      "t": "Nordicbuddies リトルミイ ミトン｜衣類とニット"
     },
     "ko": {
       "t": "Nordicbuddies 리틀 미이 벙어리장갑, 의류와 니트",
       "h1": "Nordicbuddies 리틀 미이 벙어리장갑"
     },
     "zh-CN": {
-      "h1": "Nordicbuddies 小不点连指手套"
+      "h1": "Nordicbuddies 小不点连指手套",
+      "t": "Nordicbuddies 小不点连指手套｜服装与针织"
     }
   },
   "/product/nb-moomintroll-hoodie": {
@@ -8022,14 +8158,16 @@
       "h1": "Nordicbuddies Moletom com capuz Moomintroll"
     },
     "ja": {
-      "h1": "Nordicbuddies ムーミントロール フーディー"
+      "h1": "Nordicbuddies ムーミントロール フーディー",
+      "t": "Nordicbuddies ムーミントロール フーディー｜衣類とニット"
     },
     "ko": {
       "t": "Nordicbuddies 무민 후디, 의류와 니트",
       "h1": "Nordicbuddies 무민 후디"
     },
     "zh-CN": {
-      "h1": "Nordicbuddies 姆明连帽衫"
+      "h1": "Nordicbuddies 姆明连帽衫",
+      "t": "Nordicbuddies 姆明连帽衫｜服装与针织"
     }
   },
   "/product/rento-blueberry-sauna-honey": {
@@ -8127,14 +8265,16 @@
       "h1": "Parka puffer Makia Maren"
     },
     "ja": {
-      "h1": "Makia Maren 中綿コート"
+      "h1": "Makia Maren 中綿コート",
+      "t": "Makia Maren 中綿コート｜衣類とニット"
     },
     "ko": {
       "t": "Makia 마키아 Maren 패딩 코트, 의류와 니트",
       "h1": "Makia 마키아 Maren 패딩 코트"
     },
     "zh-CN": {
-      "h1": "Makia Maren 棉服外套"
+      "h1": "Makia Maren 棉服外套",
+      "t": "Makia Maren 棉服外套｜服装与针织"
     }
   },
   "/product/north-outdoor-hirsi-socks": {
@@ -8169,14 +8309,16 @@
       "h1": "Meias de lã merino North Outdoor Hirsi, amêndoa"
     },
     "ja": {
-      "h1": "ノースアウトドア Hirsi メリノソックス アーモンド"
+      "h1": "ノースアウトドア Hirsi メリノソックス アーモンド",
+      "t": "ノースアウトドア Hirsi メリノソックス アーモンド｜衣類とニット"
     },
     "ko": {
       "t": "North Outdoor 노스아웃도어 Hirsi 메리노 울 양말, 아몬드",
       "h1": "North Outdoor 노스아웃도어 Hirsi 메리노 울 양말, 아몬드"
     },
     "zh-CN": {
-      "h1": "North Outdoor Hirsi 美利奴羊毛袜，杏仁色"
+      "h1": "North Outdoor Hirsi 美利奴羊毛袜，杏仁色",
+      "t": "North Outdoor Hirsi 美利奴羊毛袜，杏仁色｜服装与针织"
     }
   },
   "/product/sk-poikain-parhaat-berry-jams": {
@@ -8230,7 +8372,8 @@
     },
     "zh-CN": {
       "d": "一盒四小罐芬兰浆果果酱。云莓、蔓越莓、黑加仑和蓝莓。果酱为手工制作，浆果都是在芬兰的森林和园子里用手采摘的。每罐浆果含量 75%，不含人工香料和色素。一罐 45 g，足够抹在面包、薄饼或燕麦粥上尝尝味道。",
-      "h1": "Poikain Parhaat 芬兰浆果果酱组合，4 × 45 g"
+      "h1": "Poikain Parhaat 芬兰浆果果酱组合，4 × 45 g",
+      "t": "Poikain Parhaat 芬兰浆果果酱组合，4 × 45 g｜甜食与美食礼品"
     }
   },
   "/boutique/utsjoki-handicraft": {
@@ -8280,7 +8423,8 @@
       "h1": "Utsjoki Handicraft"
     },
     "ja": {
-      "h1": "Utsjoki Handicraft（ウツヨキ）"
+      "h1": "Utsjoki Handicraft（ウツヨキ）",
+      "d": "ユハ・レイノラが北欧の本物の素材から手作りする品々。トナカイの角、カーリーバーチ、ケロ材、トナカイ革、白樺の樹皮を使用。 ウツヨキ. ラップランドの工芸品を買える店を、店ごとに。"
     },
     "ko": {
       "t": "Utsjoki Handicraft, Utsjoki | 기프트숍",
@@ -8373,14 +8517,16 @@
       "h1": "Parka Makia Glacier"
     },
     "ja": {
-      "h1": "Makia Glacier ウィンターコート"
+      "h1": "Makia Glacier ウィンターコート",
+      "t": "Makia Glacier ウィンターコート｜衣類とニット"
     },
     "ko": {
       "t": "Makia 마키아 Glacier 파카, 의류와 니트",
       "h1": "Makia 마키아 Glacier 파카"
     },
     "zh-CN": {
-      "h1": "Makia Glacier 派克大衣"
+      "h1": "Makia Glacier 派克大衣",
+      "t": "Makia Glacier 派克大衣｜服装与针织"
     }
   },
   "/product/makia-moray-zip-knit": {
@@ -8420,14 +8566,16 @@
       "h1": "Cardigã de tricô com zíper Makia Moray"
     },
     "ja": {
-      "h1": "Makia Moray ジップニットカーディガン"
+      "h1": "Makia Moray ジップニットカーディガン",
+      "t": "Makia Moray ジップニットカーディガン｜衣類とニット"
     },
     "ko": {
       "t": "Makia Moray 집업 니트 가디건, 의류와 니트",
       "h1": "Makia Moray 집업 니트 가디건"
     },
     "zh-CN": {
-      "h1": "Makia Moray 拉链针织开衫"
+      "h1": "Makia Moray 拉链针织开衫",
+      "t": "Makia Moray 拉链针织开衫｜服装与针织"
     }
   },
   "/product/north-outdoor-avery-mittens": {
@@ -8462,14 +8610,16 @@
       "h1": "Luva mitene de fleece de lã North Outdoor Avery, latte"
     },
     "ja": {
-      "h1": "ノースアウトドア Avery ウールフリースミトン ラテ"
+      "h1": "ノースアウトドア Avery ウールフリースミトン ラテ",
+      "t": "ノースアウトドア Avery ウールフリースミトン ラテ｜衣類とニット"
     },
     "ko": {
       "t": "North Outdoor 노스아웃도어 Avery 울 플리스 벙어리장갑, 라테",
       "h1": "North Outdoor 노스아웃도어 Avery 울 플리스 벙어리장갑, 라테"
     },
     "zh-CN": {
-      "h1": "North Outdoor Avery 羊毛连指手套，拿铁色"
+      "h1": "North Outdoor Avery 羊毛连指手套，拿铁色",
+      "t": "North Outdoor Avery 羊毛连指手套，拿铁色｜服装与针织"
     }
   },
   "/product/nb-moomin-christmas-box-men": {
@@ -8509,7 +8659,8 @@
       "h1": "Nordicbuddies 무민 크리스마스 남성 양말 박스, EU 40-45"
     },
     "zh-CN": {
-      "h1": "Nordicbuddies 姆明男士圣诞袜礼盒，EU 40-45"
+      "h1": "Nordicbuddies 姆明男士圣诞袜礼盒，EU 40-45",
+      "t": "Nordicbuddies 姆明男士圣诞袜礼盒，EU 40-45｜服装与针织"
     }
   },
   "/product/halti-snowmobile-kilpisjarvi": {
@@ -8646,7 +8797,8 @@
     },
     "zh-CN": {
       "d": "把 Kuivalihakundi 的全部常规口味装进一个盒子。五袋牛肉干、两袋鸡肉干和一袋猪肉干，一共八个可重复密封的袋子。",
-      "h1": "Kuivalihakundi Lihalaatikko 肉干礼盒，8 袋"
+      "h1": "Kuivalihakundi Lihalaatikko 肉干礼盒，8 袋",
+      "t": "Kuivalihakundi Lihalaatikko 肉干礼盒，8 袋｜甜食与美食礼品"
     }
   },
   "/product/nb-moomin-adventure-neckpillow": {
@@ -8736,14 +8888,16 @@
       "h1": "Café de Natal Gran Palomar"
     },
     "ja": {
-      "h1": "Gran Palomar クリスマスコーヒー 200 g"
+      "h1": "Gran Palomar クリスマスコーヒー 200 g",
+      "t": "Gran Palomar クリスマスコーヒー 200 g｜お菓子と食の贈り物"
     },
     "ko": {
       "t": "Gran Palomar 크리스마스 커피 200 g, 과자와 식품 선물",
       "h1": "Gran Palomar 크리스마스 커피 200 g"
     },
     "zh-CN": {
-      "h1": "Gran Palomar 圣诞咖啡 200 g"
+      "h1": "Gran Palomar 圣诞咖啡 200 g",
+      "t": "Gran Palomar 圣诞咖啡 200 g｜甜食与美食礼品"
     }
   },
   "/product/sk-aurora-borealis-reindeer-tealight": {
@@ -8838,7 +8992,8 @@
     },
     "zh-CN": {
       "d": "一口大小的威化，牛奶巧克力味涂层下是甘草味夹心，199克，不含棕榈油。芬兰人已经整盒整盒吃的饼干的甘草版本，店家于8月上架。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "h1": "Fazer Fasupala Lakritsi 威化饼干 199 g"
+      "h1": "Fazer Fasupala Lakritsi 威化饼干 199 g",
+      "t": "Fazer Fasupala Lakritsi 威化饼干 199 g｜甜食与美食礼品"
     }
   },
   "/product/sk-karl-fazer-hazelnut-crunch-bar": {
@@ -8878,7 +9033,8 @@
       "h1": "Fazer 칼 파제르 헤이즐넛 크런치 밀크 초콜릿 180 g"
     },
     "zh-CN": {
-      "h1": "Karl Fazer 榛子碎牛奶巧克力 180 g"
+      "h1": "Karl Fazer 榛子碎牛奶巧克力 180 g",
+      "t": "Karl Fazer 榛子碎牛奶巧克力 180 g｜甜食与美食礼品"
     }
   },
   "/product/fazer-fazerina": {
@@ -8922,7 +9078,8 @@
       "h1": "Fazer 파제르 파제리나 오렌지 트러플 바 99 g"
     },
     "zh-CN": {
-      "h1": "Fazer Fazerina 香橙松露巧克力排 99 g"
+      "h1": "Fazer Fazerina 香橙松露巧克力排 99 g",
+      "t": "Fazer Fazerina 香橙松露巧克力排 99 g｜甜食与美食礼品"
     }
   },
   "/product/glass-igloo-night-levi": {
@@ -9008,7 +9165,8 @@
       "h1": "Halti 할티 HeatGrid 중간 레이어 재킷, 여성"
     },
     "zh-CN": {
-      "h1": "Halti HeatGrid 中层夹克，女款"
+      "h1": "Halti HeatGrid 中层夹克，女款",
+      "t": "Halti HeatGrid 中层夹克，女款｜服装与针织"
     }
   },
   "/product/rj-puhdistamo-chaga-extract": {
@@ -9236,14 +9394,16 @@
       "h1": "Meias de esqui Halti Tunturit"
     },
     "ja": {
-      "h1": "Halti ハルティ Tunturit スキーソックス"
+      "h1": "Halti ハルティ Tunturit スキーソックス",
+      "t": "Halti ハルティ Tunturit スキーソックス｜衣類とニット"
     },
     "ko": {
       "t": "Halti 할티 Tunturit 스키 양말, 의류와 니트",
       "h1": "Halti 할티 Tunturit 스키 양말"
     },
     "zh-CN": {
-      "h1": "Halti Tunturit 滑雪袜"
+      "h1": "Halti Tunturit 滑雪袜",
+      "t": "Halti Tunturit 滑雪袜｜服装与针织"
     }
   },
   "/product/halti-warm-merino-socks": {
@@ -9284,14 +9444,16 @@
       "h1": "Meias quentes de lã merino Halti"
     },
     "ja": {
-      "h1": "Halti 暖かいメリノソックス"
+      "h1": "Halti 暖かいメリノソックス",
+      "t": "Halti 暖かいメリノソックス｜衣類とニット"
     },
     "ko": {
       "t": "Halti 할티 따뜻한 메리노 울 양말, 의류와 니트",
       "h1": "Halti 할티 따뜻한 메리노 울 양말"
     },
     "zh-CN": {
-      "h1": "Halti 保暖美利奴羊毛袜"
+      "h1": "Halti 保暖美利奴羊毛袜",
+      "t": "Halti 保暖美利奴羊毛袜｜服装与针织"
     }
   },
   "/product/iittala-toikka-annual-bird-2026": {
@@ -9432,7 +9594,8 @@
       "h1": "Nordicbuddies 무민트롤 복슬복슬 청키 비니, 핑크"
     },
     "zh-CN": {
-      "h1": "Nordicbuddies 姆明蓬松粗针织帽，粉色"
+      "h1": "Nordicbuddies 姆明蓬松粗针织帽，粉色",
+      "t": "Nordicbuddies 姆明蓬松粗针织帽，粉色｜服装与针织"
     }
   },
   "/product/nb-moomintroll-love-cushion": {
@@ -9446,7 +9609,8 @@
     },
     "sv": {
       "t": "Nordicbuddies Moomintrollet Love-kudde. Finsk design",
-      "h1": "Nordicbuddies Moomintrollet Love-kudde"
+      "h1": "Nordicbuddies Moomintrollet Love-kudde",
+      "d": "En kudde formad som Moomintrollet i stället för en fyrkant med tryck, i flera storlekar från 45 till 75 centimeter hög. Leveransområdet står på den här sidan."
     },
     "de": {
       "t": "Nordicbuddies Moomintroll Love Kissen. Finnisches Design",
@@ -9566,14 +9730,16 @@
       "h1": "Luvas de esqui Halti Sykli"
     },
     "ja": {
-      "h1": "Halti ハルティ Sykli スキーグローブ"
+      "h1": "Halti ハルティ Sykli スキーグローブ",
+      "t": "Halti ハルティ Sykli スキーグローブ｜衣類とニット"
     },
     "ko": {
       "t": "Halti 할티 Sykli 스키 장갑, 의류와 니트",
       "h1": "Halti 할티 Sykli 스키 장갑"
     },
     "zh-CN": {
-      "h1": "Halti Sykli 滑雪手套"
+      "h1": "Halti Sykli 滑雪手套",
+      "t": "Halti Sykli 滑雪手套｜服装与针织"
     }
   },
   "/product/makia-else-parka": {
@@ -9614,14 +9780,16 @@
       "h1": "Parka Makia Else"
     },
     "ja": {
-      "h1": "Makia Else ウィンターコート"
+      "h1": "Makia Else ウィンターコート",
+      "t": "Makia Else ウィンターコート｜衣類とニット"
     },
     "ko": {
       "t": "Makia 마키아 Else 파카, 의류와 니트",
       "h1": "Makia 마키아 Else 파카"
     },
     "zh-CN": {
-      "h1": "Makia Else 派克大衣"
+      "h1": "Makia Else 派克大衣",
+      "t": "Makia Else 派克大衣｜服装与针织"
     }
   },
   "/product/nb-little-my-thermal-bottle": {
@@ -9900,14 +10068,16 @@
       "h1": "Gorro de tricô grosso da Pequena My"
     },
     "ja": {
-      "h1": "Nordicbuddies リトルミイ ざっくりニット帽"
+      "h1": "Nordicbuddies リトルミイ ざっくりニット帽",
+      "t": "Nordicbuddies リトルミイ ざっくりニット帽｜衣類とニット"
     },
     "ko": {
       "t": "Nordicbuddies 리틀 미이 굵은 니트 비니, 의류와 니트",
       "h1": "Nordicbuddies 리틀 미이 굵은 니트 비니"
     },
     "zh-CN": {
-      "h1": "Nordicbuddies 小不点粗针织帽"
+      "h1": "Nordicbuddies 小不点粗针织帽",
+      "t": "Nordicbuddies 小不点粗针织帽｜服装与针织"
     }
   },
   "/product/sk-muurla-moomin-led-ball": {
@@ -9987,14 +10157,16 @@
       "h1": "Calça de esqui Halti Carvey II DX, masculina"
     },
     "ja": {
-      "h1": "Halti Carvey II DX スキーパンツ メンズ"
+      "h1": "Halti Carvey II DX スキーパンツ メンズ",
+      "t": "Halti Carvey II DX スキーパンツ メンズ｜衣類とニット"
     },
     "ko": {
       "t": "Halti 할티 Carvey II DX 남성 스키 팬츠, 의류와 니트",
       "h1": "Halti 할티 Carvey II DX 남성 스키 팬츠"
     },
     "zh-CN": {
-      "h1": "Halti Carvey II DX 男款滑雪裤"
+      "h1": "Halti Carvey II DX 男款滑雪裤",
+      "t": "Halti Carvey II DX 男款滑雪裤｜服装与针织"
     }
   },
   "/product/halti-sletta-zip-winter-boots-women": {
@@ -10030,14 +10202,16 @@
       "h1": "Bota de inverno Halti Sletta Zip DX, feminina"
     },
     "ja": {
-      "h1": "Halti Sletta Zip DX スノーブーツ 女性用"
+      "h1": "Halti Sletta Zip DX スノーブーツ 女性用",
+      "t": "Halti Sletta Zip DX スノーブーツ 女性用｜衣類とニット"
     },
     "ko": {
       "t": "Halti 할티 Sletta Zip DX 여성 윈터 부츠, 의류와 니트",
       "h1": "Halti 할티 Sletta Zip DX 여성 윈터 부츠"
     },
     "zh-CN": {
-      "h1": "Halti Sletta Zip DX 女款冬靴"
+      "h1": "Halti Sletta Zip DX 女款冬靴",
+      "t": "Halti Sletta Zip DX 女款冬靴｜服装与针织"
     }
   },
   "/product/makia-siina-knit": {
@@ -10077,14 +10251,16 @@
       "h1": "Suéter em mescla de lã Makia Siina"
     },
     "ja": {
-      "h1": "Makia Siina ウール混ニット"
+      "h1": "Makia Siina ウール混ニット",
+      "t": "Makia Siina ウール混ニット｜衣類とニット"
     },
     "ko": {
       "t": "Makia 마키아 Siina 울 혼방 니트, 의류와 니트",
       "h1": "Makia 마키아 Siina 울 혼방 니트"
     },
     "zh-CN": {
-      "h1": "Makia Siina 羊毛混纺毛衣"
+      "h1": "Makia Siina 羊毛混纺毛衣",
+      "t": "Makia Siina 羊毛混纺毛衣｜服装与针织"
     }
   },
   "/product/nb-moomintroll-fleece-mittens": {
@@ -10125,14 +10301,16 @@
       "h1": "Luva mitene de fleece Moomintroll"
     },
     "ja": {
-      "h1": "Nordicbuddies ムーミントロール フリースミトン"
+      "h1": "Nordicbuddies ムーミントロール フリースミトン",
+      "t": "Nordicbuddies ムーミントロール フリースミトン｜衣類とニット"
     },
     "ko": {
       "t": "Nordicbuddies 무민트롤 플리스 벙어리장갑, 의류와 니트",
       "h1": "Nordicbuddies 무민트롤 플리스 벙어리장갑"
     },
     "zh-CN": {
-      "h1": "Nordicbuddies 姆明抓绒连指手套"
+      "h1": "Nordicbuddies 姆明抓绒连指手套",
+      "t": "Nordicbuddies 姆明抓绒连指手套｜服装与针织"
     }
   },
   "/product/reindeer-safari-rovaniemi": {
@@ -10273,14 +10451,16 @@
       "h1": "Mikebon Camisa de torcedor da Finlândia"
     },
     "ja": {
-      "h1": "Mikebon フィンランド サポーターシャツ"
+      "h1": "Mikebon フィンランド サポーターシャツ",
+      "t": "Mikebon フィンランド サポーターシャツ｜衣類とニット"
     },
     "ko": {
       "t": "Mikebon 핀란드 서포터 저지, 의류와 니트",
       "h1": "Mikebon 핀란드 서포터 저지"
     },
     "zh-CN": {
-      "h1": "Mikebon 芬兰球迷球衣"
+      "h1": "Mikebon 芬兰球迷球衣",
+      "t": "Mikebon 芬兰球迷球衣｜服装与针织"
     }
   },
   "/product/halti-merino-socks-2pack": {
@@ -10318,14 +10498,16 @@
       "h1": "Meias de lã merino Halti, pacote com 2"
     },
     "ja": {
-      "h1": "Halti ハルティ メリノウールソックス 2 足組"
+      "h1": "Halti ハルティ メリノウールソックス 2 足組",
+      "t": "Halti ハルティ メリノウールソックス 2 足組｜衣類とニット"
     },
     "ko": {
       "t": "Halti 할티 메리노 울 양말, 2 켤레 세트 | 의류와 니트",
       "h1": "Halti 할티 메리노 울 양말, 2 켤레 세트"
     },
     "zh-CN": {
-      "h1": "Halti 美利奴羊毛袜，2 双装"
+      "h1": "Halti 美利奴羊毛袜，2 双装",
+      "t": "Halti 美利奴羊毛袜，2 双装｜服装与针织"
     }
   },
   "/product/kuivalihakundi-beef-jerky-smoked": {
@@ -10373,7 +10555,8 @@
       "h1": "Kuivalihakundi 소고기 육포 스모크 40 g"
     },
     "zh-CN": {
-      "h1": "Kuivalihakundi 牛肉干 烟熏 40 g"
+      "h1": "Kuivalihakundi 牛肉干 烟熏 40 g",
+      "t": "Kuivalihakundi 牛肉干 烟熏 40 g｜甜食与美食礼品"
     }
   },
   "/product/sk-muurla-moomin-enamel-mug-lumipyry": {
@@ -10831,14 +11014,16 @@
       "h1": "Luvas de fleece Halti Viiri"
     },
     "ja": {
-      "h1": "Halti Viiri フリースグローブ"
+      "h1": "Halti Viiri フリースグローブ",
+      "t": "Halti Viiri フリースグローブ｜衣類とニット"
     },
     "ko": {
       "t": "Halti Viiri 플리스 장갑, 의류와 니트",
       "h1": "Halti Viiri 플리스 장갑"
     },
     "zh-CN": {
-      "h1": "Halti Viiri 抓绒手套"
+      "h1": "Halti Viiri 抓绒手套",
+      "t": "Halti Viiri 抓绒手套｜服装与针织"
     }
   },
   "/product/icebug-moen-bugrip": {
@@ -10969,14 +11154,16 @@
       "h1": "Nordicbuddies Meias masculinas Snufkin"
     },
     "ja": {
-      "h1": "Nordicbuddies スナフキン メンズソックス"
+      "h1": "Nordicbuddies スナフキン メンズソックス",
+      "t": "Nordicbuddies スナフキン メンズソックス｜衣類とニット"
     },
     "ko": {
       "t": "Nordicbuddies 스너프킨 남성 양말, 의류와 니트",
       "h1": "Nordicbuddies 스너프킨 남성 양말"
     },
     "zh-CN": {
-      "h1": "Nordicbuddies 史力奇男袜"
+      "h1": "Nordicbuddies 史力奇男袜",
+      "t": "Nordicbuddies 史力奇男袜｜服装与针织"
     }
   },
   "/product/north-outdoor-sointu-cardigan": {
@@ -11024,7 +11211,8 @@
       "h1": "North Outdoor 노스아웃도어 Sointu 메리노 카디건"
     },
     "zh-CN": {
-      "h1": "North Outdoor Sointu 美利奴开衫"
+      "h1": "North Outdoor Sointu 美利奴开衫",
+      "t": "North Outdoor Sointu 美利奴开衫｜服装与针织"
     }
   },
   "/product/pentik-tunturiretki-studio-dish": {
@@ -11247,14 +11435,16 @@
       "h1": "Suéter de merino Makia Saarni"
     },
     "ja": {
-      "h1": "Makia Saarni メリノニット"
+      "h1": "Makia Saarni メリノニット",
+      "t": "Makia Saarni メリノニット｜衣類とニット"
     },
     "ko": {
       "t": "Makia 마키아 Saarni 메리노 니트, 의류와 니트",
       "h1": "Makia 마키아 Saarni 메리노 니트"
     },
     "zh-CN": {
-      "h1": "Makia Saarni 美利奴毛衣"
+      "h1": "Makia Saarni 美利奴毛衣",
+      "t": "Makia Saarni 美利奴毛衣｜服装与针织"
     }
   },
   "/product/makia-sibelius-beanie": {
@@ -11295,14 +11485,16 @@
       "h1": "Gorro de merino Makia Sibelius"
     },
     "ja": {
-      "h1": "Makia Sibelius メリノビーニー"
+      "h1": "Makia Sibelius メリノビーニー",
+      "t": "Makia Sibelius メリノビーニー｜衣類とニット"
     },
     "ko": {
       "t": "Makia 마키아 Sibelius 메리노 비니, 의류와 니트",
       "h1": "Makia 마키아 Sibelius 메리노 비니"
     },
     "zh-CN": {
-      "h1": "Makia Sibelius 美利奴毛线帽"
+      "h1": "Makia Sibelius 美利奴毛线帽",
+      "t": "Makia Sibelius 美利奴毛线帽｜服装与针织"
     }
   },
   "/product/marttiini-fire-steel": {
@@ -11405,7 +11597,8 @@
       "h1": "North Outdoor 노스아웃도어 Heavyweight 메리노 넥게이터"
     },
     "zh-CN": {
-      "h1": "North Outdoor Heavyweight 美利奴围脖"
+      "h1": "North Outdoor Heavyweight 美利奴围脖",
+      "t": "North Outdoor Heavyweight 美利奴围脖｜服装与针织"
     }
   },
   "/product/rento-birch-sauna-honey": {
@@ -11496,7 +11689,8 @@
       "h1": "Sisu 시수 Kide 멘톨 살미아키 파스틸 80 g"
     },
     "zh-CN": {
-      "h1": "Sisu Kide 薄荷咸甘草含片 80 g"
+      "h1": "Sisu Kide 薄荷咸甘草含片 80 g",
+      "t": "Sisu Kide 薄荷咸甘草含片 80 g｜甜食与美食礼品"
     }
   },
   "/product/smith-blazer-ski-goggles": {
@@ -11721,14 +11915,16 @@
       "h1": "Jaqueta puffer de esqui Halti Ascloud, feminina"
     },
     "ja": {
-      "h1": "Halti Ascloud 中綿スキージャケット 女性用"
+      "h1": "Halti Ascloud 中綿スキージャケット 女性用",
+      "t": "Halti Ascloud 中綿スキージャケット 女性用｜衣類とニット"
     },
     "ko": {
       "t": "Halti 할티 Ascloud 여성 스키 패딩 재킷, 의류와 니트",
       "h1": "Halti 할티 Ascloud 여성 스키 패딩 재킷"
     },
     "zh-CN": {
-      "h1": "Halti Ascloud 女款滑雪棉服"
+      "h1": "Halti Ascloud 女款滑雪棉服",
+      "t": "Halti Ascloud 女款滑雪棉服｜服装与针织"
     }
   },
   "/product/makia-kontio-hoodie": {
@@ -11769,14 +11965,16 @@
       "h1": "Moletom com capuz Makia Kontio"
     },
     "ja": {
-      "h1": "Makia Kontio フーデッドスウェット"
+      "h1": "Makia Kontio フーデッドスウェット",
+      "t": "Makia Kontio フーデッドスウェット｜衣類とニット"
     },
     "ko": {
       "t": "Makia Kontio 후드 스웨트셔츠, 의류와 니트",
       "h1": "Makia Kontio 후드 스웨트셔츠"
     },
     "zh-CN": {
-      "h1": "Makia Kontio 连帽卫衣"
+      "h1": "Makia Kontio 连帽卫衣",
+      "t": "Makia Kontio 连帽卫衣｜服装与针织"
     }
   },
   "/product/marttiini-ilves-131": {
@@ -12131,14 +12329,16 @@
       "h1": "Cachecol de merino Makia Stellar"
     },
     "ja": {
-      "h1": "Makia Stellar メリノスカーフ"
+      "h1": "Makia Stellar メリノスカーフ",
+      "t": "Makia Stellar メリノスカーフ｜衣類とニット"
     },
     "ko": {
       "t": "Makia 마키아 Stellar 메리노 스카프, 의류와 니트",
       "h1": "Makia 마키아 Stellar 메리노 스카프"
     },
     "zh-CN": {
-      "h1": "Makia Stellar 美利奴围巾"
+      "h1": "Makia Stellar 美利奴围巾",
+      "t": "Makia Stellar 美利奴围巾｜服装与针织"
     }
   },
   "/product/north-outdoor-all-day-socks-jr": {
@@ -12491,14 +12691,16 @@
       "h1": "Mochila saco Suomi, bandeira da Finlândia"
     },
     "ja": {
-      "h1": "Tammer Suomi ナップサック（フィンランド国旗）"
+      "h1": "Tammer Suomi ナップサック（フィンランド国旗）",
+      "t": "Tammer Suomi ナップサック（フィンランド国旗）｜衣類とニット"
     },
     "ko": {
       "t": "Tammer Suomi 스트링 백팩, 핀란드 국기 | 의류와 니트",
       "h1": "Tammer Suomi 스트링 백팩, 핀란드 국기"
     },
     "zh-CN": {
-      "h1": "Tammer Suomi 芬兰国旗抽绳背包"
+      "h1": "Tammer Suomi 芬兰国旗抽绳背包",
+      "t": "Tammer Suomi 芬兰国旗抽绳背包｜服装与针织"
     }
   },
   "/product/emendo-sauna-scents": {
@@ -12637,14 +12839,16 @@
       "h1": "Luva mitene Halti Tiilo II"
     },
     "ja": {
-      "h1": "Halti Tiilo II ミトン"
+      "h1": "Halti Tiilo II ミトン",
+      "t": "Halti Tiilo II ミトン｜衣類とニット"
     },
     "ko": {
       "t": "Halti 할티 Tiilo II 벙어리장갑, 의류와 니트",
       "h1": "Halti 할티 Tiilo II 벙어리장갑"
     },
     "zh-CN": {
-      "h1": "Halti Tiilo II 连指手套"
+      "h1": "Halti Tiilo II 连指手套",
+      "t": "Halti Tiilo II 连指手套｜服装与针织"
     }
   },
   "/product/nb-moomin-novels-poster": {
@@ -12912,7 +13116,8 @@
       "h1": "Kilpissafarit Eisangeln im Fjell für zwei, Kilpisjärvi"
     },
     "es": {
-      "h1": "Pesca en el hielo en las montañas para dos, Kilpisjärvi"
+      "h1": "Pesca en el hielo en las montañas para dos, Kilpisjärvi",
+      "d": "Un guía os lleva en moto de nieve a las montañas cerca de Kilpisjärvi, unos 15 km en total. El precio procede de la tienda asociada, donde también se compra."
     },
     "fr": {
       "h1": "Pêche sur glace dans les fjells pour deux, Kilpisjärvi"
@@ -12976,14 +13181,16 @@
       "h1": "Gorro de mohair Halti Vuolle"
     },
     "ja": {
-      "h1": "Halti Vuolle モヘアビーニー"
+      "h1": "Halti Vuolle モヘアビーニー",
+      "t": "Halti Vuolle モヘアビーニー｜衣類とニット"
     },
     "ko": {
       "t": "Halti 할티 Vuolle 모헤어 비니, 의류와 니트",
       "h1": "Halti 할티 Vuolle 모헤어 비니"
     },
     "zh-CN": {
-      "h1": "Halti Vuolle 马海毛毛线帽"
+      "h1": "Halti Vuolle 马海毛毛线帽",
+      "t": "Halti Vuolle 马海毛毛线帽｜服装与针织"
     }
   },
   "/product/halva-salmiakkiruutu": {
@@ -13024,14 +13231,16 @@
       "h1": "Halva Salmiakkiruutu 170 g"
     },
     "ja": {
-      "h1": "Halva ハルヴァ サルミアッキルーツ 170 g"
+      "h1": "Halva ハルヴァ サルミアッキルーツ 170 g",
+      "t": "Halva ハルヴァ サルミアッキルーツ 170 g｜お菓子と食の贈り物"
     },
     "ko": {
       "t": "Halva 할바 살미아키루투 170 g, 과자와 식품 선물",
       "h1": "Halva 할바 살미아키루투 170 g"
     },
     "zh-CN": {
-      "h1": "Halva Salmiakkiruutu 170 g"
+      "h1": "Halva Salmiakkiruutu 170 g",
+      "t": "Halva Salmiakkiruutu 170 g｜甜食与美食礼品"
     }
   },
   "/product/sk-muurla-moomin-snowfall-mug": {
@@ -13265,7 +13474,8 @@
     },
     "sv": {
       "t": "Moomintrollet Love retrostrumpor. Kläder och stickat",
-      "h1": "Moomintrollet Love retrostrumpor"
+      "h1": "Moomintrollet Love retrostrumpor",
+      "d": "Ljusblå ribbade strumpor med Moomintrollet broderat i ett rosa hjärta på smalbenet, inte tryckt, så motivet klarar tvätten. En storlek täcker EU 36 till 42."
     },
     "de": {
       "t": "Moomintroll Love Retrosocken. Kleidung und Strick",
@@ -13300,7 +13510,8 @@
       "h1": "Nordicbuddies 무민 Love 레트로 삭스"
     },
     "zh-CN": {
-      "h1": "Nordicbuddies 姆明 Love 复古袜"
+      "h1": "Nordicbuddies 姆明 Love 复古袜",
+      "t": "Nordicbuddies 姆明 Love 复古袜｜服装与针织"
     }
   },
   "/product/reima-lapanen-wool-mittens": {
@@ -13701,14 +13912,16 @@
       "h1": "Suéter gola alta de merino Makia Salla"
     },
     "ja": {
-      "h1": "Makia Salla メリノタートルネック"
+      "h1": "Makia Salla メリノタートルネック",
+      "t": "Makia Salla メリノタートルネック｜衣類とニット"
     },
     "ko": {
       "t": "Makia 마키아 Salla 메리노 터틀넥 니트, 의류와 니트",
       "h1": "Makia 마키아 Salla 메리노 터틀넥 니트"
     },
     "zh-CN": {
-      "h1": "Makia Salla 美利奴高领毛衣"
+      "h1": "Makia Salla 美利奴高领毛衣",
+      "t": "Makia Salla 美利奴高领毛衣｜服装与针织"
     }
   },
   "/product/nb-little-my-party-poster": {
@@ -13798,7 +14011,8 @@
       "h1": "KAINO Drinks 블랙커런트 잎 유기농 스파클링 0.75 l"
     },
     "zh-CN": {
-      "h1": "KAINO Drinks 黑加仑叶有机气泡饮 0.75 l"
+      "h1": "KAINO Drinks 黑加仑叶有机气泡饮 0.75 l",
+      "t": "KAINO Drinks 黑加仑叶有机气泡饮 0.75 l｜甜食与美食礼品"
     }
   },
   "/product/rj-yrttipaja-chaga-powder": {
@@ -13898,14 +14112,16 @@
       "h1": "Olkain Suspensório Suomi, azul"
     },
     "ja": {
-      "h1": "Olkain Suomi サスペンダー（青）"
+      "h1": "Olkain Suomi サスペンダー（青）",
+      "t": "Olkain Suomi サスペンダー（青）｜衣類とニット"
     },
     "ko": {
       "t": "Olkain Suomi 멜빵, 파란색 | 의류와 니트",
       "h1": "Olkain Suomi 멜빵, 파란색"
     },
     "zh-CN": {
-      "h1": "Olkain Suomi 背带，蓝色"
+      "h1": "Olkain Suomi 背带，蓝色",
+      "t": "Olkain Suomi 背带，蓝色｜服装与针织"
     }
   },
   "/product/smith-rodeo-mips-ski-helmet": {
@@ -14045,7 +14261,8 @@
     },
     "zh-CN": {
       "d": "Nordicbuddies 的姆明袜，图案是举杯庆祝的溜溜，EU 36 至 42。这双袜子为运动而设计。压缩设计让穿着更贴合，面料透气，袜底加厚，还有脚踝保护。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "h1": "Nordicbuddies 溜溜 Celebration 女士运动袜"
+      "h1": "Nordicbuddies 溜溜 Celebration 女士运动袜",
+      "t": "Nordicbuddies 溜溜 Celebration 女士运动袜｜服装与针织"
     }
   },
   "/product/reima-kumpula-winter-jacket": {
@@ -14220,14 +14437,16 @@
       "h1": "Peruca espetada de torcedor Suomi"
     },
     "ja": {
-      "h1": "Happy Orange Suomi 応援ツンツンウィッグ"
+      "h1": "Happy Orange Suomi 応援ツンツンウィッグ",
+      "t": "Happy Orange Suomi 応援ツンツンウィッグ｜衣類とニット"
     },
     "ko": {
       "t": "Happy Orange Suomi 응원용 스파이크 가발, 의류와 니트",
       "h1": "Happy Orange Suomi 응원용 스파이크 가발"
     },
     "zh-CN": {
-      "h1": "Happy Orange Suomi 球迷刺猬头假发"
+      "h1": "Happy Orange Suomi 球迷刺猬头假发",
+      "t": "Happy Orange Suomi 球迷刺猬头假发｜服装与针织"
     }
   },
   "/product/arabia-moomin-figurine-moomintroll": {
@@ -14371,7 +14590,8 @@
     },
     "sv": {
       "t": "Moomin Classics tjock t-shirt. Kläder och stickat",
-      "h1": "Moomin Classics tjock t-shirt"
+      "h1": "Moomin Classics tjock t-shirt",
+      "d": "En t-shirt i 260 gram bomull i lavendel, boxig passform, med ett litet broderat Moomintroll på bröstet i stället för ett stort tryck. Säljs av partnerbutiken."
     },
     "de": {
       "t": "Moomin Classics schweres T-Shirt. Kleidung und Strick",
@@ -14398,14 +14618,16 @@
       "h1": "Camiseta pesada Moomin Classics"
     },
     "ja": {
-      "h1": "Nordicbuddies Moomin Classics ヘビーTシャツ"
+      "h1": "Nordicbuddies Moomin Classics ヘビーTシャツ",
+      "t": "Nordicbuddies Moomin Classics ヘビーTシャツ｜衣類とニット"
     },
     "ko": {
       "t": "Nordicbuddies Moomin Classics 헤비 티셔츠, 의류와 니트",
       "h1": "Nordicbuddies Moomin Classics 헤비 티셔츠"
     },
     "zh-CN": {
-      "h1": "Nordicbuddies Moomin Classics 厚重T恤"
+      "h1": "Nordicbuddies Moomin Classics 厚重T恤",
+      "t": "Nordicbuddies Moomin Classics 厚重T恤｜服装与针织"
     }
   },
   "/product/rento-linen-wash-mitt": {
@@ -14629,7 +14851,8 @@
       "h1": "Happy Orange Suomi 응원용 폼 핑거 23 x 45 cm"
     },
     "zh-CN": {
-      "h1": "Happy Orange Suomi 球迷助威泡沫手 23 x 45 cm"
+      "h1": "Happy Orange Suomi 球迷助威泡沫手 23 x 45 cm",
+      "t": "Happy Orange Suomi 球迷助威泡沫手 23 x 45 cm｜服装与针织"
     }
   },
   "/product/arabia-moomin-plates-winter-fire": {

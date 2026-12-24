@@ -257,12 +257,12 @@ header select:focus-visible {
   40% { transform: scale(1.16) translate3d(-1.5%, -1.5%, 0); }
   41%, 100% { transform: scale(1.06) translate3d(0, 0, 0); }
 }
-.lux-caption { opacity: 0; filter: blur(6px); transform: translateY(8px); animation: lux-caption 21s cubic-bezier(0.23, 1, 0.32, 1) infinite; }
+.lux-caption { opacity: 0; transform: translateY(8px); animation: lux-caption 21s cubic-bezier(0.23, 1, 0.32, 1) infinite; }
 @keyframes lux-caption {
-  0% { opacity: 0; filter: blur(6px); transform: translateY(8px); }
-  7% { opacity: 1; filter: blur(0); transform: translateY(0); }
-  31% { opacity: 1; filter: blur(0); transform: translateY(0); }
-  37% { opacity: 0; filter: blur(6px); transform: translateY(-8px); }
+  0% { opacity: 0; transform: translateY(8px); }
+  3% { opacity: 1; transform: translateY(0); }
+  33% { opacity: 1; transform: translateY(0); }
+  36% { opacity: 0; transform: translateY(-8px); }
   100% { opacity: 0; }
 }
 .lux-word-inner { transform: translateY(110%); animation: lux-word 0.9s cubic-bezier(0.23, 1, 0.32, 1) forwards; }

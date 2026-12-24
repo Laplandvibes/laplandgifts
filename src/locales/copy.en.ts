@@ -176,7 +176,7 @@ const en: ChromeCopy = {
   },
   related: {
     kicker: 'Where to Next',
-    h2: 'Plan the Rest of Your Lapland Trip',
+    h2: 'Plan the rest of your Lapland trip',
     sub: 'Part of the LaplandVibes network, keep exploring with our sister sites.',
     items: [
       { label: 'Lapland Christmas & Santa', blurb: 'Santa Claus Village, Christmas breaks and festive season tips.', href: 'https://laplandchristmas.com/santa-village/' },
