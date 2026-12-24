@@ -38,7 +38,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Kunst', 'Design'],
   },
   'siida-shop': {
-    description: 'Der Shop des Sámi-Museums verkauft Duodji-Handwerk, Schmuck und Geschenke mit Bezug zur Natur Lapplands. Der Onlineshop liefert innerhalb Finnlands.',
+    description: 'Der Shop des Sámi-Museums Siida verkauft Duodji-Handwerk, Schmuck und Geschenke mit Bezug zur Natur Lapplands. Der Onlineshop liefert nur innerhalb Finnlands.',
     tags: ['Duodji', 'Geschenke'],
   },
   'tankavaaran-kultakyla': {

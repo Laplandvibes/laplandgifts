@@ -7,9 +7,10 @@ import { CATEGORY_IDS } from '../types'
 import { CONTENT_PATHS } from '../../routes'
 
 describe('putiikkidatan eheys', () => {
-  it('putiikkeja on 18 ja verkkokauppoja 9', () => {
+  it('putiikkeja on 17 ja verkkokauppoja 11', () => {
+    // Hero vahvisti 24.12.2026: Siidalla, Kuukkelilla ja Tiinuskalla on verkkokauppa.
     expect(BOUTIQUES).toHaveLength(17)
-    expect(BOUTIQUES.filter((b) => b.hasOnlineStore)).toHaveLength(9)
+    expect(BOUTIQUES.filter((b) => b.hasOnlineStore)).toHaveLength(11)
   })
 
   it('slugit ovat uniikkeja ja URL-turvallisia', () => {

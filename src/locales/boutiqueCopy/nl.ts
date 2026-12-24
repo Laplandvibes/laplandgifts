@@ -14,11 +14,11 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Keramiek', 'Wonen'],
   },
   'duodji-shop': {
-    description: 'Authentieke Samische ambachten in het culturele centrum Sajos in Inari.',
+    description: 'Authentiek Samisch handwerk in het culturele centrum Sajos in Inari.',
     tags: ['Sami-ambacht', 'Duodji'],
   },
   'samekki': {
-    description: 'Met de hand gemaakte Samische zilveren sieraden, zoals ringen en broches, en traditionele duodji-stukken.',
+    description: 'Handgemaakte Samische zilveren sieraden, zoals ringen en broches, en traditionele duodji-stukken.',
     tags: ['Zilver', 'Sami-ambacht'],
   },
   'piece-of-lapland': {
@@ -38,7 +38,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Kunst', 'Design'],
   },
   'siida-shop': {
-    description: 'De winkel van het Sami-museum verkoopt duodji-ambacht, sieraden en geschenken geïnspireerd op de natuur van Lapland. De webshop levert binnen Finland.',
+    description: 'De winkel van het Sami-museum Siida verkoopt duodji-handwerk, sieraden en geschenken geïnspireerd op de natuur van Lapland. De webshop levert alleen binnen Finland.',
     tags: ['Duodji', 'Geschenken'],
   },
   'tankavaaran-kultakyla': {

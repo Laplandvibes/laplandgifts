@@ -30,7 +30,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Bois de renne', 'Artisanat'],
   },
   'christmas-house-shop': {
-    description: 'Une boutique de souvenirs au village du Père Noël, avec des produits de Laponie, des bijoux, des gourmandises et des certificats.',
+    description: 'Une boutique de souvenirs au Village du Père Noël, avec des produits de Laponie, des bijoux, des gourmandises et des certificats.',
     tags: ['Souvenirs', 'Gourmandises'],
   },
   'korundi-shop': {
@@ -38,7 +38,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Art', 'Design'],
   },
   'siida-shop': {
-    description: 'La boutique du musée sami vend de l’artisanat duodji, des bijoux et des cadeaux inspirés de la nature de Laponie. La boutique en ligne livre en Finlande.',
+    description: 'La boutique du musée sami Siida vend de l’artisanat duodji, des bijoux et des cadeaux inspirés de la nature de Laponie. La boutique en ligne livre uniquement en Finlande.',
     tags: ['Duodji', 'Cadeaux'],
   },
   'tankavaaran-kultakyla': {
@@ -50,7 +50,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Cadeaux', 'Souvenirs'],
   },
   'kuukkeli-shop': {
-    description: 'Souvenirs, spécialités de Laponie et textiles dans le centre commercial de Saariselkä. La boutique prépare ses propres confitures, gelées, sauces et jus de baies et vend aussi en ligne.',
+    description: 'Souvenirs, spécialités de Laponie et textiles dans le centre commercial de Saariselkä. La boutique prépare ses propres confitures, gelées, sauces et jus de baies, et vend aussi en ligne.',
     tags: ['Spécialités', 'Souvenirs'],
   },
   'mariellen-vaatehuone': {

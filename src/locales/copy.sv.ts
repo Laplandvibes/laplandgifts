@@ -193,7 +193,7 @@ const sv: ChromeCopy = {
       { name: 'LaplandStays', href: 'https://laplandstays.com' },
       { name: 'LaplandActivities', href: 'https://laplandactivities.fi' },
     ],
-    editorialNote: 'LaPeso Oy (FO-nummer 3309136-7) driver webbplatsen oberoende och samarbetar med utvalda hantverkare och butiker, vilket framgår av varje produktsida.',
+    editorialNote: 'LaPeso Oy (FO-nummer 3309136-7) driver webbplatsen självständigt och samarbetar med utvalda hantverkare och butiker, vilket framgår av varje produktsida.',
     extraLegalUnsub: 'Avsluta prenumeration',
   },
   notFound: {

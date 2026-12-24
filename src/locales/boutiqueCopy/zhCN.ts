@@ -38,7 +38,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['艺术', '设计'],
   },
   'siida-shop': {
-    description: '萨米博物馆商店出售杜奥吉（duodji）手工艺品、饰品，以及以拉普兰自然为灵感的礼物。网店仅配送芬兰境内。',
+    description: '萨米博物馆 Siida 的商店出售杜奥吉（duodji）手工艺品、饰品，以及以拉普兰自然为灵感的礼物。网店仅在芬兰境内配送。',
     tags: ['杜奥德吉', '礼物'],
   },
   'tankavaaran-kultakyla': {
@@ -46,11 +46,11 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['黄金', '矿物'],
   },
   'mailan-putiikki': {
-    description: '位于 Äkäslompolo 十字路口的礼品与纪念品专门店，1970 年创立。',
+    description: '位于阿卡斯隆波洛十字路口的礼品与纪念品专卖店，1970 年创立。',
     tags: ['礼品', '纪念品'],
   },
   'kuukkeli-shop': {
-    description: '位于 Saariselkä 购物中心，出售纪念品、拉普兰美味与纺织品。店家自制浆果果酱、果冻、酱汁与果汁，也可网上购买。',
+    description: '位于萨利色尔卡的购物中心，出售纪念品、拉普兰美食与纺织品。店家自制浆果果酱、果冻、酱汁与果汁，也可网上购买。',
     tags: ['美味', '纪念品'],
   },
   'mariellen-vaatehuone': {
