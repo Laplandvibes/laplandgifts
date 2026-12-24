@@ -19,11 +19,11 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Ceramics', 'Home decor'],
   },
   'duodji-shop': {
-    description: 'Finland\'s widest selection of authentic Sámi crafts at the Sajos cultural centre.',
+    description: 'Authentic Sámi crafts at the Sajos cultural centre in Inari.',
     tags: ['Sámi crafts', 'Duodji'],
   },
   'samekki': {
-    description: 'Handcrafted Sámi silver jewellery: rings, brooches and traditional duodji pieces.',
+    description: 'Handcrafted Sámi silver jewellery such as rings and brooches, along with traditional duodji pieces.',
     tags: ['Silver', 'Sámi crafts'],
   },
   'piece-of-lapland': {
@@ -35,7 +35,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Reindeer antler', 'Crafts'],
   },
   'christmas-house-shop': {
-    description: 'Santa\'s Village\'s largest souvenir store: Lapland products, jewellery, treats and certificates.',
+    description: 'A souvenir shop in Santa Claus Village with Lapland products, jewellery, treats and certificates.',
     tags: ['Souvenirs', 'Treats'],
   },
   'korundi-shop': {
@@ -43,7 +43,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Art', 'Design'],
   },
   'siida-shop': {
-    description: 'The Sámi Museum store: duodji crafts, jewellery and gifts inspired by Lapland nature.',
+    description: 'The shop at the Sámi Museum Siida sells duodji crafts, jewellery and gifts inspired by Lapland nature. The online shop delivers only within Finland.',
     tags: ['Duodji', 'Gifts'],
   },
   'tankavaaran-kultakyla': {
@@ -51,11 +51,11 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Gold', 'Minerals'],
   },
   'mailan-putiikki': {
-    description: 'A gift and souvenir shop at the Äkäslompolo crossroads, the largest of its kind in Ylläs. Founded in 1970.',
+    description: 'A gift and souvenir shop at the Äkäslompolo crossroads, founded in 1970.',
     tags: ['Gifts', 'Souvenirs'],
   },
   'kuukkeli-shop': {
-    description: 'Souvenirs, Lapland delicacies and textiles in the Saariselkä shopping centre. Own berry products: jams, jellies, sauces and juices.',
+    description: 'Souvenirs, Lapland delicacies and textiles in the Saariselkä shopping centre. The shop makes its own berry jams, jellies, sauces and juices and also sells online.',
     tags: ['Delicacies', 'Souvenirs'],
   },
   'mariellen-vaatehuone': {

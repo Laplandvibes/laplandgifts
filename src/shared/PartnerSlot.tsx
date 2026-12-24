@@ -192,6 +192,12 @@ function pickLocalized(
   return en ?? base;
 }
 
+/** Mainosmerkintä kävijän kielellä (KSL 2:4), sama sana kuin tuoteriveissä. */
+const MAINOS: Record<string, string> = {
+  en: 'Ad', fi: 'Mainos', de: 'Anzeige', sv: 'Annons', fr: 'Publicité', es: 'Anuncio', it: 'Annuncio', nl: 'Advertentie',
+  'pt-BR': 'Anúncio', pt: 'Anúncio', ja: '広告', ko: '광고', 'zh-CN': '广告', zh: '广告',
+};
+
 export default function PartnerSlot({ partner, variant, locale, className, placeholder, surface = 'dark', houseAdTone = 'loud', layout = 'stack' }: PartnerSlotProps) {
   // Tyhjä paikka: house-ad jos placeholder annettu, muuten ei DOM:ia lainkaan
   if (partner === null) {
@@ -355,8 +361,19 @@ export default function PartnerSlot({ partner, variant, locale, className, place
   // Gradient-placeholder kuvattomille kumppaneille (LV brand-palette)
   const gradientBg = 'bg-gradient-to-br from-[#0d2818] via-[#0F172A] to-[#1e1b4b]';
 
+  // Leveä kortti vaalealla sivulla (sääntö 121 ja 131, Hero 24.12.2026): kuvan päällä on vain "Mainos" ja kumppanin logo,
+  // nimi ja lause ovat kuvan vieressä (puhelimella alla). Muut asettelut ennallaan.
+  const tekstiKuvanVieressa = layout === 'wide' && surface === 'light';
+
   /** Pieni badge-pilleri, aina näkyvissä kuluttajansuojalain edellyttämänä */
   function Badge() {
+    if (tekstiKuvanVieressa) {
+      return (
+        <span className="absolute left-3 top-3 z-10 inline-flex items-center rounded-full text-[14px] font-semibold text-white" style={{ background: 'rgba(15,23,42,0.82)', padding: '0.25rem 0.75rem' }}>
+          {MAINOS[normalizeAdLocale(locale)] ?? 'Ad'}
+        </span>
+      );
+    }
     return (
       <span className="absolute top-2 left-2 z-10 inline-flex items-center gap-1 rounded-full bg-[#BE185D] px-2.5 py-1 text-[10px] font-semibold uppercase tracking-widest text-white shadow-sm">
         {badge}
@@ -475,17 +492,17 @@ export default function PartnerSlot({ partner, variant, locale, className, place
             </div>
           )}
           {/* Scrim: tumma vain alaosassa, jotta kuva itsessään säilyy kirkkaana. */}
-          <div
+          {!tekstiKuvanVieressa && <div
             aria-hidden="true"
             className="absolute inset-0"
             style={{
               background:
                 'linear-gradient(to top, rgba(15,23,42,0.92) 0%, rgba(15,23,42,0.55) 38%, rgba(15,23,42,0.05) 72%)',
             }}
-          />
+          />}
           {/* Desktopissa korttiin mahtuu enemmän ja isompaa tekstiä (Vesa
               2026-07-27), mobiilissa pidetään tiiviinä ettei kortti veny. */}
-          <div className="absolute inset-x-0 bottom-0 p-4 sm:p-6">
+          {!tekstiKuvanVieressa && <div className="absolute inset-x-0 bottom-0 p-4 sm:p-6">
             <p
               className="font-heading text-2xl sm:text-3xl md:text-4xl tracking-wide leading-tight text-white"
               style={{ textShadow: '0 2px 10px rgba(0,0,0,0.55)' }}
@@ -500,12 +517,18 @@ export default function PartnerSlot({ partner, variant, locale, className, place
                 {tagline}
               </p>
             )}
-          </div>
+          </div>}
         </div>
         </a>
 
-        {(cta || description || (articleUrl && articleLabel)) && (
+        {(tekstiKuvanVieressa || cta || description || (articleUrl && articleLabel)) && (
           <div className={['p-5 sm:p-6 flex flex-1 flex-col gap-3 sm:gap-4', layout === 'wide' ? 'md:flex-1 md:justify-center md:p-8 lg:p-10' : ''].filter(Boolean).join(' ')}>
+            {tekstiKuvanVieressa && (
+              <div>
+                <p className="text-2xl md:text-3xl font-bold leading-tight tracking-[-0.02em] text-[#0F172A]">{partner.name}</p>
+                {tagline && <p className="mt-1.5 text-[17px] font-medium leading-snug text-[#0F172A]">{tagline}</p>}
+              </div>
+            )}
             {/* Pidempi kuvaus vain sm+: desktopissa on tilaa, mobiilissa ei. */}
             {description && (
               <p

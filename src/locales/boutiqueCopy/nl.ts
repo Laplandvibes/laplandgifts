@@ -14,11 +14,11 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Keramiek', 'Wonen'],
   },
   'duodji-shop': {
-    description: 'De grootste selectie authentieke Sami-ambachten in Finland, in het culturele centrum Sajos.',
+    description: 'Authentiek Samisch handwerk in het culturele centrum Sajos in Inari.',
     tags: ['Sami-ambacht', 'Duodji'],
   },
   'samekki': {
-    description: 'Met de hand gemaakt Sami-zilverwerk: ringen, broches en traditionele duodji-stukken.',
+    description: 'Handgemaakte Samische zilveren sieraden, zoals ringen en broches, en traditionele duodji-stukken.',
     tags: ['Zilver', 'Sami-ambacht'],
   },
   'piece-of-lapland': {
@@ -30,7 +30,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Rendiergewei', 'Ambacht'],
   },
   'christmas-house-shop': {
-    description: 'De grootste souvenirwinkel van het Kerstmandorp: Lapland-producten, sieraden, lekkernijen en certificaten.',
+    description: 'Een souvenirwinkel in het Kerstmandorp met producten uit Lapland, sieraden, lekkernijen en certificaten.',
     tags: ['Souvenirs', 'Lekkernijen'],
   },
   'korundi-shop': {
@@ -38,7 +38,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Kunst', 'Design'],
   },
   'siida-shop': {
-    description: 'Winkel van het Sami-museum: duodji-ambacht, sieraden en geschenken geïnspireerd op de Laplandse natuur.',
+    description: 'De winkel van het Sami-museum Siida verkoopt duodji-handwerk, sieraden en geschenken geïnspireerd op de natuur van Lapland. De webshop levert alleen binnen Finland.',
     tags: ['Duodji', 'Geschenken'],
   },
   'tankavaaran-kultakyla': {
@@ -46,11 +46,11 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Goud', 'Mineralen'],
   },
   'mailan-putiikki': {
-    description: 'Speciaalzaak voor cadeaus en souvenirs op de kruising van Äkäslompolo, de grootste in zijn soort in Ylläs. Opgericht in 1970.',
+    description: 'Speciaalzaak voor cadeaus en souvenirs op de kruising van Äkäslompolo, opgericht in 1970.',
     tags: ['Cadeaus', 'Souvenirs'],
   },
   'kuukkeli-shop': {
-    description: 'Souvenirs, Laplandse lekkernijen en textiel in het winkelcentrum van Saariselkä. Eigen bessenproducten: jam, gelei, sauzen en sappen.',
+    description: 'Souvenirs, Laplandse lekkernijen en textiel in het winkelcentrum van Saariselkä. De winkel maakt zelf jam, gelei, sauzen en sappen van bessen en verkoopt ook online.',
     tags: ['Lekkernijen', 'Souvenirs'],
   },
   'mariellen-vaatehuone': {

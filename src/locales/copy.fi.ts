@@ -193,7 +193,7 @@ const fi: ChromeCopy = {
       { name: 'LaplandStays', href: 'https://laplandstays.com' },
       { name: 'LaplandActivities', href: 'https://laplandactivities.fi' },
     ],
-    editorialNote: 'Sivustoa ylläpitää riippumattomasti LaPeso Oy (Y-tunnus 3309136-7) · viimeksi tarkistettu touko 2026 · teemme yhteistyötä valittujen käsityöläisten ja kauppojen kanssa, läpinäkyvästi jokaisella tuotesivulla.',
+    editorialNote: 'LaPeso Oy (Y-tunnus 3309136-7) ylläpitää sivustoa itsenäisesti ja tekee yhteistyötä valittujen käsityöläisten ja kauppojen kanssa, ja yhteistyöstä kerrotaan jokaisella tuotesivulla.',
     extraLegalUnsub: 'Peruuta tilaus',
   },
   notFound: {

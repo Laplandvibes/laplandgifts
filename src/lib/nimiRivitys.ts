@@ -77,11 +77,11 @@ export const naytolle = sidoNimet
 /**
  * Nimi osiin: merkki ja tuote (components/shop/Tuotenimi.tsx). "Karl Fazer -piparkakkusuklaalevy 200 g" ja "Muurla
  * Muumi-lasipullo 1 l" jakautuvat, "Marttiini Lapinleuku 255" ei. `tiivis` = viivan edessä ei ole välilyöntiä.
- * Muu viiva sanan sisällä ei katkea, jos sana mahtuu kapeimmankin kortin riville (18 merkkiä).
+ * Muu viiva sanan sisällä ei katkea, jos sana mahtuu kapeimmankin kortin riville (16 merkkiä; "Moomin-Glasflasche" on 18 ja katkeaa viivasta).
  */
 export function jaaNimi(nimi: string, lang = 'fi'): { merkki: string; tuote?: string; tiivis?: boolean } {
   const siisti = (x: string) =>
-    tavutaPitkat(sidoLuvut(x.replace(/([ ,])-(?=\p{L})/gu, '$1').replaceAll(' - ', ', ').replace(/[\p{L}\d]+(?:-[\p{L}\d]+)+/gu, (s) => (s.length <= 18 ? s.replaceAll('-', `-${WJ}`) : s))))
+    tavutaPitkat(sidoLuvut(x.replace(/([ ,])-(?=\p{L})/gu, '$1').replaceAll(' - ', ', ').replace(/[\p{L}\d]+(?:-[\p{L}\d]+)+/gu, (s) => (s.length <= 16 ? s.replaceAll('-', `-${WJ}`) : s))))
   const vali = nimi.match(/^(.+?) -(\p{L}.*)$/u)
   if (vali) return { merkki: siisti(vali[1]), tuote: siisti(vali[2]) }
   // Vain suomessa yhdysmerkki erottaa merkin tuotteesta. Portugalin "amora-ártica" ja saksan "Rentier-Trockenfleisch" ovat yksi sana.

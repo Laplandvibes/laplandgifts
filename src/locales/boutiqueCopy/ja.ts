@@ -14,11 +14,11 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['陶器', 'インテリア'],
   },
   'duodji-shop': {
-    description: 'Sajos文化センター内、フィンランド最大規模の本格的なサーミ工芸品セレクション。',
+    description: 'イナリの文化センターSajosにある、本格的なサーミ工芸品の店。',
     tags: ['サーミの工芸品', 'ドゥオッジ'],
   },
   'samekki': {
-    description: '手作りのサーミ銀細工：指輪、ブローチ、伝統的なドゥオッジ作品。',
+    description: '指輪やブローチなど、手作りのサーミの銀細工と、伝統的なドゥオッジ作品を扱います。',
     tags: ['銀細工', 'サーミの工芸品'],
   },
   'piece-of-lapland': {
@@ -30,7 +30,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['トナカイの角', '工芸品'],
   },
   'christmas-house-shop': {
-    description: 'サンタクロース村最大のお土産ショップ：ラップランド製品、ジュエリー、お菓子、認定証。',
+    description: 'サンタクロース村のお土産ショップ。ラップランド製品、ジュエリー、お菓子、認定証を扱います。',
     tags: ['北欧グッズ', 'お菓子'],
   },
   'korundi-shop': {
@@ -38,7 +38,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['アート', 'デザイン'],
   },
   'siida-shop': {
-    description: 'サーミ博物館のショップ：ドゥオッジの工芸品、ジュエリー、ラップランドの自然をモチーフにしたギフト。',
+    description: 'サーミ博物館Siidaのショップ。ドゥオッジの工芸品、ジュエリー、ラップランドの自然をモチーフにしたギフトを扱います。オンラインショップの発送先はフィンランド国内のみです。',
     tags: ['ドゥオッジ', 'ギフト'],
   },
   'tankavaaran-kultakyla': {
@@ -46,11 +46,11 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['金', '鉱物'],
   },
   'mailan-putiikki': {
-    description: 'アカスロンポロの交差点にあるギフト・土産の専門店。ユッラス最大規模で、1970年創業です。',
+    description: 'アカスロンポロの交差点にあるギフトとお土産の専門店。1970年創業です。',
     tags: ['ギフト', 'おみやげ'],
   },
   'kuukkeli-shop': {
-    description: 'サーリセルカのショッピングセンターにある土産・ラップランドの味覚・テキスタイルの店。自家製ベリー加工品（ジャム、ゼリー、ソース、ジュース）も扱います。',
+    description: 'サーリセルカのショッピングセンターにある、お土産、ラップランドの食品、テキスタイルの店。自家製のベリージャム、ゼリー、ソース、ジュースがあり、オンラインでも購入できます。',
     tags: ['味覚', 'おみやげ'],
   },
   'mariellen-vaatehuone': {

@@ -20,12 +20,14 @@ export default function PageCredits({ images, className = '' }: { images: string
     if (g) g.rows.push(row)
     else groups.push({ author: c.author, license: c.license, licenseUrl: c.licenseUrl, cropped: !!c.cropped, rows: [row] })
   }
-  if (!groups.length) return null
+  const tekoaly = images.includes('hero-lahjat')
+  if (!groups.length && !tekoaly) return null
   const link = 'underline decoration-[#9DB4D2] underline-offset-2 hover:text-[#002F6C]'
   return (
     <div className={`ev-sisus py-6 ${className}`} data-photo-credits>
       <details className="lg-tekijat">
         <summary>{LAHJAHAKU_COPY[lang].credits}</summary>
+        {tekoaly && <p className="mt-2">{LAHJAHAKU_COPY[lang].aiHero}</p>}
         <p className="mt-2">
           {groups.map((g, i) => (
             <span key={g.author + g.license + g.cropped}>

@@ -90,7 +90,7 @@ const en: ChromeCopy = {
         suggestions: ['Sámi Duodji Bracelet', 'Puukko Knife', 'Gift Basket "Arctic Taste"', 'Reindeer Antler Candle Holder'],
       },
       {
-        name: 'Corporate',
+        name: 'Business gifts',
         description: 'Impress clients and partners with premium Arctic gifts that stand out from the usual corporate fare.',
         suggestions: ['Puukko Knife (engraved)', 'Gift Basket "Lapland Luxury"', 'Wooden Kuksa Cup', 'Aurora Jewelry Pendant'],
       },
@@ -193,7 +193,7 @@ const en: ChromeCopy = {
       { name: 'LaplandStays', href: 'https://laplandstays.com' },
       { name: 'LaplandActivities', href: 'https://laplandactivities.fi' },
     ],
-    editorialNote: 'Independently maintained by LaPeso Oy (business ID 3309136-7) · last reviewed May 2026 · we partner with selected artisans and shops directly, with full disclosure on every product page.',
+    editorialNote: 'LaPeso Oy (business ID 3309136-7) maintains this site independently and partners with selected artisans and shops, as stated on every product page.',
     extraLegalUnsub: 'Unsubscribe',
   },
   notFound: {

@@ -90,7 +90,7 @@ const it: ChromeCopy = {
         suggestions: ['Bracciale duodji sami', 'Puukko', 'Cesto regalo "Sapore artico"', 'Portacandele in corno di renna'],
       },
       {
-        name: 'Aziendale',
+        name: 'Regali aziendali',
         description: 'Lasci il segno su clienti e partner con regali artici premium che si distinguono dai soliti omaggi aziendali.',
         suggestions: ['Puukko (incisione)', 'Cesto regalo "Lapponia Luxury"', 'Kuksa in legno', 'Pendente aurora boreale'],
       },
@@ -193,7 +193,7 @@ const it: ChromeCopy = {
       { name: 'LaplandStays', href: 'https://laplandstays.com' },
       { name: 'LaplandActivities', href: 'https://laplandactivities.fi' },
     ],
-    editorialNote: 'Gestito in modo indipendente da LaPeso Oy (codice azienda 3309136-7) · ultima revisione maggio 2026 · collaboriamo direttamente con artigiani e negozi selezionati, con piena trasparenza in ogni scheda prodotto.',
+    editorialNote: 'LaPeso Oy (numero d’impresa 3309136-7) gestisce questo sito in modo indipendente e collabora con artigiani e negozi selezionati, come indicato in ogni scheda prodotto.',
     extraLegalUnsub: 'Disiscriviti',
   },
   notFound: {

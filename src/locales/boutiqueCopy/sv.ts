@@ -14,11 +14,11 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Keramik', 'Heminredning'],
   },
   'duodji-shop': {
-    description: 'Finlands bredaste urval av äkta samiskt hantverk i kulturcentret Sajos.',
+    description: 'Äkta samiskt hantverk i kulturcentret Sajos i Enare.',
     tags: ['Samiskt hantverk', 'Duodji'],
   },
   'samekki': {
-    description: 'Handgjorda samiska silversmycken: ringar, broscher och traditionella duodji-föremål.',
+    description: 'Handgjorda samiska silversmycken som ringar och broscher samt traditionella duodjiföremål.',
     tags: ['Silver', 'Samiskt hantverk'],
   },
   'piece-of-lapland': {
@@ -30,7 +30,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Renhorn', 'Hantverk'],
   },
   'christmas-house-shop': {
-    description: 'Jultomtens bys största souvenirbutik: Lappland-produkter, smycken, delikatesser och certifikat.',
+    description: 'En souvenirbutik i Jultomtens by med produkter från Lappland, smycken, delikatesser och certifikat.',
     tags: ['Souvenirer', 'Delikatesser'],
   },
   'korundi-shop': {
@@ -38,7 +38,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Konst', 'Design'],
   },
   'siida-shop': {
-    description: 'Samemuseets butik: duodji-hantverk, smycken och presenter inspirerade av Lapplands natur.',
+    description: 'Butiken på samemuseet Siida säljer duodjihantverk, smycken och presenter med inspiration från Lapplands natur. Nätbutiken levererar bara inom Finland.',
     tags: ['Duodji', 'Presenter'],
   },
   'tankavaaran-kultakyla': {
@@ -46,11 +46,11 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Guld', 'Mineraler'],
   },
   'mailan-putiikki': {
-    description: 'Specialbutik för presenter och souvenirer vid korsningen i Äkäslompolo, den största i sitt slag på Ylläs. Grundad 1970.',
+    description: 'Specialbutik för presenter och souvenirer vid korsningen i Äkäslompolo, grundad 1970.',
     tags: ['Presenter', 'Souvenirer'],
   },
   'kuukkeli-shop': {
-    description: 'Souvenirer, lappländska delikatesser och textilier i Saariselkäs köpcentrum. Egna bärprodukter: sylt, gelé, såser och safter.',
+    description: 'Souvenirer, lappländska delikatesser och textilier i Saariselkäs köpcentrum. Butiken tillverkar själv sylt, gelé, såser och saft av bär och säljer också på nätet.',
     tags: ['Delikatesser', 'Souvenirer'],
   },
   'mariellen-vaatehuone': {
@@ -58,7 +58,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Kläder', 'Smycken'],
   },
   'lahjapuoti-tiinuska': {
-    description: 'Presentbutik i Rovaniemi, grundad 1987, med butiker på Rovakatu och i köpcentret Sampokeskus. Aarikka och Moomin, smycken, textilier och godsaker, även via nätbutiken.',
+    description: 'Presentbutik i Rovaniemi, grundad 1987, med butiker på Rovakatu och i köpcentret Sampokeskus. Aarikka och Mumin, smycken, textilier och godsaker, även via nätbutiken.',
     tags: ['Design', 'Presenter'],
   },
   'lappi-shop-levi': {

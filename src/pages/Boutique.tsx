@@ -92,7 +92,7 @@ export default function Boutique() {
             <p className="max-w-3xl text-[16px] leading-relaxed text-[#334155]">{tc.intro[category.id]}</p>
             <div className="mt-5">
               <Link to={localePath(category.slug)} className="ev-nappi ev-nappi--toinen">
-                {tc.names[category.id]}, {t.crossSellCta}
+                {tc.names[category.id]}
                 <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
               </Link>
             </div>

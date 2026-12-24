@@ -91,7 +91,7 @@ const fr: ChromeCopy = {
         suggestions: ['Bracelet duodji sami', 'Couteau puukko', 'Panier cadeau "Saveurs arctiques"', 'Bougeoir en bois de renne'],
       },
       {
-        name: 'Entreprise',
+        name: 'Cadeaux d’entreprise',
         description: 'Marquez clients et partenaires avec des cadeaux arctiques haut de gamme qui sortent du lot.',
         suggestions: ['Puukko (gravé)', 'Panier cadeau "Lapland Luxury"', 'Kuksa en bois', 'Pendentif aurore boréale'],
       },
@@ -194,7 +194,7 @@ const fr: ChromeCopy = {
       { name: 'LaplandStays', href: 'https://laplandstays.com' },
       { name: 'LaplandActivities', href: 'https://laplandactivities.fi' },
     ],
-    editorialNote: 'Édité de façon indépendante par LaPeso Oy (n° d’entreprise 3309136-7) · dernière vérification mai 2026 · nous travaillons directement avec des artisans et boutiques sélectionnés, en toute transparence sur chaque fiche produit.',
+    editorialNote: 'LaPeso Oy (n° d’entreprise 3309136-7) édite ce site de façon indépendante et travaille avec des artisans et des boutiques sélectionnés, comme l’indique chaque fiche produit.',
     extraLegalUnsub: 'Se désabonner',
   },
   notFound: {

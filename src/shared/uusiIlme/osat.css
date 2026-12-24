@@ -33,12 +33,19 @@
 .ev-osio :is(a, button, summary, input):focus-visible { outline: 3px solid var(--ev-pinkki); outline-offset: 3px; }
 
 /* Sivuston yhteinen automaattitavutus katkaisi tasatut otsikot keskeltä (Skandina-vische Lebensruhe, 390 px). */
-.ev-osio :is(h2, h3) { hyphens: manual; overflow-wrap: anywhere; }
+.ev-osio :is(h2, h3) { hyphens: manual; overflow-wrap: break-word; }
+/* Kapeassa kortissa pitkän sanan viimeinen kirjain putosi omalle rivilleen ("Glasflasch|e", laplandgifts 24.12.2026). Korttien otsikoissa tavutus on
+   päällä, mutta vain vähintään 10 merkin sanoissa ja niin, että kumpaankin osaan jää vähintään 4 merkkiä. Osion isot otsikot eivät tavutu. */
+.ev-osio h3 { hyphens: auto; hyphenate-limit-chars: 10 4 4; min-width: 0; }
+/* Japani: rivi ei ala merkillä ー tai ュ, ja se katkeaa sanaliiton välistä. Perityy, joten osan oma sääntö (esim. keep-all) voittaa. */
+html:lang(ja) { line-break: strict; word-break: auto-phrase; }
 
 /* ── Osion otsikko: aina sama ── */
 .ev-ots { display: flex; flex-direction: column; align-items: center; gap: 18px; margin-bottom: 26px; text-align: center; }
 .ev-ots h2, .ev-h2 { font-family: var(--font-body); font-weight: 740; font-size: clamp(30px, 22.5px + 1.95vw, 60px); line-height: 1.06; letter-spacing: -.032em; color: var(--ev-muste); text-transform: none; text-wrap: balance; text-shadow: none; }
 .ev-ots h2::after, .ev-h2::after { content: ""; display: block; width: 56px; height: 4px; margin: 14px auto 0; border-radius: 4px; background: var(--korostus, var(--ev-pinkki)); }
+/* Pinkin viivan ja sen alla olevan kortin väli on aina vähintään 16 px, myös ilman .ev-ots-kehystä. */
+.ev-h2:not(:last-child, .ev-ots *, .ev-jako-teksti *) { margin-bottom: 16px; }
 @media (max-width: 379.98px) { .ev-ots h2, .ev-h2 { font-size: 28px; } }
 .ev-ots-johdanto { margin: 14px auto 0; max-width: 60ch; text-align: center; font-size: 16.5px; line-height: 1.6; color: var(--ev-teksti); text-wrap: balance; }
 /* Sääntö 94: keskitetyn otsikon alla johdanto on keskellä (enintään 3 riviä). Pitkä johdanto (`ev-ots--vasen`, päätös tekstin pituudesta,

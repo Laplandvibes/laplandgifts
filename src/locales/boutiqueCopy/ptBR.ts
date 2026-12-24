@@ -14,11 +14,11 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Cerâmica', 'Decoração'],
   },
   'duodji-shop': {
-    description: 'A mais ampla seleção da Finlândia de autêntico artesanato sámi, no centro cultural Sajos.',
+    description: 'Artesanato sámi autêntico no centro cultural Sajos, em Inari.',
     tags: ['Artesanato sámi', 'Duodji'],
   },
   'samekki': {
-    description: 'Joias sámi em prata feitas à mão: anéis, broches e peças duodji tradicionais.',
+    description: 'Joias sámi de prata feitas à mão, como anéis e broches, além de peças duodji tradicionais.',
     tags: ['Prata', 'Artesanato sámi'],
   },
   'piece-of-lapland': {
@@ -30,7 +30,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Chifre de rena', 'Artesanato'],
   },
   'christmas-house-shop': {
-    description: 'A maior loja de lembranças da Vila do Papai Noel: produtos da Lapônia, joias, guloseimas e certificados.',
+    description: 'Uma loja de lembranças na Vila do Papai Noel com produtos da Lapônia, joias, guloseimas e certificados.',
     tags: ['Lembrancinhas', 'Delícias'],
   },
   'korundi-shop': {
@@ -38,7 +38,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Arte', 'Design'],
   },
   'siida-shop': {
-    description: 'A loja do Museu Sámi: artesanato duodji, joias e presentes inspirados na natureza da Lapônia.',
+    description: 'A loja do Museu Sámi Siida vende artesanato duodji, joias e presentes inspirados na natureza da Lapônia. A loja virtual entrega somente na Finlândia.',
     tags: ['Duodji', 'Presentes'],
   },
   'tankavaaran-kultakyla': {
@@ -46,11 +46,11 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Ouro', 'Minerais'],
   },
   'mailan-putiikki': {
-    description: 'Loja de presentes e lembranças no cruzamento de Äkäslompolo, a maior do gênero em Ylläs. Fundada em 1970.',
+    description: 'Loja de presentes e lembranças no cruzamento de Äkäslompolo, fundada em 1970.',
     tags: ['Presentes', 'Lembranças'],
   },
   'kuukkeli-shop': {
-    description: 'Lembranças, iguarias da Lapônia e têxteis no centro comercial de Saariselkä. Produtos próprios de frutas silvestres: geleias, molhos e sucos.',
+    description: 'Lembranças, iguarias da Lapônia e têxteis no centro comercial de Saariselkä. A loja prepara as próprias geleias, molhos e sucos de frutas silvestres e também vende on-line.',
     tags: ['Iguarias', 'Lembranças'],
   },
   'mariellen-vaatehuone': {

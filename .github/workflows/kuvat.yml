@@ -15,6 +15,8 @@ jobs:
           - { nimi: nyt-2560, komento: 'LEVEYDET=2560 node kuvaa.mjs https://uusi-ilme.laplandgifts.pages.dev ulos/nyt all' }
           - { nimi: nyt-kielet, komento: 'node kuvaa.mjs https://uusi-ilme.laplandgifts.pages.dev ulos/nyt-kielet locales' }
           - { nimi: nyt-mittaus, komento: 'node kuvaa.mjs https://uusi-ilme.laplandgifts.pages.dev ulos/nyt-kielet sweep' }
+          - { nimi: kohdat-390, komento: 'node kohdat.mjs https://uusi-ilme.laplandgifts.pages.dev ulos/kohdat 390' }
+          - { nimi: kohdat-1280, komento: 'node kohdat.mjs https://uusi-ilme.laplandgifts.pages.dev ulos/kohdat 1280' }
           - { nimi: lomakkeet, komento: 'node lomakkeet.mjs https://uusi-ilme.laplandgifts.pages.dev' }
     steps:
       - uses: actions/checkout@v4
@@ -23,7 +25,7 @@ jobs:
           node-version: "24"
       - name: Asenna
         run: |
-          mkdir -p ../k/ulos && cp .github/kuvat/kuvaa.mjs .github/kuvat/lomakkeet.mjs ../k/
+          mkdir -p ../k/ulos && cp .github/kuvat/kuvaa.mjs .github/kuvat/kohdat.mjs .github/kuvat/lomakkeet.mjs ../k/
           cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56
           sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk > /dev/null
       - name: Aja

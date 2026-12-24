@@ -1024,7 +1024,7 @@ export const PRODUCT_COPY_ES: ProductCopyMap = {
   'nb-little-my-beanie': {
     name: 'Gorro de punto grueso de Pequeña My',
     description:
-      'Gorro grueso de punto con Little My en la vuelta, en una mezcla de lana que mantiene la forma después de una semana de ponerlo y quitarlo. Una talla de adulto, y el único personaje Moomin que aprobaría el tiempo que hace en Laponia.',
+      'Gorro grueso de punto con la Pequeña My en la vuelta, en una mezcla de lana que mantiene la forma después de una semana de ponerlo y quitarlo. Una talla de adulto, y el único personaje Moomin que aprobaría el tiempo que hace en Laponia.',
     specs: [
       'Acrílico, nailon y lana',
       'Adulto, talla única',
@@ -1109,7 +1109,7 @@ export const PRODUCT_COPY_ES: ProductCopyMap = {
   'sk-moomin-duvet-set': {
     name: 'Juego de funda nórdica Moomin 150 x 210 cm, Sydänkäpyset',
     description:
-      'Juego de cama de algodón con certificación GOTS, con Moomintroll y la Señorita Snork. El nombre finlandés del estampado, Sydänkäpyset, describe justamente la relación que el dibujo muestra.',
+      'Juego de cama de algodón con certificación GOTS, con Moomintroll y Snorkmaiden. El nombre finlandés del estampado, Sydänkäpyset, describe justamente la relación que el dibujo muestra.',
     specs: [
       'Funda nórdica 150 x 210 cm',
       'GOTS, el Global Organic Textile Standard',
@@ -1963,7 +1963,7 @@ export const PRODUCT_COPY_ES: ProductCopyMap = {
   'arabia-moomin-love-baubles': {
     name: 'Esferas navideñas Arabia Moomin Love, doradas, 5 cm, 2 uds.',
     description:
-      'Dos esferas navideñas Moomin de 5 cm en vitroporcelana de Arabia, con el motivo Love («amor») de Tove Jansson. El motivo muestra a Moomintroll y a la Señorita Snork, y se ha convertido en símbolo del amor y de las relaciones cercanas. Se pueden colgar en el árbol o en una rama decorativa, o usar para decorar una mesa de fiesta.',
+      'Dos esferas navideñas Moomin de 5 cm en vitroporcelana de Arabia, con el motivo Love («amor») de Tove Jansson. El motivo muestra a Moomintroll y a Snorkmaiden, y se ha convertido en símbolo del amor y de las relaciones cercanas. Se pueden colgar en el árbol o en una rama decorativa, o usar para decorar una mesa de fiesta.',
     specs: [
       '2 esferas',
       'Anchura 5 cm, altura 5 cm',

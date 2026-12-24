@@ -14,11 +14,11 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Ceramica', 'Décor'],
   },
   'duodji-shop': {
-    description: 'La più ampia selezione finlandese di autentico artigianato sami, al centro culturale Sajos.',
+    description: 'Autentico artigianato sami al centro culturale Sajos di Inari.',
     tags: ['Artigianato sami', 'Duodji'],
   },
   'samekki': {
-    description: 'Gioielli sami in argento fatti a mano: anelli, spille e pezzi duodji tradizionali.',
+    description: 'Gioielli sami in argento fatti a mano, come anelli e spille, e pezzi duodji tradizionali.',
     tags: ['Argento', 'Artigianato sami'],
   },
   'piece-of-lapland': {
@@ -30,7 +30,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Corno di renna', 'Artigianato'],
   },
   'christmas-house-shop': {
-    description: 'Il più grande negozio di souvenir del Villaggio di Babbo Natale: prodotti della Lapponia, gioielli, dolci e certificati.',
+    description: 'Un negozio di souvenir nel Villaggio di Babbo Natale con prodotti della Lapponia, gioielli, dolci e certificati.',
     tags: ['Souvenir', 'Dolci'],
   },
   'korundi-shop': {
@@ -38,7 +38,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Arte', 'Design'],
   },
   'siida-shop': {
-    description: 'Negozio del Museo Sami: artigianato duodji, gioielli e regali ispirati alla natura della Lapponia.',
+    description: 'Il negozio del Museo Sami Siida vende artigianato duodji, gioielli e regali ispirati alla natura della Lapponia. Il negozio online spedisce solo in Finlandia.',
     tags: ['Duodji', 'Regali'],
   },
   'tankavaaran-kultakyla': {
@@ -46,11 +46,11 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Oro', 'Minerali'],
   },
   'mailan-putiikki': {
-    description: 'Negozio di regali e souvenir all’incrocio di Äkäslompolo, il più grande del suo genere a Ylläs. Fondato nel 1970.',
+    description: 'Negozio di regali e souvenir all’incrocio di Äkäslompolo, fondato nel 1970.',
     tags: ['Regali', 'Souvenir'],
   },
   'kuukkeli-shop': {
-    description: 'Souvenir, specialità della Lapponia e tessuti nel centro commerciale di Saariselkä. Prodotti propri ai frutti di bosco: marmellate, gelatine, salse e succhi.',
+    description: 'Souvenir, specialità della Lapponia e tessuti nel centro commerciale di Saariselkä. Il negozio prepara le proprie marmellate, gelatine, salse e succhi di frutti di bosco, e vende anche online.',
     tags: ['Specialità', 'Souvenir'],
   },
   'mariellen-vaatehuone': {

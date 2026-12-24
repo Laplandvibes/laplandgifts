@@ -130,6 +130,29 @@ async function captureJob(browser, base, name, route, W, dir, savePng) {
     const vali = [...document.querySelectorAll('.asa-valilehdet button')];
     if (new Set(vali.map((x) => Math.round(x.getBoundingClientRect().top))).size > 1) leikkaus.push('valinnat eri riveillä');
     vali.forEach((x) => { if (x.scrollWidth > x.clientWidth + 1 || x.offsetHeight > 64) leikkaus.push(`valinta "${x.innerText}" ${x.offsetHeight}px`); });
+    // Sana katkeaa kesken ilman viivaa tai tavuvihjettä ("Glasflasch|e").
+    const kiinaJapani = /^(ja|zh|ko)/.test(document.documentElement.lang);
+    if (!kiinaJapani) document.querySelectorAll('main h1, main h2, main h3, main button, main a, .lv-nimi').forEach((el) => {
+      if (!el.offsetParent || el.closest('.lvl')) return;
+      const kulku = document.createTreeWalker(el, NodeFilter.SHOW_TEXT); let n;
+      while ((n = kulku.nextNode())) for (const m of n.data.matchAll(/[\p{L}]{4,}/gu)) {
+        const g = document.createRange(); g.setStart(n, m.index); g.setEnd(n, m.index + m[0].length);
+        const rivit = new Set([...g.getClientRects()].filter((r) => r.width > 0.5).map((r) => Math.round(r.top / 6)));
+        if (rivit.size > 1 && m[0].length < 10) leikkaus.push(`katkennut "${m[0]}"`);
+        else if (rivit.size > 1) { const v = document.createRange(); v.setStart(n, m.index + m[0].length - 1); v.setEnd(n, m.index + m[0].length); const w = document.createRange(); w.setStart(n, m.index + m[0].length - 4); w.setEnd(n, m.index + m[0].length - 3); if (Math.abs(v.getBoundingClientRect().top - w.getBoundingClientRect().top) > 6) leikkaus.push(`viimeiset kirjaimet omalla rivillään "${m[0]}"`); }
+      }
+    });
+    // Otsikon viivan ja seuraavan osan väli vähintään 16 px.
+    document.querySelectorAll('main h2').forEach((h) => {
+      const viiva = getComputedStyle(h, '::after'); if (viiva.content === 'none' || viiva.content === 'normal' || !h.offsetParent) return;
+      const lohko = h.closest('.ev-ots') || h; const s = lohko.nextElementSibling; if (!s || !s.offsetParent) return;
+      const vali = s.getBoundingClientRect().top - lohko.getBoundingClientRect().bottom, alle = h.getBoundingClientRect().bottom <= s.getBoundingClientRect().top + 1;
+      if (alle && vali < 15.5) leikkaus.push(`otsikkoväli ${Math.round(vali)}px "${h.innerText.slice(0, 30)}"`);
+    });
+    if (location.pathname.match(/^\/((de|ja|es|br|cn|kr|fr|it|nl|sv)\/)?$/) && !location.pathname.startsWith('/fi')) {
+      const vainSuomi = /Nur Finnland|Finland only|Endast Finland|Finlande uniquement|Solo Finlandia|Alleen Finland|Somente Finlândia|フィンランドのみ|핀란드만|仅芬兰/;
+      document.querySelectorAll('#products li, #products a, #products article').forEach((x) => { if (vainSuomi.test(x.innerText)) leikkaus.push('vain Suomeen lähtevä tuote etusivulla'); });
+    }
     return { overflow, h1, brokenImgs, leikkaus, height: document.body.scrollHeight };
   });
   if (savePng) {
@@ -157,6 +180,7 @@ if (mode === 'all') {
   }
 } else if (mode === 'sweep') {
   for (const [code, route] of KAIKKI_12) {
+    for (const W of [360, 390, 1280]) { jobs.push({ name: `design-${code}`, route: `${route}design/`, W, savePng: false }); jobs.push({ name: `vaatteet-${code}`, route: `${route}clothing/`, W, savePng: false }); jobs.push({ name: `tuote-${code}`, route: `${route}product/muurla-moomin-glass-bottle/`, W, savePng: false }); }
     for (const W of [360, 390]) jobs.push({ name: `putiikit-${code}`, route: `${route}boutiques/`, W, savePng: code !== 'fi' && W === 390 });
   }
   for (const W of [360, 390, 768]) { jobs.push({ name: 'toimitus-en', route: '/shipping/', W, savePng: W === 390 }); jobs.push({ name: 'toimitus-fi', route: '/fi/shipping/', W, savePng: false }); }
