@@ -56,7 +56,7 @@ async function prepare(p, url) {
   await p.waitForTimeout(250);
   const pl = p.locator('.lvk-kiinni, .lvn-kiinni').first();
   if (await pl.count()) await pl.click({ timeout: 1000 }).catch(() => {});
-  await p.addStyleTag({ content: '*{animation:none!important;transition:none!important}header.yp{position:static!important;top:auto!important}.lvl,.lvn{display:none!important}.lux-rise{opacity:1!important;transform:none!important}.lux-scene{opacity:0!important}.lux-scene:first-of-type{opacity:1!important}.lux-caption{opacity:0!important}.lux-caption:first-of-type{opacity:1!important}' });
+  await p.addStyleTag({ content: '*{animation:none!important;transition:none!important}header.yp{position:static!important;top:auto!important}header.yp::after{display:none!important}.lvl,.lvn{display:none!important}.lux-rise{opacity:1!important;transform:none!important}.lux-scene{opacity:0!important}.lux-scene:first-of-type{opacity:1!important}.lux-caption{opacity:0!important}.lux-caption:first-of-type{opacity:1!important}' });
   await p.waitForTimeout(150);
 }
 
