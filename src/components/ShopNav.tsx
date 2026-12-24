@@ -264,7 +264,7 @@ export default function ShopNav() {
           <div className="mx-auto flex max-w-screen-2xl items-center justify-center gap-x-6 px-4 lg:justify-start xl:px-8">
             <nav
               aria-label={n.shopNavLabel}
-              className="flex min-w-0 items-center gap-x-5 lg:gap-x-6 xl:gap-x-8"
+              className="flex min-w-0 items-center gap-x-4 lg:gap-x-6 xl:gap-x-8"
             >
             {categories.map((c) => {
               const active = here === c.slug

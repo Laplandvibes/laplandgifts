@@ -131,3 +131,11 @@
 /* Nappien pitkät tekstit rivittyvät kapealla näytöllä eivätkä työnnä sivua leveämmäksi
    (pakuri, erikoisuudet, putiikkien ristiinmyynti). 24.12.2026. */
 .alasivu .ev-nappi { max-width: 100%; height: auto; white-space: normal; text-align: center; overflow-wrap: break-word; text-wrap: balance; }
+
+/* Japanin footerin viisi palstaa mahtuvat 768 px leveydelle: auto-phrase nosti
+   palstojen min-content-leveydet yli ruudun. Annetaan palstojen kutistua ja
+   sallitaan japanilaisten linkkien tavuton rivitys vain footerissa. */
+@media (min-width: 768px) and (max-width: 1023.98px) {
+  html:lang(ja) .lvf-palstat { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 26px 12px; }
+  html:lang(ja) .lvf-palsta :is(h3, a, span) { word-break: normal; }
+}
