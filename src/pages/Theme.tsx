@@ -44,7 +44,7 @@ export default function Theme() {
           title={tt.name[theme.id]}
           description={<p>{themeIntro(theme.id, lang)}</p>}
           meta={tt.count(visible.length)}
-          image={{ name: theme.image }}
+          image={theme.image ? { name: theme.image } : undefined}
         />
         <div className="ev-sisus asa-osio">
           <ProductGridSection
@@ -53,7 +53,7 @@ export default function Theme() {
             emptyMessage={t.emptyForCountry}
           />
         </div>
-        <PageCredits images={[theme.image]} />
+        {theme.image && <PageCredits images={[theme.image]} />}
       </main>
       <Footer />
     </>

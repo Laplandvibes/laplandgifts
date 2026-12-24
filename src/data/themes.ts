@@ -23,15 +23,14 @@ export type ThemeId = 'moomin' | 'arctic' | 'sauna' | 'christmas' | 'winter'
 
 export interface Theme {
   id: ThemeId
-  /** Kortin ja teemasivun kuva, sama nimeämistapa kuin kategorioilla. */
-  image: string
+  /** Teemasivun yläkuva. Ei kategorian kuvaa (sama kuva vain kerran): jos omaa kuvaa ei ole, jätä pois. */
+  image?: string
   slugs: string[]
 }
 
 export const THEMES: Theme[] = [
   {
     id: 'moomin',
-    image: 'cat-design',
     slugs: [
       'nb-hattifatteners-cushion',
       'nordqvist-moomin-forest-berry-tea',
@@ -74,7 +73,6 @@ export const THEMES: Theme[] = [
   },
   {
     id: 'arctic',
-    image: 'cat-superfoods',
     slugs: [
       'marttiini-napapiirin-puukko',
       'sk-riipinen-reindeer-spread',
@@ -110,7 +108,7 @@ export const THEMES: Theme[] = [
   },
   {
     id: 'sauna',
-    image: 'cat-artisan-crafts',
+    image: 'exp-sauna-smoke',
     slugs: [
       'rento-tar-sauna-soap',
       'rento-birch-sauna-honey',
