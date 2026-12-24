@@ -1,0 +1,183 @@
+/* LaplandVibes-verkoston oppaiden yhteinen taitto (A4, tulostettava). Ilme: Shared\brandi\BRANDIKITTI.md.
+   Vaalea pohja, tummansininen #002F6C, pinkki #DB2777, Schibsted Grotesk, keltainen vain vinkkilaatikossa.
+   Leipäteksti 10,5 pt. Pienempää on vain kuvateksteissä, taulukon otsikkorivillä, ylä- ja alarivillä ja tekijäluettelossa.
+   Alkuperäinen: Shared\oppaat-pdf-20261224\pohja. Sivuston kopiota ei muokata, vaan muutos tehdään tänne ja kopioidaan. */
+:root {
+  --ink: #0F172A;
+  --ink2: #334155;
+  --navy: #002F6C;
+  --pink: #DB2777;
+  --edge: #9DB4D2;
+  --line: #CFDDEE;
+  --p1: #F4F8FD;
+  --p2: #F1F6FC;
+  --p3: #E4EDF8;
+  --p4: #DCE9F7;
+  --tip: #FFF1CC;
+  --side: 15mm;
+  --gap: 0mm; /* sivutus.js jakaa sivun vapaan tilan lohkojen väliin */
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: 'Schibsted Grotesk', Arial, sans-serif;
+  font-weight: 450;
+  font-size: 10.5pt;
+  line-height: 1.42;
+  color: var(--ink);
+  font-synthesis: none;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+  background: #fff;
+}
+@page { size: 210mm 297mm; margin: 0; }
+p, figure { margin: 0; }
+p, li, dd, td { text-wrap: pretty; }
+b, strong { font-weight: 700; }
+a { color: inherit; text-decoration: none; }
+.num { white-space: nowrap; }
+.nowrap { white-space: nowrap; }
+
+/* ── Sivu ── */
+.page { width: 210mm; height: 297mm; position: relative; overflow: hidden; background: #fff; break-after: page; }
+.page:last-child { break-after: auto; }
+.inner { position: absolute; left: var(--side); right: var(--side); top: 21mm; bottom: 17mm; overflow: hidden; }
+.run-head { position: absolute; left: var(--side); right: var(--side); top: 8mm; height: 8.5mm; display: flex; justify-content: space-between; align-items: center; padding-bottom: 2mm; border-bottom: 0.3mm solid var(--line); }
+.run-head .wm img { display: block; height: 4.9mm; width: auto; }
+.run-head .ch { font-size: 8.5pt; color: var(--ink2); font-weight: 600; }
+.run-foot { position: absolute; left: var(--side); right: var(--side); bottom: 7.5mm; height: 5mm; display: flex; justify-content: space-between; align-items: center; font-size: 8pt; color: var(--ink2); }
+.run-foot .pn { font-weight: 700; color: var(--navy); font-size: 10pt; min-width: 8mm; text-align: right; }
+#stock { position: absolute; left: -9999mm; top: 0; width: 180mm; visibility: hidden; }
+
+/* ── Kansi: logo ja otsikko vaalealla, aito kuva reunasta reunaan alhaalla. Kuvan päällä ei ole mitään. ── */
+.cover { background: linear-gradient(#FFFFFF, var(--p3) 62%); }
+.cover .cv-top { position: absolute; left: var(--side); right: var(--side); top: 14mm; }
+.cover .cv-logo svg { display: block; width: 104mm; height: auto; margin-left: -1mm; }
+.cover h1 { font-weight: 780; font-size: 66pt; line-height: 0.97; letter-spacing: -0.034em; color: var(--ink); margin: 12mm 0 0; text-wrap: balance; }
+.cover h1 em { font-style: normal; color: var(--pink); }
+.cover .cv-lead { font-size: 14pt; line-height: 1.42; color: var(--ink2); max-width: 160mm; margin-top: 6mm; text-wrap: pretty; }
+.cover .cv-foot { position: absolute; left: var(--side); right: var(--side); display: flex; justify-content: space-between; align-items: baseline; gap: 8mm; font-size: 10.5pt; color: var(--ink2); }
+.cover .cv-foot .ed { color: var(--navy); font-weight: 700; }
+.cover .cv-photo { position: absolute; left: 0; bottom: 0; width: 210mm; height: auto; display: block; }
+
+/* ── Luvun alku ── */
+.ch-band { background: var(--p3); border-radius: 5mm; padding: 4.2mm 6mm 4.6mm; margin-bottom: 5mm; }
+.ch-band h1 { font-weight: 780; font-size: 25pt; line-height: 1.05; letter-spacing: -0.025em; color: var(--navy); margin: 0; }
+.ch-band p { color: var(--ink2); margin-top: 1mm; text-wrap: pretty; }
+.h-page { font-weight: 780; font-size: 34pt; line-height: 1.02; letter-spacing: -0.03em; color: var(--navy); margin: 0 0 6mm; }
+
+/* ── Arkki: yksi reitti, kohde, päivä tai resepti ── */
+.sheet + .sheet { margin-top: calc(6mm + var(--gap)); padding-top: 5.5mm; border-top: 0.3mm solid var(--edge); }
+.sh-head { display: flex; align-items: baseline; justify-content: space-between; gap: 6mm; margin-bottom: 3.2mm; }
+.sh-title { font-weight: 780; font-size: 25pt; line-height: 1.04; letter-spacing: -0.028em; color: var(--ink); margin: 0; }
+.sh-title .code { color: var(--pink); margin-left: 2mm; }
+.sh-meta { color: var(--ink2); font-weight: 600; white-space: nowrap; }
+.sh-cont { font-weight: 700; font-size: 13pt; line-height: 1.2; color: var(--navy); margin: 0 0 1mm; }
+.sh-intro { font-size: 11pt; line-height: 1.45; color: var(--ink2); text-wrap: pretty; }
+.photo img, figure.sh-photo img, .photo2 img { display: block; width: 100%; height: auto; border-radius: 4mm; }
+figcaption { font-size: 7.5pt; color: var(--ink2); margin-top: 1mm; line-height: 1.3; }
+/* Kuvan koko valitaan sivutuksessa: L koko palsta, M, S ja T tekstin vieressä, XS ei kuvaa. Kuvaa ei rajata. */
+.sheet[data-v="L"] figure.sh-photo { margin-bottom: 3.4mm; }
+.sheet[data-v="M"] .sh-lede { display: grid; grid-template-columns: 106mm 1fr; column-gap: 6mm; align-items: start; }
+.sheet[data-v="S"] .sh-lede { display: grid; grid-template-columns: 1fr 66mm; column-gap: 6mm; align-items: start; }
+.sheet[data-v="T"] .sh-lede { display: grid; grid-template-columns: 1fr 48mm; column-gap: 6mm; align-items: start; }
+.sheet:is([data-v="S"], [data-v="T"]) figure.sh-photo { order: 2; }
+.sheet[data-v="XS"] figure.sh-photo { display: none; }
+.photo2 { margin: 0 auto 4mm; }
+
+.part { margin-top: calc(4.2mm + var(--gap)); }
+.part > h3 { font-weight: 700; font-size: 14pt; line-height: 1.15; letter-spacing: -0.012em; color: var(--navy); margin: 0 0 2mm; }
+sub { font-size: 0.72em; line-height: 0; position: relative; top: 0.28em; vertical-align: baseline; }
+.ico { width: 4mm; height: 4mm; flex: none; stroke: var(--navy); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; vertical-align: -0.65mm; }
+.ico.arr { width: 0.95em; height: 0.95em; stroke: currentColor; vertical-align: -0.12em; }
+
+/* ── Taulukko: rivi ei katkea sivun vaihtuessa ── */
+table { width: 100%; border-collapse: separate; border-spacing: 0; }
+tr { break-inside: avoid; }
+th { text-align: left; font-size: 9pt; font-weight: 700; color: var(--navy); background: var(--p3); padding: 1.7mm 2.4mm; line-height: 1.2; vertical-align: bottom; }
+th:first-child { border-radius: 2.4mm 0 0 2.4mm; }
+th:last-child { border-radius: 0 2.4mm 2.4mm 0; }
+td { padding: calc(1.7mm + var(--gap) * 0.18) 2.4mm; vertical-align: top; border-bottom: 0.25mm solid var(--line); line-height: 1.36; }
+tr:last-child > td { border-bottom: 0; }
+td.k { font-weight: 700; }
+td.r, th.r { text-align: right; }
+
+table.opts td { border-bottom: 0; padding-bottom: 0.2mm; padding-top: 1.9mm; }
+table.opts tr.note td { padding-top: 0; padding-bottom: calc(2mm + var(--gap) * 0.2); border-bottom: 0.25mm solid var(--line); color: var(--ink2); }
+table.opts tr.note:last-child td { border-bottom: 0; padding-bottom: 0; }
+table.opts .mode { font-weight: 700; font-size: 11.5pt; }
+table.opts .op { color: var(--ink2); margin-left: 1.4mm; }
+table.opts td.v { font-weight: 700; font-size: 11.5pt; }
+table.opts td.eur { color: var(--navy); }
+.foot-note { color: var(--ink2); margin-top: 1.8mm; }
+
+/* Tiivis arkki: välit pienemmät, tekstin koko sama. Käytetään, kun arkki mahtuu juuri ja juuri yhdelle sivulle. */
+.sheet.tiivis .part { margin-top: calc(3mm + var(--gap)); }
+.sheet.tiivis td { padding-top: calc(1.1mm + var(--gap) * 0.18); padding-bottom: calc(1.1mm + var(--gap) * 0.18); line-height: 1.3; }
+.sheet.tiivis .optlist .o { padding-top: calc(1.1mm + var(--gap) * 0.3); padding-bottom: calc(1.2mm + var(--gap) * 0.3); }
+.sheet.tiivis ul.dots li { margin-bottom: calc(0.7mm + var(--gap) * 0.22); line-height: 1.34; }
+.sheet.tiivis .tipbox { padding: 2.2mm 4mm 2.5mm; }
+.sheet.tiivis .more { padding-top: 1.8mm; padding-bottom: 2mm; }
+.sheet.tiivis :is(.sh-intro, .d) { line-height: 1.34; }
+
+/* ── Kortit: valkoinen, ohut reunaviiva. Sama tieto on jokaisessa kortissa samassa kohdassa. ── */
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 2.6mm; }
+.card { background: #fff; border: 0.3mm solid var(--edge); border-radius: 3.6mm; padding: 2.4mm 3.4mm 2.7mm; line-height: 1.36; }
+.card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.card .c { display: flex; justify-content: space-between; gap: 3mm; font-weight: 700; margin-bottom: 0.5mm; }
+.card .c .m { color: var(--pink); white-space: nowrap; }
+.card p { color: var(--ink2); }
+
+/* ── Vinkkilaatikko, ainoa keltainen paikka ── */
+.tipbox { background: var(--tip); border-radius: 3.6mm; padding: 3mm 4mm 3.4mm; }
+.tipbox > h3 { font-weight: 700; font-size: 12.5pt; line-height: 1.15; letter-spacing: -0.01em; margin: 0 0 1.4mm; color: var(--ink); }
+
+ul.dots { list-style: none; margin: 0; padding: 0; }
+ul.dots li { position: relative; padding-left: 4.4mm; margin-bottom: calc(1.3mm + var(--gap) * 0.22); line-height: 1.4; }
+ul.dots li:last-child { margin-bottom: 0; }
+ul.dots li::before { content: ''; position: absolute; left: 0.4mm; top: 1.95mm; width: 1.5mm; height: 1.5mm; border-radius: 50%; background: var(--pink); }
+dl.kv { margin: 0; display: grid; grid-template-columns: 34mm 1fr; column-gap: 3mm; row-gap: calc(1.6mm + var(--gap) * 0.25); line-height: 1.4; }
+dl.kv dt { font-weight: 700; }
+dl.kv dd { margin: 0; color: var(--ink2); }
+.optlist .o { padding: calc(1.8mm + var(--gap) * 0.3) 0 calc(1.9mm + var(--gap) * 0.3); border-bottom: 0.25mm solid var(--line); }
+.optlist .o:first-child { padding-top: 0; }
+.optlist .o:last-child { border-bottom: 0; padding-bottom: 0; }
+.optlist .o .t { display: flex; justify-content: space-between; gap: 5mm; align-items: baseline; }
+.optlist .o .n { font-weight: 700; font-size: 11pt; }
+.optlist .o .p { font-weight: 700; color: var(--navy); text-align: right; flex: none; max-width: 70mm; }
+.optlist .o .tm { color: var(--ink2); margin-left: 1mm; }
+.optlist .o .d { color: var(--ink2); margin-top: 0.3mm; line-height: 1.38; }
+.cols2 { display: grid; grid-template-columns: 1fr 1fr; column-gap: 7mm; align-items: start; }
+.stack > b { display: block; margin-bottom: 0.6mm; }
+.stack > p { color: var(--ink2); }
+.more { background: var(--p2); border-radius: 3.6mm; padding: 2.6mm 4mm 2.8mm; line-height: 1.35; }
+.more a { color: var(--navy); font-weight: 700; text-decoration: underline; text-decoration-color: var(--edge); text-underline-offset: 0.7mm; white-space: nowrap; }
+
+/* ── Sisällys ── */
+.toc { display: grid; grid-template-columns: 1fr 1fr; column-gap: 11mm; align-items: start; }
+.toc .grp { margin-bottom: 5mm; }
+.toc .gh { display: flex; align-items: baseline; justify-content: space-between; gap: 2mm; font-weight: 700; font-size: 13pt; line-height: 1.2; color: var(--navy); border-bottom: 0.4mm solid var(--navy); padding-bottom: 1.2mm; margin-bottom: 1mm; }
+.toc .row { display: flex; align-items: baseline; justify-content: space-between; gap: 2mm; padding: 0.7mm 0; border-bottom: 0.2mm solid var(--line); line-height: 1.28; }
+.toc .p { font-weight: 700; color: var(--navy); }
+.howto { display: grid; grid-template-columns: 1fr 1fr; gap: 2.6mm; }
+.howto .h { background: var(--p2); border-radius: 3.6mm; padding: 2.8mm 3.8mm 3.1mm; line-height: 1.38; }
+.howto .h b { display: block; font-size: 11.5pt; margin-bottom: 0.4mm; }
+.howto .h span { color: var(--ink2); }
+.notice { margin-top: 4mm; color: var(--ink2); }
+
+/* ── Viimeinen sivu ── */
+.back { background: linear-gradient(#FFFFFF, var(--p3)); }
+.back .bk-logo svg { display: block; width: 74mm; height: auto; }
+.back .bk-app { display: grid; grid-template-columns: 1fr 30mm; column-gap: 7mm; align-items: center; background: #fff; border: 0.3mm solid var(--edge); border-radius: 5mm; padding: 5mm 6mm; margin-top: 6mm; }
+.back .bk-app h2 { font-weight: 780; font-size: 20pt; line-height: 1.08; letter-spacing: -0.022em; color: var(--navy); margin: 0 0 1.6mm; }
+.back .bk-app p { color: var(--ink2); }
+.back .bk-app a { color: var(--navy); font-weight: 700; }
+.back .bk-app svg { display: block; width: 30mm; height: 30mm; }
+.sitelinks { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0 7mm; }
+.sitelinks a { display: block; padding: 1.3mm 0; border-bottom: 0.2mm solid var(--edge); color: var(--navy); font-weight: 700; }
+.credits { columns: 2; column-gap: 8mm; font-size: 7.6pt; line-height: 1.34; color: var(--ink2); }
+.credits .c { break-inside: avoid; padding: 0.55mm 0; display: grid; grid-template-columns: 10mm 1fr; column-gap: 1.5mm; }
+.credits .c .pg { font-weight: 700; color: var(--ink); }
+.credits a { color: var(--navy); }
+.imprint { margin-top: 5mm; font-size: 8.5pt; color: var(--ink2); line-height: 1.45; }
+.imprint b { color: var(--ink); }

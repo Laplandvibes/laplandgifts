@@ -1,0 +1,58 @@
+/* Kiinteäsivuisten oppaiden lisäosat (koonti.mjs): yksi aihe sivulla, valokuva täyttää vapaan tilan. Muu ilme tulee opas.css:stä. */
+body { font-size: var(--leipa, 10.5pt); }
+.ark .sh-intro { font-size: calc(var(--leipa, 10.5pt) + 0.5pt); }
+.ark .sh-intro + .sh-intro { margin-top: 2mm; }
+.ark figure { margin: 0; }
+.ark figure img { display: block; width: 100%; height: auto; border-radius: 4mm; }
+.ark figcaption { font-size: 8.5pt; }
+.ark .lede > .side > .part:first-child { margin-top: 0; }
+.ark[data-v="L"] .lede > figure { margin-bottom: 4mm; }
+.ark[data-v="C"] .lede > figure { margin-bottom: 4mm; }
+.ark[data-v="C"] .lede > figure img { height: var(--kh); object-fit: cover; }
+.ark[data-v="M"] .lede { display: grid; grid-template-columns: var(--kw) 1fr; column-gap: 6mm; align-items: start; }
+.ark .pari { display: flex; gap: 4mm; margin-bottom: 4mm; }
+.ark .pari figure { min-width: 0; }
+.ark .kuvarivi { margin-top: calc(4.2mm + var(--gap)); }
+.ark .kuvarivi .pari { margin-bottom: 0; }
+.ark .part > p + p { margin-top: 2mm; }
+.ark .part > h3 + p { color: var(--ink); }
+/* Numeroidut vaiheet */
+ol.vaiheet { list-style: none; margin: 0; padding: 0; counter-reset: v; }
+ol.vaiheet > li { counter-increment: v; position: relative; padding-left: 8mm; margin-bottom: calc(2mm + var(--gap) * 0.3); line-height: 1.42; break-inside: avoid; }
+ol.vaiheet > li:last-child { margin-bottom: 0; }
+ol.vaiheet > li::before { content: counter(v); position: absolute; left: 0; top: -0.5mm; font-weight: 780; font-size: 15pt; line-height: 1.2; color: var(--pink); }
+ol.vaiheet > li > b.n { display: block; }
+/* Ainekset ja teko vierekkäin */
+.ohje { display: grid; grid-template-columns: 62mm 1fr; column-gap: 8mm; align-items: start; }
+.ohje > div > h3 { font-weight: 700; font-size: 14pt; line-height: 1.15; color: var(--navy); margin: 0 0 2.4mm; }
+.ainekset { background: var(--p2); border-radius: 3.6mm; padding: 3.6mm 4.4mm 4mm; }
+.ainekset .ryhma { font-weight: 700; margin: 2.6mm 0 0.6mm; }
+.ainekset h3 + .ryhma { margin-top: 0; }
+.ainekset ul { list-style: none; margin: 0; padding: 0; }
+.ainekset li { padding: calc(0.75mm + var(--gap) * 0.12) 0; border-bottom: 0.2mm solid var(--line); line-height: 1.32; }
+.ainekset li:last-child { border-bottom: 0; }
+/* Kortin yläpuolinen pieni tieto, esimerkiksi kuukaudet */
+.card .m0 { color: var(--pink); font-weight: 700; }
+.card.taso { background: var(--p2); border-color: var(--p2); }
+.card ul.dots { color: var(--ink2); }
+.card .c + ul.dots { margin-top: 1mm; }
+.cards.kolme { grid-template-columns: 1fr 1fr 1fr; }
+.cards { row-gap: calc(2.6mm + var(--gap) * 0.3); }
+.card { padding-top: calc(2.4mm + var(--gap) * 0.18); padding-bottom: calc(2.7mm + var(--gap) * 0.18); }
+.card:last-child:nth-child(odd):where(.cards.kolme > *) { grid-column: auto; }
+tr.summa td { font-weight: 700; color: var(--navy); border-top: 0.5mm solid var(--navy); }
+.ark .part a.l, .ark .sh-intro a.l, .tipbox a.l, .card a.l, td a.l, li a.l { color: var(--navy); font-weight: 700; text-decoration: underline; text-decoration-color: var(--edge); text-underline-offset: 0.6mm; }
+/* Ruksattava lista */
+ul.ruudut { list-style: none; margin: 0; padding: 0; }
+ul.ruudut li { position: relative; padding-left: 7mm; margin-bottom: calc(1.3mm + var(--gap) * 0.2); line-height: 1.38; }
+ul.ruudut li:last-child { margin-bottom: 0; }
+ul.ruudut li::before { content: ''; position: absolute; left: 0; top: 0.35mm; width: 3.9mm; height: 3.9mm; border: 0.35mm solid var(--navy); border-radius: 0.9mm; background: #fff; }
+.pal2 { columns: 2; column-gap: 8mm; }
+.pal2 li { break-inside: avoid; }
+.numerot { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.6mm; }
+.numerot > div { background: var(--p2); border-radius: 3.6mm; padding: 3mm 4mm 3.3mm; line-height: 1.32; }
+.numerot b { display: block; font-weight: 780; font-size: 19pt; line-height: 1.1; color: var(--navy); letter-spacing: -0.02em; }
+.numerot span { color: var(--ink2); }
+.ark .sh-head:has(+ .ala) { margin-bottom: 0.8mm; }
+.ark .ala { display: flex; justify-content: space-between; align-items: baseline; gap: 6mm; font-weight: 700; font-size: 13pt; line-height: 1.25; color: var(--pink); margin-bottom: 4mm; }
+.ark .ala .t { color: var(--navy); white-space: nowrap; }
