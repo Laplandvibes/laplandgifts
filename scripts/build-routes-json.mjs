@@ -30,7 +30,7 @@ import { BRAND_COPY } from '../src/locales/brandCopy.ts'
 import { LUXURY_COPY } from '../src/locales/luxuryCopy.ts'
 import { luxuryProducts } from '../src/data/luxury.ts'
 import { THEME_COPY } from '../src/locales/themeCopy.ts'
-import { PRODUCTS } from '../src/data/products.ts'
+import { KAIKKI_SAATAVILLA } from '../src/data/products.ts'
 import { NATIVE_LOCALES } from '../src/i18n/nativeLocales.ts'
 // 🔴 Kieltenväliset tuotetekstit ladataan SUORAAN kielitiedostoista eikä
 // productCopy/index.ts:n kautta: index tuo ne laajennuksettomilla poluilla
@@ -571,7 +571,7 @@ const themeRoutes = THEMES.map((theme) => {
 const luxuryRoute = (() => {
   // lead on funktio (n, min, max): samat luvut kuin sivulla, koko katalogista
   // (sivu suodattaa lisäksi toimitusmaan mukaan, jota metassa ei ole).
-  const lux = luxuryProducts(PRODUCTS)
+  const lux = luxuryProducts(KAIKKI_SAATAVILLA)
   const money = (lang, n) => new Intl.NumberFormat(lang === 'pt-BR' ? 'pt-BR' : lang, { style: 'currency', currency: lux[0]?.currency ?? 'EUR', maximumFractionDigits: 0 }).format(n)
   // Haarukka kattaa kaikki tuotteet: ala alas, yläraja ylös (sama kuin Luxury.tsx, 15.11.2026).
   // Loppunut kaupasta (outOfStockSince, src/lib/saatavuus.ts) ei vaikuta haarukkaan, kuten sivullakaan.
@@ -606,7 +606,7 @@ const brandRoutes = BRANDS.map((brand) => {
 })
 
 // ── tuotteet ───────────────────────────────────────────────────────────────
-const productRoutes = PRODUCTS.map((product) => {
+const productRoutes = KAIKKI_SAATAVILLA.map((product) => {
   const build = (lang) => {
     const { name, description } = productText(product, lang)
     // Brändi otsikkoon vain jos nimi ei jo kanna sitä: "Marttiini Marttiini
@@ -654,7 +654,9 @@ const productRoutes = PRODUCTS.map((product) => {
       description: fitDescription(leadingSentences(description), PRODUCT_TAILS[lang]),
     }
   }
-  return route(`/product/${product.slug}`, build)
+  const r = route(`/product/${product.slug}`, build)
+  if (product.canonicalSlug) r.canonicalTo = `/product/${product.canonicalSlug}`
+  return r
 })
 
 // ── muut sisältösivut ──────────────────────────────────────────────────────

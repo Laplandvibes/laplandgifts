@@ -121,6 +121,8 @@ export interface ProductDetails {
 
 export interface Product {
   slug: string
+  /** Toisen tuotteen slug, jos tämä on sama tuote: sivu canonicalisoi siihen, ja tuote piilotetaan listoilta ja sivukartasta. */
+  canonicalSlug?: string
   category: CategoryId
   brand: string
   name: { en: string; fi: string }

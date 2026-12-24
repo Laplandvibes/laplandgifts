@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import type { Product } from '../../data/types'
-import { KAIKKI_TUOTTEET, LOPPUNEET, PRODUCTS, featuredProducts, productBySlug, productsByCategory } from '../../data/products'
+import { KAIKKI_TUOTTEET, KANONISOIDUT, LOPPUNEET, PRODUCTS, featuredProducts, productBySlug, productsByCategory } from '../../data/products'
 import { CATEGORIES } from '../../data/categories'
 import { THEMES } from '../../data/themes'
 import { productsByTheme } from '../../data/themeProducts'
@@ -24,12 +24,16 @@ describe('loppunut kaupasta (sääntö 115)', () => {
   })
 
   it('loppunutta ei ole missään luettelossa, josta sivut lukevat', () => {
-    expect(PRODUCTS.length + LOPPUNEET.length).toBe(KAIKKI_TUOTTEET.length)
+    expect(PRODUCTS.length + KANONISOIDUT.length + LOPPUNEET.length).toBe(KAIKKI_TUOTTEET.length)
     const listat = [
       PRODUCTS, featuredProducts(999), ...CATEGORIES.map((c) => productsByCategory(c.id)), ...THEMES.map((t) => productsByTheme(t.id)), ...[0, 1, 2, 3].map(productsForOccasion),
     ]
     expect(listat.flat().filter(onLoppu)).toEqual([])
     for (const p of LOPPUNEET) expect(productBySlug(p.slug), p.slug).toBeUndefined()
+    for (const p of KANONISOIDUT) {
+      expect(productBySlug(p.slug), p.slug).toBeDefined()
+      expect(PRODUCTS.some((x) => x.slug === p.slug), p.slug).toBe(false)
+    }
   })
 
   it('jokainen loppunut ohjautuu omaan hyllyynsä 12 kielellä, väliaikaisesti', () => {

@@ -40,7 +40,7 @@ const LOCALES = [
 // The legal pages (privacy, terms, cookie policy) are indexable and listed, as on the rest of the network.
 // /unsubscribe/ is a utility page: "noindex, follow" (scripts/noindex-routes.mjs), so it is not listed.
 const NOT_LISTED = new Set(['/unsubscribe'])
-const routes = JSON.parse(readFileSync('scripts/routes.json', 'utf8')).filter((r) => !NOT_LISTED.has(r.path))
+const routes = JSON.parse(readFileSync('scripts/routes.json', 'utf8')).filter((r) => !NOT_LISTED.has(r.path) && !r.canonicalTo)
 const today = process.env.SITEMAP_DATE || new Date().toISOString().slice(0, 10)
 
 const url = (prefix, path) => `${SITE}${prefix}${path === '/' ? '' : path}/`

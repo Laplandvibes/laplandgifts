@@ -377,7 +377,7 @@
     "fallbackDescription": "Our own #LAPLANDVIBES print on T-shirts, hoodies and caps. The print shop is not open yet, so there is nothing to buy here today.",
     "fallbackTitleByLang": {
       "en": "Lapland T-shirts and merch",
-      "fi": "Lapland-paidat ja merch",
+      "fi": "Lapland-paidat ja fanituotteet",
       "de": "Lappland-Shirts und Merch",
       "ja": "ラップランドのTシャツとグッズ",
       "es": "Camisetas y souvenirs de Laponia",
@@ -573,7 +573,7 @@
     "fallbackTitleByLang": {
       "en": "Moomin gifts. Mugs, mittens and posters",
       "fi": "Muumituotteet ja -lahjat",
-      "de": "Mumin-Geschenke. Tassen, Fäustlinge und Poster",
+      "de": "Moomin-Geschenke. Mumin-Tassen, Fäustlinge und Poster",
       "ja": "ムーミンのプレゼント｜マグカップ、ミトン、ポスター",
       "es": "Regalos Moomin. Tazas, manoplas y pósteres",
       "pt-BR": "Presentes Moomin. Canecas, luvas e pôsteres",
@@ -1748,7 +1748,7 @@
     "fallbackTitleByLang": {
       "en": "Moomin. Gifts and products from Finland",
       "fi": "Muumi. Lahjat ja tuotteet Suomesta",
-      "de": "Mumin. Geschenke und Produkte aus Finnland",
+      "de": "Moomin (Mumin). Geschenke und Produkte aus Finnland",
       "ja": "ムーミン｜フィンランドのギフトと商品",
       "es": "Moomin. Regalos y productos de Finlandia",
       "pt-BR": "Moomin. Presentes e produtos da Finlândia",
@@ -4484,7 +4484,7 @@
     "fallbackTitleByLang": {
       "en": "Arabia Moomin mug, Snufkin. Finnish design gifts",
       "fi": "Arabia Muumimuki, Nuuskamuikkunen. Suomalainen design",
-      "de": "Arabia Mumin-Becher, Schnupferich. Finnisches Design",
+      "de": "Arabia Moomin-Tasse, Schnupferich. Finnisches Design",
       "ja": "Arabia アラビア ムーミンマグ スナフキン｜フィンランドデザイン",
       "es": "Taza Arabia Moomin, Snufkin. Diseño finlandés",
       "pt-BR": "Caneca Arabia Moomin, Snufkin. Design finlandês",
@@ -4532,7 +4532,7 @@
     "fallbackTitleByLang": {
       "en": "Moomin mini figurine, Moomintroll. Finnish design gifts",
       "fi": "Arabia Muumi-minifiguriini, Muumipeikko. Suomalainen design",
-      "de": "Arabia Mumin-Minifigur, Mumintroll. Finnisches Design",
+      "de": "Arabia Moomin-Minifigur, Mumintroll. Finnisches Design",
       "ja": "アラビア ムーミン ミニフィギュア ムーミントロール",
       "es": "Minifigura Arabia Moomin, Moomin. Diseño finlandés",
       "pt-BR": "Miniatura Arabia Moomin, Moomin. Design finlandês",
@@ -8373,7 +8373,7 @@
       "en": "Suomi supporter propeller cap. Finnish clothing and knitwear",
       "fi": "Happy Orange Suomi-kannatuspropellilippis",
       "de": "Happy Orange Suomi Fan-Propellerkappe. Kleidung und Strick",
-      "ja": "Happy Orange Suomi 応援プロペラキャップ｜衣類とニット",
+      "ja": "Happy Orange Suomi 応援​プロペラキャップ｜衣類とニット",
       "es": "Gorra de hélice de aficionado Suomi. Ropa y punto",
       "pt-BR": "Boné de hélice de torcedor Suomi. Roupas e tricô",
       "zh-CN": "Happy Orange Suomi 球迷螺旋桨帽｜服装与针织",
@@ -8407,7 +8407,7 @@
       "it": "Happy Orange Cappellino con elica da tifoso Suomi",
       "nl": "Suomi supporterspet met propeller",
       "pt-BR": "Boné de hélice de torcedor Suomi",
-      "ja": "Happy Orange Suomi 応援プロペラキャップ",
+      "ja": "Happy Orange Suomi 応援​プロペラキャップ",
       "ko": "Happy Orange Suomi 응원 프로펠러 모자",
       "zh-CN": "Happy Orange Suomi 球迷螺旋桨帽"
     },
@@ -8564,7 +8564,7 @@
     "fallbackTitleByLang": {
       "en": "Moomin pitcher 1.0 l, Adventure Move. Finnish design gifts",
       "fi": "Muumi-kaadin 1,0 l, Seikkailu muutto. Suomalainen design",
-      "de": "Arabia Mumin Krug 1,0 l, Adventure Move. Finnisches Design",
+      "de": "Arabia Moomin-Krug 1,0 l, Adventure Move. Finnisches Design",
       "ja": "Arabia ムーミン ピッチャー 1.0 l、Adventure Move",
       "es": "Jarra Moomin Arabia 1,0 l, Adventure Move. Diseño finlandés",
       "pt-BR": "Jarra Moomin Arabia 1,0 l, Adventure Move. Design finlandês",
@@ -8593,7 +8593,7 @@
       "fi": "Muumi-kaadin 1,0 l, Seikkailu muutto",
       "en": "Moomin pitcher 1.0 l, Adventure Move",
       "sv": "Arabia Mumin kanna 1,0 l, Adventure Move",
-      "de": "Arabia Mumin Krug 1,0 l, Adventure Move",
+      "de": "Arabia Mumin-Krug 1,0 l, Adventure Move",
       "es": "Jarra Moomin Arabia 1,0 l, Adventure Move",
       "fr": "Pichet Moomin Arabia 1,0 l, Adventure Move",
       "it": "Brocca Moomin Arabia 1,0 l, Adventure Move",
@@ -8660,7 +8660,7 @@
     "fallbackTitleByLang": {
       "en": "Arabia Moomintroll mini figurine. Finnish handicrafts",
       "fi": "Arabia Muumipeikko-minifiguriini. Suomalaiset käsityöt",
-      "de": "Arabia Mumintroll Minifigur. Finnisches Handwerk",
+      "de": "Arabia Moomin-Figur Mumintroll, 6 cm. Finnisches Handwerk",
       "ja": "Arabia ムーミントロール ミニフィギュア｜フィンランドの手仕事",
       "es": "Minifigura Moomintroll Arabia. Artesanía finlandesa",
       "pt-BR": "Miniatura Moomintroll Arabia. Artesanato finlandês",
@@ -8685,6 +8685,7 @@
       "nl": "Handgemaakte keramische Moomintroll van ongeveer 6 cm hoog, in de jaren 1990 ontworpen door Tuulikki Pietilä en verkocht in een eigen geschenkdoos.",
       "sv": "Handgjort Mumintroll i keramik, cirka 6 cm högt, formgivet av Tuulikki Pietilä på 1990-talet och sålt i egen presentask. Leveransområdet står på den här sidan."
     },
+    "canonicalTo": "/product/arabia-moomin-figurine-moomintroll",
     "fallbackH1ByLang": {
       "fi": "Arabia Muumipeikko-minifiguriini",
       "en": "Arabia Moomintroll mini figurine",
@@ -14778,7 +14779,7 @@
       "ko": "이나리의 Sajos 문화 센터에 있는 정통 사미 공예품 매장입니다. Inari, Sajos. 라플란드 공예품을 직접 살 수 있는 가게를 소개합니다.",
       "fr": "Artisanat sami authentique au centre culturel Sajos, à Inari. Inari, Sajos.",
       "it": "Autentico artigianato sami al centro culturale Sajos di Inari. Inari, Sajos.",
-      "nl": "Authentieke Samische ambachten in het culturele centrum Sajos in Inari. Inari, Sajos.",
+      "nl": "Authentiek Samisch handwerk in het culturele centrum Sajos in Inari. Inari, Sajos.",
       "sv": "Äkta samiskt hantverk i kulturcentret Sajos i Enare. Inari, Sajos. Här köper du lappländskt hantverk, direkt i butikerna."
     },
     "fallbackH1ByLang": {
@@ -14826,8 +14827,8 @@
       "ko": "반지와 브로치 등 손으로 만든 사미 은 장신구와 전통 두오지 작품을 판매합니다. Inari. 라플란드 공예품을 직접 살 수 있는 가게를 소개합니다.",
       "fr": "Bijoux sami en argent faits main, comme des bagues et des broches, ainsi que des pièces duodji traditionnelles. Inari.",
       "it": "Gioielli sami in argento fatti a mano, come anelli e spille, e pezzi duodji tradizionali. Inari.",
-      "nl": "Met de hand gemaakte Samische zilveren sieraden, zoals ringen en broches, en traditionele duodji-stukken. Inari.",
-      "sv": "Handgjorda samiska silversmycken som ringar och broscher samt traditionella duodji-föremål. Inari."
+      "nl": "Handgemaakte Samische zilveren sieraden, zoals ringen en broches, en traditionele duodji-stukken. Inari.",
+      "sv": "Handgjorda samiska silversmycken som ringar och broscher samt traditionella duodjiföremål. Inari."
     },
     "fallbackH1ByLang": {
       "fi": "Samekki, Inari. Lahjakauppa",
@@ -14968,7 +14969,7 @@
       "pt-BR": "Uma loja de lembranças na Vila do Papai Noel com produtos da Lapônia, joias, guloseimas e certificados. Rovaniemi, Joulupukin Pajakylä.",
       "zh-CN": "圣诞老人村的纪念品商店，出售拉普兰商品、饰品、美食和证书。 Rovaniemi, Joulupukin Pajakylä. 在这些店里可以买到拉普兰手工艺品。",
       "ko": "산타클로스 마을의 기념품점으로 라플란드 상품, 장신구, 별미, 인증서를 판매합니다. Rovaniemi, Joulupukin Pajakylä.",
-      "fr": "Une boutique de souvenirs au village du Père Noël, avec des produits de Laponie, des bijoux, des gourmandises et des certificats.",
+      "fr": "Une boutique de souvenirs au Village du Père Noël, avec des produits de Laponie, des bijoux, des gourmandises et des certificats.",
       "it": "Un negozio di souvenir nel Villaggio di Babbo Natale con prodotti della Lapponia, gioielli, dolci e certificati. Rovaniemi, Joulupukin Pajakylä.",
       "nl": "Een souvenirwinkel in het Kerstmandorp met producten uit Lapland, sieraden, lekkernijen en certificaten. Rovaniemi, Joulupukin Pajakylä.",
       "sv": "En souvenirbutik i Jultomtens by med produkter från Lappland, smycken, delikatesser och certifikat. Rovaniemi, Joulupukin Pajakylä."
@@ -15040,7 +15041,7 @@
   {
     "path": "/boutique/siida-shop",
     "fallbackTitle": "Siida Shop, Inari: gift shop",
-    "fallbackDescription": "The Sámi Museum store sells duodji crafts, jewellery and gifts inspired by Lapland nature. The online shop delivers within Finland. Inari, Saamelaismuseo Siida.",
+    "fallbackDescription": "The shop at the Sámi Museum Siida sells duodji crafts, jewellery and gifts inspired by Lapland nature. The online shop delivers only within Finland.",
     "fallbackTitleByLang": {
       "en": "Siida Shop, Inari. Gift shop",
       "fi": "Siida Shop, Inari. Lahjakauppa",
@@ -15056,18 +15057,18 @@
       "sv": "Siida Shop, Inari. Presentbutik"
     },
     "fallbackDescriptionByLang": {
-      "en": "The Sámi Museum store sells duodji crafts, jewellery and gifts inspired by Lapland nature. The online shop delivers within Finland. Inari, Saamelaismuseo Siida.",
-      "fi": "Saamelaismuseo Siidan myymälä myy duodji-käsitöitä, koruja ja Lapin luontoon liittyviä lahjoja. Verkkokauppa toimittaa Suomeen. Inari, Saamelaismuseo Siida.",
-      "de": "Der Shop des Sámi-Museums verkauft Duodji-Handwerk, Schmuck und Geschenke mit Bezug zur Natur Lapplands. Der Onlineshop liefert innerhalb Finnlands.",
-      "ja": "サーミ博物館のショップ。ドゥオッジの工芸品、ジュエリー、ラップランドの自然をモチーフにしたギフトを扱います。オンラインショップの発送先はフィンランド国内です。 イナリ, Saamelaismuseo Siida.",
-      "es": "La tienda del Museo Sami vende artesanía duodji, joyas y regalos inspirados en la naturaleza de Laponia. La tienda en línea envía dentro de Finlandia.",
-      "pt-BR": "A loja do Museu Sámi vende artesanato duodji, joias e presentes inspirados na natureza da Lapônia. A loja virtual entrega na Finlândia.",
-      "zh-CN": "萨米博物馆商店出售杜奥吉（duodji）手工艺品、饰品，以及以拉普兰自然为灵感的礼物。网店仅配送芬兰境内。 Inari, Saamelaismuseo Siida.",
-      "ko": "사미 박물관 매장으로 두오지 공예품과 장신구, 라플란드 자연에서 영감을 받은 선물을 판매합니다. 온라인 상점은 핀란드 국내로 배송합니다. Inari, Saamelaismuseo Siida.",
-      "fr": "La boutique du musée sami vend de l’artisanat duodji, des bijoux et des cadeaux inspirés de la nature de Laponie. La boutique en ligne livre en Finlande.",
-      "it": "Il negozio del Museo Sami vende artigianato duodji, gioielli e regali ispirati alla natura della Lapponia. Il negozio online spedisce in Finlandia.",
-      "nl": "De winkel van het Sami-museum verkoopt duodji-ambacht, sieraden en geschenken geïnspireerd op de natuur van Lapland. De webshop levert binnen Finland.",
-      "sv": "Samemuseets butik säljer duodji-hantverk, smycken och presenter med inspiration från Lapplands natur. Nätbutiken levererar inom Finland."
+      "en": "The shop at the Sámi Museum Siida sells duodji crafts, jewellery and gifts inspired by Lapland nature. The online shop delivers only within Finland.",
+      "fi": "Saamelaismuseo Siidan myymälässä on duodji-käsitöitä, koruja ja Lapin luontoon liittyviä lahjoja. Verkkokauppa toimittaa vain Suomeen.",
+      "de": "Der Shop des Sámi-Museums Siida verkauft Duodji-Handwerk, Schmuck und Geschenke mit Bezug zur Natur Lapplands. Der Onlineshop liefert nur innerhalb Finnlands.",
+      "ja": "サーミ博物館Siidaのショップ。ドゥオッジの工芸品、ジュエリー、ラップランドの自然をモチーフにしたギフトを扱います。オンラインショップの発送先はフィンランド国内のみです。 イナリ, Saamelaismuseo Siida.",
+      "es": "La tienda del Museo Sami Siida vende artesanía duodji, joyas y regalos inspirados en la naturaleza de Laponia.",
+      "pt-BR": "A loja do Museu Sámi Siida vende artesanato duodji, joias e presentes inspirados na natureza da Lapônia. A loja virtual entrega somente na Finlândia.",
+      "zh-CN": "萨米博物馆 Siida 的商店出售杜奥吉（duodji）手工艺品、饰品，以及以拉普兰自然为灵感的礼物。网店仅在芬兰境内配送。 Inari, Saamelaismuseo Siida.",
+      "ko": "사미 박물관 Siida의 매장으로 두오지 공예품과 장신구, 라플란드 자연에서 영감을 받은 선물을 판매합니다. 온라인 상점은 핀란드 국내로만 배송합니다. Inari, Saamelaismuseo Siida.",
+      "fr": "La boutique du musée sami Siida vend de l’artisanat duodji, des bijoux et des cadeaux inspirés de la nature de Laponie.",
+      "it": "Il negozio del Museo Sami Siida vende artigianato duodji, gioielli e regali ispirati alla natura della Lapponia. Il negozio online spedisce solo in Finlandia.",
+      "nl": "De winkel van het Sami-museum Siida verkoopt duodji-handwerk, sieraden en geschenken geïnspireerd op de natuur van Lapland.",
+      "sv": "Butiken på samemuseet Siida säljer duodjihantverk, smycken och presenter med inspiration från Lapplands natur. Nätbutiken levererar bara inom Finland."
     },
     "fallbackH1ByLang": {
       "fi": "Siida Shop",
@@ -15155,10 +15156,10 @@
       "en": "A gift and souvenir shop at the Äkäslompolo crossroads, founded in 1970. Ylläs, Äkäslompolo.",
       "fi": "Lahjatavaroiden ja tuliaisten erikoisliike Äkäslompolon risteyksessä. Perustettu vuonna 1970. Ylläs, Äkäslompolo.",
       "de": "Fachgeschäft für Geschenke und Mitbringsel an der Kreuzung von Äkäslompolo, gegründet 1970. Ylläs, Äkäslompolo.",
-      "ja": "アカスロンポロの交差点にあるギフトと土産の専門店。1970年創業です。 ユッラス, Äkäslompolo. ラップランドの工芸品が買えるお店を紹介します。",
+      "ja": "アカスロンポロの交差点にあるギフトとお土産の専門店。1970年創業です。 ユッラス, Äkäslompolo. ラップランドの工芸品が買えるお店を紹介します。",
       "es": "Tienda de regalos y recuerdos en el cruce de Äkäslompolo, fundada en 1970. Ylläs, Äkäslompolo.",
       "pt-BR": "Loja de presentes e lembranças no cruzamento de Äkäslompolo, fundada em 1970. Ylläs, Äkäslompolo.",
-      "zh-CN": "位于 Äkäslompolo 十字路口的礼品与纪念品专门店，1970 年创立。 Ylläs, Äkäslompolo. 在这些店里可以买到拉普兰手工艺品。",
+      "zh-CN": "位于阿卡斯隆波洛十字路口的礼品与纪念品专卖店，1970 年创立。 Ylläs, Äkäslompolo. 在这些店里可以买到拉普兰手工艺品。",
       "ko": "애캐슬롬폴로 교차로에 있는 선물·기념품 전문점으로 1970년에 문을 열었습니다. Ylläs, Äkäslompolo. 라플란드 공예품을 직접 살 수 있는 가게를 소개합니다.",
       "fr": "Boutique de cadeaux et de souvenirs au carrefour d’Äkäslompolo, fondée en 1970. Ylläs, Äkäslompolo.",
       "it": "Negozio di regali e souvenir all’incrocio di Äkäslompolo, fondato nel 1970. Ylläs, Äkäslompolo.",
@@ -15203,15 +15204,15 @@
       "en": "Souvenirs, Lapland delicacies and textiles in the Saariselkä shopping centre. The shop makes its own berry jams, jellies.",
       "fi": "Matkamuistoja, Lapin herkkuja ja tekstiilejä Saariselän kauppakeskuksessa. Kauppa valmistaa itse marjahilloja, hyytelöitä, kastikkeita ja mehuja.",
       "de": "Souvenirs, lappländische Delikatessen und Textilien im Einkaufszentrum von Saariselkä.",
-      "ja": "サーリセルカのショッピングセンターにある、土産とラップランドの味覚とテキスタイルの店。自家製のベリージャム、ゼリー、ソース、ジュースがあり、オンラインでも購入できます。 サーリセルカ.",
+      "ja": "サーリセルカのショッピングセンターにある、お土産、ラップランドの食品、テキスタイルの店。自家製のベリージャム、ゼリー、ソース、ジュースがあり、オンラインでも購入できます。 サーリセルカ.",
       "es": "Recuerdos, delicias de Laponia y textiles en el centro comercial de Saariselkä. La tienda elabora sus propias mermeladas, jaleas.",
       "pt-BR": "Lembranças, iguarias da Lapônia e têxteis no centro comercial de Saariselkä. A loja prepara as próprias geleias.",
-      "zh-CN": "位于 Saariselkä 购物中心，出售纪念品、拉普兰美味与纺织品。店家自制浆果果酱、果冻、酱汁与果汁，也可网上购买。 Saariselkä.",
-      "ko": "사리셀카 쇼핑센터에 있는 기념품·라플란드 먹거리·직물 매장입니다. 베리로 잼, 젤리, 소스, 주스를 직접 만들며 온라인으로도 판매합니다. Saariselkä.",
+      "zh-CN": "位于萨利色尔卡的购物中心，出售纪念品、拉普兰美食与纺织品。店家自制浆果果酱、果冻、酱汁与果汁，也可网上购买。 Saariselkä. 在这些店里可以买到拉普兰手工艺品。",
+      "ko": "사리셀카 쇼핑센터에 있는 매장으로 기념품, 라플란드 먹거리, 섬유 제품을 판매합니다. 베리로 잼, 젤리, 소스, 주스를 직접 만들며 온라인으로도 판매합니다. Saariselkä.",
       "fr": "Souvenirs, spécialités de Laponie et textiles dans le centre commercial de Saariselkä.",
       "it": "Souvenir, specialità della Lapponia e tessuti nel centro commerciale di Saariselkä.",
       "nl": "Souvenirs, Laplandse lekkernijen en textiel in het winkelcentrum van Saariselkä. De winkel maakt zelf jam, gelei.",
-      "sv": "Souvenirer, lappländska delikatesser och textilier i Saariselkäs köpcentrum. Butiken gör egen sylt, gelé, såser och saft av bär och säljer också på nätet."
+      "sv": "Souvenirer, lappländska delikatesser och textilier i Saariselkäs köpcentrum. Butiken tillverkar själv sylt, gelé."
     },
     "fallbackH1ByLang": {
       "fi": "Kuukkeli Shop",
