@@ -90,7 +90,7 @@ const de: ChromeCopy = {
         suggestions: ['Sámi-Duodji-Armband', 'Puukko-Messer', 'Geschenkkorb „Arctic Taste“', 'Rentiergeweih-Kerzenhalter'],
       },
       {
-        name: 'Firmengeschenke',
+        name: 'Firmen\u00adgeschenke',
         description: 'Beeindrucken Sie Kunden und Partner mit hochwertigen arktischen Geschenken, die sich vom üblichen Firmenangebot abheben.',
         suggestions: ['Puukko-Messer (graviert)', 'Geschenkkorb „Lapland Luxury“', 'Holz-Kuksa-Becher', 'Polarlicht-Schmuckanhänger'],
       },
