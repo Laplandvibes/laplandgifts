@@ -84,7 +84,9 @@
 .asa-taulukko tbody tr:last-child :is(th, td) { border-bottom: 0; }
 .asa-taulukko tbody th { font-weight: 700; color: var(--ev-muste); }
 @media (max-width: 639.98px) {
-  .asa-taulukko thead th, .asa-taulukko tbody :is(th, td) { padding: 12px 11px; font-size: 14.5px; }
+  .asa-taulukko { table-layout: fixed; }
+  .asa-taulukko thead th, .asa-taulukko tbody :is(th, td) { padding: 12px 8px; font-size: 14px; hyphens: auto; overflow-wrap: break-word; }
+  .asa-taulukko :is(th, td):first-child { width: 37%; padding-left: 12px; }
 }
 
 /* Luxus-sivun kehystetty 3 kohtauksen kuva (ei tekstiä kuvan päällä, sääntö 121) */
