@@ -149,7 +149,7 @@
   {
     "path": "/treats",
     "fallbackTitle": "Finnish sweets and food gifts",
-    "fallbackDescription": "Finnish sweets and food gifts such as salmiakki, Fazer chocolate, Nordqvist and Moomin teas, Paulig coffee, reindeer jerky and cloudberry jam.",
+    "fallbackDescription": "Finnish sweets and food gifts such as salmiakki, Fazer chocolate, Nordqvist and Moomin teas, coffee, reindeer jerky and cloudberry jam.",
     "fallbackTitleByLang": {
       "en": "Finnish sweets and food gifts",
       "fi": "Suomalaiset herkut",
@@ -165,18 +165,18 @@
       "sv": "Sötsaker och matpresenter"
     },
     "fallbackDescriptionByLang": {
-      "en": "Finnish sweets and food gifts such as salmiakki, Fazer chocolate, Nordqvist and Moomin teas, Paulig coffee, reindeer jerky and cloudberry jam.",
-      "fi": "Suomalaisia herkkuja, kuten salmiakkia, Fazerin suklaata, Nordqvistin ja Muumien teetä, Pauligin kahvia, poron kuivalihaa ja lakkahilloa.",
-      "de": "Finnische Süßigkeiten und kulinarische Geschenke wie Salmiak, Fazer-Schokolade, Tee von Nordqvist und Moomin, Kaffee von Paulig.",
-      "ja": "フィンランドのお菓子と食の贈り物。サルミアッキ、ファッツェルのチョコレート、ノルドクヴィストとムーミンの紅茶、パウリグのコーヒー、トナカイの干し肉、クラウドベリーのジャム。輸入規則は国ごとに異なるため、各カードの配送に関する記載をご確認ください。価格はすべて提携ショップから取得したもので、取得日を併記しています。",
-      "es": "Dulces y regalos gourmet finlandeses, como salmiakki, chocolate de Fazer, tés de Nordqvist y Moomin, café Paulig, cecina de reno y mermelada de mora ártica.",
-      "pt-BR": "Doces e presentes gastronômicos finlandeses, como salmiakki, chocolate da Fazer, chás da Nordqvist e Moomin, café Paulig.",
-      "zh-CN": "芬兰甜食与美食礼品，有咸甘草糖、Fazer 巧克力、Nordqvist 与姆明茶、Paulig 咖啡、驯鹿肉干和云莓果酱。各国的进口规定不同，请查看每张商品卡片上的配送说明。每件商品的价格均取自合作商店，并注明读取日期。每张卡片上都标注了配送区域。",
-      "ko": "핀란드의 과자와 식품 선물. 살미아키, 파제르 초콜릿, 노르드크비스트와 무민 차, 파울리그 커피, 순록 육포, 클라우드베리 잼. 수입 규정은 나라마다 다르므로 각 카드의 배송 안내를 확인하세요. 모든 가격은 표시된 날짜에 제휴 상점에서 확인한 것입니다. 각 카드에 배송 지역이 있습니다.",
-      "fr": "Douceurs et cadeaux gourmands finlandais, comme le salmiakki, le chocolat Fazer, les thés Nordqvist et Moomin, le café Paulig.",
-      "it": "Dolci e regali gastronomici finlandesi, come salmiakki, cioccolato Fazer, tè Nordqvist e Moomin, caffè Paulig.",
-      "nl": "Fins lekkers en eetbare cadeaus, zoals salmiak, chocolade van Fazer, thee van Nordqvist en Moomin, koffie van Paulig, gedroogd rendiervlees en kruipbramenjam.",
-      "sv": "Finska sötsaker och matpresenter som salmiak, choklad från Fazer, te från Nordqvist och Mumin, kaffe från Paulig, torkat renkött och hjortronsylt."
+      "en": "Finnish sweets and food gifts such as salmiakki, Fazer chocolate, Nordqvist and Moomin teas, coffee, reindeer jerky and cloudberry jam.",
+      "fi": "Suomalaisia herkkuja, kuten salmiakkia, Fazerin suklaata, Nordqvistin ja Muumien teetä, kahvia, poron kuivalihaa ja lakkahilloa.",
+      "de": "Finnische Süßigkeiten und kulinarische Geschenke wie Salmiak, Fazer-Schokolade, Tee von Nordqvist und Moomin, Kaffee.",
+      "ja": "フィンランドのお菓子と食の贈り物。サルミアッキ、ファッツェルのチョコレート、ノルドクヴィストとムーミンの紅茶、コーヒー、トナカイの干し肉、クラウドベリーのジャム。輸入規則は国ごとに異なるため、各カードの配送に関する記載をご確認ください。価格はすべて提携ショップから取得したもので、取得日を併記しています。",
+      "es": "Dulces y regalos gourmet finlandeses, como salmiakki, chocolate de Fazer, tés de Nordqvist y Moomin, café, cecina de reno y mermelada de mora ártica.",
+      "pt-BR": "Doces e presentes gastronômicos finlandeses, como salmiakki, chocolate da Fazer, chás da Nordqvist e Moomin, café, carne seca de rena e geleia de amora-ártica.",
+      "zh-CN": "芬兰甜食与美食礼品，有咸甘草糖、Fazer 巧克力、Nordqvist 与姆明茶、咖啡、驯鹿肉干和云莓果酱。各国的进口规定不同，请查看每张商品卡片上的配送说明。每件商品的价格均取自合作商店，并注明读取日期。每张卡片上都标注了配送区域。",
+      "ko": "핀란드의 과자와 식품 선물. 살미아키, 파제르 초콜릿, 노르드크비스트와 무민 차, 커피, 순록 육포, 클라우드베리 잼. 수입 규정은 나라마다 다르므로 각 카드의 배송 안내를 확인하세요. 모든 가격은 표시된 날짜에 제휴 상점에서 확인한 것입니다. 배송 지역은 모든 상품 카드에 표시됩니다.",
+      "fr": "Douceurs et cadeaux gourmands finlandais, comme le salmiakki, le chocolat Fazer, les thés Nordqvist et Moomin, le café.",
+      "it": "Dolci e regali gastronomici finlandesi, come salmiakki, cioccolato Fazer, tè Nordqvist e Moomin, caffè, carne di renna essiccata e confettura di mora artica.",
+      "nl": "Fins lekkers en eetbare cadeaus, zoals salmiak, chocolade van Fazer, thee van Nordqvist en Moomin, koffie, gedroogd rendiervlees en kruipbramenjam.",
+      "sv": "Finska sötsaker och matpresenter som salmiak, choklad från Fazer, te från Nordqvist och Mumin, kaffe, torkat renkött och hjortronsylt."
     },
     "ogImage": "/og/treats.jpg",
     "ogCard": {
@@ -303,7 +303,7 @@
     },
     "fallbackDescriptionByLang": {
       "en": "Merino base layers, goggles, headlamps, studded shoes and kids’ winter wear. This is what you need besides the overall and boots a safari company lends.",
-      "fi": "Merinokerrastot, laskettelulasit, otsalamput, nastakengät ja lasten talvivarusteet. Näitä tarvitset safariyrityksen lainahaalarin ja -⁠kenkien lisäksi.",
+      "fi": "Merinokerrastot, laskettelulasit, otsalamput, nastakengät ja lasten talvivarusteet. Näitä tarvitset safariyrityksen lainahaalarin ja -⁠kenkien lisäksi.",
       "de": "Merino-Unterwäsche, Skibrillen, Stirnlampen, Spikeschuhe und Winterkleidung für Kinder aus finnischen Outdoor-Shops.",
       "ja": "ラップランドのツアー会社で借りる防寒つなぎとブーツのほかに必要な物を、フィンランドのアウトドアショップで。メリノのベースレイヤー、ゴーグル、ヘッドランプ、スパイク付きの靴、子どもの防寒着。価格はすべて提携ショップから取得したもので、取得日を併記しています。配送エリアは各カードに記載しています。",
       "es": "Capas de merino, gafas de esquí, linternas frontales, calzado con clavos y ropa de invierno infantil, de tiendas finlandesas.",
@@ -423,7 +423,7 @@
   {
     "path": "/theme/christmas",
     "fallbackTitle": "Finnish Christmas gifts and treats",
-    "fallbackDescription": "Advent calendars, Christmas chocolates, tree ornaments and festive sauna scents, all on one page, from the Finnish shops selling them this winter.",
+    "fallbackDescription": "Christmas chocolates, tree ornaments and festive sauna scents, all on one page, from the Finnish shops selling them this winter. Prices are read from the shops.",
     "fallbackTitleByLang": {
       "en": "Finnish Christmas gifts and treats",
       "fi": "Joululahjat ja joulukalenterit",
@@ -439,18 +439,18 @@
       "sv": "Finska julklappar, julgodis och adventskalendrar"
     },
     "fallbackDescriptionByLang": {
-      "en": "Advent calendars, Christmas chocolates, tree ornaments and festive sauna scents, all on one page, from the Finnish shops selling them this winter.",
-      "fi": "Joulukalenterit, joulusuklaat, kuusenkoristeet ja jouluiset löylytuoksut samalla sivulla niistä suomalaisista kaupoista, jotka myyvät niitä tänä talvena.",
-      "de": "Adventskalender, Weihnachtsschokolade, Baumschmuck und weihnachtliche Saunadüfte auf einer Seite, aus den finnischen Shops, die sie diesen Winter verkaufen.",
-      "ja": "アドベントカレンダー、クリスマスチョコレート、ツリーのオーナメント、クリスマスのサウナアロマを、この冬それらを販売しているフィンランドのショップからこのページに集めました。価格はすべて提携ショップから取得したもので、取得日を併記しています。配送エリアは各カードに記載しています。",
-      "es": "Calendarios de Adviento, bombones, adornos para el árbol y aromas de sauna navideños de las tiendas finlandesas que los venden este invierno, en una página.",
-      "pt-BR": "Calendários do Advento, chocolates de Natal, enfeites de árvore e aromas de sauna natalinos, em uma página, de lojas finlandesas que os vendem neste inverno.",
-      "zh-CN": "圣诞倒数日历、圣诞巧克力、圣诞树挂饰和圣诞桑拿香氛，全部来自今冬在售的芬兰商店，汇集在这一页。每件商品的价格均取自合作商店，并注明读取日期。每张卡片上都标注了配送区域。",
-      "ko": "어드벤트 캘린더, 크리스마스 초콜릿, 트리 장식, 크리스마스 사우나 향을 올겨울 판매 중인 핀란드 가게들에서 모아 한 페이지에 담았습니다. 모든 가격은 표시된 날짜에 제휴 상점에서 확인한 것입니다. 배송 지역은 모든 상품 카드에 표시됩니다.",
-      "fr": "Calendriers de l’Avent, chocolats, décorations de sapin et parfums de sauna de Noël, réunis sur une page, des boutiques finlandaises qui les vendent cet hiver.",
-      "it": "Calendari dell'Avvento, cioccolatini, decorazioni per l'albero e profumi da sauna natalizi dei negozi finlandesi che li vendono quest'inverno, in una pagina.",
-      "nl": "Adventskalenders, kerstchocolade, kerstboomversiering en kerstige saunageuren op één pagina, uit de Finse winkels die ze deze winter verkopen.",
-      "sv": "Adventskalendrar, julchoklad, julgranspynt och juliga bastudofter på en och samma sida, från de finska butiker som säljer dem i vinter. Leveransområdena visas."
+      "en": "Christmas chocolates, tree ornaments and festive sauna scents, all on one page, from the Finnish shops selling them this winter. Prices are read from the shops.",
+      "fi": "Joulusuklaat, kuusenkoristeet ja jouluiset löylytuoksut samalla sivulla niistä suomalaisista kaupoista, jotka myyvät niitä tänä talvena. Toimitusalueet näkyvät.",
+      "de": "Weihnachtsschokolade, Baumschmuck und weihnachtliche Saunadüfte auf einer Seite, aus den finnischen Shops, die sie diesen Winter verkaufen. Mit Liefergebiet.",
+      "ja": "クリスマスチョコレート、ツリーのオーナメント、クリスマスのサウナアロマを、この冬それらを販売しているフィンランドのショップからこのページに集めました。価格はすべて提携ショップから取得したもので、取得日を併記しています。配送エリアは各カードに記載しています。",
+      "es": "Bombones, adornos para el árbol y aromas de sauna navideños de las tiendas finlandesas que los venden este invierno, en una página. Zonas de entrega indicadas.",
+      "pt-BR": "Chocolates de Natal, enfeites de árvore e aromas de sauna natalinos, em uma página, de lojas finlandesas que os vendem neste inverno. Com área de entrega.",
+      "zh-CN": "圣诞巧克力、圣诞树挂饰和圣诞桑拿香氛，全部来自今冬在售的芬兰商店，汇集在这一页。每件商品的价格均取自合作商店，并注明读取日期。每张卡片上都标注了配送区域。",
+      "ko": "크리스마스 초콜릿, 트리 장식, 크리스마스 사우나 향을 올겨울 판매 중인 핀란드 가게들에서 모아 한 페이지에 담았습니다. 모든 가격은 표시된 날짜에 제휴 상점에서 확인한 것입니다. 배송 지역은 모든 상품 카드에 표시됩니다.",
+      "fr": "Chocolats, décorations de sapin et parfums de sauna de Noël, réunis sur une page, des boutiques finlandaises qui les vendent cet hiver.",
+      "it": "Cioccolatini, decorazioni per l'albero e profumi da sauna natalizi dei negozi finlandesi che li vendono quest'inverno, in una pagina. Aree di consegna indicate.",
+      "nl": "Kerstchocolade, kerstboomversiering en kerstige saunageuren op één pagina, uit de Finse winkels die ze deze winter verkopen. Prijzen komen van de winkels.",
+      "sv": "Julchoklad, julgranspynt och juliga bastudofter på en och samma sida, från de finska butiker som säljer dem i vinter. Varje pris är hämtat från partnerbutiken."
     }
   },
   {
@@ -522,7 +522,7 @@
   {
     "path": "/luxury",
     "fallbackTitle": "Lapland luxury",
-    "fallbackDescription": "Lapland's most expensive gifts on one page, 11 items from €120 to €1,490. Every price is read from the partner shop on the date shown. Delivery areas are shown.",
+    "fallbackDescription": "Lapland's most expensive gifts on one page, 10 items from €120 to €1,490. Every price is read from the partner shop on the date shown. Delivery areas are shown.",
     "fallbackTitleByLang": {
       "en": "Lapland luxury",
       "fi": "Lapin luxus",
@@ -538,18 +538,18 @@
       "sv": "Lyx från Lappland"
     },
     "fallbackDescriptionByLang": {
-      "en": "Lapland's most expensive gifts on one page, 11 items from €120 to €1,490. Every price is read from the partner shop on the date shown. Delivery areas are shown.",
-      "fi": "Lapin kalleimmat lahjat yhdellä sivulla, 11 tuotetta, hinnat 120 €–1 490 €. Jokainen hinta on luettu kumppanin kaupasta. Toimitusalue näkyy jokaisessa kortissa.",
-      "de": "Lapplands teuerste Geschenke auf einer Seite, 11 Produkte von 120 € bis 1.490 €. Jeder Preis stammt aus dem Partnershop. Das Liefergebiet steht auf jeder Karte.",
-      "ja": "ラップランドで最も高価なギフトを1ページに集めました。全11点、€120〜€1,490です。まずはイナリでの砂金採り、グラスイグルーでの一夜、トナカイと過ごす朝といった体験。続いて、Kalevalaのジュエリーと、何十年も同じ作り方で作られてきた4つの定番。価格はパートナーショップのものです。価格はショップから取得。",
-      "es": "Los regalos más caros de Laponia en una sola página, 11 productos de 120 € a 1490 €. Cada precio se consulta en la tienda asociada en la fecha indicada.",
-      "pt-BR": "Os presentes mais caros da Lapônia em uma só página, 11 produtos de € 120 a € 1.490. Todos os preços são consultados na loja parceira na data indicada.",
-      "zh-CN": "拉普兰最贵的礼物集中在这一页，共 11 件，价格 €120–€1,490。先是体验，有在伊纳里淘金、玻璃冰屋的一夜和与驯鹿共度的早晨。然后是 Kalevala 珠宝和四件几十年来做法不变的经典之作。价格以合作商店为准。每件商品的价格均取自合作商店，并注明读取日期。每张卡片上都标注了配送区域。",
-      "ko": "라플란드에서 가장 비싼 선물을 한 페이지에 모았습니다. 모두 11개, 가격은 €120–€1,490입니다. 먼저 이나리 사금 채취, 유리 이글루에서의 하룻밤, 순록과 함께하는 아침 같은 체험이 나옵니다. 모든 가격은 표시된 날짜에 제휴 상점에서 확인한 것입니다. 배송 지역이 표시됩니다.",
-      "fr": "Les cadeaux les plus chers de Laponie sur une seule page, 11 produits de 120 € à 1 490 €. Chaque prix est relevé auprès de la boutique partenaire et daté.",
-      "it": "I regali più costosi della Lapponia in una sola pagina, 11 prodotti da 120 € a 1490 €. Ogni prezzo è rilevato dal negozio partner nella data indicata.",
-      "nl": "De duurste cadeaus van Lapland op één pagina, 11 producten van € 120 tot € 1.490. Elke prijs is op de vermelde datum overgenomen van de partnerwinkel.",
-      "sv": "Lapplands dyraste presenter på en sida, 11 produkter från 120 € till 1 490 €. Varje pris hämtas från partnerbutiken och dateras. Leveransområde på varje kort."
+      "en": "Lapland's most expensive gifts on one page, 10 items from €120 to €1,490. Every price is read from the partner shop on the date shown. Delivery areas are shown.",
+      "fi": "Lapin kalleimmat lahjat yhdellä sivulla, 10 tuotetta, hinnat 120 €–1 490 €. Jokainen hinta on luettu kumppanin kaupasta. Toimitusalue näkyy jokaisessa kortissa.",
+      "de": "Lapplands teuerste Geschenke auf einer Seite, 10 Produkte von 120 € bis 1.490 €. Jeder Preis stammt aus dem Partnershop. Das Liefergebiet steht auf jeder Karte.",
+      "ja": "ラップランドで最も高価なギフトを1ページに集めました。全10点、€120〜€1,490です。まずはイナリでの砂金採り、グラスイグルーでの一夜、トナカイと過ごす朝といった体験。続いて、Kalevalaのジュエリーと、何十年も同じ作り方で作られてきた4つの定番。価格はパートナーショップのものです。価格はショップから取得。",
+      "es": "Los regalos más caros de Laponia en una sola página, 10 productos de 120 € a 1490 €. Cada precio se consulta en la tienda asociada en la fecha indicada.",
+      "pt-BR": "Os presentes mais caros da Lapônia em uma só página, 10 produtos de € 120 a € 1.490. Todos os preços são consultados na loja parceira na data indicada.",
+      "zh-CN": "拉普兰最贵的礼物集中在这一页，共 10 件，价格 €120–€1,490。先是体验，有在伊纳里淘金、玻璃冰屋的一夜和与驯鹿共度的早晨。然后是 Kalevala 珠宝和四件几十年来做法不变的经典之作。价格以合作商店为准。每件商品的价格均取自合作商店，并注明读取日期。每张卡片上都标注了配送区域。",
+      "ko": "라플란드에서 가장 비싼 선물을 한 페이지에 모았습니다. 모두 10개, 가격은 €120–€1,490입니다. 먼저 이나리 사금 채취, 유리 이글루에서의 하룻밤, 순록과 함께하는 아침 같은 체험이 나옵니다. 모든 가격은 표시된 날짜에 제휴 상점에서 확인한 것입니다. 배송 지역이 표시됩니다.",
+      "fr": "Les cadeaux les plus chers de Laponie sur une seule page, 10 produits de 120 € à 1 490 €. Chaque prix est relevé auprès de la boutique partenaire et daté.",
+      "it": "I regali più costosi della Lapponia in una sola pagina, 10 prodotti da 120 € a 1490 €. Ogni prezzo è rilevato dal negozio partner nella data indicata.",
+      "nl": "De duurste cadeaus van Lapland op één pagina, 10 producten van € 120 tot € 1.490. Elke prijs is op de vermelde datum overgenomen van de partnerwinkel.",
+      "sv": "Lapplands dyraste presenter på en sida, 10 produkter från 120 € till 1 490 €. Varje pris hämtas från partnerbutiken och dateras. Leveransområde på varje kort."
     }
   },
   {
@@ -1939,39 +1939,6 @@
     }
   },
   {
-    "path": "/product/makia-merino-beanie",
-    "fallbackTitle": "Makia Merino beanie: Finnish clothing and knitwear",
-    "fallbackDescription": "A plain Nordic beanie in merino wool, which balances temperature and moisture when you step from a warm cafe straight into the cold. Bought in the partner shop.",
-    "fallbackTitleByLang": {
-      "en": "Makia Merino beanie: Finnish clothing and knitwear",
-      "fi": "Makia Merino -pipo: suomalaiset vaatteet ja neuleet",
-      "de": "Makia Merino Mütze: Kleidung und Strick",
-      "ja": "Makia マキア メリノ ビーニー｜衣類とニット",
-      "es": "Gorro Makia Merino: ropa y punto",
-      "pt-BR": "Gorro Makia Merino: roupas e tricô",
-      "zh-CN": "Makia Merino 帽｜服装与针织",
-      "ko": "Makia 마키아 메리노 비니: 의류와 니트",
-      "fr": "Bonnet Makia Merino : vêtements et tricots",
-      "it": "Berretto Makia Merino: abbigliamento e maglieria",
-      "nl": "Makia Merino muts: kleding en breigoed",
-      "sv": "Makia Merino mössa: kläder och stickat"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "A plain Nordic beanie in merino wool, which balances temperature and moisture when you step from a warm cafe straight into the cold. Bought in the partner shop.",
-      "fi": "Yksinkertainen pohjoismainen pipo merinovillasta. Merino tasaa lämpöä ja kosteutta, kun astut lämpimästä kahvilasta suoraan pakkaseen. Myyjänä kumppanin kauppa.",
-      "de": "Eine schlichte nordische Mütze aus Merinowolle, die Temperatur und Feuchtigkeit ausgleicht, wenn man aus einem warmen Café direkt in die Kälte tritt.",
-      "ja": "メリノウールの飾らない北欧のビーニー。暖かいカフェから寒さの中へ出たときに、温度と湿気のバランスを取ります。前面に拳ほどの大きさのロゴはありません。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
-      "es": "Un gorro nórdico sencillo de lana merina, que equilibra temperatura y humedad cuando sale de un café caliente directo al frío. Se compra en la tienda asociada.",
-      "pt-BR": "Um gorro nórdico simples em lã merino, que equilibra temperatura e umidade quando você sai de um café quente direto para o frio. Área de entrega nesta página.",
-      "zh-CN": "一顶素净的北欧美利奴羊毛帽，从温暖的咖啡馆直接走进寒气里时，它能平衡温度和湿气。前面没有拳头那么大的标志。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "메리노 울로 만든 군더더기 없는 북유럽식 비니. 따뜻한 카페에서 곧장 추위로 나설 때 온도와 습기의 균형을 잡아 줍니다. 앞면에 주먹만 한 로고는 없습니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역은 이 페이지에 표시되어 있습니다.",
-      "fr": "Un bonnet nordique sobre en laine mérinos, qui équilibre température et humidité quand on passe d’un café chauffé au froid de la rue. Vendu par le partenaire.",
-      "it": "Un berretto nordico essenziale in lana merino, che bilancia temperatura e umidità quando si esce da un bar caldo direttamente nel freddo. Venduto dal partner.",
-      "nl": "Een sobere Noordse muts van merinowol, die temperatuur en vocht in balans houdt wanneer u uit een warm café zo de kou in stapt. Verkocht door de partnerwinkel.",
-      "sv": "En enkel nordisk mössa i merinoull, som balanserar värme och fukt när du går från ett varmt kafé rakt ut i kylan. Ingen knytnävsstor logga fram."
-    }
-  },
-  {
     "path": "/product/makia-aurora-hoodie",
     "fallbackTitle": "Aurora hooded sweatshirt: Finnish clothing and knitwear",
     "fallbackDescription": "A regular-fit hoodie in 100 per cent organic cotton from the Helsinki label Makia. Heavy enough to wear as the outer layer indoors and on mild autumn evenings.",
@@ -2599,72 +2566,6 @@
     }
   },
   {
-    "path": "/product/fazer-geisha-chocolate-bar",
-    "fallbackTitle": "Fazer Geisha chocolate bars 37 g, 5-pack",
-    "fallbackDescription": "Five 37 g Geisha bars, with Fazer milk chocolate around a crisp hazelnut nougat filling. Fazer states the chocolate is made without palm oil.",
-    "fallbackTitleByLang": {
-      "en": "Fazer Geisha chocolate bars 37 g, 5-pack",
-      "fi": "Fazer Geisha -suklaapatukat 37 g, 5 kpl: suomalaiset herkut",
-      "de": "Fazer Geisha Schokoriegel 37 g, 5er-Pack",
-      "ja": "Fazer ファッツェル ゲイシャ チョコレートバー 37 g×5本｜お菓子と食の贈り物",
-      "es": "Barritas de chocolate Fazer Geisha 37 g, paquete de 5",
-      "pt-BR": "Barras de chocolate Fazer Geisha 37 g, pacote com 5",
-      "zh-CN": "Fazer Geisha 巧克力棒 37 g，5条装｜甜食与美食礼品",
-      "ko": "Fazer 파제르 게이샤 초콜릿 바 37 g, 5개: 과자와 식품 선물",
-      "fr": "Barres chocolatées Fazer Geisha 37 g, lot de 5",
-      "it": "Barrette di cioccolato Fazer Geisha 37 g, 5 pezzi",
-      "nl": "Fazer Geisha chocoladerepen 37 g, 5 stuks",
-      "sv": "Geisha chokladbitar 37 g, 5-pack: sötsaker och matpresenter"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "Five 37 g Geisha bars, with Fazer milk chocolate around a crisp hazelnut nougat filling. Fazer states the chocolate is made without palm oil.",
-      "fi": "Viisi 37 gramman Geisha-patukkaa, joissa Fazerin maitosuklaa ympäröi rapeaa hasselpähkinänougat-täytettä. Ostat tuotteen kumppanin kaupasta. Toimitusalue näkyy.",
-      "de": "Fünf Geisha-Riegel à 37 g, bei denen Fazer-Milchschokolade eine knusprige Haselnussnougatfüllung umhüllt. Preis vom Partnershop, dort erfolgt der Kauf.",
-      "ja": "37 gのゲイシャバーが五本入ったパックです。ファッツェルのミルクチョコレートが、さくっとしたヘーゼルナッツヌガーのフィリングを包んでいます。ファッツェルはこのチョコレートをパーム油不使用と表示しています。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
-      "es": "Cinco barritas Geisha de 37 g en las que el chocolate con leche de Fazer envuelve un relleno crujiente de turrón de avellana. Se compra en la tienda asociada.",
-      "pt-BR": "Cinco barras Geisha de 37 g, com o chocolate ao leite da Fazer envolvendo um recheio crocante de torrone de avelã. O preço vem da loja parceira, onde se compra.",
-      "zh-CN": "五条装 Geisha 巧克力棒，每条 37 g，Fazer 牛奶巧克力包裹着酥脆的榛子牛轧糖夹心。Fazer 标明这款巧克力不使用棕榈油。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "37 g짜리 게이샤 바 다섯 개가 한 묶음입니다. 파제르 밀크 초콜릿이 바삭한 헤이즐넛 누가 필링을 감싸고 있습니다. 파제르는 이 초콜릿을 팜유 없이 만든다고 표기합니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역은 이 페이지에 표시되어 있습니다.",
-      "fr": "Cinq barres Geisha de 37 g, où le chocolat au lait Fazer enrobe une garniture croquante au nougat de noisette. La zone de livraison est indiquée sur cette page.",
-      "it": "Cinque barrette Geisha da 37 g, con il cioccolato al latte Fazer che avvolge un ripieno croccante di torrone di nocciole. Area di consegna in questa pagina.",
-      "nl": "Vijf Geisha-repen van 37 g, waarbij Fazer-melkchocolade een knapperige vulling van hazelnootnougat omhult. De prijs komt van de partnerwinkel, waar u bestelt.",
-      "sv": "Fem Geishabitar på 37 g där Fazers mjölkchoklad omsluter en spröd fyllning av hasselnötsnougat. Fazer uppger att chokladen är tillverkad utan palmolja."
-    }
-  },
-  {
-    "path": "/product/nordqvist-moomin-forest-berry-tea",
-    "fallbackTitle": "Nordqvist Moomin forest berry hibiscus tea, 20 bags",
-    "fallbackDescription": "Organic hibiscus with apple and forest berries, naturally caffeine free, blended at the Nordqvist factory in Nurmijärvi. The delivery area is on this page.",
-    "fallbackTitleByLang": {
-      "en": "Nordqvist Moomin forest berry hibiscus tea, 20 bags",
-      "fi": "Nordqvist Muumi metsämarjainen hibiskustee, 20 pussia",
-      "de": "Nordqvist Moomin Waldbeeren-Hibiskustee, 20 Beutel",
-      "ja": "Nordqvist ノルドクヴィスト ムーミン 森のベリーとハイビスカスティー 20 袋",
-      "es": "Infusión Nordqvist Moomin de hibisco y bayas del bosque.",
-      "pt-BR": "Chá Nordqvist Moomin de frutas do bosque e hibisco.",
-      "zh-CN": "Nordqvist 姆明 森林浆果洛神花茶，20 包｜甜食与美食礼品",
-      "ko": "노르드크비스트 무민 숲 베리 히비스커스 티, 20 티백: 과자와 식품 선물",
-      "fr": "Infusion Nordqvist Moomin hibiscus et baies des bois.",
-      "it": "Infuso Nordqvist Moomin ai frutti di bosco e ibisco.",
-      "nl": "Nordqvist Moomin bosvruchten- en hibiscusthee, 20 zakjes",
-      "sv": "Nordqvist Mumin skogsbärs- och hibiskuste, 20 påsar"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "Organic hibiscus with apple and forest berries, naturally caffeine free, blended at the Nordqvist factory in Nurmijärvi. The delivery area is on this page.",
-      "fi": "Luomuhibiskusta omenan ja metsämarjojen kanssa, luonnostaan kofeiiniton, sekoitettu Nordqvistin tehtaalla Nurmijärvellä. Hinta on luettu kumppanin kaupasta.",
-      "de": "Bio-Hibiskus mit Apfel und Waldbeeren, von Natur aus koffeinfrei, gemischt in der Nordqvist-Fabrik in Nurmijärvi. Preis vom Partnershop, dort erfolgt der Kauf.",
-      "ja": "りんごと森のベリーを合わせたオーガニックのハイビスカス、もともとカフェインを含みません。ヌルミヤルヴィのノルドクヴィスト工場でブレンドされています。20 袋で 35 グラム、この店でいちばん軽い贈り物です。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
-      "es": "Hibisco ecológico con manzana y bayas del bosque, naturalmente sin cafeína, mezclado en la fábrica de Nordqvist en Nurmijärvi. Se compra en la tienda asociada.",
-      "pt-BR": "Hibisco orgânico com maçã e frutas do bosque, naturalmente sem cafeína, misturado na fábrica da Nordqvist em Nurmijärvi. O preço é consultado na loja parceira.",
-      "zh-CN": "有机洛神花配苹果和森林浆果，天然不含咖啡因，在努尔米耶尔维的 Nordqvist 工厂调配。二十包重 35 克，是这家店里最轻的礼物。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "사과와 숲 베리를 더한 유기농 히비스커스로, 본래 카페인이 없습니다. 누르미야르비의 노르드크비스트 공장에서 블렌딩합니다. 스무 개 티백이 35 그램이라 이 가게에서 가장 가벼운 선물입니다. 가격은 구매가 이루어지는 제휴 상점에서 확인합니다. 배송 지역은 이 페이지에 표시되어 있습니다.",
-      "fr": "Hibiscus biologique avec pomme et baies des bois, naturellement sans caféine, assemblé à l’usine Nordqvist de Nurmijärvi. Achat dans la boutique partenaire.",
-      "it": "Ibisco biologico con mela e frutti di bosco, naturalmente senza caffeina, miscelato nello stabilimento Nordqvist di Nurmijärvi. Si acquista nel negozio partner.",
-      "nl": "Biologische hibiscus met appel en bosvruchten, van nature cafeïnevrij, gemengd in de fabriek van Nordqvist in Nurmijärvi. Het bezorggebied staat op deze pagina.",
-      "sv": "Ekologisk hibiskus med äpple och skogsbär, naturligt koffeinfritt, blandat i Nordqvists fabrik i Nurmijärvi. Priset hämtas från partnerbutiken, där köpet sker."
-    }
-  },
-  {
     "path": "/product/nordqvist-cranberry-toffee-tea",
     "fallbackTitle": "Nordqvist cranberry and salted toffee tea, 20 bags",
     "fallbackDescription": "Tart cranberry against salted toffee on a hibiscus and rooibos base, so it is caffeine free and still tastes of something in the evening. Delivery area shown.",
@@ -2728,39 +2629,6 @@
       "it": "Un barattolo da 30 grammi di polvere di estratto di chaga di Kääpä Mushrooms, che raccoglie funghi funzionali nei boschi nordici. Acquisto nel negozio partner.",
       "nl": "Een pot van 30 gram chaga-extractpoeder van Kääpä Mushrooms, dat functionele paddenstoelen oogst in Noordse bossen, bedoeld om door warme dranken te roeren.",
       "sv": "En burk på 30 gram sprängtickeextrakt i pulver från Kääpä Mushrooms, som skördar funktionella svampar i nordiska skogar, avsett att röras ner i varma drycker."
-    }
-  },
-  {
-    "path": "/product/arctic-warriors-spruce-sprout-powder",
-    "fallbackTitle": "Spruce sprout powder: Arctic berry powders and superfoods",
-    "fallbackDescription": "Freeze dried spruce sprouts, hand picked over a two week window from organic state forests, and only every second year from the same forest. See where it ships.",
-    "fallbackTitleByLang": {
-      "en": "Spruce sprout powder: Arctic berry powders and superfoods",
-      "fi": "Kuusenkerkkäjauhe 40 g: marjajauheet ja superfoodit",
-      "de": "Fichtensprossenpulver 40 g: arktische Beerenpulver",
-      "ja": "Arctic Warriors トウヒの新芽パウダー 40 g｜北極圏のベリーパウダー",
-      "es": "Polvo de brotes de abeto Arctic Warriors 40 g",
-      "pt-BR": "Pó de brotos de abeto Arctic Warriors: pós de frutas árticas",
-      "zh-CN": "Arctic Warriors 云杉嫩芽粉 40 g｜北极浆果粉",
-      "ko": "Arctic Warriors 가문비 새순 파우더 40 g: 북극 베리 파우더",
-      "fr": "Poudre de pousses d’épicéa Arctic Warriors 40 g",
-      "it": "Polvere di germogli di abete Arctic Warriors 40 g",
-      "nl": "Sparrenscheutpoeder 40 g: arctische bessenpoeders",
-      "sv": "Arctic Warriors granskottspulver 40 g: arktiska bärpulver"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "Freeze dried spruce sprouts, hand picked over a two week window from organic state forests, and only every second year from the same forest. See where it ships.",
-      "fi": "Pakastekuivattua kuusenkerkkää, käsin poimittuna noin kahden viikon aikaikkunassa valtion luomumetsistä ja samasta metsästä vain joka toinen vuosi.",
-      "de": "Gefriergetrocknete Fichtensprossen, innerhalb eines Zeitfensters von zwei Wochen von Hand gepflückt. Der Preis kommt aus dem Partnershop, dort kaufen Sie ein.",
-      "ja": "オーガニックの国有林で 2 週間の限られた時期に手摘みし、同じ森からは 2 年に一度だけ採るトウヒの新芽をフリーズドライしました。ひと匙に柑橘と樹脂の香り、100 g あたりビタミン C 382 mg。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
-      "es": "Brotes de abeto liofilizados, recogidos a mano en una ventana de dos semanas en bosques estatales ecológicos, y solo cada dos años en el mismo bosque.",
-      "pt-BR": "Brotos de abeto liofilizados, colhidos à mão em uma janela de duas semanas em florestas estatais orgânicas, e só a cada dois anos na mesma floresta.",
-      "zh-CN": "冻干云杉嫩芽，在有机国有林中于两周的窗口期手工采摘，同一片林子每两年才采一次。一勺里有柑橘和松脂的气味，每 100 g 含 382 mg 维生素 C。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "유기농 국유림에서 2 주라는 짧은 기간에 손으로 따고, 같은 숲에서는 2 년에 한 번만 채취한 가문비 새순을 동결건조했습니다. 한 숟가락에 감귤과 송진의 향, 100 g당 비타민 C 382 mg. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역을 표시합니다.",
-      "fr": "Pousses d’épicéa lyophilisées, cueillies à la main sur une fenêtre de deux semaines dans des forêts d’État biologiques. Achat dans la boutique partenaire.",
-      "it": "Germogli di abete liofilizzati, raccolti a mano in una finestra di due settimane in boschi statali biologici, e solo un anno sì e uno no dallo stesso bosco.",
-      "nl": "Gevriesdroogde sparrenscheuten, met de hand geplukt binnen een venster van twee weken in biologische staatsbossen, en maar om het jaar uit hetzelfde bos.",
-      "sv": "Frystorkade granskott, handplockade under ett tvåveckorsfönster i ekologiska statliga skogar, och bara vartannat år ur samma skog. Köpet görs i partnerbutiken."
     }
   },
   {
@@ -3094,39 +2962,6 @@
     }
   },
   {
-    "path": "/product/arabia-moomin-mug-friendship",
-    "fallbackTitle": "Arabia Moomin mug, Friendship: Finnish design gifts",
-    "fallbackDescription": "The mug shows Ninny, the invisible child who is afraid of the dark and slowly becomes visible again once someone is kind to her. You buy it in the partner shop.",
-    "fallbackTitleByLang": {
-      "en": "Arabia Moomin mug, Friendship: Finnish design gifts",
-      "fi": "Arabia Muumimuki, Ystävyys: suomalainen design",
-      "de": "Arabia Moomin-Becher, Friendship: finnisches Design",
-      "ja": "Arabia アラビア ムーミンマグ フレンドシップ｜フィンランドデザイン",
-      "es": "Taza Arabia Moomin, Friendship: diseño finlandés",
-      "pt-BR": "Caneca Arabia Moomin, Friendship: design finlandês",
-      "zh-CN": "Arabia 姆明马克杯，Friendship｜芬兰设计",
-      "ko": "Arabia 아라비아 무민 머그, Friendship: 핀란드 디자인",
-      "fr": "Mug Arabia Moomin, Friendship : design finlandais",
-      "it": "Tazza Arabia Moomin, Friendship: design finlandese",
-      "nl": "Arabia Moomin mok, Friendship: Fins design",
-      "sv": "Arabia Muminmugg, Friendship: finsk design"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "The mug shows Ninny, the invisible child who is afraid of the dark and slowly becomes visible again once someone is kind to her. You buy it in the partner shop.",
-      "fi": "Mukissa on Nyyti, näkymätön lapsi, joka pelkää pimeää ja tulee vähitellen taas näkyväksi, kun joku on hänelle ystävällinen. Hinta on luettu kumppanin kaupasta.",
-      "de": "Der Becher zeigt Ninny, das unsichtbare Kind, das sich vor der Dunkelheit fürchtet und langsam wieder sichtbar wird, sobald jemand freundlich zu ihr ist.",
-      "ja": "描かれているのはニンニ、暗闇を怖がる姿の見えない子どもで、誰かが優しくしてくれるとゆっくり姿を取り戻します。よく知られた登場人物より静かな選択です。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
-      "es": "La taza muestra a Ninny, la niña invisible que tiene miedo de la oscuridad y vuelve a hacerse visible poco a poco cuando alguien la trata con amabilidad.",
-      "pt-BR": "A caneca mostra Ninny, a criança invisível que tem medo do escuro e volta devagar a ficar visível quando alguém é gentil com ela. Área de entrega nesta página.",
-      "zh-CN": "杯上画的是妮妮，那个怕黑的隐形孩子，当有人对她好，她会慢慢重新显出身形。比那些名气大的角色更安静的一个选择。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "머그에 그려진 것은 어둠을 무서워하는 보이지 않는 아이 닌니로, 누군가 다정하게 대해 주면 조금씩 다시 모습을 드러냅니다. 잘 알려진 인물들보다 조용한 선택입니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역은 이 페이지에 표시되어 있습니다.",
-      "fr": "Le mug montre Ninny, l’enfant invisible qui a peur du noir et redevient lentement visible dès que quelqu’un se montre gentil avec elle. Vendu par le partenaire.",
-      "it": "La tazza mostra Ninni, la bambina invisibile che ha paura del buio e torna lentamente visibile quando qualcuno è gentile con lei. Acquisto nel negozio partner.",
-      "nl": "De mok toont Ninny, het onzichtbare kind dat bang is voor het donker en langzaam weer zichtbaar wordt zodra iemand aardig tegen haar is.",
-      "sv": "Muggen visar Ninni, det osynliga barnet som är rädd för mörkret och långsamt blir synligt igen när någon är vänlig mot henne. Du köper varan i partnerbutiken."
-    }
-  },
-  {
     "path": "/product/arabia-moomin-figurine-moomintroll",
     "fallbackTitle": "Moomin mini figurine, Moomintroll: Finnish design gifts",
     "fallbackDescription": "A hand made ceramic figurine drawn up by Tuulikki Pietilä in the 1990s and sold in its own box. Small enough that it travels home in a coat pocket.",
@@ -3322,39 +3157,6 @@
       "it": "Un cuscino tessuto jacquard per testa e nuca sulla panca della sauna. Il prezzo è rilevato dal negozio partner, dove viene effettuato anche l'acquisto.",
       "nl": "Een jacquardgeweven kussen voor hoofd en nek op de saunabank. De prijs is overgenomen van de partnerwinkel en de aankoop gebeurt daar. Bezorggebied is vermeld.",
       "sv": "En jacquardvävd kudde för huvud och nacke på lavarna. Den behåller formen, och det är hela skillnaden mellan en bastukudde och en hopvikt handduk."
-    }
-  },
-  {
-    "path": "/product/rento-linen-back-scrubber",
-    "fallbackTitle": "Linen terry back scrubber 14 x 70 cm: Finnish handicrafts",
-    "fallbackDescription": "Linen terry, long enough to reach across your own back. The price is read from the partner shop and the purchase is made there. Delivery area on this page.",
-    "fallbackTitleByLang": {
-      "en": "Linen terry back scrubber 14 x 70 cm: Finnish handicrafts",
-      "fi": "Pellavafrotee-selänpesin 14 x 70 cm: suomalaiset käsityöt",
-      "de": "Rento Rückenschrubber aus Leinenfrottee 14 x 70 cm",
-      "ja": "Rento リネンパイルのバックスクラバー 14 x 70 cm｜フィンランドの手仕事",
-      "es": "Cepillo de espalda de rizo de lino Rento 14 x 70 cm",
-      "pt-BR": "Esfregão de costas em atoalhado de linho Rento 14 x 70 cm",
-      "zh-CN": "Rento 亚麻毛圈布搓背巾 14 x 70 cm｜芬兰手工艺",
-      "ko": "Rento 리넨 테리 등밀이 14 x 70 cm: 핀란드 수공예",
-      "fr": "Gant de dos en éponge de lin Rento 14 x 70 cm",
-      "it": "Spugna da schiena in spugna di lino Rento 14 x 70 cm",
-      "nl": "Rento rugwasser van linnenbadstof 14 x 70 cm: Fins ambacht",
-      "sv": "Rento ryggskrubb i linnefrotté 14 x 70 cm: finskt hantverk"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "Linen terry, long enough to reach across your own back. The price is read from the partner shop and the purchase is made there. Delivery area on this page.",
-      "fi": "Pellavafroteeta, riittävän pitkä yltämään oman selän yli. Hinta on luettu kumppanin kaupasta, ja osto tapahtuu siellä. Toimitusalue näkyy tällä sivulla.",
-      "de": "Leinenfrottee, lang genug, um über den eigenen Rücken zu reichen. Der Preis wird im Partnershop abgelesen, dort erfolgt auch der Kauf. Liefergebiet angegeben.",
-      "ja": "リネンのパイル地で、自分の背中に手が届く長さがあります。肌は先に熱でやわらかくなり、洗うのはその後。フィンランドの人が考えずに守っている順番です。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
-      "es": "Rizo de lino, lo bastante largo para llegar a la propia espalda. El precio procede de la tienda asociada, donde también se compra. Zona de entrega indicada.",
-      "pt-BR": "Atoalhado de linho, comprido o bastante para alcançar as próprias costas. O preço vem da loja parceira, onde você também compra. Área de entrega nesta página.",
-      "zh-CN": "亚麻毛圈布，长到可以搓到自己的背。皮肤先在热气里变软，之后才清洗，芬兰人不假思索就按这个顺序来。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "자기 등에 닿을 만큼 긴 리넨 테리. 피부는 먼저 열기에 부드러워지고 그다음에 씻는데, 핀란드 사람들이 생각하지 않고도 지키는 순서입니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역은 이 페이지에 표시되어 있습니다.",
-      "fr": "Éponge de lin, assez longue pour atteindre son propre dos. Le prix vient de la boutique partenaire, où se fait aussi votre achat. Zone de livraison indiquée.",
-      "it": "Spugna di lino, abbastanza lunga da arrivare alla propria schiena. Il prezzo è rilevato dal negozio partner. L'area di consegna è indicata in questa pagina.",
-      "nl": "Linnen badstof, lang genoeg om over de eigen rug te reiken. De prijs is overgenomen van de partnerwinkel en de aankoop gebeurt daar. Bezorggebied is vermeld.",
-      "sv": "Linnefrotté, långt nog att nå över den egna ryggen. Priset är hämtat från partnerbutiken och köpet görs i samma butik. Leveransområdet står på den här sidan."
     }
   },
   {
@@ -3916,39 +3718,6 @@
       "it": "La maglia più calda che North Outdoor produce, sagomata per stare sotto un casco. Il prezzo proviene dal negozio partner, dove si effettua l'acquisto.",
       "nl": "Het warmste breisel dat North Outdoor maakt, gevormd om onder een helm te zitten. De prijs is overgenomen van de partnerwinkel en de aankoop gebeurt daar.",
       "sv": "Den varmaste stickningen North Outdoor gör, formad för att sitta under en hjälm. Priset kommer från partnerbutiken, där du också handlar. Leveransområdet anges."
-    }
-  },
-  {
-    "path": "/product/north-outdoor-kevo-gloves",
-    "fallbackTitle": "Kevo merino gloves: Finnish clothing and knitwear",
-    "fallbackDescription": "Knitted from mulesing free merino in North Outdoor’s own knitting mill in Oulu. The price is read from the partner shop and the purchase is made there.",
-    "fallbackTitleByLang": {
-      "en": "Kevo merino gloves: Finnish clothing and knitwear",
-      "fi": "Kevo -merinosormikkaat: suomalaiset vaatteet ja neuleet",
-      "de": "North Outdoor Kevo Merinohandschuhe: Kleidung und Strick",
-      "ja": "North Outdoor ノースアウトドア Kevo メリノグローブ｜衣類とニット",
-      "es": "Guantes de merino North Outdoor Kevo: ropa y punto",
-      "pt-BR": "Luvas de merino North Outdoor Kevo: roupas e tricô",
-      "zh-CN": "North Outdoor Kevo 美利奴手套｜服装与针织",
-      "ko": "North Outdoor 노스아웃도어 Kevo 메리노 장갑: 의류와 니트",
-      "fr": "Gants mérinos North Outdoor Kevo : vêtements et tricots",
-      "it": "Guanti in merino North Outdoor Kevo",
-      "nl": "North Outdoor Kevo merinohandschoenen: kleding en breigoed",
-      "sv": "North Outdoor Kevo merinohandskar: kläder och stickat"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "Knitted from mulesing free merino in North Outdoor’s own knitting mill in Oulu. The price is read from the partner shop and the purchase is made there.",
-      "fi": "Neulottu mulesing-vapaasta merinovillasta North Outdoorin omassa neulomossa Oulussa. Hinta on luettu kumppanin kaupasta. Toimitusalue näkyy tällä sivulla.",
-      "de": "Gestrickt aus mulesingfreier Merinowolle in der eigenen Strickerei von North Outdoor in Oulu. Der Preis kommt aus dem Partnershop, dort kaufen Sie ein.",
-      "ja": "ミュールシングフリーのメリノを、オウルにあるノースアウトドアの自社ニット工場で編み立てています。いちばん寒い日にミトンの下に着けられる薄さで、写真を撮るときも外さずに済みます。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
-      "es": "Tejidos con merino libre de mulesing en la propia fábrica de North Outdoor en Oulu. El precio se consulta en la tienda asociada. Zona de entrega en esta página.",
-      "pt-BR": "Tricotadas com merino livre de mulesing na própria malharia da North Outdoor em Oulu. O preço é consultado na loja parceira, onde também é feita a compra.",
-      "zh-CN": "在 North Outdoor 位于奥卢的自有针织厂，用不使用剪皮法的美利奴织成。薄到最冷的日子可以戴在连指手套里，拍照时也不用摘。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "오울루에 있는 노스아웃도어의 자체 편직 공장에서 뮬싱 프리 메리노로 짰습니다. 가장 추운 날 벙어리장갑 안에 낄 만큼 얇고, 사진을 찍을 때 벗지 않아도 됩니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역은 이 페이지에 표시되어 있습니다.",
-      "fr": "Tricotés en mérinos sans mulesing dans la propre usine de North Outdoor à Oulu. Le prix vient de la boutique partenaire, où se fait aussi votre achat.",
-      "it": "Lavorati a maglia con merino senza mulesing nel maglificio di proprietà di North Outdoor a Oulu. Il prezzo è rilevato dal negozio partner, dove si acquista.",
-      "nl": "Gebreid van mulesingvrije merino in de eigen breierij van North Outdoor in Oulu. De prijs is overgenomen van de partnerwinkel en de aankoop gebeurt daar.",
-      "sv": "Stickade av mulesingfri merino i North Outdoors eget stickeri i Uleåborg. Priset hämtas från partnerbutiken, där köpet sker. Leveransområdet finns på sidan."
     }
   },
   {
@@ -4678,39 +4447,6 @@
     }
   },
   {
-    "path": "/product/nb-moomintroll-mittens",
-    "fallbackTitle": "Moomintroll mittens: Finnish clothing and knitwear",
-    "fallbackDescription": "Knitted mittens lined with soft fleece, 24 centimetres tall so the cuff reaches past a jacket sleeve. The price is read from the partner shop, where you buy it.",
-    "fallbackTitleByLang": {
-      "en": "Moomintroll mittens: Finnish clothing and knitwear",
-      "fi": "Muumipeikko-lapaset: suomalaiset vaatteet ja neuleet",
-      "de": "Nordicbuddies Moomintroll Fäustlinge: Kleidung und Strick",
-      "ja": "Nordicbuddies ムーミントロール ミトン｜衣類とニット",
-      "es": "Nordicbuddies Manoplas de Moomintroll: ropa y punto",
-      "pt-BR": "Nordicbuddies Luvas Moomintroll: roupas e tricô",
-      "zh-CN": "Nordicbuddies 姆明连指手套｜服装与针织",
-      "ko": "Nordicbuddies 무민 벙어리장갑: 의류와 니트",
-      "fr": "Nordicbuddies Moufles Moumine : vêtements et tricots",
-      "it": "Nordicbuddies Muffole Moomintroll: abbigliamento e maglieria",
-      "nl": "Nordicbuddies Moomintroll wanten: kleding en breigoed",
-      "sv": "Nordicbuddies Mumintrollet vantar: kläder och stickat"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "Knitted mittens lined with soft fleece, 24 centimetres tall so the cuff reaches past a jacket sleeve. The price is read from the partner shop, where you buy it.",
-      "fi": "Neulotut lapaset pehmeällä fleecevuorella, 24 senttiä korkeat jotta varsi yltää takin hihan yli. Hinta on luettu kumppanin kaupasta, ja osto tapahtuu siellä.",
-      "de": "Gestrickte Fäustlinge mit weichem Fleecefutter, 24 Zentimeter hoch, damit der Schaft über den Jackenärmel reicht. Preis vom Partnershop, dort erfolgt der Kauf.",
-      "ja": "内側に柔らかいフリースを裏打ちしたニットのミトン。高さ 24 cm あるので、袖口が上着の袖にかぶさります。大人用サイズで、犬ぞりで片方なくしても諦めがつく価格です。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
-      "es": "Manoplas de punto forradas con forro polar suave, de 24 centímetros de alto para que el puño pase por encima de la manga del abrigo. Zona de entrega indicada.",
-      "pt-BR": "Luvas de tricô forradas com fleece macio, 24 centímetros de altura para o punho passar da manga do casaco. O preço vem da loja parceira, onde se compra.",
-      "zh-CN": "针织连指手套，内衬柔软抓绒，高 24 厘米，袖口可以盖过外套衣袖。成人尺码，价格也够亲民，在狗拉雪橇上丢一只还能接受。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "부드러운 플리스를 안감으로 댄 니트 벙어리장갑. 높이 24 cm라 손목단이 외투 소매 위로 올라옵니다. 성인 사이즈이고, 개썰매에서 한 짝을 잃어버려도 감당할 만한 가격입니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역은 이 페이지에 표시되어 있습니다.",
-      "fr": "Moufles tricotées doublées de polaire douce, 24 centimètres de haut pour que la manchette dépasse la manche du manteau. Achat dans la boutique partenaire.",
-      "it": "Muffole in maglia foderate di morbido pile, alte 24 centimetri perché il polsino superi la manica della giacca. L'area di consegna è indicata in questa pagina.",
-      "nl": "Gebreide wanten met een zachte fleecevoering, 24 centimeter hoog zodat de boord over de jasmouw valt. De prijs komt van de partnerwinkel, waar u het ook koopt.",
-      "sv": "Stickade vantar med mjukt fleecefoder, 24 centimeter höga så att skaftet når över jackärmen. Priset är hämtat från partnerbutiken och köpet görs i samma butik."
-    }
-  },
-  {
     "path": "/product/nb-moomintroll-love-socks",
     "fallbackTitle": "Moomintroll Love retro socks: Finnish clothing and knitwear",
     "fallbackDescription": "Light blue ribbed socks with Moomintroll embroidered into a pink heart on the shin, not printed on, so it survives the wash. One size covers EU 36 to 42.",
@@ -4873,72 +4609,6 @@
       "it": "Una borsa di cotone stampata con le illustrazioni di Mauri Kunnas tratte da Il Kalevala dei cani, la sua versione canina del poema epico nazionale finlandese.",
       "nl": "Een katoenen tas bedrukt met illustraties van Mauri Kunnas uit de Hondenkalevala, zijn hondenversie van het Finse nationale epos. Gekocht bij de partnerwinkel.",
       "sv": "En bomullskasse tryckt med Mauri Kunnas illustrationer ur Hundarnas Kalevala, hans hundversion av det finska nationaleposet. Du köper varan i partnerbutiken."
-    }
-  },
-  {
-    "path": "/product/sk-marimekko-unikko-crossbody",
-    "fallbackTitle": "Neat Crossbody Unikko shoulder bag: Finnish design gifts",
-    "fallbackDescription": "The Unikko poppy on a crossbody bag sized for a phone, a wallet and a pair of gloves. The price is read from the partner shop and the purchase is made there.",
-    "fallbackTitleByLang": {
-      "en": "Neat Crossbody Unikko shoulder bag: Finnish design gifts",
-      "fi": "Neat Crossbody Unikko -olkalaukku: suomalainen design",
-      "de": "Neat Crossbody Unikko Umhängetasche: finnisches Design",
-      "ja": "Marimekko マリメッコ Neat クロスボディ ウニッコ ショルダーバッグ",
-      "es": "Bolso bandolera Marimekko Neat Crossbody Unikko",
-      "pt-BR": "Bolsa transversal Marimekko Neat Crossbody Unikko",
-      "zh-CN": "Marimekko Neat Crossbody Unikko 斜挎包｜芬兰设计",
-      "ko": "Marimekko 마리메꼬 니트 크로스바디 우니꼬 숄더백: 핀란드 디자인",
-      "fr": "Sac bandoulière Marimekko Neat Crossbody Unikko",
-      "it": "Borsa a tracolla Marimekko Neat Crossbody Unikko",
-      "nl": "Marimekko Neat Crossbody Unikko schoudertas: Fins design",
-      "sv": "Marimekko Neat Crossbody Unikko axelväska: finsk design"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "The Unikko poppy on a crossbody bag sized for a phone, a wallet and a pair of gloves. The price is read from the partner shop and the purchase is made there.",
-      "fi": "Unikko-kuosi olkalaukussa, johon mahtuu puhelin, lompakko ja hanskat. Hinta on luettu kumppanin kaupasta, ja osto tapahtuu siellä. Toimitusalue näkyy sivulla.",
-      "de": "Die Unikko-Mohnblume auf einer Umhängetasche in der Größe für Telefon, Geldbörse und ein Paar Handschuhe. Preis vom Partnershop, dort erfolgt der Kauf.",
-      "ja": "スマートフォン、財布、手袋がひとそろい入る大きさのショルダーバッグにウニッコのケシの花。ウニッコは 1964 年、アルミ・ラティアが花柄を禁じたあとに描かれ、その禁令より六十年長く生き延びました。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
-      "es": "La amapola Unikko en un bolso bandolera del tamaño justo para el móvil, la cartera y un par de guantes. El precio es el de la tienda asociada, donde se compra.",
-      "pt-BR": "A papoula Unikko em uma bolsa transversal do tamanho certo para celular, carteira e um par de luvas. O preço vem da loja parceira, onde você também compra.",
-      "zh-CN": "Unikko 罂粟花印在一只刚好装得下手机、钱包和一副手套的斜挎包上。Unikko 画于 1964 年，就在 Armi Ratia 下令禁止花卉印花之后，它比那道禁令多活了六十年。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "휴대폰과 지갑, 장갑 한 켤레가 들어가는 크기의 크로스바디 백에 우니꼬 양귀비가 들어갔습니다. 우니꼬는 아르미 라티아가 꽃무늬를 금지한 뒤인 1964년에 그려졌고, 그 금지령보다 육십 년을 더 살아남았습니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다.",
-      "fr": "Le coquelicot Unikko sur un sac bandoulière dimensionné pour un téléphone, un portefeuille et une paire de gants. Vous achetez dans la boutique partenaire.",
-      "it": "Il papavero Unikko su una borsa a tracolla della misura giusta per telefono, portafoglio e un paio di guanti. L'area di consegna è indicata in questa pagina.",
-      "nl": "De Unikko-klaproos op een schoudertas op maat van een telefoon, een portemonnee en een paar handschoenen. De prijs komt van de partnerwinkel, waar u bestelt.",
-      "sv": "Unikkovallmon på en axelväska i storleken för telefon, plånbok och ett par handskar. Priset är hämtat från partnerbutiken och köpet görs i samma butik."
-    }
-  },
-  {
-    "path": "/product/sk-moomin-duvet-set",
-    "fallbackTitle": "Moomin duvet cover set 150 x 210 cm, Sydänkäpyset",
-    "fallbackDescription": "A GOTS certified cotton duvet set printed with Moomintroll and Snorkmaiden. The price is read from the partner shop, where you buy it. Delivery area is listed.",
-    "fallbackTitleByLang": {
-      "en": "Moomin duvet cover set 150 x 210 cm, Sydänkäpyset",
-      "fi": "Moomin Muumi pussilakanasetti 150 x 210 cm, Sydänkäpyset",
-      "de": "Bettwäscheset 150 x 210 cm, Sydänkäpyset: finnisches Design",
-      "ja": "Moomin ムーミン 掛け布団カバーセット 150 x 210 cm、Sydänkäpyset",
-      "es": "Juego de funda nórdica Moomin 150 x 210 cm, Sydänkäpyset",
-      "pt-BR": "Jogo de capa de edredom Moomin 150 x 210 cm, Sydänkäpyset",
-      "zh-CN": "Moomin 姆明被套四件套 150 x 210 cm，Sydänkäpyset｜芬兰设计",
-      "ko": "Moomin 무민 이불 커버 세트 150 x 210 cm, Sydänkäpyset: 핀란드 디자인",
-      "fr": "Parure de lit Moomin 150 x 210 cm, Sydänkäpyset",
-      "it": "Set copripiumino Moomin 150 x 210 cm, Sydänkäpyset",
-      "nl": "Dekbedovertrekset 150 x 210 cm, Sydänkäpyset: Fins design",
-      "sv": "Mumin bäddset 150 x 210 cm, Sydänkäpyset: finsk design"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "A GOTS certified cotton duvet set printed with Moomintroll and Snorkmaiden. The price is read from the partner shop, where you buy it. Delivery area is listed.",
-      "fi": "GOTS-sertifioitu puuvillainen pussilakanasetti, jossa on Muumipeikko ja Niiskuneiti. Kuosin nimi Sydänkäpyset kertoo suhteesta, jota kuosi kuvaa.",
-      "de": "GOTS-zertifiziertes Bettwäscheset aus Baumwolle mit Moomintroll und Snorkfräulein. Der Preis wird im Partnershop abgelesen, dort erfolgt auch der Kauf.",
-      "ja": "ムーミントロールとスノークのおじょうさんを描いた、GOTS 認証のコットン寝具セット。フィンランド語の柄名 Sydänkäpyset は、この柄が描いている関係そのものを指す言葉です。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
-      "es": "Juego de cama de algodón con certificación GOTS, con Moomintroll y la Señorita Snork. El precio procede de la tienda asociada, donde también se compra.",
-      "pt-BR": "Jogo de cama de algodão com certificação GOTS, com o Moomintroll e a Senhorita Snork. O preço é consultado na loja parceira, onde também é feita a compra.",
-      "zh-CN": "通过 GOTS 认证的纯棉床品套装，印有姆明与斯诺克小姐。芬兰语花色名 Sydänkäpyset 说的正是图案所描绘的那种关系。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "무민과 스노크메이든이 들어간 GOTS 인증 면 침구 세트. 핀란드어 패턴 이름 Sydänkäpyset는 이 그림이 보여 주는 관계를 그대로 가리키는 말입니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역은 이 페이지에 표시되어 있습니다.",
-      "fr": "Parure de lit en coton certifiée GOTS, avec Moumine et Mademoiselle Snorque. Le prix est relevé auprès de la boutique partenaire et l'achat se fait chez elle.",
-      "it": "Set letto in cotone certificato GOTS, con Moomintroll e la Signorina Snork. Il prezzo è rilevato dal negozio partner, dove viene effettuato anche l'acquisto.",
-      "nl": "GOTS-gecertificeerd katoenen beddengoedset met Moomintroll en Snorkjuffrouw. De prijs komt van de partnerwinkel, waar u het ook koopt. Bezorggebied is vermeld.",
-      "sv": "GOTS-certifierat bäddset i bomull med Mumintrollet och Snorkfröken. Det finska mönsternamnet Sydänkäpyset beskriver just den relation som mönstret visar."
     }
   },
   {
@@ -5305,72 +4975,6 @@
     }
   },
   {
-    "path": "/product/sk-finland-beanie",
-    "fallbackTitle": "Tammer Finland beanie, blue and white",
-    "fallbackDescription": "The blue-and-white bobble hat with FINLAND across the band, the one worn in the stands and then for the rest of the winter. Machine wash at 30.",
-    "fallbackTitleByLang": {
-      "en": "Tammer Finland beanie, blue and white",
-      "fi": "Finland-pipo, sinivalkoinen: suomalaiset vaatteet ja neuleet",
-      "de": "Tammer Finnland-Bommelmütze, blau-weiß: Kleidung und Strick",
-      "ja": "Tammer フィンランド ボンボンニット帽（青白）｜衣類とニット",
-      "es": "Tammer Gorro Finlandia, azul y blanco: ropa y punto",
-      "pt-BR": "Tammer Gorro Finlândia, azul e branco: roupas e tricô",
-      "zh-CN": "Tammer 芬兰球迷绒球帽（蓝白）｜服装与针织",
-      "ko": "Tammer 핀란드 방울 비니 (청백): 의류와 니트",
-      "fr": "Tammer Bonnet Finlande, bleu et blanc : vêtements et tricots",
-      "it": "Berretto Finlandia, blu e bianco: abbigliamento e maglieria",
-      "nl": "Tammer Finland-muts, blauw-wit: kleding en breigoed",
-      "sv": "Tammer Finland-mössa, blåvit: kläder och stickat"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "The blue-and-white bobble hat with FINLAND across the band, the one worn in the stands and then for the rest of the winter. Machine wash at 30.",
-      "fi": "Sinivalkoinen tupsupipo, jossa lukee FINLAND. Se katsomopipo, joka jää päähän lopputalveksi. Vesipesu 30 astetta. Myyjänä kumppanin kauppa. Toimitusalue näkyy.",
-      "de": "Die blau-weiße Bommelmütze mit FINLAND auf dem Bund, getragen auf der Tribüne und danach den restlichen Winter. Maschinenwäsche bei 30 Grad.",
-      "ja": "折り返しに FINLAND と入った青と白のボンボン付きニット帽。スタンドでかぶり、そのあと冬のあいだずっとかぶることになります。洗濯機 30 度。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
-      "es": "El gorro azul y blanco con pompón y FINLAND en la vuelta, el de la grada y luego el del resto del invierno. Lavado a máquina a 30. Venta en la tienda asociada.",
-      "pt-BR": "O gorro azul e branco com pompom e FINLAND na aba, usado na arquibancada e depois pelo resto do inverno. Lavagem à máquina a 30. Área de entrega nesta página.",
-      "zh-CN": "帽檐上织着 FINLAND 的蓝白绒球帽，先戴去看台，之后整个冬天都戴着。机洗 30 度。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "챙에 FINLAND가 들어간 파랑·흰색 방울 비니. 관중석에서 쓰기 시작해 겨울 내내 쓰게 됩니다. 세탁기 30도. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역은 이 페이지에 표시되어 있습니다.",
-      "fr": "Le bonnet à pompon bleu et blanc avec FINLAND sur le bord, porté en tribune puis tout le reste de l’hiver. Lavage en machine à 30 °C. Vendu par le partenaire.",
-      "it": "Il berretto con pompon blu e bianco e la scritta FINLAND sul bordo, indossato in tribuna e poi per tutto il resto dell’inverno. Lavaggio in lavatrice a 30.",
-      "nl": "De blauw-witte kwastmuts met FINLAND op de rand, op de tribune gedragen en daarna de rest van de winter. Machinewas op 30. U koopt het bij de partnerwinkel.",
-      "sv": "Den blåvita tofsmössan med FINLAND över kanten, buren på läktaren och sedan resten av vintern. Maskintvätt 30. Säljs av partnerbutiken. Leveransområdet anges."
-    }
-  },
-  {
-    "path": "/product/sk-finland-tube-scarf",
-    "fallbackTitle": "Tammer Finland tube scarf: Finnish clothing and knitwear",
-    "fallbackDescription": "A seamless tube in the Finnish flag pattern, pulled up over the face when the wind comes off the fell. Under seven euros, which is why people buy three.",
-    "fallbackTitleByLang": {
-      "en": "Tammer Finland tube scarf: Finnish clothing and knitwear",
-      "fi": "Tammer Suomi-putkihuivi: suomalaiset vaatteet ja neuleet",
-      "de": "Tammer Finnland-Schlauchschal: Kleidung und Strick",
-      "ja": "Tammer フィンランド ネックチューブ｜衣類とニット",
-      "es": "Tammer Braga de cuello Finlandia: ropa y punto",
-      "pt-BR": "Tammer Gola tubular Finlândia: roupas e tricô",
-      "zh-CN": "Tammer 芬兰无缝脖套｜服装与针织",
-      "ko": "Tammer 핀란드 넥워머: 의류와 니트",
-      "fr": "Tammer Tour de cou Finlande : vêtements et tricots",
-      "it": "Tammer Scaldacollo Finlandia: abbigliamento e maglieria",
-      "nl": "Tammer Finland-colsjaal: kleding en breigoed",
-      "sv": "Tammer Finland-tubhalsduk: kläder och stickat"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "A seamless tube in the Finnish flag pattern, pulled up over the face when the wind comes off the fell. Under seven euros, which is why people buy three.",
-      "fi": "Saumaton putki Suomen lipun kuviolla, vedetään kasvoille kun tuntureilta tulee viima. Alle seitsemän euroa, mistä syystä niitä ostetaan kolme.",
-      "de": "Ein nahtloser Schlauch im Muster der finnischen Flagge, den man über das Gesicht zieht, wenn der Wind vom Fjell kommt. Das Liefergebiet steht auf dieser Seite.",
-      "ja": "フィンランド国旗柄の縫い目のない筒状ネックウォーマー。フェルから風が下りてきたら顔まで引き上げます。7 ユーロ以下なので、たいてい 3 本まとめて買われます。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
-      "es": "Un tubo sin costuras con el estampado de la bandera finlandesa, que se sube hasta la cara cuando el viento baja del fiel. Precio y compra en la tienda asociada.",
-      "pt-BR": "Um tubo sem costura com a estampa da bandeira finlandesa, puxado sobre o rosto quando o vento desce da montanha. O preço vem da loja parceira, onde se compra.",
-      "zh-CN": "芬兰国旗图案的无缝筒状脖套，风从山丘上下来时就拉上来盖住脸。不到七欧元，所以大家一买就是三条。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "핀란드 국기 무늬의 이음매 없는 통형 넥워머. 산에서 바람이 내려오면 얼굴까지 끌어올립니다. 7유로가 안 되니 대개 세 개씩 삽니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역은 이 페이지에 표시되어 있습니다.",
-      "fr": "Un tube sans couture au motif du drapeau finlandais, qu’on remonte sur le visage quand le vent descend du fjäll. Vous achetez dans la boutique partenaire.",
-      "it": "Un tubolare senza cuciture con il motivo della bandiera finlandese, da tirare sul viso quando il vento scende dal fjäll. Area di consegna in questa pagina.",
-      "nl": "Een naadloze koker met het patroon van de Finse vlag, die u over uw gezicht trekt als de wind van de fjäll komt. De prijs is overgenomen van de partnerwinkel.",
-      "sv": "En sömlös tub i finska flaggans mönster, som dras upp över ansiktet när vinden kommer från fjället. Under sju euro, vilket är därför folk köper tre."
-    }
-  },
-  {
     "path": "/product/sk-little-my-sauna-cushion",
     "fallbackTitle": "Emendo Little My sauna cushion: Finnish handicrafts",
     "fallbackDescription": "A sauna seat cushion drawn from Tove Jansson’s original artwork, made under licence by Emendo. The thing that stands between you and a bench at ninety degrees.",
@@ -5500,105 +5104,6 @@
       "it": "La maglia bianco-blu con SUOMI sul petto e lo stemma del leone, nel taglio che si indossa davvero per andare alla partita. Area di consegna in questa pagina.",
       "nl": "Het blauw-witte supportersshirt met SUOMI op de borst en het leeuwenwapen, in de snit die u echt naar een wedstrijd aantrekt. U koopt het bij de partnerwinkel.",
       "sv": "Den blåvita supportertröjan med SUOMI över bröstet och lejonvapnet, i den passform man faktiskt har på sig till en match. Leveransområdet står på den här sidan."
-    }
-  },
-  {
-    "path": "/product/sk-marimekko-unikko-bath-towel",
-    "fallbackTitle": "Unikko bath towel 70 × 150 cm: Finnish design gifts",
-    "fallbackDescription": "Unikko on terry cotton, beige and white, in the full 70 by 150 size. The price is read from the partner shop and the purchase is made there. See where it ships.",
-    "fallbackTitleByLang": {
-      "en": "Unikko bath towel 70 × 150 cm: Finnish design gifts",
-      "fi": "Marimekko Unikko -kylpypyyhe 70 × 150 cm: suomalainen design",
-      "de": "Marimekko Unikko Badetuch 70 × 150 cm: finnisches Design",
-      "ja": "Marimekko マリメッコ ウニッコ バスタオル 70 × 150 cm｜フィンランドデザイン",
-      "es": "Toalla de baño Marimekko Unikko 70 × 150 cm",
-      "pt-BR": "Toalha de banho Marimekko Unikko 70 × 150 cm",
-      "zh-CN": "Marimekko Unikko 浴巾 70 × 150 cm｜芬兰设计",
-      "ko": "Marimekko 마리메꼬 우니꼬 목욕 타월 70 × 150 cm: 핀란드 디자인",
-      "fr": "Drap de bain Marimekko Unikko 70 × 150 cm",
-      "it": "Telo bagno Marimekko Unikko 70 × 150 cm: design finlandese",
-      "nl": "Marimekko Unikko badlaken 70 × 150 cm: Fins design",
-      "sv": "Marimekko Unikko badhandduk 70 × 150 cm: finsk design"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "Unikko on terry cotton, beige and white, in the full 70 by 150 size. The price is read from the partner shop and the purchase is made there. See where it ships.",
-      "fi": "Unikko froteepuuvillalla, beige-valkoinen, täydessä 70 × 150 -koossa. Hinta on luettu kumppanin kaupasta, ja osto tapahtuu siellä. Toimitusalue näkyy sivulla.",
-      "de": "Unikko auf Frottee-Baumwolle, beige und weiß, im vollen Format 70 mal 150. Der Preis kommt aus dem Partnershop, dort kaufen Sie ein. Liefergebiet angegeben.",
-      "ja": "パイル地のコットンにウニッコ、ベージュと白、70 × 150 のフルサイズ。糸はオーガニックコットン 65 % とリサイクルコットン 35 % で、リサイクル分はマリメッコ自身の裁断くずから来ています。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
-      "es": "Unikko sobre algodón de rizo, beige y blanco, en el formato completo de 70 por 150. El precio se consulta en la tienda asociada. Zona de entrega en esta página.",
-      "pt-BR": "Unikko em algodão atoalhado, bege e branco, no formato inteiro de 70 por 150. O preço vem da loja parceira, onde você também compra. Área de entrega indicada.",
-      "zh-CN": "毛圈棉上的 Unikko 图案，米色配白色，70 × 150 的完整尺寸。纱线为 65 % 有机棉与 35 % 再生棉，再生的那部分来自 Marimekko 自家的裁剪边角料。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "테리 면에 우니꼬, 베이지와 흰색, 70 × 150의 전체 크기. 실은 유기농 면 65%와 재생 면 35%이며, 재생분은 마리메꼬 자체 재단 자투리에서 나옵니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역은 이 페이지에 표시되어 있습니다.",
-      "fr": "Unikko sur coton éponge, beige et blanc, au format complet 70 sur 150. Le prix est relevé auprès de la boutique partenaire et l'achat se fait chez elle.",
-      "it": "Unikko su spugna di cotone, beige e bianco, nel formato pieno 70 per 150. Il prezzo è rilevato dal negozio partner, dove viene effettuato anche l'acquisto.",
-      "nl": "Unikko op badstof katoen, beige en wit, in het volle formaat 70 bij 150. De prijs komt van de partnerwinkel, waar u het ook koopt. Bezorggebied op deze pagina.",
-      "sv": "Unikko på frottébomull, beige och vitt, i hela formatet 70 gånger 150. Priset är hämtat från partnerbutiken och köpet görs i samma butik. Leveransområdet anges."
-    }
-  },
-  {
-    "path": "/product/sk-marimekko-pieni-unikko-apron",
-    "fallbackTitle": "Marimekko Pieni Unikko apron: Finnish design gifts",
-    "fallbackDescription": "A Marimekko apron in organic cotton with the Pieni Unikko print in plum, cranberry, off-white and rose. You buy it in the partner shop. Delivery area is listed.",
-    "fallbackTitleByLang": {
-      "en": "Marimekko Pieni Unikko apron: Finnish design gifts",
-      "fi": "Marimekko Pieni Unikko -esiliina: suomalainen design",
-      "de": "Marimekko Pieni Unikko Schürze: finnisches Design",
-      "ja": "Marimekko マリメッコ ピエニ ウニッコ エプロン｜フィンランドデザイン",
-      "es": "Delantal Marimekko Pieni Unikko: diseño finlandés",
-      "pt-BR": "Avental Marimekko Pieni Unikko: design finlandês",
-      "zh-CN": "Marimekko Pieni Unikko 围裙｜芬兰设计",
-      "ko": "Marimekko 마리메꼬 피에니 우니꼬 앞치마: 핀란드 디자인",
-      "fr": "Tablier Marimekko Pieni Unikko : design finlandais",
-      "it": "Grembiule Marimekko Pieni Unikko: design finlandese",
-      "nl": "Marimekko Pieni Unikko schort: Fins design",
-      "sv": "Marimekko Pieni Unikko förkläde: finsk design"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "A Marimekko apron in organic cotton with the Pieni Unikko print in plum, cranberry, off-white and rose. You buy it in the partner shop. Delivery area is listed.",
-      "fi": "Marimekon luomupuuvillainen esiliina, jossa Pieni Unikko -kuosi kukkii luumun, karpalon, luonnonvalkoisen ja ruusun sävyissä. Ostat tuotteen kumppanin kaupasta.",
-      "de": "Eine Marimekko-Schürze aus Bio-Baumwolle mit dem Muster Pieni Unikko in Pflaume, Cranberry, Naturweiß und Rosé. Preis vom Partnershop, dort erfolgt der Kauf.",
-      "ja": "オーガニックコットンを使ったマリメッコのエプロンで、ピエニ ウニッコ柄がプラム、クランベリー、オフホワイト、ローズの色合いで描かれています。フロントポケット、腰で結ぶひも、スナップボタンで調節できる首ひもが付いています。価格は提携ショップのもので、ご購入もそちらで行います。配送エリアはこのページに記載しています。",
-      "es": "Un delantal de Marimekko en algodón orgánico con el estampado Pieni Unikko en tonos ciruela, arándano rojo, blanco hueso y rosa. Zona de entrega en esta página.",
-      "pt-BR": "Um avental Marimekko de algodão orgânico com a estampa Pieni Unikko em ameixa, cranberry, off-white e rosa. O preço vem da loja parceira, onde se compra.",
-      "zh-CN": "Marimekko 有机棉围裙，Pieni Unikko 图案采用梅子色、蔓越莓色、米白色和玫瑰色。带前袋和腰部系带，颈带可用按扣调节。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "유기농 면으로 만든 마리메꼬 앞치마로, 피에니 우니꼬 무늬가 플럼, 크랜베리, 오프화이트, 로즈 색으로 들어가 있습니다. 앞주머니, 허리에 묶는 끈, 스냅 단추로 조절하는 목끈이 달려 있습니다. 가격은 제휴 상점 기준이며 구매도 그곳에서 이루어집니다. 배송 지역은 이 페이지에 있습니다.",
-      "fr": "Un tablier Marimekko en coton biologique au motif Pieni Unikko, dans les tons prune, canneberge, blanc cassé et rose. Vous achetez dans la boutique partenaire.",
-      "it": "Un grembiule Marimekko in cotone biologico con la fantasia Pieni Unikko nei toni prugna, mirtillo rosso, bianco naturale e rosa. Acquisto nel negozio partner.",
-      "nl": "Een schort van Marimekko in biologisch katoen met het Pieni Unikko-dessin in pruim, cranberry, gebroken wit en roze. Het bezorggebied staat op deze pagina.",
-      "sv": "Ett förkläde från Marimekko i ekologisk bomull med mönstret Pieni Unikko i plommon, tranbär, naturvitt och rosa. Leveransområdet står på den här sidan."
-    }
-  },
-  {
-    "path": "/product/fl-taistelevat-metsot",
-    "fallbackTitle": "Finlayson Taistelevat metsot satin duvet set, double",
-    "fallbackDescription": "Ferdinand von Wright painted the fighting capercaillies in 1886 and it became one of the paintings every Finn can name. The price is read from the partner shop.",
-    "fallbackTitleByLang": {
-      "en": "Finlayson Taistelevat metsot satin duvet set, double",
-      "fi": "Taistelevat metsot -satiinipussilakanasetti, parivuoteen",
-      "de": "Taistelevat metsot Satin-Bettwäsche-Set, Doppelbett",
-      "ja": "Taistelevat metsot サテン掛け布団カバーセット、ダブル｜フィンランドデザイン",
-      "es": "Juego de funda nórdica de satén Taistelevat metsot.",
-      "pt-BR": "Jogo de capa de edredom de cetim Taistelevat metsot, casal",
-      "zh-CN": "Finlayson Taistelevat metsot 缎纹被套组，双人床｜芬兰设计",
-      "ko": "Finlayson Taistelevat metsot 새틴 이불커버 세트, 더블: 핀란드 디자인",
-      "fr": "Parure de couette en satin Taistelevat metsot, deux places",
-      "it": "Set copripiumino in raso Taistelevat metsot, matrimoniale",
-      "nl": "Taistelevat metsot satijnen dekbedovertrekset, tweepersoons",
-      "sv": "Finlayson Taistelevat metsot satinpåslakansset, dubbelsäng"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "Ferdinand von Wright painted the fighting capercaillies in 1886 and it became one of the paintings every Finn can name. The price is read from the partner shop.",
-      "fi": "Ferdinand von Wright maalasi taistelevat metsot vuonna 1886, ja siitä tuli teos, jonka jokainen suomalainen tunnistaa. Hinta on luettu kumppanin kaupasta.",
-      "de": "Ferdinand von Wright malte die kämpfenden Auerhähne 1886, und daraus wurde eines der Gemälde, die jeder Finne benennen kann. Verkauf durch den Partnershop.",
-      "ja": "Ferdinand von Wright は1886年に闘うオオライチョウ（Taistelevat metsot）を描き、フィンランド人なら誰もが名前を挙げられる絵の一つになりました。Finlayson はそれをサテンコットンにデジタルプリントし、色が正確に出るようにしています。配送エリアはこのページに記載しています。",
-      "es": "Ferdinand von Wright pintó los urogallos en combate en 1886 y se convirtió en uno de los cuadros que todo finlandés sabe nombrar. Venta en la tienda asociada.",
-      "pt-BR": "Ferdinand von Wright pintou os tetrazes em luta em 1886 e o quadro virou um dos que todo finlandês sabe nomear. O preço vem da loja parceira, onde se compra.",
-      "zh-CN": "Ferdinand von Wright 于 1886 年画下两只搏斗的松鸡，这幅画成了每个芬兰人都叫得出名字的作品之一。Finlayson 以数码印花把它印在缎纹棉布上，颜色因此还原得准确；被套背面是纯色，枕套两面都有印花。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "Ferdinand von Wright는 1886년에 싸우는 큰들꿩을 그렸고, 이 그림은 핀란드 사람이면 누구나 제목을 아는 작품이 되었습니다. Finlayson은 이 그림을 새틴 면에 디지털 방식으로 프린트해 색이 그대로 나옵니다. 가격은 구매가 이루어지는 제휴 상점에서 확인합니다.",
-      "fr": "Ferdinand von Wright a peint le combat des grands tétras en 1886, et le tableau est devenu l'un de ceux que tous les Finlandais savent nommer.",
-      "it": "Ferdinand von Wright dipinse i galli cedroni in lotta nel 1886 e il quadro è diventato uno di quelli che ogni finlandese sa nominare. Area di consegna indicata.",
-      "nl": "Ferdinand von Wright schilderde de vechtende auerhoenen in 1886 en het werd een van de schilderijen die elke Fin kan noemen. U koopt het bij de partnerwinkel.",
-      "sv": "Ferdinand von Wright målade de stridande tjädrarna 1886, och verket blev en av de målningar som varje finländare kan namnge. Du köper varan i partnerbutiken."
     }
   },
   {
@@ -6328,39 +5833,6 @@
     }
   },
   {
-    "path": "/product/sk-arabia-snorkmaiden-mini-figurine",
-    "fallbackTitle": "Arabia Snorkmaiden mini figurine: Finnish handicrafts",
-    "fallbackDescription": "A hand made ceramic Snorkmaiden about 6 cm tall from Tuulikki Pietilä's 1990s series, in its own gift box. Sold by the partner shop. Delivery area on this page.",
-    "fallbackTitleByLang": {
-      "en": "Arabia Snorkmaiden mini figurine: Finnish handicrafts",
-      "fi": "Arabia Niiskuneiti-minifiguriini: suomalaiset käsityöt",
-      "de": "Arabia Snorkfräulein Minifigur: finnisches Handwerk",
-      "ja": "Arabia スノークのおじょうさん ミニフィギュア｜フィンランドの手仕事",
-      "es": "Minifigura Snorkmaiden Arabia: artesanía finlandesa",
-      "pt-BR": "Miniatura Snorkmaiden Arabia: artesanato finlandês",
-      "zh-CN": "Arabia 可儿迷你摆件｜芬兰手工艺",
-      "ko": "Arabia 스노크메이든 미니 피규어: 핀란드 수공예",
-      "fr": "Mini figurine Snorkmaiden Arabia : artisanat finlandais",
-      "it": "Mini statuina Snorkmaiden Arabia: artigianato finlandese",
-      "nl": "Arabia Snorkjuffrouw minifiguur: Fins ambacht",
-      "sv": "Arabia Snorkfröken minifigur: finskt hantverk"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "A hand made ceramic Snorkmaiden about 6 cm tall from Tuulikki Pietilä's 1990s series, in its own gift box. Sold by the partner shop. Delivery area on this page.",
-      "fi": "Käsityönä valmistettu keraaminen Niiskuneiti, noin 6 cm korkea, Tuulikki Pietilän 1990-luvun sarjasta omassa lahjapakkauksessaan. Ostetaan kumppanin kaupasta.",
-      "de": "Handgefertigtes Snorkfräulein aus Keramik, etwa 6 cm hoch, aus Tuulikki Pietiläs Serie der 1990er Jahre, in eigener Geschenkbox. Verkauf durch den Partnershop.",
-      "ja": "トゥーリッキ・ピエティラの1990年代のシリーズから、高さ約6 cmの手作りの陶器のスノークのおじょうさん。専用のギフトボックス入り。ムーミントロールと並べれば、本の表紙のように二人で窓辺に立ちます。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
-      "es": "Snorkmaiden de cerámica hecha a mano de unos 6 cm de alto, de la serie de los años 1990 de Tuulikki Pietilä, en su propia caja de regalo.",
-      "pt-BR": "Snorkmaiden de cerâmica feita à mão com cerca de 6 cm de altura, da série dos anos 1990 de Tuulikki Pietilä, em sua própria caixa de presente.",
-      "zh-CN": "手工陶瓷可儿，高约6厘米，出自图莉基·皮耶蒂莱1990年代的系列，配专属礼盒。与姆明配成一对，两人便像书封上那样并肩站在窗台上。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "툴리키 피에틸래의 1990년대 시리즈에서 나온 높이 약 6 cm의 수제 도자기 스노크메이든으로, 전용 선물 상자에 담겨 있습니다. 무민트롤과 짝을 이루면 둘은 책 표지에서처럼 창턱에 나란히 섭니다. 가격은 구매가 이루어지는 제휴 상점에서 확인합니다. 배송 지역은 이 페이지에 있습니다.",
-      "fr": "Snorkmaiden en céramique faite main d'environ 6 cm de haut, de la série des années 1990 de Tuulikki Pietilä, dans son propre coffret cadeau.",
-      "it": "Snorkmaiden in ceramica fatta a mano alta circa 6 cm, dalla serie degli anni 1990 di Tuulikki Pietilä, nella sua confezione regalo. Area di consegna indicata.",
-      "nl": "Handgemaakte keramische Snorkjuffrouw van ongeveer 6 cm hoog uit de serie van Tuulikki Pietilä uit de jaren 1990, in een eigen geschenkdoos.",
-      "sv": "Handgjord Snorkfröken i keramik, cirka 6 cm hög, ur Tuulikki Pietiläs serie från 1990-talet, i egen presentask. Leveransområdet står på den här sidan."
-    }
-  },
-  {
     "path": "/product/sk-lapin-puukko-gift-box",
     "fallbackTitle": "Samarund Lapland puukko knife with blade guard, gift box",
     "fallbackDescription": "A Lapland style puukko with a blade guard, delivered in a gift box. The price is read from the partner shop and the purchase is made there. Delivery area shown.",
@@ -6592,39 +6064,6 @@
     }
   },
   {
-    "path": "/product/sk-tyrkisk-peber-chewy",
-    "fallbackTitle": "Fazer Tyrkisk Peber Chewy salmiakki pastilles 38 g",
-    "fallbackDescription": "Tyrkisk Peber's hot salmiakki in a new chewy pastille instead of the hard shell. The price is read from the partner shop and the purchase is made there.",
-    "fallbackTitleByLang": {
-      "en": "Fazer Tyrkisk Peber Chewy salmiakki pastilles 38 g",
-      "fi": "Tyrkisk Peber Chewy -salmiakkipastilli: suomalaiset herkut",
-      "de": "Fazer Tyrkisk Peber Chewy Salmiakpastillen 38 g",
-      "ja": "Fazer Tyrkisk Peber Chewy サルミアッキパスティル 38 g｜お菓子と食の贈り物",
-      "es": "Pastillas de salmiakki Fazer Tyrkisk Peber Chewy 38 g",
-      "pt-BR": "Pastilhas de salmiakki Fazer Tyrkisk Peber Chewy 38 g",
-      "zh-CN": "Fazer Tyrkisk Peber Chewy 咸甘草软糖 38 g｜甜食与美食礼品",
-      "ko": "Fazer Tyrkisk Peber Chewy 살미아키 파스틸 38 g: 과자와 식품 선물",
-      "fr": "Pastilles de salmiak Fazer Tyrkisk Peber Chewy 38 g",
-      "it": "Pastiglie al salmiakki Fazer Tyrkisk Peber Chewy 38 g",
-      "nl": "Fazer Tyrkisk Peber Chewy salmiakpastilles 38 g",
-      "sv": "Fazer Tyrkisk Peber Chewy salmiakpastiller 38 g"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "Tyrkisk Peber's hot salmiakki in a new chewy pastille instead of the hard shell. The price is read from the partner shop and the purchase is made there.",
-      "fi": "Tyrkisk Peberin tulinen salmiakki uutena pehmeänä pastillina kovan kuoren sijaan. Hinta tulee kumppanin kaupasta, josta tuote myös ostetaan. Toimitusalue näkyy.",
-      "de": "Das scharfe Salmiak von Tyrkisk Peber als neue weiche Kaupastille statt harter Schale. Der Preis wird im Partnershop abgelesen, dort erfolgt auch der Kauf.",
-      "ja": "Tyrkisk Peberの辛いサルミアッキを、硬い殻の代わりに新しい柔らかいチュアブルパスティルにしました。店が2026年8月に扱い始めた38グラムのポケットサイズ。サルミアッキと刺激を一口で欲しい人向けです。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
-      "es": "El salmiakki picante de Tyrkisk Peber en una nueva pastilla blanda masticable en lugar de la cáscara dura. El precio se consulta en la tienda asociada.",
-      "pt-BR": "O salmiakki picante da Tyrkisk Peber numa nova pastilha macia de mascar no lugar da casca dura. O preço vem da loja parceira, onde você também compra.",
-      "zh-CN": "Tyrkisk Peber的辛辣咸甘草，以新的软质咀嚼糖代替硬壳。38克口袋装，店家于2026年8月上架，献给想在同一口里同时得到咸甘草和辛辣的人。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "Tyrkisk Peber의 매운 살미아키를 딱딱한 껍질 대신 새로운 부드러운 츄어블 파스틸로 만들었습니다. 상점이 2026년 8월에 등록한 38그램 포켓 팩으로, 살미아키와 자극을 한 입에 원하는 사람을 위한 제품입니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다.",
-      "fr": "Le salmiak piquant de Tyrkisk Peber dans une nouvelle pastille tendre à mâcher au lieu de la coque dure. Le prix est relevé auprès de la boutique partenaire.",
-      "it": "Il salmiakki piccante di Tyrkisk Peber in una nuova pastiglia morbida da masticare al posto del guscio duro. L'area di consegna è indicata in questa pagina.",
-      "nl": "De hete salmiak van Tyrkisk Peber als nieuwe zachte kauwpastille in plaats van een harde schil. De prijs komt van de partnerwinkel, waar u het ook koopt.",
-      "sv": "Tyrkisk Pebers heta salmiak som ny mjuk tuggpastill i stället för hårt skal. Priset hämtas från partnerbutiken, där köpet sker. Leveransområdet finns på sidan."
-    }
-  },
-  {
     "path": "/product/sk-tyrkisk-peber-sour-foams",
     "fallbackTitle": "Tyrkisk Peber Sour Foams: Finnish sweets and food gifts",
     "fallbackDescription": "Soft foam sweets with a mild Tyrkisk Peber heat and sour kiwi strawberry and lemon lime flavours, 150 grams. You buy it in the partner shop. See where it ships.",
@@ -6757,39 +6196,6 @@
     }
   },
   {
-    "path": "/product/sk-riipinen-reindeer-spread",
-    "fallbackTitle": "Reindeer meat spread 125 g: Finnish sweets and food gifts",
-    "fallbackDescription": "A reindeer meat spread in a tube, made with 30 per cent Finnish reindeer meat. The price is read from the partner shop and the purchase is made there.",
-    "fallbackTitleByLang": {
-      "en": "Reindeer meat spread 125 g: Finnish sweets and food gifts",
-      "fi": "Riipinen Riipisen poronlihalevite 125 g: suomalaiset herkut",
-      "de": "Rentierfleisch-Aufstrich: Süßes und kulinarische Geschenke",
-      "ja": "Riipinen トナカイ肉スプレッド 125 g｜お菓子と食の贈り物",
-      "es": "Paté de carne de reno Riipinen: dulces y regalos gourmet",
-      "pt-BR": "Patê de carne de rena Riipinen 125 g",
-      "zh-CN": "Riipinen 驯鹿肉酱 125 g｜甜食与美食礼品",
-      "ko": "Riipinen 순록 고기 스프레드 125 g: 과자와 식품 선물",
-      "fr": "Tartinade de viande de renne Riipinen 125 g",
-      "it": "Crema spalmabile di carne di renna Riipinen 125 g",
-      "nl": "Rendiervleesspread 125 g: lekkers en eetbare cadeaus",
-      "sv": "Bredbart renköttspålägg 125 g: sötsaker och matpresenter"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "A reindeer meat spread in a tube, made with 30 per cent Finnish reindeer meat. The price is read from the partner shop and the purchase is made there.",
-      "fi": "Tuubiin pakattu poronlihalevite, jossa on 30 prosenttia suomalaista poronlihaa. Hinta on luettu kumppanin kaupasta, ja osto tapahtuu siellä. Toimitusalue näkyy.",
-      "de": "Ein Rentierfleisch-Aufstrich in der Tube, mit 30 Prozent finnischem Rentierfleisch. Der Preis wird im Partnershop abgelesen, dort erfolgt auch der Kauf.",
-      "ja": "チューブ入りのトナカイ肉スプレッドで、フィンランド産トナカイ肉を 30 パーセント使っています。ライ麦パンやクラッカーに絞り出したり、タパスのスプレッドにしたり、ミートローフに混ぜ込んだりできます。残りの肉はフィンランド産の豚肉と豚の脂身で、乳と卵を含みます。価格は提携ショップのもので、ご購入もそちらで行います。",
-      "es": "Paté de carne de reno en tubo, elaborado con un 30 por ciento de carne de reno finlandesa. El precio procede de la tienda asociada, donde también se compra.",
-      "pt-BR": "Patê de carne de rena em bisnaga, feito com 30 por cento de carne de rena finlandesa. O preço é consultado na loja parceira, onde também é feita a compra.",
-      "zh-CN": "管装驯鹿肉酱，含 30% 芬兰驯鹿肉。可以挤在黑麦面包或咸饼干上，当作开胃小食的抹酱，也可以拌进烘肉卷里。其余的肉是芬兰猪肉和猪膘，肉酱中含有牛奶和鸡蛋。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "핀란드산 순록 고기를 30퍼센트 넣은 튜브형 순록 고기 스프레드입니다. 호밀빵이나 크래커에 짜서 올리거나, 타파스용 스프레드로 내거나, 미트로프 반죽에 섞어 쓸 수 있습니다. 나머지 고기는 핀란드산 돼지고기와 돼지비계이며, 우유와 달걀이 들어 있습니다. 제휴 상점에서 구매합니다.",
-      "fr": "Une tartinade de viande de renne en tube, préparée avec 30 pour cent de renne finlandais. Le prix vient de la boutique partenaire, où se fait aussi votre achat.",
-      "it": "Una crema spalmabile di carne di renna in tubetto, preparata con il 30 per cento di carne di renna finlandese. L'area di consegna è indicata in questa pagina.",
-      "nl": "Een spread van rendiervlees in een tube, gemaakt met 30 procent Fins rendiervlees. De prijs is overgenomen van de partnerwinkel en de aankoop gebeurt daar.",
-      "sv": "Bredbart renköttspålägg på tub, med 30 procent finskt renkött. Kläm ut det på rågbröd eller kex, servera det till tapas eller blanda ner det i en köttfärslimpa."
-    }
-  },
-  {
     "path": "/product/sk-vaasan-ruispalat-5pack",
     "fallbackTitle": "Vaasan Ruispalat rye bread 660 g, 12 pcs",
     "fallbackDescription": "Vaasan Ruispalat, whole grain rye bread baked on a real sourdough from 100 per cent Finnish grain, 12 pieces in a 660 gram bag. You buy it in the partner shop.",
@@ -6820,39 +6226,6 @@
       "it": "Vaasan Ruispalat è un pane di segale integrale fatto con vero lievito madre e cereali finlandesi al 100 per cento. Il sacchetto da 660 grammi contiene 12 pezzi.",
       "nl": "Vaasan Ruispalat is volkorenroggebrood, gebakken op echt zuurdesem van 100 procent Fins graan, 12 stuks in een zak van 660 gram. Verkocht door de partnerwinkel.",
       "sv": "Vaasan Ruispalat är ett fullkornsrågbröd bakat på äkta surdeg av 100 procent finsk spannmål, 12 bitar i en påse på 660 gram. Du köper varan i partnerbutiken."
-    }
-  },
-  {
-    "path": "/product/sk-poikain-parhaat-freeze-dried-blueberry",
-    "fallbackTitle": "Freeze dried blueberries 15 g: Finnish sweets and food gifts",
-    "fallbackDescription": "Whole Finnish forest blueberries, freeze dried and nothing else: 15 grams that weigh nothing in a suitcase and taste of August on a bog. Delivery area shown.",
-    "fallbackTitleByLang": {
-      "en": "Freeze dried blueberries 15 g: Finnish sweets and food gifts",
-      "fi": "Pakastekuivattu mustikka 15 g: suomalaiset herkut",
-      "de": "Poikain Parhaat gefriergetrocknete Heidelbeeren 15 g",
-      "ja": "Poikain Parhaat フリーズドライブルーベリー 15 g｜お菓子と食の贈り物",
-      "es": "Arándanos liofilizados Poikain Parhaat 15 g",
-      "pt-BR": "Mirtilos liofilizados Poikain Parhaat 15 g",
-      "zh-CN": "Poikain Parhaat 冻干蓝莓 15 g｜甜食与美食礼品",
-      "ko": "Poikain Parhaat 동결건조 블루베리 15 g: 과자와 식품 선물",
-      "fr": "Myrtilles lyophilisées Poikain Parhaat 15 g",
-      "it": "Mirtilli liofilizzati Poikain Parhaat 15 g",
-      "nl": "Gevriesdroogde bosbessen 15 g: lekkers en eetbare cadeaus",
-      "sv": "Frystorkade blåbär 15 g: sötsaker och matpresenter"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "Whole Finnish forest blueberries, freeze dried and nothing else: 15 grams that weigh nothing in a suitcase and taste of August on a bog. Delivery area shown.",
-      "fi": "Kokonaisia suomalaisia metsämustikoita pakastekuivattuna, ei muuta: 15 grammaa, jotka eivät paina matkalaukussa mitään ja maistuvat elokuun suolta.",
-      "de": "Ganze finnische Waldheidelbeeren, gefriergetrocknet und sonst nichts: 15 Gramm, die im Koffer nichts wiegen und nach August im Moor schmecken.",
-      "ja": "フィンランドの森のブルーベリーをまるごとフリーズドライしただけの15グラム。スーツケースの中では重さを感じず、湿原の8月の味がします。乳糖不使用、グルテンフリー、ヴィーガン、砂糖と保存料無添加。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
-      "es": "Arándanos silvestres finlandeses enteros, liofilizados y nada más: 15 gramos que no pesan nada en una maleta y saben a agosto en una turbera.",
-      "pt-BR": "Mirtilos silvestres finlandeses inteiros, liofilizados e nada mais: 15 gramas que não pesam nada na mala e têm gosto de agosto num pântano.",
-      "zh-CN": "整颗的芬兰森林蓝莓，冻干，别无他物：15克，在行李箱里没有分量，尝起来是沼泽上的八月。无乳糖、无麸质、纯素，不加糖也不加防腐剂。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "핀란드 숲의 블루베리를 통째로 동결건조한 것, 그 외에는 아무것도 없는 15그램. 여행 가방에서는 무게가 느껴지지 않고 늪지의 8월 맛이 납니다. 무유당, 글루텐 프리, 비건, 설탕과 보존료 무첨가. 가격은 구매가 이루어지는 제휴 상점에서 확인합니다. 배송 지역은 이 페이지에 있습니다.",
-      "fr": "Des myrtilles sauvages finlandaises entières, lyophilisées et rien d'autre : 15 grammes qui ne pèsent rien dans une valise et ont le goût d'août sur une.",
-      "it": "Mirtilli di bosco finlandesi interi, liofilizzati e nient'altro: 15 grammi che in valigia non pesano nulla e sanno di agosto su una torbiera.",
-      "nl": "Hele Finse bosbessen, gevriesdroogd en verder niets: 15 gram die in een koffer niets wegen en naar augustus op een veen smaken. Verkocht door de partnerwinkel.",
-      "sv": "Hela finska skogsblåbär, frystorkade och inget annat: 15 gram som inte väger något i resväskan och smakar augusti på en myr. Du köper varan i partnerbutiken."
     }
   },
   {
@@ -7285,72 +6658,6 @@
     }
   },
   {
-    "path": "/product/sk-karl-fazer-blueberry-truffle-chocolates",
-    "fallbackTitle": "Karl Fazer Blueberry Truffle milk chocolates 250 g",
-    "fallbackDescription": "A 250 gram box of wrapped Karl Fazer milk chocolates with a soft truffle filling that contains pieces of dried blueberry and blueberry flavouring.",
-    "fallbackTitleByLang": {
-      "en": "Karl Fazer Blueberry Truffle milk chocolates 250 g",
-      "fi": "Karl Fazer mustikkatryffelikonvehdit: suomalaiset herkut",
-      "de": "Karl Fazer Blueberry Truffle Milchschokoladen-Pralinen 250 g",
-      "ja": "Karl Fazer Blueberry Truffle ミルクチョコレート 250 g｜お菓子と食の贈り物",
-      "es": "Bombones de chocolate con leche Karl Fazer Blueberry.",
-      "pt-BR": "Bombons de chocolate ao leite Karl Fazer Blueberry Truffle.",
-      "zh-CN": "Karl Fazer Blueberry Truffle 牛奶巧克力 250 g｜甜食与美食礼品",
-      "ko": "Fazer 칼 파제르 Blueberry Truffle 밀크 초콜릿 250 g: 과자와 식품 선물",
-      "fr": "Chocolats au lait Karl Fazer Blueberry Truffle 250 g",
-      "it": "Cioccolatini al latte Karl Fazer Blueberry Truffle 250 g",
-      "nl": "Karl Fazer Blueberry Truffle melkchocoladebonbons 250 g",
-      "sv": "Karl Fazer Blueberry Truffle mjölkchokladpraliner 250 g"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "A 250 gram box of wrapped Karl Fazer milk chocolates with a soft truffle filling that contains pieces of dried blueberry and blueberry flavouring.",
-      "fi": "250 gramman rasia kääreisiin pakattuja Karl Fazer -maitosuklaakonvehteja. Pehmeässä tryffelitäytteessä on kuivattua mustikkaa ja mustikka-aromia.",
-      "de": "Eine 250-Gramm-Schachtel einzeln verpackter Karl Fazer Milchschokoladen-Pralinen mit weicher Trüffelfüllung. Preis vom Partnershop, dort erfolgt der Kauf.",
-      "ja": "個包装の Karl Fazer ミルクチョコレートが 250 グラム入った箱です。やわらかなトリュフのフィリングに、乾燥ブルーベリーのかけらとブルーベリーの香料が入っています。箱のままで贈り物になります。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
-      "es": "Una caja de 250 gramos de bombones de chocolate con leche Karl Fazer envueltos uno a uno. El precio procede de la tienda asociada, donde también se compra.",
-      "pt-BR": "Caixa de 250 gramas de bombons de chocolate ao leite Karl Fazer embrulhados um a um. O preço é consultado na loja parceira, onde também é feita a compra.",
-      "zh-CN": "一盒 250 克的 Karl Fazer 独立包装牛奶巧克力，柔软的松露夹心里有蓝莓干碎块和蓝莓香料。整盒拿来就能直接送人。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "개별 포장된 칼 파제르 밀크 초콜릿이 250그램 들어 있는 상자입니다. 부드러운 트러플 필링에 말린 블루베리 조각과 블루베리 향료가 들어 있습니다. 상자 그대로 선물하면 됩니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역은 이 페이지에 있습니다.",
-      "fr": "Une boîte de 250 grammes de chocolats au lait Karl Fazer emballés individuellement. Le prix vient de la boutique partenaire, où se fait aussi votre achat.",
-      "it": "Una scatola da 250 grammi di cioccolatini al latte Karl Fazer incartati singolarmente. Il prezzo proviene dal negozio partner, dove si effettua l'acquisto.",
-      "nl": "Een doos van 250 gram met los verpakte Karl Fazer-melkchocoladebonbons. De zachte truffelvulling bevat stukjes gedroogde bosbes en bosbessenaroma.",
-      "sv": "En ask på 250 gram med inslagna Karl Fazer-praliner i mjölkchoklad, med en mjuk tryffelfyllning som innehåller bitar av torkade blåbär och blåbärsarom."
-    }
-  },
-  {
-    "path": "/product/sk-paulig-cafe-new-york-beans",
-    "fallbackTitle": "Café New York coffee beans: Finnish sweets and food gifts",
-    "fallbackDescription": "A medium dark bean coffee, 450 grams, Latin American arabica with Brazilian beans for sweetness and a fruity edge. The price is read from the partner shop.",
-    "fallbackTitleByLang": {
-      "en": "Café New York coffee beans: Finnish sweets and food gifts",
-      "fi": "Paulig Café New York kahvipavut 450 g: suomalaiset herkut",
-      "de": "Café New York Kaffeebohnen: Süßes und kulinarische Geschenke",
-      "ja": "Paulig Café New York コーヒー豆 450 g｜お菓子と食の贈り物",
-      "es": "Café en grano Paulig Café New York: dulces y regalos gourmet",
-      "pt-BR": "Café em grãos Paulig Café New York 450 g",
-      "zh-CN": "Paulig Café New York 咖啡豆 450 g｜甜食与美食礼品",
-      "ko": "Paulig Café New York 커피 원두 450 g: 과자와 식품 선물",
-      "fr": "Café en grains Paulig Café New York 450 g",
-      "it": "Caffè in grani Paulig Café New York 450 g",
-      "nl": "Café New York koffiebonen 450 g: lekkers en eetbare cadeaus",
-      "sv": "Café New York kaffebönor 450 g: sötsaker och matpresenter"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "A medium dark bean coffee, 450 grams, Latin American arabica with Brazilian beans for sweetness and a fruity edge. The price is read from the partner shop.",
-      "fi": "Keskitumma papukahvi, 450 grammaa, Latinalaisen Amerikan arabicaa ja makeutta antavia brasilialaisia papuja, hedelmäinen vivahde. Ostetaan kumppanin kaupasta.",
-      "de": "Mittel-dunkler Bohnenkaffee, 450 Gramm, lateinamerikanischer Arabica mit brasilianischen Bohnen für Süße und eine fruchtige Note. Verkauf durch den Partnershop.",
-      "ja": "中深煎りの豆コーヒー450グラム。ラテンアメリカのアラビカに甘みを添えるブラジル豆を合わせた、フルーティーな味わい。Pauligは1876年からフィンランドでコーヒーを焙煎しており、フィンランド人の一人当たりの消費量は世界一です。価格は提携ショップから取得し、ご購入もそちらで。配送エリアはこのページに記載しています。",
-      "es": "Café en grano de tueste medio oscuro, 450 gramos, arábica latinoamericano con granos brasileños para el dulzor y un toque afrutado. Venta en la tienda asociada.",
-      "pt-BR": "Café em grãos de torra média-escura, 450 gramas, arábica latino-americano com grãos brasileiros para a doçura e um toque frutado. Área de entrega nesta página.",
-      "zh-CN": "中深烘焙咖啡豆450克，拉丁美洲阿拉比卡配上带来甜感的巴西豆，带果香。Paulig自1876年起在芬兰烘焙咖啡，芬兰人的人均咖啡饮用量世界第一。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "중강배전 원두 커피 450그램으로, 라틴아메리카 아라비카에 단맛을 더하는 브라질 원두를 섞어 과일 향이 감돕니다. Paulig는 1876년부터 핀란드에서 커피를 볶아 왔고, 핀란드인은 1인당 커피를 세계에서 가장 많이 마십니다. 가격은 제휴 상점 기준이며 구매도 그곳에서 이루어집니다.",
-      "fr": "Café en grains à torréfaction mi-foncée, 450 grammes, arabica d'Amérique latine avec des grains brésiliens pour la douceur et une note fruitée.",
-      "it": "Caffè in grani a tostatura medio-scura, 450 grammi, arabica latinoamericano con chicchi brasiliani per la dolcezza e una nota fruttata. Venduto dal partner.",
-      "nl": "Middeldonkere bonenkoffie, 450 gram, Latijns-Amerikaanse arabica met Braziliaanse bonen voor zoetheid en een fruitig randje. U koopt het bij de partnerwinkel.",
-      "sv": "Mellanmörkt bönkaffe, 450 gram, latinamerikansk arabica med brasilianska bönor för sötma och en fruktig ton. Priset hämtas från partnerbutiken, där köpet sker."
-    }
-  },
-  {
     "path": "/product/rj-korpihilla-spruce-sprout-sparkling-750",
     "fallbackTitle": "Korpihilla sparkling spruce sprout drink 750 ml",
     "fallbackDescription": "A non alcoholic sparkling drink made by hand from spruce sprouts in Finnish Lapland, 750 ml. The price comes from the partner shop, where you also buy it.",
@@ -7447,39 +6754,6 @@
       "it": "Empetro finlandese raccolto allo stato selvatico, essiccato intero e macinato, senza aggiunte, 100 grammi. L'area di consegna è indicata in questa pagina.",
       "nl": "Finse wilde kraaihei, heel gedroogd en gemalen, niets toegevoegd, 100 gram. De prijs is overgenomen van de partnerwinkel. Het bezorggebied staat op deze pagina.",
       "sv": "Finskt vilt kråkbär, torkat helt och malet, inget tillsatt, 100 gram. Priset är hämtat från partnerbutiken och köpet görs i samma butik. Leveransområdet anges."
-    }
-  },
-  {
-    "path": "/product/sk-poikain-parhaat-puolukka",
-    "fallbackTitle": "Poikain Parhaat freeze dried lingonberries 15 g",
-    "fallbackDescription": "Whole Finnish lingonberries, freeze dried and nothing else, 15 grams. The price comes from the partner shop, where you also buy it. Delivery area on this page.",
-    "fallbackTitleByLang": {
-      "en": "Poikain Parhaat freeze dried lingonberries 15 g",
-      "fi": "Pakastekuivattu puolukka 15 g: marjajauheet ja superfoodit",
-      "de": "Gefriergetrocknete Preiselbeeren: arktische Beerenpulver",
-      "ja": "Poikain Parhaat フリーズドライ リンゴンベリー 15 g｜北極圏のベリーパウダー",
-      "es": "Arándanos rojos liofilizados Poikain Parhaat 15 g",
-      "pt-BR": "Lingonberries liofilizadas Poikain Parhaat 15 g",
-      "zh-CN": "Poikain Parhaat 冻干越橘 15 g｜北极浆果粉",
-      "ko": "Poikain Parhaat 동결건조 링곤베리 15 g: 북극 베리 파우더",
-      "fr": "Airelles rouges lyophilisées Poikain Parhaat 15 g",
-      "it": "Mirtilli rossi liofilizzati Poikain Parhaat 15 g",
-      "nl": "Gevriesdroogde vossenbessen 15 g: arctische bessenpoeders",
-      "sv": "Poikain Parhaat frystorkade lingon 15 g: arktiska bärpulver"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "Whole Finnish lingonberries, freeze dried and nothing else, 15 grams. The price comes from the partner shop, where you also buy it. Delivery area on this page.",
-      "fi": "Kokonaisia suomalaisia puolukoita pakastekuivattuna, ei mitään muuta, 15 grammaa. Hinta tulee kumppanin kaupasta, josta tuote myös ostetaan. Toimitusalue näkyy.",
-      "de": "Ganze finnische Preiselbeeren, gefriergetrocknet und sonst nichts, 15 Gramm. Der Preis kommt aus dem Partnershop, dort kaufen Sie ein. Liefergebiet angegeben.",
-      "ja": "フィンランド産リンゴンベリーをまるごとフリーズドライしただけの15グラム。フリーズドライは色、歯ごたえ、ビタミンと食物繊維を保ち、袋はスーツケースの中で重さを感じません。乳糖不使用、グルテンフリー、ヴィーガン、砂糖と保存料無添加。価格は提携ショップから取得し、ご購入もそちらで。配送エリアはこのページに記載しています。",
-      "es": "Arándanos rojos finlandeses enteros, liofilizados y nada más, 15 gramos. El precio se consulta en la tienda asociada, donde también se hace la compra.",
-      "pt-BR": "Lingonberries finlandesas inteiras, liofilizadas e nada mais, 15 gramas. O preço vem da loja parceira, onde você também compra. Área de entrega nesta página.",
-      "zh-CN": "整颗的芬兰越橘，冻干，别无他物，15克。冻干保留了颜色、口感、维生素和膳食纤维，袋子在行李箱里没有分量。无乳糖、无麸质、纯素，不加糖也不加防腐剂。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "핀란드산 링곤베리를 통째로 동결건조한 것, 그 외에는 아무것도 없는 15그램. 동결건조는 색과 식감, 비타민과 식이섬유를 지키고, 봉지는 여행 가방에서 무게가 느껴지지 않습니다. 무유당, 글루텐 프리, 비건, 설탕과 보존료 무첨가. 가격은 구매가 이루어지는 제휴 상점에서 확인합니다.",
-      "fr": "Des airelles rouges finlandaises entières, lyophilisées et rien d'autre, 15 grammes. Le prix vient de la boutique partenaire, où se fait aussi votre achat.",
-      "it": "Mirtilli rossi finlandesi interi, liofilizzati e nient'altro, 15 grammi. Il prezzo è rilevato dal negozio partner, dove viene effettuato anche l'acquisto.",
-      "nl": "Hele Finse vossenbessen, gevriesdroogd en verder niets, 15 gram. Vriesdrogen bewaart kleur, beet, vitaminen en vezels, en het zakje weegt niets in een koffer.",
-      "sv": "Hela finska lingon, frystorkade och inget annat, 15 gram. Frystorkningen bevarar färg, tuggmotstånd, vitaminer och fibrer, och påsen väger inget i resväskan."
     }
   },
   {
@@ -7645,39 +6919,6 @@
       "it": "Una pallina di Natale in vetro fatta a mano della linea Moomin di Muurla, di 9 cm di diametro, con il motivo Pyjamat («pigiami»). Acquisto nel negozio partner.",
       "nl": "Een handgemaakte glazen kerstbal uit de Moomin-collectie van Muurla, 9 cm in doorsnee, met het motief Pyjama. De prijs is overgenomen van de partnerwinkel.",
       "sv": "En handgjord julgranskula i glas ur Muurlas Muminsortiment, 9 cm i diameter, med motivet Pyjamas. Priset kommer från partnerbutiken, där du också handlar."
-    }
-  },
-  {
-    "path": "/product/sk-muurla-moomin-baubles-snow",
-    "fallbackTitle": "Moomin baubles 5 cm, Snowstorm, 4 pcs: Finnish design gifts",
-    "fallbackDescription": "A pack of 4 Moomin Christmas baubles from Muurla, each 5 cm across, with the Snowstorm motif and satin ribbons for hanging. The delivery area is on this page.",
-    "fallbackTitleByLang": {
-      "en": "Moomin baubles 5 cm, Snowstorm, 4 pcs: Finnish design gifts",
-      "fi": "Muumi-joulupallot 5 cm, Lumipyry, 4 kpl: suomalainen design",
-      "de": "Muurla Mumin-Weihnachtskugeln 5 cm, Lumipyry, 4 Stück",
-      "ja": "Muurla ムーミンオーナメント Lumipyry 4個｜フィンランドデザイン",
-      "es": "Esferas navideñas Moomin Muurla 5 cm, Lumipyry, 4 uds.",
-      "pt-BR": "Bolas de Natal Moomin Muurla 5 cm, Lumipyry, 4 peças",
-      "zh-CN": "Muurla 姆明圣诞球 5 cm，Lumipyry，4 只｜芬兰设计",
-      "ko": "Muurla 무울라 무민 볼 5 cm, Lumipyry, 4개: 핀란드 디자인",
-      "fr": "Boules de Noël Moomin Muurla 5 cm, Lumipyry, 4 pièces",
-      "it": "Palline di Natale Moomin Muurla 5 cm, Lumipyry, set da 4",
-      "nl": "Moomin kerstballen 5 cm, Lumipyry, 4 stuks: Fins design",
-      "sv": "Mumin julgranskulor 5 cm, Lumipyry, 4 st: finsk design"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "A pack of 4 Moomin Christmas baubles from Muurla, each 5 cm across, with the Snowstorm motif and satin ribbons for hanging. The delivery area is on this page.",
-      "fi": "Pakkauksessa on 4 Muurlan Muumi-joulupalloa (5 cm) Lumipyry-aiheella, ja satiininauhat ripustusta varten kuuluvat mukaan. Hinta on luettu kumppanin kaupasta.",
-      "de": "Eine Packung mit 4 Mumin-Weihnachtskugeln von Muurla, jede 5 cm im Durchmesser, mit dem Schneesturm-Motiv Lumipyry und Satinbändern zum Aufhängen.",
-      "ja": "Muurla のムーミンのクリスマスオーナメント 4 個入りで、どれも直径 5 cm、絵柄は Lumipyry（吹雪）です。吊るすためのサテンリボンが付いています。Muurla の説明では、この場面は吹雪がやんだ直後で、吹きだまりは高く積もり、あたりは眠ったように静まり、雪のランタンが作られるのを待っています。",
-      "es": "Un paquete de 4 esferas navideñas Moomin de Muurla, de 5 cm de diámetro, con el motivo Lumipyry («tormenta de nieve») y cintas de raso para colgarlas.",
-      "pt-BR": "Embalagem com 4 bolas de Natal Moomin da Muurla, cada uma com 5 cm de diâmetro, com o motivo Lumipyry (nevasca) e fitas de cetim para pendurar.",
-      "zh-CN": "Muurla 的 4 只装姆明圣诞球，每只直径 5 cm，图案为 Lumipyry（暴风雪），附悬挂用的缎带。Muurla 把画面设定在暴风雪刚过的时刻，积雪很深，大地沉睡，雪灯笼正等着人去堆。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "지름 5 cm의 무울라 무민 크리스마스 볼 4개 세트로, Lumipyry(눈보라) 그림과 걸이용 새틴 리본이 들어 있습니다. 무울라는 이 그림을 눈보라가 막 지나간 뒤의 풍경이라고 설명합니다. 눈이 높이 쌓이고 자연은 잠들어 있으며, 이제 눈 랜턴을 쌓을 때입니다. 판매처는 제휴 상점.",
-      "fr": "Un lot de 4 boules de Noël Moomin de Muurla de 5 cm de diamètre, au motif Lumipyry (tempête de neige), avec rubans de satin pour les suspendre.",
-      "it": "Una confezione di 4 palline di Natale Moomin di Muurla da 5 cm, con il motivo Lumipyry («tormenta di neve») e nastri di raso per appenderle.",
-      "nl": "Een verpakking met 4 Moomin-kerstballen van Muurla, elk 5 cm in doorsnee, met het sneeuwstormmotief Lumipyry en satijnen linten om ze op te hangen.",
-      "sv": "En förpackning med 4 julgranskulor ur Muurlas Muminsortiment, 5 cm i diameter, med motivet Lumipyry (snöstorm) och satinband för upphängning."
     }
   },
   {
@@ -8176,39 +7417,6 @@
     }
   },
   {
-    "path": "/product/north-outdoor-polku-neck-tube",
-    "fallbackTitle": "North Outdoor Polku merino neck tube, almond",
-    "fallbackDescription": "A chunky neck tube in 100 per cent mulesing-free merino wool, knitted in a dense 1x1 rib. The price comes from the partner shop, where you also buy it.",
-    "fallbackTitleByLang": {
-      "en": "North Outdoor Polku merino neck tube, almond",
-      "fi": "North Outdoor Polku -merinotuubihuivi, manteli",
-      "de": "Polku Merino-Schlauchschal, Almond: Kleidung und Strick",
-      "ja": "ノースアウトドア Polku メリノネックチューブ アーモンド｜衣類とニット",
-      "es": "Cuello tubular de merino North Outdoor Polku, almendra",
-      "pt-BR": "Gola tubular de merino North Outdoor Polku, amêndoa",
-      "zh-CN": "North Outdoor Polku 美利奴围脖，杏仁色｜服装与针织",
-      "ko": "North Outdoor 노스아웃도어 Polku 메리노 넥게이터, 아몬드: 의류와 니트",
-      "fr": "Tour de cou en mérinos North Outdoor Polku, amande",
-      "it": "Scaldacollo in merino North Outdoor Polku, mandorla",
-      "nl": "Polku merinonekwarmer, Almond: kleding en breigoed",
-      "sv": "Polku tubhalsduk i merino, mandel: kläder och stickat"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "A chunky neck tube in 100 per cent mulesing-free merino wool, knitted in a dense 1x1 rib. The price comes from the partner shop, where you also buy it.",
-      "fi": "Muhkea tuubihuivi 100-prosenttisesta mulesing-vapaasta merinovillasta, neulottu tiheäksi 1x1-ribbineulokseksi. Myyjänä kumppanin kauppa. Toimitusalue kerrotaan.",
-      "de": "Ein dicker Schlauchschal aus 100 Prozent mulesingfreier Merinowolle, dicht im 1x1-Rippmuster gestrickt. Verkauf durch den Partnershop. Liefergebiet angegeben.",
-      "ja": "ミュールシングフリーのメリノウール 100 パーセントを、目の詰まった 1x1 のゴム編みにした厚手のネックチューブです。スカーフとして巻くことも、引き上げてフードにすることも、顔を覆うこともできる高さがあります。ワンサイズ、色はアーモンドです。価格は提携ショップから取得し、ご購入も同じショップで行います。",
-      "es": "Un cuello tubular grueso de 100 % lana merina libre de mulesing, tejido en un canalé 1x1 denso. El precio es el de la tienda asociada, donde se compra.",
-      "pt-BR": "Gola tubular grossa de 100 % lã merino livre de mulesing, em malha canelada 1x1 bem fechada. O preço é consultado na loja parceira. Área de entrega indicada.",
-      "zh-CN": "厚实的围脖，采用 100% 不使用剪皮法的美利奴羊毛，织成紧密的 1x1 罗纹。高度足够，可以当围巾、拉起来当兜帽，或用来遮住脸。均码，颜色为杏仁色。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "뮬싱 프리 메리노 울 100퍼센트를 촘촘한 1x1 립으로 짠 도톰한 넥게이터입니다. 길이가 넉넉해 머플러처럼 두르거나 후드처럼 끌어올리거나 얼굴을 가릴 수 있습니다. 원사이즈, 아몬드 색입니다. 가격은 제휴 상점 기준이며 구매도 그곳에서 이루어집니다. 배송 지역은 이 페이지에 있습니다.",
-      "fr": "Un tour de cou épais en laine mérinos 100 % sans mulesing, tricoté en côtes 1x1 serrées. Le prix vient de la boutique partenaire, où se fait aussi votre achat.",
-      "it": "Uno scaldacollo spesso in 100 % lana merino senza mulesing, lavorato a coste 1x1 fitte. Il prezzo proviene dal negozio partner, dove si effettua l'acquisto.",
-      "nl": "Een dikke nekwarmer van 100 procent mulesingvrije merinowol, gebreid in een dichte 1x1-rib. Gekocht bij de partnerwinkel. Het bezorggebied staat op deze pagina.",
-      "sv": "En grov tubhalsduk i 100 procent mulesingfri merinoull, stickad i tät 1x1-ribbstickning. Priset är hämtat från partnerbutiken och köpet görs i samma butik."
-    }
-  },
-  {
     "path": "/product/north-outdoor-hirsi-socks",
     "fallbackTitle": "North Outdoor Hirsi merino wool socks, almond",
     "fallbackDescription": "Light merino wool socks from North Outdoor's own knitting mill in Oulu, 80 per cent mulesing-free merino and 20 per cent polyamide for durability.",
@@ -8539,138 +7747,6 @@
     }
   },
   {
-    "path": "/product/sk-fazer-christmas-box",
-    "fallbackTitle": "Fazer Christmas box 2026: Finnish sweets and food gifts",
-    "fallbackDescription": "Fazer's Christmas box for 2026 with 6 packs of seasonal chocolate, sweets and gingerbread. The price comes from the partner shop, where you also buy it.",
-    "fallbackTitleByLang": {
-      "en": "Fazer Christmas box 2026: Finnish sweets and food gifts",
-      "fi": "Fazer-jouluboksi 2026: suomalaiset herkut",
-      "de": "Fazer Weihnachtsbox 2026: Süßes und kulinarische Geschenke",
-      "ja": "Fazer クリスマスボックス 2026｜お菓子と食の贈り物",
-      "es": "Caja navideña Fazer 2026: dulces y regalos gourmet",
-      "pt-BR": "Caixa de Natal Fazer 2026: doces e presentes gastronômicos",
-      "zh-CN": "Fazer 圣诞礼盒 2026｜甜食与美食礼品",
-      "ko": "Fazer 파제르 크리스마스 박스 2026: 과자와 식품 선물",
-      "fr": "Coffret de Noël Fazer 2026 : douceurs et gourmandises",
-      "it": "Confezione natalizia Fazer 2026: dolci e regali gastronomici",
-      "nl": "Fazer kerstbox 2026: lekkers en eetbare cadeaus",
-      "sv": "Fazer julbox 2026: sötsaker och matpresenter"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "Fazer's Christmas box for 2026 with 6 packs of seasonal chocolate, sweets and gingerbread. The price comes from the partner shop, where you also buy it.",
-      "fi": "Fazerin jouluboksi vuodelle 2026, jossa on 6 pakkausta jouluisia suklaita, makeisia ja piparkakkuja. Hinta tulee kumppanin kaupasta, josta tuote myös ostetaan.",
-      "de": "Die Weihnachtsbox 2026 von Fazer mit 6 Packungen saisonaler Schokolade, Süßigkeiten und Pfefferkuchen. Der Preis kommt aus dem Partnershop, dort kaufen Sie ein.",
-      "ja": "Fazer の 2026 年のクリスマスボックスで、季節のチョコレート、お菓子、ジンジャーブレッドの 6 パックが入っています。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
-      "es": "La caja navideña de Fazer para 2026 trae 6 paquetes de chocolates, golosinas y galletas de jengibre de temporada. El precio se consulta en la tienda asociada.",
-      "pt-BR": "A caixa de Natal da Fazer para 2026 traz 6 embalagens de chocolates, doces e biscoitos de gengibre da época. O preço vem da loja parceira, onde se compra.",
-      "zh-CN": "Fazer 2026 年的圣诞礼盒，内含 6 包应季巧克力、糖果和姜饼。盒里有 Karl Fazer 夹心巧克力、Karl Fazer 姜饼巧克力排、Remix Xmas + Choco、Dumle Winter Mix 太妃糖、Vihreät kuulat 梨味软糖，以及 Marianne 薄荷巧克力姜饼饼干。",
-      "ko": "파제르의 2026년 크리스마스 박스로, 시즌 초콜릿과 사탕, 진저브레드 6팩이 들어 있습니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역은 이 페이지에 표시되어 있습니다.",
-      "fr": "Le coffret de Noël 2026 de Fazer réunit 6 paquets de chocolats, de bonbons et de pains d’épices de saison. Le prix est relevé auprès de la boutique partenaire.",
-      "it": "La confezione natalizia Fazer per il 2026 contiene 6 confezioni di cioccolato, dolciumi e pan di zenzero di stagione. Il prezzo è rilevato dal negozio partner.",
-      "nl": "De kerstbox van Fazer voor 2026 met 6 verpakkingen seizoenschocolade, snoep en gemberkoekjes. De prijs komt van de partnerwinkel, waar u het ook koopt.",
-      "sv": "Fazers julbox för 2026 med 6 förpackningar choklad, godis och pepparkakor för säsongen. Priset är hämtat från partnerbutiken och köpet görs i samma butik."
-    }
-  },
-  {
-    "path": "/product/sk-karl-fazer-collection-chocolates",
-    "fallbackTitle": "Karl Fazer Collection chocolate box 160 g",
-    "fallbackDescription": "A small box of Karl Fazer Collection chocolates: 18 pieces in nine flavours, mixing Fazer favourites, newer fillings and classics that date back to 1908.",
-    "fallbackTitleByLang": {
-      "en": "Karl Fazer Collection chocolate box 160 g",
-      "fi": "Karl Fazer Collection -konvehtirasia: suomalaiset herkut",
-      "de": "Karl Fazer Collection Pralinenschachtel 160 g",
-      "ja": "Karl Fazer Collection ボンボンショコラ 詰め合わせ 160 g｜お菓子と食の贈り物",
-      "es": "Caja de bombones Karl Fazer Collection 160 g",
-      "pt-BR": "Caixa de bombons Karl Fazer Collection 160 g",
-      "zh-CN": "Karl Fazer Collection 夹心巧克力礼盒 160 g｜甜食与美食礼品",
-      "ko": "Karl Fazer Collection 초콜릿 박스 160 g: 과자와 식품 선물",
-      "fr": "Boîte de chocolats Karl Fazer Collection 160 g",
-      "it": "Scatola di cioccolatini Karl Fazer Collection 160 g",
-      "nl": "Karl Fazer Collection bonbondoos: lekkers en eetbare cadeaus",
-      "sv": "Karl Fazer Collection pralinask: sötsaker och matpresenter"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "A small box of Karl Fazer Collection chocolates: 18 pieces in nine flavours, mixing Fazer favourites, newer fillings and classics that date back to 1908.",
-      "fi": "Pieni rasia Karl Fazer Collection -konvehteja: 18 konvehtia, yhdeksän eri makua, joukossa Fazerin suosikkeja. Myyjänä kumppanin kauppa. Toimitusalue kerrotaan.",
-      "de": "Eine kleine Schachtel Pralinen der Karl Fazer Collection: 18 Stück in neun Sorten, eine Mischung aus Fazer-Lieblingen, neueren Füllungen und Klassikern.",
-      "ja": "Karl Fazer Collection のボンボンショコラの小箱です。9 種類の味が合わせて 18 個入っていて、Fazer の人気の味、新しいフィリング、1908 年から続く定番が揃っています。ダークチョコレートはカカオ分 47 パーセント以上、ミルクチョコレートは 30 パーセント以上です。",
-      "es": "Una cajita de bombones Karl Fazer Collection: 18 bombones de nueve sabores, entre favoritos de Fazer, rellenos más recientes y clásicos que se remontan a 1908.",
-      "pt-BR": "Uma caixinha de bombons Karl Fazer Collection: 18 bombons em nove sabores, entre favoritos da Fazer, recheios mais novos e clássicos que remontam a 1908.",
-      "zh-CN": "一小盒 Karl Fazer Collection 夹心巧克力：九种口味共 18 颗，有 Fazer 的人气口味、较新的夹心，也有可追溯到 1908 年的经典款。黑巧克力的可可含量至少 47%，牛奶巧克力至少 30%。盒子小巧，放得进行李箱，也装得进圣诞包裹。价格取自合作商店，购买同样在该商店完成。",
-      "ko": "Karl Fazer Collection 초콜릿이 든 작은 상자입니다. 아홉 가지 맛의 초콜릿 18개가 들어 있으며, 파제르의 인기 맛과 새로운 필링, 1908년부터 이어진 클래식이 섞여 있습니다. 다크 초콜릿은 코코아 함량이 47퍼센트 이상, 밀크 초콜릿은 30퍼센트 이상입니다.",
-      "fr": "Une petite boîte de chocolats Karl Fazer Collection : 18 pièces en neuf saveurs, entre grands favoris de Fazer. Vous achetez dans la boutique partenaire.",
-      "it": "Una piccola scatola di cioccolatini Karl Fazer Collection: 18 pezzi in nove gusti, tra i preferiti di Fazer. L'area di consegna è indicata in questa pagina.",
-      "nl": "Een klein doosje bonbons uit de Karl Fazer Collection: 18 stuks in negen smaken, een mix van Fazer-favorieten. De prijs is overgenomen van de partnerwinkel.",
-      "sv": "En liten ask praliner ur Karl Fazer Collection: 18 praliner i nio smaker, en blandning av Fazers favoriter. Priset hämtas från partnerbutiken, där köpet sker."
-    }
-  },
-  {
-    "path": "/product/sk-fazer-christmas-chocolates",
-    "fallbackTitle": "Fazer Joulusuklaa Christmas chocolates 295 g",
-    "fallbackDescription": "Fazer Joulusuklaa chocolates, 295 g, with a mild milk chocolate shell around a truffle filling with real gingerbread crumbs. The delivery area is on this page.",
-    "fallbackTitleByLang": {
-      "en": "Fazer Joulusuklaa Christmas chocolates 295 g",
-      "fi": "Fazer Joulusuklaa -suklaakonvehdit 295 g: suomalaiset herkut",
-      "de": "Fazer Joulusuklaa Weihnachtspralinen 295 g",
-      "ja": "Fazer Joulusuklaa ショコラ 295 g｜お菓子と食の贈り物",
-      "es": "Bombones navideños Fazer Joulusuklaa 295 g",
-      "pt-BR": "Bombons de Natal Fazer Joulusuklaa 295 g",
-      "zh-CN": "Fazer Joulusuklaa 圣诞巧克力 295 g｜甜食与美食礼品",
-      "ko": "Fazer 파제르 Joulusuklaa 초콜릿 295 g: 과자와 식품 선물",
-      "fr": "Chocolats de Noël Fazer Joulusuklaa 295 g",
-      "it": "Cioccolatini natalizi Fazer Joulusuklaa 295 g",
-      "nl": "Joulusuklaa kerstbonbons 295 g: lekkers en eetbare cadeaus",
-      "sv": "Joulusuklaa chokladpraliner 295 g: sötsaker och matpresenter"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "Fazer Joulusuklaa chocolates, 295 g, with a mild milk chocolate shell around a truffle filling with real gingerbread crumbs. The delivery area is on this page.",
-      "fi": "Fazer Joulusuklaa -konvehdeissa (295 g) on lempeä maitosuklaakuori, jonka sisällä on tryffelitäyte ja aitoa piparimurua. Hinta on luettu kumppanin kaupasta.",
-      "de": "Fazer Joulusuklaa Pralinen, 295 g, mit einer milden Milchschokoladenhülle um eine Trüffelfüllung mit echten Pfefferkuchenkrümeln. Verkauf durch den Partnershop.",
-      "ja": "Fazer Joulusuklaa は 295 g 入りのクリスマスチョコレートです。まろやかなミルクチョコレートの殻の中に、本物のジンジャーブレッドのかけらを混ぜたトリュフが入っています。Fazer は、たとえば北欧のスパイス入りホットドリンク、グロギと一緒に、クリスマスの集まりで楽しむことを勧めています。",
-      "es": "Bombones Fazer Joulusuklaa de 295 g, con una suave cobertura de chocolate con leche y un relleno de trufa con migas de galleta de jengibre de verdad.",
-      "pt-BR": "Bombons Fazer Joulusuklaa, 295 g, com cobertura de chocolate ao leite suave e recheio de trufa com farelo de biscoito de gengibre de verdade.",
-      "zh-CN": "Fazer Joulusuklaa 夹心巧克力 295 g，柔和的牛奶巧克力外壳里是松露夹心，拌有真正的姜饼碎。Fazer 推荐在圣诞聚会时享用，比如搭配北欧的香料热饮 glögi。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "파제르 Joulusuklaa 초콜릿 295 g으로, 부드러운 밀크 초콜릿 껍질 안에 진짜 진저브레드 가루가 든 트러플 필링이 있습니다. 파제르는 크리스마스 모임에서, 예를 들어 북유럽의 따뜻한 향신료 음료인 글뢰그와 함께 즐기기를 권합니다. 배송 지역은 이 페이지에 표시되어 있습니다.",
-      "fr": "Chocolats Fazer Joulusuklaa de 295 g, avec une coque de chocolat au lait doux autour d’un fourrage truffe aux vraies miettes de pain d’épices.",
-      "it": "Cioccolatini Fazer Joulusuklaa da 295 g, con un delicato guscio di cioccolato al latte e un ripieno al tartufo con vere briciole di pan di zenzero.",
-      "nl": "Fazer Joulusuklaa-bonbons, 295 g, met een milde melkchocoladeschil rond een truffelvulling met echte kruimels gemberkoek. Het bezorggebied staat op deze pagina.",
-      "sv": "Fazer Joulusuklaa-praliner, 295 g, med ett milt skal av mjölkchoklad runt en tryffelfyllning med äkta pepparkakssmulor. Leveransområdet står på den här sidan."
-    }
-  },
-  {
-    "path": "/product/sk-karl-fazer-gingerbread-bar",
-    "fallbackTitle": "Karl Fazer Winter Edition gingerbread chocolate bar 200 g",
-    "fallbackDescription": "A 200 g Karl Fazer Winter Edition bar that combines soft milk chocolate with crisp gingerbread. The price comes from the partner shop, where you also buy it.",
-    "fallbackTitleByLang": {
-      "en": "Karl Fazer Winter Edition gingerbread chocolate bar 200 g",
-      "fi": "Karl Fazer Winter Edition -piparkakkusuklaalevy 200 g",
-      "de": "Karl Fazer Winter Edition Pfefferkuchenschokolade 200 g",
-      "ja": "Karl Fazer Winter Edition 板チョコ｜お菓子と食の贈り物",
-      "es": "Karl Fazer Winter Edition con galleta de jengibre 200 g",
-      "pt-BR": "Karl Fazer Winter Edition com biscoito de gengibre 200 g",
-      "zh-CN": "Karl Fazer Winter Edition 巧克力排｜甜食与美食礼品",
-      "ko": "Fazer 칼 파제르 진저브레드 초콜릿 Winter Edition: 과자와 식품 선물",
-      "fr": "Tablette Karl Fazer Winter Edition au pain d’épices 200 g",
-      "it": "Tavoletta Karl Fazer Winter Edition al pan di zenzero 200 g",
-      "nl": "Karl Fazer Winter Edition reep met gemberkoek 200 g",
-      "sv": "Karl Fazer Winter Edition chokladkaka med pepparkaka 200 g"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "A 200 g Karl Fazer Winter Edition bar that combines soft milk chocolate with crisp gingerbread. The price comes from the partner shop, where you also buy it.",
-      "fi": "Karl Fazer Winter Edition -suklaalevy (200 g) yhdistää pehmeän maitosuklaan ja rapean piparkakun. Hinta on luettu kumppanin kaupasta, ja osto tapahtuu siellä.",
-      "de": "Eine 200-g-Tafel Karl Fazer Winter Edition, die zarte Milchschokolade mit knusprigem Pfefferkuchen verbindet. Preis vom Partnershop, dort erfolgt der Kauf.",
-      "ja": "Karl Fazer Winter Edition は、やわらかなミルクチョコレートとサクサクのジンジャーブレッドの 200 g の板チョコです。Fazer は 1922 年から Karl Fazer のミルクチョコレートを作っており、このジンジャーブレッドの板チョコはそのクリスマス版です。ご購入は提携ショップにて。",
-      "es": "Una barra Karl Fazer Winter Edition de 200 g que combina chocolate con leche suave y galleta de jengibre crujiente. El precio se consulta en la tienda asociada.",
-      "pt-BR": "Barra de 200 g Karl Fazer Winter Edition que combina chocolate ao leite macio com biscoito de gengibre crocante. O preço vem da loja parceira, onde se compra.",
-      "zh-CN": "Karl Fazer Winter Edition 巧克力排 200 g，柔滑的牛奶巧克力配上酥脆的姜饼。Fazer 自 1922 年起生产 Karl Fazer 牛奶巧克力，这款姜饼巧克力排是它的圣诞版。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "부드러운 밀크 초콜릿과 바삭한 진저브레드를 합친 칼 파제르 Winter Edition 200 g 바입니다. 파제르는 1922년부터 칼 파제르 밀크 초콜릿을 만들어 왔고, 이 진저브레드 바는 그 크리스마스 에디션입니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다.",
-      "fr": "Une tablette Karl Fazer Winter Edition de 200 g qui associe un chocolat au lait onctueux à du pain d’épices croustillant. Achat dans la boutique partenaire.",
-      "it": "Una tavoletta Karl Fazer Winter Edition da 200 g che unisce un morbido cioccolato al latte a un croccante pan di zenzero. Area di consegna in questa pagina.",
-      "nl": "Een reep Karl Fazer Winter Edition van 200 g die zachte melkchocolade combineert met knapperige gemberkoek. De prijs komt van de partnerwinkel, waar u bestelt.",
-      "sv": "En Karl Fazer Winter Edition-kaka på 200 g som förenar mjuk mjölkchoklad med knaprig pepparkaka. Priset kommer från partnerbutiken, där du också handlar."
-    }
-  },
-  {
     "path": "/product/sk-fazer-glogg-balls",
     "fallbackTitle": "Glögikuulat jelly sweets: Finnish sweets and food gifts",
     "fallbackDescription": "A 260 g box of Fazer Glögikuulat, soft and sweet jelly balls named after glögi, the Nordic mulled drink. Bought in the partner shop. Delivery area on this page.",
@@ -8737,39 +7813,6 @@
     }
   },
   {
-    "path": "/product/sk-halva-vanhat-autot-advent-calendar",
-    "fallbackTitle": "Vanhat Autot advent calendar: Finnish sweets and food gifts",
-    "fallbackDescription": "An advent calendar from the Finnish confectioner Halva, with 200 g of salmiakki and fruit sweets behind its doors, themed on its Vanhat Autot (Old Cars) sweets.",
-    "fallbackTitleByLang": {
-      "en": "Vanhat Autot advent calendar: Finnish sweets and food gifts",
-      "fi": "Halva Vanhat Autot -joulukalenteri 200 g: suomalaiset herkut",
-      "de": "Halva Vanhat Autot Adventskalender 200 g",
-      "ja": "Halva Vanhat Autot アドベントカレンダー 200 g｜お菓子と食の贈り物",
-      "es": "Calendario de Adviento Vanhat Autot Halva 200 g",
-      "pt-BR": "Calendário do Advento Halva Vanhat Autot 200 g",
-      "zh-CN": "Halva Vanhat Autot 圣诞倒数日历 200 g｜甜食与美食礼品",
-      "ko": "Halva 할바 Vanhat Autot 어드벤트 캘린더 200 g: 과자와 식품 선물",
-      "fr": "Calendrier de l’Avent Vanhat Autot Halva 200 g",
-      "it": "Calendario dell’Avvento Vanhat Autot Halva 200 g",
-      "nl": "Vanhat Autot adventskalender: lekkers en eetbare cadeaus",
-      "sv": "Vanhat Autot adventskalender: sötsaker och matpresenter"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "An advent calendar from the Finnish confectioner Halva, with 200 g of salmiakki and fruit sweets behind its doors, themed on its Vanhat Autot (Old Cars) sweets.",
-      "fi": "Suomalaisen Halvan joulukalenteri, jonka luukkujen takana on 200 g salmiakki- ja hedelmämakeisia Vanhat Autot -teemalla. Hinta on luettu kumppanin kaupasta.",
-      "de": "Ein Adventskalender des finnischen Süßwarenherstellers Halva im Stil seiner Süßigkeiten Vanhat Autot (Alte Autos). Preis vom Partnershop, dort erfolgt der Kauf.",
-      "ja": "フィンランドの菓子メーカー Halva のアドベントカレンダーで、扉の奥にサルミアッキとフルーツキャンディーが合わせて 200 g 入っています。テーマは同社の Vanhat Autot（「古い車」の意味）キャンディーです。価格は提携ショップのもので、ご購入もそちらで行います。配送エリアはこのページに記載しています。",
-      "es": "Un calendario de Adviento del fabricante finlandés de golosinas Halva, con 200 g de golosinas de salmiakki y de fruta tras sus ventanitas.",
-      "pt-BR": "Calendário do Advento da fabricante finlandesa de doces Halva, com 200 g de balas de salmiakki e de frutas atrás das portinhas. Área de entrega nesta página.",
-      "zh-CN": "芬兰糖果商 Halva 推出的圣诞倒数日历，小门后面共有 200 g 咸甘草糖和水果糖，以 Halva 的 Vanhat Autot（意为“老爷车”）糖果为主题。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "핀란드 제과 회사 할바의 어드벤트 캘린더로, 문 뒤에 살미아키와 과일 캔디가 모두 200 g 들어 있습니다. 할바의 Vanhat Autot(올드카) 캔디를 테마로 했습니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역은 이 페이지에 표시되어 있습니다.",
-      "fr": "Un calendrier de l’Avent du confiseur finlandais Halva, avec 200 g de bonbons au salmiakki et aux fruits derrière ses cases. Achat dans la boutique partenaire.",
-      "it": "Un calendario dell’Avvento della ditta dolciaria finlandese Halva, con 200 g di caramelle al salmiakki e alla frutta dietro le finestrelle. Venduto dal partner.",
-      "nl": "Een adventskalender van de Finse snoepfabrikant Halva, met 200 g salmiak- en fruitsnoepjes achter de deurtjes. De prijs is overgenomen van de partnerwinkel.",
-      "sv": "En adventskalender från den finska godistillverkaren Halva, med 200 g salmiak- och fruktgodis bakom luckorna och Halvas Vanhat Autot (Gamla bilar) som tema."
-    }
-  },
-  {
     "path": "/product/kuivalihakundi-jerky-box",
     "fallbackTitle": "Kuivalihakundi Lihalaatikko jerky box, 8 bags",
     "fallbackDescription": "Kuivalihakundi's whole regular range in one box: five beef jerkies, two chicken and one pork, eight resealable bags in all. The delivery area is on this page.",
@@ -8803,105 +7846,6 @@
     }
   },
   {
-    "path": "/product/sk-nordqvist-tea-calendar",
-    "fallbackTitle": "Nordqvist tea Christmas calendar, 27 bags",
-    "fallbackDescription": "A cube-shaped tea Christmas calendar from Nordqvist with 25 doors and 27 tea bags, since the last door holds three. The price is read from the partner shop.",
-    "fallbackTitleByLang": {
-      "en": "Nordqvist tea Christmas calendar, 27 bags",
-      "fi": "Nordqvist teejoulukalenteri, 27 pussia: suomalaiset herkut",
-      "de": "Nordqvist Tee-Adventskalender, 27 Beutel",
-      "ja": "ノルドクヴィスト ティーアドベントカレンダー 27袋｜お菓子と食の贈り物",
-      "es": "Calendario de Adviento de té Nordqvist, 27 bolsitas",
-      "pt-BR": "Calendário de Natal de chás Nordqvist, 27 sachês",
-      "zh-CN": "Nordqvist 茶包圣诞倒数日历，27 包｜甜食与美食礼品",
-      "ko": "Nordqvist 노르드크비스트 티 어드벤트 캘린더, 27 티백: 과자와 식품 선물",
-      "fr": "Calendrier de l’Avent de thé Nordqvist, 27 sachets",
-      "it": "Calendario dell'Avvento di tè Nordqvist, 27 bustine",
-      "nl": "Nordqvist thee-adventskalender, 27 theezakjes",
-      "sv": "Nordqvist adventskalender med te, 27 tepåsar"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "A cube-shaped tea Christmas calendar from Nordqvist with 25 doors and 27 tea bags, since the last door holds three. The price is read from the partner shop.",
-      "fi": "Kuution muotoinen Nordqvistin teejoulukalenteri, jossa on 25 luukkua ja 27 teepussia, sillä viimeisessä luukussa on kolme. Hinta on luettu kumppanin kaupasta.",
-      "de": "Ein würfelförmiger Tee-Adventskalender von Nordqvist mit 25 Türchen und 27 Teebeuteln, denn hinter dem letzten Türchen stecken drei. Sie kaufen im Partnershop.",
-      "ja": "ノルドクヴィストの立方体のティーアドベントカレンダーで、扉は 25、最後の扉に三袋入っているため、ティーバッグは全部で 27 袋です。紅茶、緑茶、ルイボスティー、ハイビスカスのブレンドがそろい、ジンジャーブレッド、グロギ、シナモンといったクリスマスらしい味も入っています。価格は提携ショップから取得し、ご購入もそちらで。",
-      "es": "Un calendario de Adviento de té de Nordqvist con forma de cubo, 25 ventanitas y 27 bolsitas de té, ya que la última contiene tres. Venta en la tienda asociada.",
-      "pt-BR": "Calendário de Natal de chás da Nordqvist em formato de cubo, com 25 portas e 27 sachês, porque a última porta guarda três. A compra é feita na loja parceira.",
-      "zh-CN": "Nordqvist 的立方体茶包圣诞倒数日历，有 25 扇小门、27 个茶包，因为最后一扇门里有三包。茶包包括红茶、绿茶、路易波士茶和洛神花混合茶，其中还有姜饼、热红酒和肉桂等圣诞风味。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "노르드크비스트의 정육면체 모양 티 캘린더로, 문 25개에 티백 27개가 들어 있으며 마지막 문에는 세 개가 들어 있습니다. 티백은 홍차, 녹차, 루이보스, 히비스커스 블렌드이고, 진저브레드, 글뢰그, 시나몬 같은 크리스마스 맛도 있습니다. 배송 지역은 이 페이지에 표시되어 있습니다.",
-      "fr": "Un calendrier de l’Avent de thé Nordqvist en forme de cube, avec 25 cases et 27 sachets de thé, car la dernière case en contient trois. Vendu par le partenaire.",
-      "it": "Un calendario dell'Avvento di tè di Nordqvist a forma di cubo, con 25 finestrelle e 27 bustine di tè, perché l'ultima finestrella ne contiene tre.",
-      "nl": "Een kubusvormige thee-adventskalender van Nordqvist met 25 deurtjes en 27 theezakjes, want achter het laatste deurtje zitten er drie. Bezorggebied is vermeld.",
-      "sv": "En kubformad adventskalender med te från Nordqvist, med 25 luckor och 27 tepåsar, eftersom den sista luckan rymmer tre. Leveransområdet står på den här sidan."
-    }
-  },
-  {
-    "path": "/product/sk-nordqvist-moomin-tea-calendar",
-    "fallbackTitle": "Nordqvist Moomin tea Christmas calendar, 24 bags, lilac",
-    "fallbackDescription": "A lilac Moomin tea Christmas calendar from Nordqvist with 24 pyramid tea bags in 12 flavours, two of each. Sold by the partner shop. Delivery area on this page.",
-    "fallbackTitleByLang": {
-      "en": "Nordqvist Moomin tea Christmas calendar, 24 bags, lilac",
-      "fi": "Nordqvist Muumi-teejoulukalenteri, 24 pussia, liila",
-      "de": "Nordqvist Mumin-Tee-Adventskalender, 24 Beutel, flieder",
-      "ja": "ノルドクヴィスト ムーミン ティーアドベントカレンダー｜お菓子と食の贈り物",
-      "es": "Calendario de té Moomin Nordqvist, 24 bolsitas, lila",
-      "pt-BR": "Calendário de chás Moomin Nordqvist, 24 sachês, lilás",
-      "zh-CN": "Nordqvist 姆明茶包圣诞倒数日历，24 包，淡紫色｜甜食与美食礼品",
-      "ko": "Nordqvist 노르드크비스트 무민 티 캘린더, 24 티백, 라일락: 과자와 식품 선물",
-      "fr": "Calendrier de thé Moomin Nordqvist, 24 sachets, lilas",
-      "it": "Calendario di tè Moomin Nordqvist, 24 bustine, lilla",
-      "nl": "Nordqvist Moomin thee-adventskalender, 24 zakjes, lila",
-      "sv": "Nordqvist Mumin adventskalender med te, 24 påsar, lila"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "A lilac Moomin tea Christmas calendar from Nordqvist with 24 pyramid tea bags in 12 flavours, two of each. Sold by the partner shop. Delivery area on this page.",
-      "fi": "Liila Muumi-teejoulukalenteri Nordqvistilta, 24 pyramiditeepussia ja 12 makua, kutakin kaksi. Hinta on luettu kumppanin kaupasta, ja osto tapahtuu siellä.",
-      "de": "Ein fliederfarbener Mumin-Tee-Adventskalender von Nordqvist mit 24 Pyramidenteebeuteln in 12 Sorten, je zwei von jeder. Das Liefergebiet steht auf dieser Seite.",
-      "ja": "ノルドクヴィストのライラック色のムーミン ティーアドベントカレンダーで、12 種類のピラミッド型ティーバッグが二袋ずつ、計 24 袋入っています。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
-      "es": "Un calendario de Adviento de té Moomin de Nordqvist en color lila, con 24 bolsitas piramidales de 12 sabores, dos de cada uno. Se compra en la tienda asociada.",
-      "pt-BR": "Calendário de Natal de chás Moomin da Nordqvist, na cor lilás, com 24 sachês em pirâmide em 12 sabores, dois de cada. O preço é consultado na loja parceira.",
-      "zh-CN": "Nordqvist 的淡紫色姆明茶包圣诞倒数日历，内有 24 个金字塔茶包，共 12 种口味，每种两包。红茶和绿茶之外还有不含咖啡因的路易波士茶，每种口味都有自己的名字，从 Olet Ihana（你真可爱）到 Muumimamman Voimajuoma（姆明妈妈的能量饮）。价格取自合作商店，购买同样在该商店完成。",
-      "ko": "노르드크비스트의 라일락색 무민 티 캘린더로, 12가지 맛 피라미드 티백이 두 개씩 모두 24개 들어 있습니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역은 이 페이지에 표시되어 있습니다.",
-      "fr": "Un calendrier de l’Avent de thé Moomin lilas de Nordqvist, avec 24 sachets pyramide en 12 saveurs, deux de chaque. Vous achetez dans la boutique partenaire.",
-      "it": "Un calendario dell'Avvento di tè Moomin di Nordqvist color lilla, con 24 bustine a piramide in 12 gusti, due per ciascuno. Area di consegna in questa pagina.",
-      "nl": "Een lila Moomin-thee-adventskalender van Nordqvist met 24 piramidetheezakjes in 12 smaken, twee van elk. De prijs komt van de partnerwinkel, waar u bestelt.",
-      "sv": "En lila adventskalender med te och Muminmotiv från Nordqvist, med 24 pyramidtepåsar i 12 smaker, två av varje. Säljs av partnerbutiken. Leveransområdet anges."
-    }
-  },
-  {
-    "path": "/product/sk-nordic-glogg-concentrate",
-    "fallbackTitle": "Nordic glögi concentrate: Finnish sweets and food gifts",
-    "fallbackDescription": "An alcohol-free (0 %) glögi concentrate made by hand from Finnish blackcurrant and redcurrant juice and real spices, with a mixing ratio of 1+3.",
-    "fallbackTitleByLang": {
-      "en": "Nordic glögi concentrate: Finnish sweets and food gifts",
-      "fi": "Nordic -glögitiiviste 0,5 l: suomalaiset herkut",
-      "de": "Nordic Glögg Konzentrat: Süßes und kulinarische Geschenke",
-      "ja": "Poikain Parhaat Nordic グロギ濃縮液｜お菓子と食の贈り物",
-      "es": "Concentrado de glögg Poikain Parhaat Nordic 0,5 l",
-      "pt-BR": "Concentrado de glögg Nordic Poikain Parhaat 0,5 l",
-      "zh-CN": "Poikain Parhaat Nordic 香料热饮浓缩液｜甜食与美食礼品",
-      "ko": "Poikain Parhaat 글뢰그 원액 0.5 l: 과자와 식품 선물",
-      "fr": "Concentré de glögi Poikain Parhaat Nordic 0,5 l",
-      "it": "Concentrato di glögg Poikain Parhaat Nordic 0,5 l",
-      "nl": "Nordic glögg-concentraat 0,5 l: lekkers en eetbare cadeaus",
-      "sv": "Nordic glöggkoncentrat 0,5 l: sötsaker och matpresenter"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "An alcohol-free (0 %) glögi concentrate made by hand from Finnish blackcurrant and redcurrant juice and real spices, with a mixing ratio of 1+3.",
-      "fi": "Alkoholiton (0 %) glögitiiviste, valmistettu käsityönä suomalaisista musta- ja punaherukkatäysmehuista ja aidoista mausteista, sekoitussuhde 1+3.",
-      "de": "Ein alkoholfreies (0 %) Glögg-Konzentrat, von Hand gemacht aus finnischem Saft von schwarzen und roten Johannisbeeren und echten Gewürzen. Kauf im Partnershop.",
-      "ja": "フィンランド産のカシスと赤スグリの果汁、本物のスパイスで手作りした、ノンアルコール（0 %）のグロギ濃縮液で、1+3 の割合で割ります。Poikain Parhaat は、ベリーをたっぷり使い、温かみのあるスパイスを効かせた、伝統的な味わいのグロギだと説明しています。価格は提携ショップから取得し、ご購入もそちらで。",
-      "es": "Un concentrado de glögg sin alcohol (0 %) hecho a mano con jugo de grosella negra y roja de Finlandia y especias auténticas, para mezclar 1+3.",
-      "pt-BR": "Concentrado de glögg sem álcool (0 %), feito à mão com suco de groselha-preta e groselha-vermelha finlandesas e especiarias de verdade. Venda na loja parceira.",
-      "zh-CN": "无酒精（0 %）的北欧香料热饮 glögi 浓缩液，用芬兰黑加仑和红加仑原汁以及真正的香料手工制成，按 1+3 调配。Poikain Parhaat 形容它浆果味浓郁、香料温暖，是传统口味的 glögi。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "핀란드산 블랙커런트와 레드커런트 주스, 진짜 향신료로 손수 만든 무알코올(0%) Nordic 글뢰그 원액입니다. 1+3으로 희석하며, Poikain Parhaat는 베리 맛이 풍부하고 따뜻한 향신료 향이 나는 전통적인 맛의 글뢰그라고 소개합니다. 표시된 가격은 제휴 상점에서 확인합니다.",
-      "fr": "Un concentré de glögi sans alcool (0 %), fait main avec du jus de cassis et de groseille finlandais et de vraies épices, à diluer 1+3. Vendu par le partenaire.",
-      "it": "Un concentrato di glögg analcolico (0 %) fatto a mano con succo di ribes nero e rosso finlandese e spezie vere, da diluire 1+3. Si acquista nel negozio partner.",
-      "nl": "Een alcoholvrij (0 %) glöggconcentraat, met de hand gemaakt van Fins sap van zwarte en rode bessen en echte specerijen. U mengt het in de verhouding 1+3.",
-      "sv": "Ett alkoholfritt (0 %) glöggkoncentrat gjort för hand av finsk svart- och rödvinbärssaft och äkta kryddor, som blandas 1+3. Du köper varan i partnerbutiken."
-    }
-  },
-  {
     "path": "/product/rj-christmas-coffee",
     "fallbackTitle": "Christmas coffee 200 g: Finnish sweets and food gifts",
     "fallbackDescription": "Gran Palomar Christmas coffee from Cafetoria Roastery, an organic, fair trade coffee flavoured with organic cinnamon and cardamom. It comes in a 200 g pack.",
@@ -8932,39 +7876,6 @@
       "it": "Il caffè natalizio Gran Palomar di Cafetoria Roastery è un caffè biologico equo e solidale, aromatizzato con cannella e cardamomo biologici.",
       "nl": "Gran Palomar-kerstkoffie van Cafetoria Roastery, een biologische fairtradekoffie, gekruid met biologische kaneel en kardemom. U koopt het bij de partnerwinkel.",
       "sv": "Gran Palomar julkaffe från Cafetoria Roastery, ett ekologiskt och rättvisemärkt kaffe kryddat med ekologisk kanel och kardemumma. Köpet görs i partnerbutiken."
-    }
-  },
-  {
-    "path": "/product/sk-emendo-santa-sauna-scent",
-    "fallbackTitle": "Official Santa Claus sauna scent 500 ml: Finnish handicrafts",
-    "fallbackDescription": "The official Santa Claus sauna scent from Emendo, 500 ml, made with genuine 100 per cent essential oils and no synthetic fragrance. Bought in the partner shop.",
-    "fallbackTitleByLang": {
-      "en": "Official Santa Claus sauna scent 500 ml: Finnish handicrafts",
-      "fi": "Joulupukin virallinen löylytuoksu: suomalaiset käsityöt",
-      "de": "Offizieller Weihnachtsmann-Saunaduft: finnisches Handwerk",
-      "ja": "Emendo サンタクロース公式サウナアロマ 500 ml｜フィンランドの手仕事",
-      "es": "Aroma de sauna oficial de Papá Noel Emendo 500 ml",
-      "pt-BR": "Aroma de sauna oficial do Papai Noel Emendo 500 ml",
-      "zh-CN": "Emendo 圣诞老人官方桑拿香氛 500 ml｜芬兰手工艺",
-      "ko": "Emendo 산타클로스 공식 사우나 향 500 ml: 핀란드 수공예",
-      "fr": "Parfum de sauna officiel du Père Noël Emendo 500 ml",
-      "it": "Profumo da sauna ufficiale di Babbo Natale Emendo 500 ml",
-      "nl": "Emendo officiële Kerstman-saunageur 500 ml: Fins ambacht",
-      "sv": "Jultomtens officiella bastudoft 500 ml: finskt hantverk"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "The official Santa Claus sauna scent from Emendo, 500 ml, made with genuine 100 per cent essential oils and no synthetic fragrance. Bought in the partner shop.",
-      "fi": "Emendon Joulupukin virallinen löylytuoksu (500 ml) on tehty aidoista 100-prosenttisista eteerisistä öljyistä, eikä siinä ole synteettisiä hajusteita.",
-      "de": "Der offizielle Saunaduft des Weihnachtsmanns von Emendo, 500 ml mit 100 % echten ätherischen Ölen und ohne synthetische Duftstoffe. Sie kaufen im Partnershop.",
-      "ja": "Emendo のサンタクロース公式サウナアロマ 500 ml で、本物の 100 パーセントのエッセンシャルオイルを含み、合成香料は使っていません。約 3 l の水を入れたバケツに約 ½ dl を混ぜ、ふつうのサウナ用の水と同じように使います。価格は提携ショップから取得し、ご購入も同じショップで行います。",
-      "es": "Aroma de sauna oficial de Papá Noel de Emendo, 500 ml, con 100 % de aceites esenciales auténticos y sin fragancias sintéticas. Se compra en la tienda asociada.",
-      "pt-BR": "O aroma de sauna oficial do Papai Noel, da Emendo, traz 500 ml com 100 % de óleos essenciais genuínos e nenhuma fragrância sintética. Comprado na loja parceira.",
-      "zh-CN": "Emendo 的圣诞老人官方桑拿香氛，500 ml，含真正的 100% 精油，不含合成香精。在一桶约 3 l 的水中加入约 ½ dl，和平时泼在桑拿石上的水一样使用。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "Emendo의 산타클로스 공식 사우나 향으로, 500 ml에 100퍼센트 순수 에센셜 오일이 들어 있고 합성 향료는 없습니다. 물 약 3 l가 든 양동이에 약 ½ dl를 섞어 보통 사우나 물처럼 쓰세요. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다.",
-      "fr": "Le parfum de sauna officiel du Père Noël d’Emendo, 500 ml contenant 100 % d’huiles essentielles authentiques et aucune fragrance de synthèse.",
-      "it": "Il profumo da sauna ufficiale di Babbo Natale di Emendo, 500 ml con oli essenziali autentici al 100 % e senza fragranze sintetiche. Area di consegna indicata.",
-      "nl": "De officiële saunageur van de Kerstman van Emendo, 500 ml met 100 procent echte etherische oliën en zonder synthetische geurstoffen. Bezorggebied is vermeld.",
-      "sv": "Jultomtens officiella bastudoft från Emendo, 500 ml med 100 procent äkta eteriska oljor och utan syntetiska doftämnen. Leveransområdet står på den här sidan."
     }
   },
   {
@@ -9460,39 +8371,6 @@
       "it": "Pantaloni da sci impermeabili da uomo di Halti in DrymaxX® elasticizzato in 4 direzioni, con tutte le cuciture nastrate e bretelle staccabili.",
       "nl": "Een waterdichte skibroek voor heren van Halti in DrymaxX®-stof die in 4 richtingen rekt, met alle naden getapet en afneembare bretels. Bezorggebied is vermeld.",
       "sv": "Vattentäta skidbyxor för herr från Halti i DrymaxX® med 4-vägsstretch, helt tejpade sömmar och avtagbara hängslen. Leveransområdet står på den här sidan."
-    }
-  },
-  {
-    "path": "/product/halti-kevo-2-winter-boots-men",
-    "fallbackTitle": "Kevo 2 DX men's winter boots: Finnish clothing and knitwear",
-    "fallbackDescription": "Laced men's winter boots from Halti with a waterproof, breathable DrymaxX® membrane sock and a warm textile lining. The price is read from the partner shop.",
-    "fallbackTitleByLang": {
-      "en": "Kevo 2 DX men's winter boots: Finnish clothing and knitwear",
-      "fi": "Halti Kevo 2 DX -miesten talvikenkä",
-      "de": "Halti Kevo 2 DX Winterschuhe, Herren: Kleidung und Strick",
-      "ja": "Halti Kevo 2 DX スノーブーツ メンズ｜衣類とニット",
-      "es": "Botas de invierno Halti Kevo 2 DX, hombre: ropa y punto",
-      "pt-BR": "Bota de inverno Halti Kevo 2 DX, masculina: roupas e tricô",
-      "zh-CN": "Halti Kevo 2 DX 男款冬靴｜服装与针织",
-      "ko": "Halti 할티 Kevo 2 DX 남성 윈터 부츠: 의류와 니트",
-      "fr": "Chaussures d’hiver Halti Kevo 2 DX, homme",
-      "it": "Scarponcini invernali Halti Kevo 2 DX, uomo",
-      "nl": "Halti Kevo 2 DX winterschoenen, heren: kleding en breigoed",
-      "sv": "Halti Kevo 2 DX vinterkängor, herr: kläder och stickat"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "Laced men's winter boots from Halti with a waterproof, breathable DrymaxX® membrane sock and a warm textile lining. The price is read from the partner shop.",
-      "fi": "Haltin nauhalliset miesten talvikengät, joissa on vedenpitävä ja hengittävä DrymaxX®-kalvo sukkarakenteena sekä lämmin tekstiilivuori. Myyjänä kumppanin kauppa.",
-      "de": "Schnür-Winterschuhe für Herren von Halti mit wasserdichter, atmungsaktiver DrymaxX®-Membransocke und warmem Textilfutter. Der Preis stammt aus dem Partnershop.",
-      "ja": "防水透湿の DrymaxX® メンブレンによるソックス構造と、暖かいテキスタイル裏地を備えた Halti のメンズ冬用レースアップブーツです。アッパーは水性 PU を使ったお手入れしやすい合成皮革で、軽くクッション性のある Phylon ミッドソールと、グリップのよいラバーアウトソールを組み合わせています。",
-      "es": "Botas de invierno con cordones de Halti para hombre, con botín interior de membrana DrymaxX®, impermeable y transpirable, y un forro textil cálido.",
-      "pt-BR": "Bota de inverno masculina de cadarço da Halti, com meia de membrana DrymaxX® impermeável e respirável e forro têxtil quente. A compra é feita na loja parceira.",
-      "zh-CN": "Halti 的男款系带冬靴，采用防水透气的 DrymaxX® 膜袜套结构和保暖织物内衬。鞋面为易清洁的水性 PU 合成革，搭配轻盈缓震的 Phylon 中底和抓地力好的橡胶大底。Halti 为冬季长时间的户外活动设计了这双鞋，符合人体工学的鞋垫可以取出。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "방수와 투습이 되는 DrymaxX® 멤브레인 삭스 구조와 따뜻한 텍스타일 안감을 갖춘 할티의 남성용 레이스업 윈터 부츠입니다. 갑피는 수성 PU로 만든 관리하기 쉬운 합성 가죽이며, 가볍고 쿠션감 있는 Phylon 미드솔과 접지력 좋은 고무 아웃솔을 조합했습니다. 판매처는 제휴 상점.",
-      "fr": "Des chaussures d’hiver Halti à lacets pour homme, avec un chausson imperméable et respirant à membrane DrymaxX® et une doublure textile chaude.",
-      "it": "Scarponcini invernali Halti da uomo con lacci, calza interna in membrana DrymaxX® impermeabile e traspirante e calda fodera tessile. Area di consegna indicata.",
-      "nl": "Winterschoenen met veters voor heren van Halti, met een waterdichte, ademende DrymaxX®-membraansok en een warme textielvoering. Verkocht door de partnerwinkel.",
-      "sv": "Snörade vinterkängor för herr från Halti med vattentät och andningsbar DrymaxX®-membransocka och varmt textilfoder. Leveransområdet står på den här sidan."
     }
   },
   {
@@ -10021,39 +8899,6 @@
       "it": "550 lumen, un fascio che arriva a 137 metri e quattro colori di luce. Il prezzo è rilevato dal negozio partner, dove viene effettuato anche l'acquisto.",
       "nl": "550 lumen en een lichtbundel die tot 137 meter ver reikt, met vier lichtkleuren. De prijs is overgenomen van de partnerwinkel en de aankoop gebeurt daar.",
       "sv": "550 lumen och en ljuskägla som når 137 meter, med fyra ljusfärger. Laddningsbar och 102 gram, för promenaden från stugan till bastun en kväll under polarnatten."
-    }
-  },
-  {
-    "path": "/product/thaw-rc-handwarmer-10k",
-    "fallbackTitle": "Thaw rechargeable hand warmer and light, 10,000 mAh",
-    "fallbackDescription": "Heats on both sides to 45, 50 or 60 °C, so you can hold it between your palms. The price is read from the partner shop and the purchase is made there.",
-    "fallbackTitleByLang": {
-      "en": "Thaw rechargeable hand warmer and light, 10,000 mAh",
-      "fi": "Thaw ladattava käsienlämmitin ja valo, 10 000 mAh",
-      "de": "Thaw wiederaufladbarer Handwärmer mit Licht, 10.000 mAh",
-      "ja": "Thaw 充電式ハンドウォーマー＆ライト 10000 mAh｜フィンランドの冬の服装と装備",
-      "es": "Calentador de manos recargable y linterna Thaw, 10 000 mAh",
-      "pt-BR": "Aquecedor de mãos recarregável e lanterna Thaw, 10 000 mAh",
-      "zh-CN": "Thaw 充电暖手宝兼照明灯 10000 mAh｜芬兰冬天穿搭与装备",
-      "ko": "Thaw 충전식 손난로 겸 조명, 10,000 mAh: 핀란드 라플란드 옷차림과 준비물",
-      "fr": "Chauffe-mains rechargeable Thaw avec lampe, 10 000 mAh",
-      "it": "Scaldamani ricaricabile Thaw con luce, 10.000 mAh",
-      "nl": "Thaw oplaadbare handwarmer en lamp, 10.000 mAh",
-      "sv": "Thaw laddningsbar handvärmare och lampa, 10 000 mAh"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "Heats on both sides to 45, 50 or 60 °C, so you can hold it between your palms. The price is read from the partner shop and the purchase is made there.",
-      "fi": "Lämpenee molemmilta puolilta 45, 50 tai 60 asteeseen, joten sitä voi pitää kämmenten välissä. Hinta on luettu kumppanin kaupasta, ja osto tapahtuu siellä.",
-      "de": "Heizt auf beiden Seiten auf 45, 50 oder 60 °C, sodass Sie ihn zwischen den Handflächen halten können. Der Preis kommt aus dem Partnershop, dort kaufen Sie ein.",
-      "ja": "両面が 45、50、60 °C のいずれかに温まるので、両手のひらで挟んで持てます。本体は懐中電灯にもなり、10000 mAh のバッテリーはスマートフォン用のモバイルバッテリーとしても使えます。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
-      "es": "Calienta por ambas caras a 45, 50 o 60 °C, así que puede sostenerlo entre las palmas. El precio procede de la tienda asociada, donde también se compra.",
-      "pt-BR": "Aquece dos dois lados a 45, 50 ou 60 °C, então dá para segurá-lo entre as palmas das mãos. O preço é consultado na loja parceira, onde também é feita a compra.",
-      "zh-CN": "两面都会发热，可选 45、50 或 60 °C，所以可以夹在两只手掌之间。它还能当手电筒用，10000 mAh 的电池也能当充电宝给手机充电。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "양면이 45, 50 또는 60 °C까지 데워져서 두 손바닥 사이에 쥐고 있을 수 있습니다. 본체는 손전등으로도 쓸 수 있고, 10,000 mAh 배터리로 휴대폰을 충전할 수도 있습니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역은 이 페이지에 있습니다.",
-      "fr": "Il chauffe sur ses deux faces à 45, 50 ou 60 °C : vous pouvez donc le tenir entre vos paumes. Le prix est celui de la boutique partenaire, où vous achetez.",
-      "it": "Si scalda su entrambi i lati a 45, 50 o 60 °C, quindi si può tenere tra i palmi. Acquisto nel negozio partner. L'area di consegna è indicata in questa pagina.",
-      "nl": "Wordt aan beide kanten warm tot 45, 50 of 60 °C, zodat u hem tussen uw handpalmen kunt houden. De prijs komt van de partnerwinkel, waar u het ook koopt.",
-      "sv": "Värmer på båda sidorna till 45, 50 eller 60 °C, så att du kan hålla den mellan handflatorna. Priset är hämtat från partnerbutiken och köpet görs i samma butik."
     }
   },
   {

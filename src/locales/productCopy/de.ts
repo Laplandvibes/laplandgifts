@@ -381,7 +381,7 @@ export const PRODUCT_COPY_DE: ProductCopyMap = {
       'Vier kleine Gläser finnische Beerenkonfitüre in einer Schachtel: Moltebeere, Cranberry, Schwarze Johannisbeere und Heidelbeere. Die Konfitüren werden von Hand hergestellt, aus Beeren, die in finnischen Wäldern und Gärten von Hand gepflückt wurden. Jedes Glas besteht zu 75 Prozent aus Beeren, und die Konfitüren enthalten keine künstlichen Aromen oder Farbstoffe. Ein 45-g-Glas reicht zum Probieren auf Brot, Pfannkuchen oder Porridge.',
     specs: [
       '4 × 45 g',
-      'Je ein Glas Konfitüre aus Moltebeeren, Cranberrys, Schwarzen Johannisbeeren und Heidelbeeren',
+      'Konfitüre aus Moltebeeren, Konfitüre aus Cranberrys, Konfitüre aus Schwarzen Johannisbeeren, Konfitüre aus Heidelbeeren',
       '75 % finnische, von Hand gepflückte Beeren in jeder Konfitüre',
       'Laktosefrei, glutenfrei, vegan',
       'Energie 512 kJ / 122 kcal, Fett 0,8 g, davon gesättigte Fettsäuren 0 g, Kohlenhydrate 24 g, davon Zucker 19 g, Eiweiß 1,1 g, Salz 0,1 g',
@@ -2159,7 +2159,7 @@ export const PRODUCT_COPY_DE: ProductCopyMap = {
   'sk-fazer-christmas-box': {
     name: 'Fazer Weihnachtsbox 2026',
     description:
-      'Die Weihnachtsbox 2026 von Fazer mit 6 Packungen saisonaler Schokolade, Süßigkeiten und Pfefferkuchen. Darin stecken Karl Fazer Pralinen, eine Karl Fazer Pfefferkuchen-Schokoladentafel, Remix Xmas + Choco, Dumle Winter Mix Toffees, Vihreät kuulat Birnen-Geleebonbons und Marianne Pfefferkuchen mit Minzschokolade.',
+      'Die Weihnachtsbox 2026 von Fazer mit 6 Packungen saisonaler Schokolade, Süßigkeiten und Pfefferkuchen.',
     specs: [
       'Karl Fazer Pralinen 250 g, Karl Fazer Pfefferkuchen-Schokoladentafel 200 g, Remix Xmas + Choco Süßigkeitenmischung 300 g, Dumle Winter Mix Toffeemischung 180 g, Vihreät kuulat Birnen-Geleebonbons 260 g, Marianne Pfefferkuchen mit Minzschokolade 175 g',
       'Milchschokolade mit mindestens 30 % Kakao',
@@ -2247,7 +2247,7 @@ export const PRODUCT_COPY_DE: ProductCopyMap = {
     description:
       'Das gesamte Standardsortiment von Kuivalihakundi in einer Box: fünf Sorten vom Rind, zwei vom Hähnchen und eine vom Schwein, insgesamt acht wiederverschließbare Beutel. Die Sorten reichen von Original und Smoked bis Mild Habanero und Hot Naga, sodass die Box Liebhabern von mildem wie von scharfem Trockenfleisch gefällt. Das Trockenfleisch hält sich etwa 11 Monate und braucht keinen Kühlschrank, auch nicht nach dem Öffnen.',
     specs: [
-      '8 Beutel: Rinder-Jerky Original, Mild Habanero, Hot Naga, Garlic und Smoked (je 40 g); Hähnchen-Jerky Lemongrass und Sriracha (je 40 g); Greasy Pork Smoky BBQ (50 g)',
+      'Rinder-Jerky Original 40 g, Rinder-Jerky Mild Habanero 40 g, Rinder-Jerky Hot Naga 40 g, Rinder-Jerky Garlic 40 g, Rinder-Jerky Smoked 40 g, Hähnchen-Jerky Lemongrass 40 g, Hähnchen-Jerky Sriracha 40 g, Greasy Pork Smoky BBQ 50 g',
       'Ist eine Sorte ausverkauft, ersetzt der Shop sie durch Beef Jerky Teriyaki 40 g, Butter Chicken 40 g oder Greasy Pork Smokey Apple 50 g',
       'Etwa 11 Monate ab Kauf, auch nach dem Öffnen ohne Kühlung haltbar',
       'Wiederverschließbare Beutel in einer Box',

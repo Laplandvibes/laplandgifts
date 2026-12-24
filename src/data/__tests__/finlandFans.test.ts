@@ -1,12 +1,14 @@
 import { describe, expect, it } from 'vitest'
-import { PRODUCTS } from '../products'
+import { KAIKKI_TUOTTEET, PRODUCTS } from '../products'
+import { subgroupOf } from '../subgroups'
 import { PARTNERS } from '../partners'
 import { FINLAND_FAN_SLUGS } from '../../components/FinlandFans'
 
 describe('etusivun Suomi-fanituotteet', () => {
   it('kaistalla on tuotteita ja täysiä neljän rivejä', () => {
     expect(FINLAND_FAN_SLUGS.length).toBeGreaterThan(0)
-    expect(FINLAND_FAN_SLUGS.length % 4).toBe(0)
+    // Koko hylly on kaksi neljän riviä. Kun tuotteita on loppu, ruudukko valitsee kolme palstaa kuudelle (ProductGridSection).
+    expect(KAIKKI_TUOTTEET.filter((p) => subgroupOf(p.slug) === 'finlandtheme').length % 4).toBe(0)
   })
 
   it('ingressin "toimittaa myös ulkomaille" pitää paikkansa jokaisesta tuotteesta', () => {

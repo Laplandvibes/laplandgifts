@@ -4,7 +4,7 @@ import { PARTNERS } from './partners'
 import { mergeExcept, shipsTo } from './shipping'
 import { byShippingBreadth } from './sortProducts'
 import type { CategoryId, Product } from './types'
-import { hintaNakyy, loppuViimeiseksi } from '../lib/saatavuus'
+import { hintaNakyy } from '../lib/saatavuus'
 
 /** Etusivun lahjahaku: laji, hinta ja toimitusmaa. Samat säännöt kuin kategoriasivulla, joten luku ja sivu täsmäävät. */
 export interface LahjaValinta {
@@ -33,7 +33,7 @@ export const hintaanSopii = (p: Product, max: number): boolean =>
 export function lahjahaku(v: LahjaValinta): Product[] {
   const osumat = categoryPageProducts(v.category).filter((p) => toimitetaan(p, v.country) && hintaanSopii(p, v.max))
   // Loppunut kaupasta (lib/saatavuus) viimeiseksi: haun kolme nostoa ovat ostettavissa, ja määrä täsmää kategoriasivuun.
-  return loppuViimeiseksi(v.country ? osumat : byShippingBreadth(osumat))
+  return v.country ? osumat : byShippingBreadth(osumat)
 }
 
 /** Hintaraja osoitteesta (?max=50). Muu kuin tunnettu raja jätetään huomiotta. */

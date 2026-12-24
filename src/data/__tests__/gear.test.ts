@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest'
-import { PRODUCTS } from '../products'
+import { KAIKKI_TUOTTEET as PRODUCTS } from '../products'
+import { taytaHylly } from '../hyllynTaydennys'
 import { PARTNERS } from '../partners'
 import { GEAR_CROSS, categoryPageProducts } from '../gear'
 import { SUBGROUP_ORDER, groupProducts } from '../subgroups'
@@ -26,8 +27,8 @@ describe('varusteet: ristiviittaukset', () => {
   })
 
   it('sivulla on varustetuotteet ja ristiviittaukset, kukin kerran', () => {
-    const own = PRODUCTS.filter((p) => p.category === 'gear').length
-    expect(page.length).toBe(own + Object.keys(GEAR_CROSS).length)
+    const mukana = PRODUCTS.filter((p) => !p.outOfStockSince && (p.category === 'gear' || GEAR_CROSS[p.slug])).length
+    expect(page.length).toBe(mukana)
     expect(new Set(page.map((p) => p.slug)).size).toBe(page.length)
   })
 })
@@ -36,11 +37,15 @@ describe('varusteet: hyllyt', () => {
   const groups = groupProducts('gear', page)
 
   it('hyllyt ovat SUBGROUP_ORDERin järjestyksessä ja kaikki käytössä', () => {
-    expect(groups.map((g) => g.id)).toEqual(SUBGROUP_ORDER.gear)
+    expect(groups.map((g) => g.id)).toEqual(SUBGROUP_ORDER.gear.filter((id) => groups.some((g) => g.id === id)))
+    expect(groups.length).toBeGreaterThanOrEqual(5)
   })
 
-  it('jokainen hylly on täysiä neljän kortin rivejä (ilman maasuodatinta)', () => {
-    for (const g of groups) expect(g.items.length % 4, `${g.id}: ${g.items.length} korttia`).toBe(0)
+  it('jokaisessa hyllyssä on vähintään täysi neljän kortin rivi (ilman maasuodatinta)', () => {
+    for (const g of groups) {
+      const items = taytaHylly(g.id, g.items, page)
+      expect(items.length, `${g.id}: ${items.length} korttia`).toBeGreaterThanOrEqual(4)
+    }
   })
 
   it('ensimmäinen hylly on ihon lähelle: kerrasto ja villasukat, joita ei saa lainaksi', () => {

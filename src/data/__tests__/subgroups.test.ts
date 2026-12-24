@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { PRODUCTS, productsByCategory } from '../products'
+import { KAIKKI_TUOTTEET as PRODUCTS, productsByCategory } from '../products'
 import { CATEGORIES } from '../categories'
 import {
   SUBGROUP_LABELS,
@@ -56,7 +56,9 @@ describe('kategorioiden alaryhmät', () => {
     for (const id of used) {
       for (const lang of LANGS) {
         expect(SUBGROUP_LABELS[lang]?.[id]?.trim(), `${id} (${lang})`).toBeTruthy()
-        expect(subgroupLabel(id, lang), `${id} (${lang})`).toBe(SUBGROUP_LABELS[lang]?.[id])
+        // Jouluherkkujen otsikko lyhenee, kun kalenterit ovat loppu (subgroups.ts ILMAN_KALENTEREITA).
+        if (id !== 'christmastreats') expect(subgroupLabel(id, lang), `${id} (${lang})`).toBe(SUBGROUP_LABELS[lang]?.[id])
+        else expect(SUBGROUP_LABELS[lang]?.[id]?.startsWith(subgroupLabel(id, lang)), `${id} (${lang})`).toBe(true)
       }
     }
   })

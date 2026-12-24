@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { PRODUCTS } from '../../data/products'
+import { KAIKKI_TUOTTEET as PRODUCTS } from '../../data/products' // myös loppuneet: niiden data palaa sivuille
 import {
   PRODUCT_COPY,
   TRANSLATED_LANGS,

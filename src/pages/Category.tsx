@@ -14,6 +14,7 @@ import { lukupaiva } from '../lib/lukupaiva'
 import { GYG_PRICE_AS_OF, gygFreshPrice } from '../shared/gyg/picks'
 import { ArrowRight } from 'lucide-react'
 import { groupProducts, subgroupLabel, subgroupNote, SUBGROUP_THEME } from '../data/subgroups'
+import { taytaHylly } from '../data/hyllynTaydennys'
 import { THEME_COPY } from '../locales/themeCopy'
 import { themesForCategory } from '../data/themeProducts'
 import { pickHighlights } from '../data/sortProducts'
@@ -33,6 +34,7 @@ import ProductRail, { type RailPartner } from '../shared/ads/ProductRail'
 import type { PartnerSnapshot } from '../shared/ads/data/partnerTypes'
 import nordicbuddiesRail from '../shared/ads/rails/nordicbuddies'
 import nordicbuddiesPicks from '../shared/ads/data/nordicbuddiesPicks'
+import { saatavillaOlevat } from '../data/mainosrivit'
 import { trackAffiliateClick } from '../lib/analytics'
 import { naytolle } from '../lib/nimiRivitys'
 
@@ -327,7 +329,11 @@ export default function Category() {
                     <ThemePicks key={theme.id} themeId={theme.id} items={items} lang={lang} />
                   ))}
               {(() => {
-                const groups = groupProducts(category.id, visible).map((g) => ({ ...g, items: shelfOrder(g.items) }))
+                const groups = groupProducts(category.id, visible).map((g) => {
+                  const items = shelfOrder(g.items)
+                  // Ilman maavalintaa vajaa rivi täydentyy saman aiheen tuotteilla (data/hyllynTaydennys.ts).
+                  return { ...g, items: country ? items : taytaHylly(g.id, items, visible) }
+                })
                 if (!visible.length || groups.length <= 1) {
                   return (
                     <ProductGridSection
@@ -351,7 +357,7 @@ export default function Category() {
                           {label}
                         </h2>
                       )}
-                      {note && <p className="mx-auto w-fit lg:mx-0 lg:w-auto mb-5 max-w-2xl text-sm text-muted">{note}</p>}
+                      {note && <p className="mx-auto w-fit lg:mx-0 lg:w-auto mb-5 max-w-2xl text-sm text-muted">{naytolle(note)}</p>}
                       <ProductGridSection
                         products={g.items}
                         lang={lang}
@@ -397,7 +403,7 @@ export default function Category() {
           <div className="mx-auto max-w-7xl px-4 pb-12">
             <ProductRail
               partner={CATEGORY_RAIL[category.id].partner}
-              snapshot={CATEGORY_RAIL[category.id].snapshot}
+              snapshot={saatavillaOlevat(CATEGORY_RAIL[category.id].snapshot) ?? CATEGORY_RAIL[category.id].snapshot}
               lang={lang}
               sid={`category_${category.id}_rail`}
               variant="light"

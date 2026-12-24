@@ -358,7 +358,7 @@ export const PRODUCT_COPY_PT_BR: ProductCopyMap = {
       'Quatro potinhos de geleia finlandesa de frutas silvestres na mesma caixa: amora-ártica, cranberry, groselha-preta e mirtilo. As geleias são feitas artesanalmente, com frutas colhidas à mão em florestas e quintais finlandeses. Cada pote tem 75 por cento de frutas e nenhum aromatizante ou corante artificial. Um pote de 45 g dá para provar no pão, na panqueca ou no mingau.',
     specs: [
       '4 × 45 g',
-      'Geleia de amora-ártica, cranberry, groselha-preta e mirtilo',
+      'Geleia de amora-ártica, Geleia de cranberry, Geleia de groselha-preta, Geleia de mirtilo',
       '75 % de frutas finlandesas colhidas à mão em cada geleia',
       'Sem lactose, sem glúten, vegana',
       'Energia 512 kJ / 122 kcal, gorduras 0,8 g das quais saturadas 0 g, carboidratos 24 g dos quais açúcares 19 g, proteínas 1,1 g, sal 0,1 g',
@@ -2124,7 +2124,7 @@ export const PRODUCT_COPY_PT_BR: ProductCopyMap = {
   'sk-fazer-christmas-box': {
     name: 'Caixa de Natal Fazer 2026',
     description:
-      'A caixa de Natal da Fazer para 2026 traz 6 embalagens de chocolates, doces e biscoitos de gengibre da época. Ela contém bombons Karl Fazer, uma barra de chocolate Karl Fazer com biscoito de gengibre, Remix Xmas + Choco, os toffees Dumle Winter Mix, as balas de goma de pera Vihreät kuulat e os biscoitos de gengibre com chocolate de menta Marianne.',
+      'A caixa de Natal da Fazer para 2026 traz 6 embalagens de chocolates, doces e biscoitos de gengibre da época.',
     specs: [
       'Bombons Karl Fazer 250 g, barra de chocolate Karl Fazer com biscoito de gengibre 200 g, mix de doces Remix Xmas + Choco 300 g, mix de toffees Dumle Winter Mix 180 g, balas de goma de pera Vihreät kuulat 260 g, biscoitos de gengibre com chocolate de menta Marianne 175 g',
       'Chocolate ao leite com pelo menos 30 % de cacau',
@@ -2212,7 +2212,7 @@ export const PRODUCT_COPY_PT_BR: ProductCopyMap = {
     description:
       'Toda a linha regular da Kuivalihakundi numa caixa só: oito saquinhos que fecham de novo, com cinco carnes secas bovinas, duas de frango e uma de porco. Os sabores vão do Original e do Smoked ao Mild Habanero e ao Hot Naga, então a caixa agrada tanto a quem gosta de carne seca suave quanto a quem a quer picante. A carne seca dura cerca de 11 meses e não precisa de geladeira, mesmo depois de aberta.',
     specs: [
-      '8 saquinhos: carne seca bovina Original, Mild Habanero, Hot Naga, Garlic e Smoked (40 g cada); carne seca de frango Lemongrass e Sriracha (40 g cada); Greasy Pork Smoky BBQ (50 g)',
+      'Carne seca bovina Original 40 g, Carne seca bovina Mild Habanero 40 g, Carne seca bovina Hot Naga 40 g, Carne seca bovina Garlic 40 g, Carne seca bovina Smoked 40 g, Carne seca de frango Lemongrass 40 g, Carne seca de frango Sriracha 40 g, Greasy Pork Smoky BBQ 50 g',
       'Se algum sabor estiver em falta, a loja o substitui por Beef Jerky Teriyaki 40 g, Butter Chicken 40 g ou Greasy Pork Smokey Apple 50 g',
       'Cerca de 11 meses a partir da compra; não precisa de geladeira, mesmo depois de aberta',
       'Saquinhos que fecham de novo, numa caixa só',

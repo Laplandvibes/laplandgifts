@@ -14,6 +14,7 @@ import PhotoMark from '../components/PhotoMark'
 import PageCredits from '../components/PageCredits'
 import { SHOP_COPY } from '../locales/shopCopy'
 import { THEME_COPY } from '../locales/themeCopy'
+import { themeIntro } from '../data/themeIntro'
 import NotFound from './NotFound'
 
 /**
@@ -77,7 +78,7 @@ export default function Theme() {
               <h1 className="font-heading text-5xl tracking-wide text-white text-center lg:text-left md:text-7xl">
                 {tt.name[theme.id]}
               </h1>
-              <p className="mx-auto w-fit lg:mx-0 lg:w-auto mt-3 max-w-2xl text-white/85">{tt.intro[theme.id]}</p>
+              <p className="mx-auto w-fit lg:mx-0 lg:w-auto mt-3 max-w-2xl text-white/85">{themeIntro(theme.id, lang)}</p>
             </div>
           </div>
         </header>

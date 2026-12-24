@@ -17,11 +17,11 @@
  *     compare_at / yliviivattu hinta, ei alennushintaa. Useasta saatavilla olevasta variantista halvin.
  *   - --kirjoita: päivittää src/data/products.ts:n priceFrom + priceCheckedAt tuotteille, joiden luku onnistui.
  *     Lukematon / epäilyttävä (hinta muuttui yli 60 %) jää ennalleen ⇒ hinta katoaa sivulta 10 päivän kuluttua itsestään.
- *   - Loppunut kaupasta (Vesa 26.11.2026, malli A; scripts/loppu-merkinta.mjs, src/lib/saatavuus.ts): palanneelta
+ *   - Loppunut kaupasta (Vesa 23.12.2026, sääntö 115: ei näytetä missään; scripts/loppu-merkinta.mjs, src/lib/saatavuus.ts): palanneelta
  *     tuotteelta poistetaan `outOfStockSince` heti. Uusi loppu (tai 404) EI merkitse aamulla, vaan raportoi ehdokkaan
  *     (`uusi`): neljä aamun yhdestätoista palasi 26.11. saman päivän aikana. --merkitse-uudet (iltapäivän vahvistusluku,
- *     yleensä --slug=<ehdokkaat>) merkitsee ne, jotka ovat yhä loppu. Sivu näyttää merkityn kortin hyllyn lopussa
- *     merkillä "Loppu kaupasta" ja tuotesivulla saman hyllyn vaihtoehdot. Raportin `korvattava` = loppu kahdessa
+ *     yleensä --slug=<ehdokkaat>) merkitsee ne, jotka ovat yhä loppu. Merkitty tuote katoaa sivustolta ja sen
+ *     sivu ohjaa omaan hyllyynsä (302), kunnes luku löytää sen taas. Raportin `korvattava` = loppu kahdessa
  *     peräkkäisessä viikkoajossa tai tuotesivu poistettu: korvaaja vaatii Vesan hyväksynnän.
  *
  * Käyttö:
@@ -31,6 +31,7 @@
  * Poistumiskoodi 0 = ajo valmis (raportti kertoo poikkeamat), 2 = käyttövirhe, 3 = yli 20 % luvuista epäonnistui
  * (verkko- tai sivustomuutos: älä julkaise, tutki).
  */
+import { execFileSync } from 'node:child_process'
 import fs from 'node:fs'
 import path from 'node:path'
 import { pathToFileURL, fileURLToPath } from 'node:url'
@@ -55,7 +56,7 @@ const pw = ['C:/Users/pesol/projects/laplandvibes/node_modules/playwright/index.
 if (!pw) { console.error('Playwright puuttuu (monorepon juuren node_modules)'); process.exit(2) }
 const { chromium } = await import(pathToFileURL(pw).href)
 const productsFile = path.join(repo, 'src/data/products.ts')
-const { PRODUCTS } = await import(pathToFileURL(productsFile).href + `?t=${Date.now()}`)
+const { KAIKKI_TUOTTEET } = await import(pathToFileURL(productsFile).href + `?t=${Date.now()}`)
 const tanaan = new Date().toISOString().slice(0, 10)
 const raportti = arvo('raportti') || path.join(repo, '..', `gifts-hinnat-${tanaan}.json`)
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
@@ -149,7 +150,7 @@ async function lueSivu(page, url, kauppa) {
 }
 
 const slugit = arvo('slug') ? arvo('slug').split(',') : null
-const tuotteet = PRODUCTS.filter((p) => (!vain || vain.includes(p.partnerId)) && (!slugit || slugit.includes(p.slug)))
+const tuotteet = KAIKKI_TUOTTEET.filter((p) => (!vain || vain.includes(p.partnerId)) && (!slugit || slugit.includes(p.slug)))
 const kaupoittain = {}
 for (const p of tuotteet) (kaupoittain[p.partnerId] ||= []).push(p)
 if (raja) for (const k of Object.keys(kaupoittain)) kaupoittain[k] = kaupoittain[k].slice(0, raja)
@@ -259,6 +260,8 @@ if (kirjoita) {
   }
   if (crlf) t = t.replace(/\n/g, '\r\n')
   fs.writeFileSync(productsFile, t)
+  // Lista hubille ja sovellukselle (sääntö 115). Kansio on vain Vesan koneella.
+  if (fs.existsSync('C:/Users/pesol/OpenBot/Shared')) execFileSync(process.execPath, [path.join(repo, 'scripts/loppuneet-lista.mjs')], { stdio: 'inherit' })
 }
 
 const lista = Object.entries(tulokset)

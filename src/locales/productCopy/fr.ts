@@ -359,7 +359,7 @@ export const PRODUCT_COPY_FR: ProductCopyMap = {
       'Quatre petits pots de confiture de baies finlandaises dans une même boîte : plaquebière, canneberge, cassis et myrtille. Les confitures sont préparées artisanalement, avec des baies cueillies à la main dans les forêts et les jardins finlandais. Les baies représentent 75 pour cent de chaque pot, et les confitures ne contiennent ni arômes ni colorants artificiels. Un pot de 45 g suffit pour goûter la confiture sur du pain, des crêpes ou du porridge.',
     specs: [
       '4 × 45 g',
-      'Confitures de plaquebière, de canneberge, de cassis et de myrtille',
+      'Confiture de plaquebière, Confiture de canneberge, Confiture de cassis, Confiture de myrtille',
       '75 % de baies finlandaises cueillies à la main dans chaque confiture',
       'Sans lactose, sans gluten, véganes',
       'Énergie 512 kJ / 122 kcal, matières grasses 0,8 g dont acides gras saturés 0 g, glucides 24 g dont sucres 19 g, protéines 1,1 g, sel 0,1 g',
@@ -2125,7 +2125,7 @@ export const PRODUCT_COPY_FR: ProductCopyMap = {
   'sk-fazer-christmas-box': {
     name: 'Coffret de Noël Fazer 2026',
     description:
-      'Le coffret de Noël 2026 de Fazer réunit 6 paquets de chocolats, de bonbons et de pains d’épices de saison. Il contient des chocolats Karl Fazer, une tablette de chocolat Karl Fazer au pain d’épices, Remix Xmas + Choco, les caramels Dumle Winter Mix, les pâtes de fruits à la poire Vihreät kuulat et les biscuits Marianne au pain d’épices et au chocolat à la menthe.',
+      'Le coffret de Noël 2026 de Fazer réunit 6 paquets de chocolats, de bonbons et de pains d’épices de saison.',
     specs: [
       'Chocolats Karl Fazer 250 g, tablette de chocolat Karl Fazer au pain d’épices 200 g, mélange de bonbons Remix Xmas + Choco 300 g, mélange de caramels Dumle Winter Mix 180 g, pâtes de fruits à la poire Vihreät kuulat 260 g, biscuits au pain d’épices et au chocolat à la menthe Marianne 175 g',
       'Chocolat au lait contenant au moins 30 % de cacao',
@@ -2213,7 +2213,7 @@ export const PRODUCT_COPY_FR: ProductCopyMap = {
     description:
       'Toute la gamme permanente de Kuivalihakundi dans une seule boîte : cinq viandes séchées de bœuf, deux de poulet et une de porc, soit huit sachets refermables. Les saveurs vont d’Original et Smoked à Mild Habanero et Hot Naga : la boîte plaira autant aux amateurs de viande séchée douce qu’à ceux qui la veulent piquante. La viande se conserve environ 11 mois et n’a pas besoin d’être réfrigérée, même une fois le sachet ouvert.',
     specs: [
-      '8 sachets : bœuf séché Original, Mild Habanero, Hot Naga, Garlic et Smoked (40 g chacun) ; poulet séché Lemongrass et Sriracha (40 g chacun) ; Greasy Pork Smoky BBQ (50 g)',
+      'Bœuf séché Original 40 g, Bœuf séché Mild Habanero 40 g, Bœuf séché Hot Naga 40 g, Bœuf séché Garlic 40 g, Bœuf séché Smoked 40 g, Poulet séché Lemongrass 40 g, Poulet séché Sriracha 40 g, Greasy Pork Smoky BBQ 50 g',
       'Si une saveur est en rupture de stock, la boutique la remplace par Beef Jerky Teriyaki 40 g, Butter Chicken 40 g ou Greasy Pork Smokey Apple 50 g',
       'Environ 11 mois à partir de l’achat, sans réfrigération même après ouverture',
       'Sachets refermables dans une même boîte',

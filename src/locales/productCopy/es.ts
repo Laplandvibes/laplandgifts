@@ -358,7 +358,7 @@ export const PRODUCT_COPY_ES: ProductCopyMap = {
       'Cuatro tarritos de mermelada finlandesa de bayas en una misma caja: mora ártica, arándano rojo, grosella negra y arándano silvestre. Las mermeladas se elaboran de forma artesanal con bayas recogidas a mano en bosques y huertos finlandeses. Cada tarro lleva un 75 por ciento de bayas y ningún aroma ni colorante artificial. Un tarro de 45 g basta para probar la mermelada con pan, crepes o gachas.',
     specs: [
       '4 × 45 g',
-      'Mermelada de mora ártica, arándano rojo, grosella negra y arándano silvestre',
+      'Mermelada de mora ártica, Mermelada de arándano rojo, Mermelada de grosella negra, Mermelada de arándano silvestre',
       '75 % de bayas finlandesas recogidas a mano en cada mermelada',
       'Sin lactosa, sin gluten, apta para veganos',
       'Energía 512 kJ / 122 kcal, grasas 0,8 g de las cuales saturadas 0 g, hidratos de carbono 24 g de los cuales azúcares 19 g, proteínas 1,1 g, sal 0,1 g',
@@ -2124,7 +2124,7 @@ export const PRODUCT_COPY_ES: ProductCopyMap = {
   'sk-fazer-christmas-box': {
     name: 'Caja navideña Fazer 2026',
     description:
-      'La caja navideña de Fazer para 2026 trae 6 paquetes de chocolates, golosinas y galletas de jengibre de temporada. Contiene bombones Karl Fazer, una barra de chocolate Karl Fazer con galleta de jengibre, Remix Xmas + Choco, toffees Dumle Winter Mix, gomitas de pera Vihreät kuulat y galletas de jengibre Marianne con chocolate y menta.',
+      'La caja navideña de Fazer para 2026 trae 6 paquetes de chocolates, golosinas y galletas de jengibre de temporada.',
     specs: [
       'Bombones Karl Fazer 250 g, barra de chocolate Karl Fazer con galleta de jengibre 200 g, mezcla de golosinas Remix Xmas + Choco 300 g, mezcla de toffees Dumle Winter Mix 180 g, gomitas de pera Vihreät kuulat 260 g, galletas de jengibre Marianne con chocolate y menta 175 g',
       'Chocolate con leche con un mínimo de 30 % de cacao',
@@ -2212,7 +2212,7 @@ export const PRODUCT_COPY_ES: ProductCopyMap = {
     description:
       'Toda la gama habitual de Kuivalihakundi en una sola caja: ocho bolsas que se pueden volver a cerrar, con cinco cecinas de vacuno, dos de pollo y una de cerdo. Los sabores van del Original y el Smoked al Mild Habanero y el Hot Naga, así que la caja sirve tanto a quien prefiere la cecina suave como a quien la quiere picante. La cecina se conserva unos 11 meses y no necesita nevera, ni siquiera una vez abierta.',
     specs: [
-      '8 bolsas: cecina de vacuno Original, Mild Habanero, Hot Naga, Garlic y Smoked (40 g cada una); cecina de pollo Lemongrass y Sriracha (40 g cada una); Greasy Pork Smoky BBQ (50 g)',
+      'Cecina de vacuno Original 40 g, Cecina de vacuno Mild Habanero 40 g, Cecina de vacuno Hot Naga 40 g, Cecina de vacuno Garlic 40 g, Cecina de vacuno Smoked 40 g, Cecina de pollo Lemongrass 40 g, Cecina de pollo Sriracha 40 g, Greasy Pork Smoky BBQ 50 g',
       'Si un sabor está agotado, la tienda lo sustituye por Beef Jerky Teriyaki 40 g, Butter Chicken 40 g o Greasy Pork Smokey Apple 50 g',
       'Unos 11 meses desde la compra; no necesita nevera, ni siquiera después de abrirla',
       'Bolsas que se pueden volver a cerrar, en una misma caja',

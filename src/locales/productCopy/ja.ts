@@ -360,7 +360,7 @@ export const PRODUCT_COPY_JA: ProductCopyMap = {
       'フィンランドのベリージャムの小瓶 4 つが、ひと箱に入っています。味はクラウドベリー、クランベリー、カシス、ブルーベリーです。ジャムはフィンランドの森や庭で手摘みしたベリーを使い、手作りされています。どの瓶もベリーが 75 パーセントを占め、人工の香料や着色料は使っていません。45 g の瓶ひとつで、パンやパンケーキ、ポリッジにのせて味見するのにちょうどよい量です。',
     specs: [
       '4 × 45 g',
-      'クラウドベリー、クランベリー、カシス、ブルーベリーのジャム',
+      'クラウドベリージャム、クランベリージャム、カシスジャム、ブルーベリージャム',
       '各ジャムに手摘みのフィンランド産ベリー 75 %',
       '乳糖不使用、グルテンフリー、ヴィーガン',
       'エネルギー 512 kJ / 122 kcal、脂質 0.8 g うち飽和脂肪酸 0 g、炭水化物 24 g うち糖類 19 g、たんぱく質 1.1 g、食塩相当量 0.1 g',
@@ -2126,7 +2126,7 @@ export const PRODUCT_COPY_JA: ProductCopyMap = {
   'sk-fazer-christmas-box': {
     name: 'Fazer クリスマスボックス 2026',
     description:
-      'Fazer の 2026 年のクリスマスボックスで、季節のチョコレート、お菓子、ジンジャーブレッドの 6 パックが入っています。中身は Karl Fazer のチョコレートアソート、Karl Fazer のジンジャーブレッド入り板チョコ、Remix Xmas + Choco、Dumle Winter Mix のトフィー、Vihreät kuulat の洋梨ゼリー、Marianne のミントチョコ入りジンジャーブレッドビスケットです。',
+      'Fazer の 2026 年のクリスマスボックスで、季節のチョコレート、お菓子、ジンジャーブレッドの 6 パックが入っています。',
     specs: [
       'Karl Fazer チョコレートアソート 250 g、Karl Fazer ジンジャーブレッド入り板チョコ 200 g、Remix Xmas + Choco キャンディーミックス 300 g、Dumle Winter Mix トフィーミックス 180 g、Vihreät kuulat 洋梨ゼリー 260 g、Marianne ミントチョコ入りジンジャーブレッドビスケット 175 g',
       'ミルクチョコレートはカカオ分 30 % 以上',
@@ -2214,7 +2214,7 @@ export const PRODUCT_COPY_JA: ProductCopyMap = {
     description:
       'Kuivalihakundi の定番ラインナップをすべてひと箱に詰めました。ビーフジャーキーが 5 種類、チキンが 2 種類、ポークが 1 種類で、再封できる袋が全部で 8 袋入っています。味は Original や Smoked から Mild Habanero、Hot Naga まで幅があり、マイルド派にも辛いもの好きにも贈れます。ジャーキーは約 11 か月日持ちし、開封後も冷蔵の必要はありません。',
     specs: [
-      '8 袋：ビーフジャーキー Original、Mild Habanero、Hot Naga、Garlic、Smoked（各 40 g）／チキンジャーキー Lemongrass、Sriracha（各 40 g）／Greasy Pork Smoky BBQ（50 g）',
+      'ビーフジャーキー Original 40 g、ビーフジャーキー Mild Habanero 40 g、ビーフジャーキー Hot Naga 40 g、ビーフジャーキー Garlic 40 g、ビーフジャーキー Smoked 40 g、チキンジャーキー Lemongrass 40 g、チキンジャーキー Sriracha 40 g、Greasy Pork Smoky BBQ 50 g',
       '在庫切れの味がある場合、ショップが Beef Jerky Teriyaki 40 g、Butter Chicken 40 g、Greasy Pork Smokey Apple 50 g のいずれかに差し替えます',
       '購入日から約 11 か月、開封後も冷蔵不要',
       '再封できる袋をひと箱に',

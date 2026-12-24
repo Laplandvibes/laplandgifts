@@ -8,10 +8,10 @@ import { VALITTAVAT_MAAT } from '../data/shipping'
 import type { CategoryId } from '../data/types'
 import { useShippingCountry } from '../context/ShippingCountry'
 import { useLang, useLocalePath } from '../i18n/useLang'
-import { hintaNakyy, onLoppu } from '../lib/saatavuus'
+import { hintaNakyy } from '../lib/saatavuus'
 import { imgSrcSet } from '../lib/img'
 import { LAHJAHAKU_COPY } from '../locales/lahjahakuCopy'
-import { naytolle } from '../lib/nimiRivitys'
+import Tuotenimi from './shop/Tuotenimi'
 import { productName } from '../locales/productCopy'
 import { SHOP_COPY } from '../locales/shopCopy'
 
@@ -127,9 +127,9 @@ export default function Hero() {
               {osumat.slice(0, 3).map((p) => (
                 <li key={p.slug}>
                   <Link to={to(`/product/${p.slug}`)}>
-                    <img src={`/images/${p.image}.webp`} srcSet={imgSrcSet(p.image, 'webp')} sizes="(min-width: 640px) 150px, 30vw" alt="" width={320} height={320} loading="lazy" decoding="async" className={onLoppu(p) ? 'opacity-50 grayscale' : undefined} />
-                    <span className="lg-osuma-nimi">{naytolle(productName(p, lang))}</span>
-                    {onLoppu(p) ? <span className="lg-osuma-hinta">{s.product.outOfStock}</span> : hintaNakyy(p) && <span className="lg-osuma-hinta">{euro(p.priceFrom, Number.isInteger(p.priceFrom) ? 0 : 2)}</span>}
+                    <img src={`/images/${p.image}.webp`} srcSet={imgSrcSet(p.image, 'webp')} sizes="(min-width: 640px) 150px, 30vw" alt="" width={320} height={320} loading="lazy" decoding="async" />
+                    <span className="lg-osuma-nimi"><Tuotenimi nimi={productName(p, lang)} lang={lang} /></span>
+                    {hintaNakyy(p) && <span className="lg-osuma-hinta">{euro(p.priceFrom, Number.isInteger(p.priceFrom) ? 0 : 2)}</span>}
                   </Link>
                 </li>
               ))}

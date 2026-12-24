@@ -1,5 +1,6 @@
 import { ArrowUpRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
+import { productBySlug } from '../data/products'
 import ShopNav from '../components/ShopNav'
 // components/Footer on tämän sivuston kääre jaetun SharedFooterin ympärillä.
 // Affiliate-disclosure renderöityy sen bottom stripissä (footer-only tällä
@@ -348,7 +349,7 @@ export default function Pakuri() {
               </li>
               <li>
                 {t.ownCatalog}{' '}
-                {t.ownCatalogLinks.map((l, i) => (
+                {t.ownCatalogLinks.filter((l) => productBySlug(l.slug)).map((l, i) => (
                   <span key={l.slug}>
                     {i > 0 && ', '}
                     <Link

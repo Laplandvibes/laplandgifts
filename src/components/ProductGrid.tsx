@@ -1,4 +1,3 @@
-import { loppuViimeiseksi } from '../lib/saatavuus'
 import { Link } from 'react-router-dom'
 import { featuredProducts } from '../data/products'
 import { PARTNERS } from '../data/partners'
@@ -49,8 +48,7 @@ export default function ProductGrid() {
         })
       : byShippingBreadth(all)
   )
-  // Loppunut kaupasta (lib/saatavuus) pois nostosta, kun saatavilla olevia on tarpeeksi: kahdeksan nostetaan viidestätoista.
-  const products = loppuViimeiseksi(ehdokkaat).slice(0, 8)
+  const products = ehdokkaat.slice(0, 8)
   const itemListSchema = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',

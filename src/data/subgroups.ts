@@ -1,9 +1,9 @@
 import type { CategoryId } from './types'
 import type { Lang } from '../i18n/useLang'
 import type { ThemeId } from './themes'
-import { PRODUCTS } from './products'
+import { PRODUCTS } from './products.ts'
 import type { Product } from './types'
-import { GEAR_CROSS } from './gear'
+import { GEAR_CROSS } from './gear.ts'
 
 /**
  * Kategorian sisäinen ryhmittely.
@@ -840,7 +840,14 @@ export const SUBGROUP_THEME: Partial<Record<SubgroupId, ThemeId>> = {
   christmastreats: 'christmas',
 }
 
+/** Jouluherkkujen otsikko, kun kaikki joulukalenterit ovat loppu: otsikko ei lupaa tuotetta, jota hyllyssä ei ole. */
+const ILMAN_KALENTEREITA: Record<Lang, string> = {
+  en: 'Christmas treats', fi: 'Joulun herkut', sv: 'Julgodsaker', de: 'Weihnachtliche Leckereien', fr: 'Douceurs de Noël', es: 'Dulces navideños',
+  it: 'Dolci natalizi', 'pt-BR': 'Doces de Natal', nl: 'Kerstlekkernijen', ja: 'クリスマスのお菓子', ko: '크리스마스 간식', 'zh-CN': '圣诞零食',
+}
+
 export function subgroupLabel(id: SubgroupId, lang: Lang): string {
+  if (id === 'christmastreats' && !PRODUCTS.some((p) => /calendar/.test(p.slug))) return ILMAN_KALENTEREITA[lang]
   return LABELS[lang]?.[id] ?? LABELS.en?.[id] ?? ''
 }
 
@@ -895,7 +902,7 @@ const NOTES: Record<Lang, Partial<Record<SubgroupId, string>>> = {
     chocolate: 'Fazer milk chocolate and the bars built on it, from the classic blue to the anniversary Omar.',
     novelties: 'New at Suomikauppa in August 2026: Fazer\'s latest, taken from the shop\'s own new arrivals list.',
     savoury: 'Reindeer jerky and preserves. Meat cannot be posted outside the EU, so delivery stops at the EU border.',
-    drinks: 'Nordqvist teas blended in Nurmijärvi, a Moomin tea among them, and Paulig coffee.',
+    drinks: 'Nordqvist teas blended in Nurmijärvi, a Moomin tea among them, and coffee.',
     layers: 'A tour company usually lends the overall, boots and mittens for the tour, and often wool socks too. You bring the base layer under them yourself, and the wool socks and thin gloves for the rest of the trip.',
     cold: 'Waiting for the northern lights means standing still. Warm hands, a hot drink and a headlamp with a red light make the wait easier.',
     slopes: 'Skis and helmets can be rented at the resort. Goggles that fit your own face, or go over your glasses, are worth bringing.',
@@ -909,7 +916,7 @@ const NOTES: Record<Lang, Partial<Record<SubgroupId, string>>> = {
     chocolate: 'Fazerin maitosuklaa ja sen päälle rakennetut levyt, klassisesta sinisestä juhlavuoden Omariin.',
     novelties: 'Suomikaupan elokuun 2026 uutuudet: Fazerin tuoreimmat, poimittu kaupan omasta uutuuslistasta.',
     savoury: 'Poron kuivalihaa ja säilykkeitä. Lihaa ei saa postittaa EU:n ulkopuolelle, joten toimitus päättyy EU:n rajalle.',
-    drinks: 'Nordqvistin Nurmijärvellä sekoitetut teet, joukossa Muumi-tee, sekä Pauligin kahvi.',
+    drinks: 'Nordqvistin Nurmijärvellä sekoitetut teet, joukossa Muumi-tee, sekä kahvi.',
     layers: 'Safariyritys lainaa yleensä haalarin, talvikengät ja lapaset retken ajaksi, usein myös villasukat. Kerraston niiden alle tuot itse, samoin villasukat ja ohuet sormikkaat muille matkapäiville.',
     cold: 'Revontulten odotus on paikallaan seisomista. Odotusta helpottavat lämpimät kädet, kuuma juoma ja punavaloinen otsalamppu.',
     slopes: 'Sukset ja kypärän voi vuokrata hiihtokeskuksesta. Omiin kasvoihin tai silmälasien päälle sopivat laskettelulasit kannattaa tuoda itse.',
@@ -923,7 +930,7 @@ const NOTES: Record<Lang, Partial<Record<SubgroupId, string>>> = {
     chocolate: 'Fazers mjölkchoklad och chokladkakorna som bygger på den, från den klassiska blå till jubileumsutgåvan av Omar.',
     novelties: 'Nytt hos Suomikauppa i augusti 2026: Fazers senaste, hämtade från butikens egen nyhetslista.',
     savoury: 'Torkat renkött och sylt. Kött får inte skickas utanför EU, så leveransen stannar vid EU:s gräns.',
-    drinks: 'Nordqvists teer, blandade i Nurmijärvi, bland dem ett Moomin-te, och kaffe från Paulig.',
+    drinks: 'Nordqvists teer, blandade i Nurmijärvi, bland dem ett Moomin-te, och kaffe.',
     layers: 'Safariföretaget lånar i regel ut overall, kängor och tumvantar för turen, ofta även ullsockor. Underställ att ha under dem tar du med själv, liksom ullsockor och tunna handskar för resans övriga dagar.',
     cold: 'Att vänta på norrsken är att stå still. Varma händer, något varmt att dricka och en pannlampa med rött ljus gör väntan lättare.',
     slopes: 'Skidor och hjälmar går att hyra på skidorten. Skidglasögon som passar ditt eget ansikte, eller går att ha utanpå glasögonen, är värda att ta med.',
@@ -937,7 +944,7 @@ const NOTES: Record<Lang, Partial<Record<SubgroupId, string>>> = {
     chocolate: 'Fazer-Milchschokolade und die Tafeln, die darauf aufbauen, von der klassischen blauen bis zur Jubiläumsausgabe von Omar.',
     novelties: 'Neu bei Suomikauppa im August 2026: die neuesten Produkte von Fazer, aus der Neuheitenliste des Shops.',
     savoury: 'Rentier-Trockenfleisch und Marmelade. Fleisch darf nicht aus der EU hinaus verschickt werden, deshalb endet die Lieferung an der EU-Grenze.',
-    drinks: 'Tees von Nordqvist, gemischt in Nurmijärvi, darunter ein Moomin-Tee, und Kaffee von Paulig.',
+    drinks: 'Tees von Nordqvist, gemischt in Nurmijärvi, darunter ein Moomin-Tee, und Kaffee.',
     layers: 'Safarianbieter verleihen für die Tour meist Overall, Stiefel und Fäustlinge, oft auch Wollsocken. Die Funktionsunterwäsche darunter bringen Sie selbst mit, ebenso Wollsocken und dünne Handschuhe für die übrigen Reisetage.',
     cold: 'Wer auf Polarlichter wartet, steht still. Warme Hände, ein heißes Getränk und eine Stirnlampe mit Rotlicht machen das Warten leichter.',
     slopes: 'Ski und Helm können Sie im Skigebiet leihen. Eine Skibrille, die zu Ihrem Gesicht passt oder über die eigene Brille geht, bringen Sie am besten selbst mit.',
@@ -951,7 +958,7 @@ const NOTES: Record<Lang, Partial<Record<SubgroupId, string>>> = {
     chocolate: 'Le chocolat au lait Fazer et ses déclinaisons en tablettes, de la bleue classique à l’édition anniversaire d’Omar.',
     novelties: 'Nouveautés chez Suomikauppa en août 2026 : les dernières créations de Fazer, tirées de la liste de nouveautés de la boutique.',
     savoury: 'Viande de renne séchée et confiture. La viande ne peut pas être expédiée hors de l’UE : la livraison s’arrête donc à la frontière de l’UE.',
-    drinks: 'Les thés Nordqvist, mélangés à Nurmijärvi, dont un thé Moomin, et le café Paulig.',
+    drinks: 'Les thés Nordqvist, mélangés à Nurmijärvi, dont un thé Moomin, et du café.',
     layers: 'Un prestataire de safaris prête en général la combinaison, les bottes et les moufles pour la sortie, et souvent aussi des chaussettes en laine. La première couche à porter dessous, c’est à vous de l’apporter, tout comme les chaussettes en laine et les gants fins pour le reste du séjour.',
     cold: 'Attendre les aurores boréales, c’est rester immobile. Des mains réchauffées, une boisson chaude et une lampe frontale à lumière rouge rendent l’attente plus facile.',
     slopes: 'Skis et casques se louent à la station. Un masque adapté à votre visage, ou qui se porte par-dessus vos lunettes, vaut la peine d’être emporté.',
@@ -965,7 +972,7 @@ const NOTES: Record<Lang, Partial<Record<SubgroupId, string>>> = {
     chocolate: 'El chocolate con leche de Fazer y las tabletas elaboradas a partir de él, desde la clásica azul hasta la edición de aniversario de Omar.',
     novelties: 'Novedades de Suomikauppa en agosto de 2026: lo último de Fazer, tomado de la lista de novedades de la propia tienda.',
     savoury: 'Carne seca de reno y mermelada. La carne no puede enviarse fuera de la UE, así que el envío llega solo hasta la frontera de la UE.',
-    drinks: 'Tés de Nordqvist, mezclados en Nurmijärvi, entre ellos un té Moomin, y café Paulig.',
+    drinks: 'Tés de Nordqvist, mezclados en Nurmijärvi, entre ellos un té Moomin, y café.',
     layers: 'Una empresa de excursiones suele prestar el mono, las botas y las manoplas para la salida, y a menudo también calcetines de lana. La primera capa que va debajo tiene que llevarla usted, igual que los calcetines de lana y los guantes finos para el resto del viaje.',
     cold: 'Esperar la aurora boreal significa quedarse quieto. Unas manos abrigadas, una bebida caliente y una linterna frontal con luz roja hacen más llevadera la espera.',
     slopes: 'Los esquís y el casco se pueden alquilar en el centro de esquí. Vale la pena llevar unas gafas de esquí que se ajusten a su cara o que quepan sobre sus lentes.',
@@ -979,7 +986,7 @@ const NOTES: Record<Lang, Partial<Record<SubgroupId, string>>> = {
     chocolate: 'Il cioccolato al latte Fazer e le tavolette che ne derivano, dalla classica blu all’edizione per l’anniversario di Omar.',
     novelties: 'Novità da Suomikauppa ad agosto 2026: le ultime uscite di Fazer, prese dall’elenco delle novità del negozio.',
     savoury: 'Carne di renna essiccata e marmellata. La carne non può essere spedita fuori dall’UE, quindi la consegna si ferma al confine dell’UE.',
-    drinks: 'Tè Nordqvist, miscelati a Nurmijärvi, tra cui un tè Moomin, e caffè Paulig.',
+    drinks: 'Tè Nordqvist, miscelati a Nurmijärvi, tra cui un tè Moomin, e caffè.',
     layers: 'Chi organizza i safari di solito presta tuta, stivali e muffole per l’escursione, e spesso anche calze di lana. Il primo strato da mettere sotto lo porta Lei, come anche le calze di lana e i guanti sottili per il resto del viaggio.',
     cold: 'Aspettare l’aurora boreale significa stare fermi. Mani riscaldate, una bevanda calda e una lampada frontale con luce rossa rendono l’attesa più facile.',
     slopes: 'Sci e caschi si noleggiano nella stazione sciistica. Vale invece la pena di portare una maschera adatta al Suo viso, o da indossare sopra gli occhiali.',
@@ -993,7 +1000,7 @@ const NOTES: Record<Lang, Partial<Record<SubgroupId, string>>> = {
     chocolate: 'O chocolate ao leite da Fazer e as barras feitas a partir dele, da clássica azul à edição de aniversário do Omar.',
     novelties: 'Novidades da Suomikauppa em agosto de 2026: os lançamentos mais recentes da Fazer, tirados da lista de novidades da própria loja.',
     savoury: 'Carne seca de rena e geleia. Carne não pode ser enviada para fora da UE, então a entrega para na fronteira da UE.',
-    drinks: 'Chás da Nordqvist, misturados em Nurmijärvi, entre eles um chá Moomin, e café Paulig.',
+    drinks: 'Chás da Nordqvist, misturados em Nurmijärvi, entre eles um chá Moomin, e café.',
     layers: 'A empresa de passeios costuma emprestar o macacão, as botas e as mitenes para o passeio, e muitas vezes também meias de lã. A segunda pele por baixo você leva por conta própria, assim como as meias de lã e as luvas finas para o resto da viagem.',
     cold: 'Esperar a aurora boreal é ficar parado. Mãos aquecidas, uma bebida quente e uma lanterna de cabeça com luz vermelha deixam a espera mais fácil.',
     slopes: 'Esquis e capacetes podem ser alugados na estação de esqui. Vale a pena levar óculos de esqui que se ajustem ao seu rosto ou que caibam por cima dos seus óculos de grau.',
@@ -1007,7 +1014,7 @@ const NOTES: Record<Lang, Partial<Record<SubgroupId, string>>> = {
     chocolate: 'Melkchocolade van Fazer en de repen die daarop gebaseerd zijn, van de klassieke blauwe tot de jubileumeditie van Omar.',
     novelties: 'Nieuw bij Suomikauppa in augustus 2026: het nieuwste van Fazer, uit de lijst met nieuwe producten van de winkel zelf.',
     savoury: 'Gedroogd rendiervlees en jam. Vlees mag niet buiten de EU worden verzonden, dus de levering stopt bij de EU-grens.',
-    drinks: 'Thee van Nordqvist, gemengd in Nurmijärvi, waaronder een Moomin-thee, en koffie van Paulig.',
+    drinks: 'Thee van Nordqvist, gemengd in Nurmijärvi, waaronder een Moomin-thee, en koffie.',
     layers: 'Een safaribedrijf leent voor de tocht meestal het thermopak, de laarzen en de wanten uit, en vaak ook wollen sokken. De onderkleding daaronder neemt u zelf mee, net als wollen sokken en dunne handschoenen voor de rest van de reis.',
     cold: 'Wachten op het noorderlicht betekent stilstaan. Warme handen, iets warms te drinken en een hoofdlamp met rood licht maken het wachten makkelijker.',
     slopes: 'Ski’s en een helm huurt u in het skigebied. Een skibril die goed op uw gezicht aansluit of over uw bril past, is het meenemen waard.',
@@ -1021,7 +1028,7 @@ const NOTES: Record<Lang, Partial<Record<SubgroupId, string>>> = {
     chocolate: 'ファッツェルのミルクチョコレートと、それをベースにした板チョコ。定番の青いパッケージから、周年記念版の Omar まで。',
     novelties: 'Suomikauppa の2026年8月の新商品。ショップの新着リストから選んだ、Fazer の最新作です。',
     savoury: 'トナカイの干し肉とジャム。肉類はEU域外へ発送できないため、お届けはEU域内に限られます。',
-    drinks: 'ヌルミヤルヴィでブレンドされるノルドクヴィストのお茶（ムーミンのお茶も）と、Paulig のコーヒー。',
+    drinks: 'ヌルミヤルヴィでブレンドされるノルドクヴィストのお茶（ムーミンのお茶も）と、コーヒー。',
     layers: 'ツアー会社はたいてい、ツアーのあいだ防寒つなぎ、ブーツ、ミトンを貸してくれます。ウールの靴下まで貸してくれることもよくあります。その下に着るベースレイヤーは自分で用意し、ツアー以外の日のためにウールの靴下と薄手の手袋も持っていきましょう。',
     cold: 'オーロラを待つ時間は、じっと立っている時間です。温かい手、熱い飲み物、赤色灯の付いたヘッドランプがあれば、待つのが楽になります。',
     slopes: 'スキー板とヘルメットはスキー場で借りられます。自分の顔に合うゴーグルや、メガネの上から着けられるゴーグルは、持っていく価値があります。',
@@ -1035,7 +1042,7 @@ const NOTES: Record<Lang, Partial<Record<SubgroupId, string>>> = {
     chocolate: '파제르 밀크 초콜릿과 이를 바탕으로 만든 판초콜릿. 클래식한 파란 포장부터 기념판 Omar까지.',
     novelties: 'Suomikauppa의 2026년 8월 신상품. 상점이 직접 올린 신상품 목록에서 고른 Fazer의 최신 제품입니다.',
     savoury: '순록 육포와 잼. 육류는 EU 밖으로 보낼 수 없어 EU 역내로만 배송합니다.',
-    drinks: '누르미야르비에서 블렌딩한 노르드크비스트 차(무민 차 포함)와 Paulig 커피.',
+    drinks: '누르미야르비에서 블렌딩한 노르드크비스트 차(무민 차 포함)와 커피.',
     layers: '투어 업체는 보통 투어하는 동안 쓸 방한복과 부츠, 벙어리장갑을 빌려주고, 울 양말까지 빌려줄 때도 많습니다. 그 안에 입을 베이스레이어는 직접 챙기고, 나머지 여행 일정에 쓸 울 양말과 얇은 장갑도 가져오세요.',
     cold: '오로라를 기다리는 일은 가만히 서 있는 일입니다. 손을 따뜻하게 하고 뜨거운 음료와 붉은빛 모드가 있는 헤드램프를 챙기면 기다리기가 한결 편합니다.',
     slopes: '스키와 헬멧은 스키장에서 빌릴 수 있습니다. 얼굴에 잘 맞거나 안경 위에 쓸 수 있는 고글은 직접 챙겨 올 만합니다.',
@@ -1049,7 +1056,7 @@ const NOTES: Record<Lang, Partial<Record<SubgroupId, string>>> = {
     chocolate: 'Fazer 牛奶巧克力，以及以此为基础的各款巧克力排：从经典的蓝色包装到 Omar 周年纪念版。',
     novelties: 'Suomikauppa 2026 年 8 月的新品：Fazer 的最新产品，选自该店自己的新品列表。',
     savoury: '驯鹿肉干与果酱。肉类不能寄往欧盟以外，因此只配送到欧盟境内。',
-    drinks: '在努尔米耶尔维调配的 Nordqvist 茶（其中有一款姆明茶），以及 Paulig 咖啡。',
+    drinks: '在努尔米耶尔维调配的 Nordqvist 茶（其中有一款姆明茶），以及咖啡。',
     layers: '旅游公司通常会在行程期间借给你连体服、靴子和连指手套，很多时候还有羊毛袜。穿在里面的内层衣要自己带，行程以外的日子要用的羊毛袜和薄手套也一样。',
     cold: '等北极光，就是站着不动地等。暖和的双手、一杯热饮，再加一盏有红光模式的头灯，等待就会轻松一些。',
     slopes: '雪板和头盔在滑雪场就能租到。贴合自己脸型、或者能套在眼镜外面的滑雪镜，值得自己带来。',

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { PRODUCTS } from '../products'
+import { KAIKKI_TUOTTEET as PRODUCTS } from '../products' // myös loppuneet: niiden data palaa sivuille
 import { THEMES, themeById } from '../themes'
 import { productsByTheme, themesForCategory } from '../themeProducts'
 import { SUBGROUP_THEME, subgroupOf } from '../subgroups'
@@ -31,7 +31,9 @@ describe('teemat', () => {
     // Alle kahdeksan tuotteen teemasivu on tyhjän näköinen, ja sen linkki
     // navigaatiossa lupaa enemmän kuin sivu antaa.
     for (const t of THEMES) {
-      expect(productsByTheme(t.id).length, `${t.id}`).toBeGreaterThanOrEqual(8)
+      // Koko luettelosta: loppunut tuote palaa, eikä kaupan päivän varasto poista teemasivua.
+      expect(t.slugs.length, `${t.id}`).toBeGreaterThanOrEqual(8)
+      expect(productsByTheme(t.id).length, `${t.id}: saatavilla`).toBeGreaterThanOrEqual(4)
     }
   })
 

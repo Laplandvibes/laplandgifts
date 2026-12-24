@@ -88,6 +88,15 @@ export function specValue(p: Product, i: number, lang: Lang): string {
   return PRODUCT_COPY[lang]?.[p.slug]?.specs?.[i] ?? src.value.en
 }
 
+/** Pakkaukset, joissa on useita tuotteita: sisältö on luettelo, yksi tuote rivillä (Vesa 23.12.2026, sääntö 116). */
+const MONTA_TUOTETTA = new Set(['sk-fazer-christmas-box', 'kuivalihakundi-jerky-box', 'sk-poikain-parhaat-berry-jams', 'sk-emendo-christmas-sauna-set'])
+
+/** Pakkauksen sisältö luettelona, tai null, kun rivi on tavallista tekstiä. */
+export function sisaltoLuettelo(p: Product, i: number, lang: Lang): string[] | null {
+  if (p.details?.specs[i]?.key !== 'contents' || !MONTA_TUOTETTA.has(p.slug)) return null
+  return specValue(p, i, lang).split(/, |、|，/)
+}
+
 /** Spec-rivin oma otsikko (vain `other`-riveillä). */
 export function specLabel(p: Product, i: number, lang: Lang): string | undefined {
   const src = p.details?.specs[i]

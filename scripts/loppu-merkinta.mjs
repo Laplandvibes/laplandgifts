@@ -2,7 +2,7 @@
  * Loppuneen tuotteen merkintä luettelossa (src/data/products.ts, kenttä `outOfStockSince`). Puhtaat funktiot, joita
  * lue-hinnat.mjs käyttää ja src/lib/__tests__/loppuMerkinta.test.ts testaa.
  *
- * Vesa 26.11.2026 valitsi mallin A (merkki hyllyssä). Mitattu samana päivänä: aamun 11 loppuneesta 4 palasi kauppaan
+ * Merkitty tuote katoaa sivustolta (Vesa 23.12.2026, sääntö 115; malli A on kumottu). Mitattu 26.11.2026: aamun 11 loppuneesta 4 palasi kauppaan
  * saman päivän aikana, ja 19.11. korvatuista 2/12 palasi viikossa. Siksi:
  *   - aamun luku ei merkitse uutta loppua, vaan listaa sen ehdokkaaksi (`uusi`); iltapäivän vahvistusluku
  *     (`--merkitse-uudet`) lukee vain ehdokkaat uudelleen ja merkitsee ne, jotka ovat yhä loppu;

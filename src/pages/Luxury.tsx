@@ -17,7 +17,7 @@ import { countryName } from '../data/countryNames'
 import { useLang } from '../i18n/useLang'
 import { SHOP_COPY } from '../locales/shopCopy'
 import { LUXURY_COPY } from '../locales/luxuryCopy'
-import { hintaNakyy, onLoppu } from '../lib/saatavuus'
+import { hintaNakyy } from '../lib/saatavuus'
 
 /**
  * Luksusvalikoima: kallein pää, elämykset ensin.
@@ -61,11 +61,9 @@ export default function Luxury() {
     .sort((a, b) => rank(a.slug) - rank(b.slug) || b.priceFrom - a.priceFrom)
   // Esineiden järjestys on listan järjestys, ei hinnan.
   const objects = visible.filter((p) => p.category !== 'experiences')
-  // Haarukka saatavilla olevien tuoreista hinnoista; jos yksikään ei ole tuore (viikkoluku jäänyt väliin), saatavilla
-  // olevien kaikista hinnoista, jottei lause hajoa. Loppunut kaupasta (lib/saatavuus) ei vaikuta haarukkaan.
-  const saatavilla = visible.filter((p) => !onLoppu(p))
-  const tuoreet = saatavilla.filter((p) => hintaNakyy(p)).map((p) => p.priceFrom)
-  const hinnat = tuoreet.length ? tuoreet : (saatavilla.length ? saatavilla : visible).map((p) => p.priceFrom)
+  // Haarukka tuoreista hinnoista; jos yksikään ei ole tuore (viikkoluku jäänyt väliin), kaikista, jottei lause hajoa.
+  const tuoreet = visible.filter((p) => hintaNakyy(p)).map((p) => p.priceFrom)
+  const hinnat = tuoreet.length ? tuoreet : visible.map((p) => p.priceFrom)
   const fmtMoney = (n: number) =>
     new Intl.NumberFormat(lang === 'pt-BR' ? 'pt-BR' : lang, { style: 'currency', currency: visible[0]?.currency ?? 'EUR', maximumFractionDigits: 0 }).format(n)
 

@@ -360,7 +360,7 @@ export const PRODUCT_COPY_ZH_CN: ProductCopyMap = {
       '一盒四小罐芬兰浆果果酱：云莓、蔓越莓、黑加仑和蓝莓。果酱为手工制作，浆果都是在芬兰的森林和园子里用手采摘的。每罐浆果含量 75%，不含人工香料和色素。一罐 45 g，足够抹在面包、薄饼或燕麦粥上尝尝味道。',
     specs: [
       '4 × 45 g',
-      '云莓、蔓越莓、黑加仑和蓝莓果酱',
+      '云莓果酱、蔓越莓果酱、黑加仑果酱、蓝莓果酱',
       '每款果酱含 75 % 手工采摘的芬兰浆果',
       '无乳糖、无麸质、纯素',
       '能量 512 kJ / 122 kcal，脂肪 0.8 g 其中饱和脂肪 0 g，碳水化合物 24 g 其中糖 19 g，蛋白质 1.1 g，盐 0.1 g',
@@ -2126,7 +2126,7 @@ export const PRODUCT_COPY_ZH_CN: ProductCopyMap = {
   'sk-fazer-christmas-box': {
     name: 'Fazer 圣诞礼盒 2026',
     description:
-      'Fazer 2026 年的圣诞礼盒，内含 6 包应季巧克力、糖果和姜饼。盒里有 Karl Fazer 夹心巧克力、Karl Fazer 姜饼巧克力排、Remix Xmas + Choco、Dumle Winter Mix 太妃糖、Vihreät kuulat 梨味软糖，以及 Marianne 薄荷巧克力姜饼饼干。',
+      'Fazer 2026 年的圣诞礼盒，内含 6 包应季巧克力、糖果和姜饼。',
     specs: [
       'Karl Fazer 夹心巧克力 250 g，Karl Fazer 姜饼巧克力排 200 g，Remix Xmas + Choco 什锦糖 300 g，Dumle Winter Mix 什锦太妃糖 180 g，Vihreät kuulat 梨味软糖 260 g，Marianne 薄荷巧克力姜饼饼干 175 g',
       '牛奶巧克力可可含量至少 30 %',
@@ -2214,7 +2214,7 @@ export const PRODUCT_COPY_ZH_CN: ProductCopyMap = {
     description:
       '把 Kuivalihakundi 的全部常规口味装进一个盒子：五袋牛肉干、两袋鸡肉干和一袋猪肉干，一共八个可重复密封的袋子。口味从 Original、Smoked 到 Mild Habanero 和 Hot Naga，爱吃不辣的人和爱吃辣的人都能找到合口的。肉干可保存约 11 个月，开封后也无需冷藏。',
     specs: [
-      '8 袋：牛肉干 Original、Mild Habanero、Hot Naga、Garlic、Smoked（各 40 g）；鸡肉干 Lemongrass、Sriracha（各 40 g）；Greasy Pork Smoky BBQ（50 g）',
+      '牛肉干 Original 40 g、牛肉干 Mild Habanero 40 g、牛肉干 Hot Naga 40 g、牛肉干 Garlic 40 g、牛肉干 Smoked 40 g、鸡肉干 Lemongrass 40 g、鸡肉干 Sriracha 40 g、Greasy Pork Smoky BBQ 50 g',
       '如有口味缺货，店家会换成 Beef Jerky Teriyaki 40 g、Butter Chicken 40 g 或 Greasy Pork Smokey Apple 50 g',
       '自购买之日起约 11 个月，开封后也无需冷藏',
       '可重复密封的袋子，装在同一个盒子里',

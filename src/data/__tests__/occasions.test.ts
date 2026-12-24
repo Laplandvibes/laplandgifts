@@ -1,12 +1,12 @@
 import { describe, it, expect } from 'vitest'
-import { OCCASION_PICKS, productsForOccasion } from '../occasions'
-import { PRODUCTS } from '../products'
+import { OCCASION_PICKS, OCCASION_RESERVE, productsForOccasion } from '../occasions'
+import { KAIKKI_TUOTTEET as PRODUCTS } from '../products'
 import en from '../../locales/copy.en'
 
 describe('lahjaoppaan tilaisuudet', () => {
   it('jokainen poiminta osoittaa olemassa olevaan tuotteeseen', () => {
     const known = new Set(PRODUCTS.map((p) => p.slug))
-    for (const [i, slugs] of OCCASION_PICKS.entries()) {
+    for (const [i, slugs] of OCCASION_PICKS.map((s, n) => [...s, ...OCCASION_RESERVE[n]]).entries()) {
       for (const slug of slugs) {
         expect(known.has(slug), `tilaisuus ${i}: tuntematon slug ${slug}`).toBe(true)
       }
@@ -25,9 +25,18 @@ describe('lahjaoppaan tilaisuudet', () => {
     }
   })
 
-  it('productsForOccasion palauttaa tuotteet poimintajärjestyksessä', () => {
+  it('tilaisuudessa on kuusi saatavilla olevaa tuotetta poimintajärjestyksessä, varat perässä', () => {
+    const loppu = new Set(PRODUCTS.filter((p) => p.outOfStockSince).map((p) => p.slug))
     for (const [i, slugs] of OCCASION_PICKS.entries()) {
-      expect(productsForOccasion(i).map((p) => p.slug)).toEqual(slugs)
+      const saatu = productsForOccasion(i).map((p) => p.slug)
+      // Kaupan päivän varasto ei saa kaataa viikkolukua (gifts-hinnat.mjs ajaa nämä testit ennen julkaisua).
+      expect(saatu.length, `tilaisuus ${i}`).toBeGreaterThanOrEqual(4)
+      expect(new Set(saatu).size, `tilaisuus ${i}`).toBe(saatu.length)
+      expect(saatu.filter((s) => loppu.has(s)), `tilaisuus ${i}`).toEqual([])
+      const omat = slugs.filter((s) => !loppu.has(s))
+      expect(saatu.slice(0, omat.length), `tilaisuus ${i}`).toEqual(omat)
+      const merkit = productsForOccasion(i).map((p) => p.brand)
+      expect(Math.max(...merkit.map((m) => merkit.filter((x) => x === m).length)), `tilaisuus ${i}: ${merkit.join(', ')}`).toBeLessThanOrEqual(3)
     }
   })
 

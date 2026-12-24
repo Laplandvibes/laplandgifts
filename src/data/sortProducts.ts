@@ -1,6 +1,5 @@
 import { PARTNERS } from './partners'
 import type { Product } from './types'
-import { onLoppu } from '../lib/saatavuus'
 
 /**
  * Toimitusalueen laajuus järjestysavaimena.
@@ -43,17 +42,6 @@ export function byShippingBreadth(products: Product[]): Product[] {
  * kärkeen — sitä ei toimiteta Suomen ulkopuolelle.
  */
 export function pickHighlights(products: Product[], n: number): Product[] {
-  // Loppunut kaupasta (lib/saatavuus) nostetaan vain, jos saatavilla olevia ei ole tarpeeksi: nostorivi pysyy
-  // täytenä, ja loppunut on silloin viimeisenä merkillä.
-  const saatavilla = products.filter((p) => !onLoppu(p))
-  if (saatavilla.length < products.length) {
-    const karki = valitse(saatavilla, n)
-    return [...karki, ...valitse(products.filter(onLoppu), n - karki.length)]
-  }
-  return valitse(products, n)
-}
-
-function valitse(products: Product[], n: number): Product[] {
   if (n <= 0) return []
   const order = (a: Ranked, b: Ranked) => a.k - b.k || b.p.priceFrom - a.p.priceFrom || a.i - b.i
   const sorted = products

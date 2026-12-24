@@ -359,7 +359,7 @@ export const PRODUCT_COPY_KO: ProductCopyMap = {
       '핀란드 베리 잼 작은 병 네 개를 한 상자에 담았습니다. 클라우드베리, 크랜베리, 블랙커런트, 블루베리 잼입니다. 핀란드의 숲과 정원에서 손으로 딴 베리로 잼을 손수 만들며, 병마다 베리가 75퍼센트 들어 있고 인공 향료나 색소는 넣지 않았습니다. 45 g 병 하나면 빵이나 팬케이크, 포리지에 곁들여 맛보기에 충분합니다.',
     specs: [
       '4 × 45 g',
-      '클라우드베리, 크랜베리, 블랙커런트, 블루베리 잼',
+      '클라우드베리 잼, 크랜베리 잼, 블랙커런트 잼, 블루베리 잼',
       '잼마다 손으로 딴 핀란드산 베리 75 %',
       '무유당, 글루텐 프리, 비건',
       '열량 512 kJ / 122 kcal, 지방 0.8 g 그중 포화지방 0 g, 탄수화물 24 g 그중 당류 19 g, 단백질 1.1 g, 소금 0.1 g',
@@ -2125,7 +2125,7 @@ export const PRODUCT_COPY_KO: ProductCopyMap = {
   'sk-fazer-christmas-box': {
     name: '파제르 크리스마스 박스 2026',
     description:
-      '파제르의 2026년 크리스마스 박스로, 시즌 초콜릿과 사탕, 진저브레드 6팩이 들어 있습니다. 칼 파제르 초콜릿, 칼 파제르 진저브레드 초콜릿 바, Remix Xmas + Choco, Dumle Winter Mix 토피, Vihreät kuulat 배 젤리, Marianne 민트 초콜릿 진저브레드 쿠키로 구성됩니다.',
+      '파제르의 2026년 크리스마스 박스로, 시즌 초콜릿과 사탕, 진저브레드 6팩이 들어 있습니다.',
     specs: [
       '칼 파제르 초콜릿 250 g, 칼 파제르 진저브레드 초콜릿 바 200 g, Remix Xmas + Choco 캔디 믹스 300 g, Dumle Winter Mix 토피 믹스 180 g, Vihreät kuulat 배 젤리 260 g, Marianne 민트 초콜릿 진저브레드 쿠키 175 g',
       '코코아 30% 이상 밀크 초콜릿',
@@ -2213,7 +2213,7 @@ export const PRODUCT_COPY_KO: ProductCopyMap = {
     description:
       '쿠이발리하쿤디의 기본 라인업을 모두 한 상자에 담았습니다. 소고기 육포 다섯 봉지, 닭고기 두 봉지, 돼지고기 한 봉지로, 다시 밀봉할 수 있는 봉지가 모두 여덟 개입니다. 맛은 Original과 Smoked부터 Mild Habanero와 Hot Naga까지 다양해서 순한 육포를 좋아하는 사람에게도, 매운맛을 찾는 사람에게도 잘 맞습니다. 육포는 약 11개월 보관할 수 있으며, 개봉한 뒤에도 냉장 보관이 필요 없습니다.',
     specs: [
-      '8봉지: 소고기 육포 Original, Mild Habanero, Hot Naga, Garlic, Smoked(각 40 g) / 닭고기 육포 Lemongrass, Sriracha(각 40 g) / Greasy Pork Smoky BBQ(50 g)',
+      '소고기 육포 Original 40 g, 소고기 육포 Mild Habanero 40 g, 소고기 육포 Hot Naga 40 g, 소고기 육포 Garlic 40 g, 소고기 육포 Smoked 40 g, 닭고기 육포 Lemongrass 40 g, 닭고기 육포 Sriracha 40 g, Greasy Pork Smoky BBQ 50 g',
       '품절된 맛이 있으면 상점에서 Beef Jerky Teriyaki 40 g, Butter Chicken 40 g, Greasy Pork Smokey Apple 50 g 중 하나로 대체합니다',
       '구입일로부터 약 11개월, 개봉 후에도 냉장 보관 불필요',
       '다시 밀봉할 수 있는 봉지, 한 상자에 담김',

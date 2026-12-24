@@ -360,7 +360,7 @@ export const PRODUCT_COPY_SV: ProductCopyMap = {
       'Fyra små burkar finsk bärsylt i samma ask: hjortron, tranbär, svarta vinbär och blåbär. Sylterna är handgjorda av bär som plockats för hand i finska skogar och trädgårdar. Bären utgör 75 procent av varje burk, och sylterna innehåller inga konstgjorda smak- eller färgämnen. En burk på 45 g räcker för att prova sylten på bröd, plättar eller gröt.',
     specs: [
       '4 × 45 g',
-      'Hjortron-, tranbärs-, svartvinbärs- och blåbärssylt',
+      'Hjortronsylt, Tranbärssylt, Svartvinbärssylt, Blåbärssylt',
       '75 % finska bär i varje sylt, plockade för hand',
       'Laktosfria, glutenfria, veganska',
       'Energi 512 kJ / 122 kcal, fett 0,8 g varav mättat 0 g, kolhydrat 24 g varav sockerarter 19 g, protein 1,1 g, salt 0,1 g',
@@ -2126,7 +2126,7 @@ export const PRODUCT_COPY_SV: ProductCopyMap = {
   'sk-fazer-christmas-box': {
     name: 'Fazer julbox 2026',
     description:
-      'Fazers julbox för 2026 med 6 förpackningar choklad, godis och pepparkakor för säsongen. Den innehåller Karl Fazer-konfekt, en Karl Fazer-chokladkaka med pepparkaka, Remix Xmas + Choco, Dumle Winter Mix-kolor, Vihreät kuulat-geléer med päronsmak och Marianne-pepparkakor med mintchoklad.',
+      'Fazers julbox för 2026 med 6 förpackningar choklad, godis och pepparkakor för säsongen.',
     specs: [
       'Karl Fazer-konfekt 250 g, Karl Fazer-chokladkaka med pepparkaka 200 g, Remix Xmas + Choco godisblandning 300 g, Dumle Winter Mix kolablandning 180 g, Vihreät kuulat geléer med päronsmak 260 g, Marianne pepparkakor med mintchoklad 175 g',
       'Mjölkchoklad med minst 30 % kakao',
@@ -2214,7 +2214,7 @@ export const PRODUCT_COPY_SV: ProductCopyMap = {
     description:
       'Hela Kuivalihakundis ordinarie sortiment i en låda: fem sorter torkat nötkött, två sorter kyckling och en sort fläsk, sammanlagt åtta återförslutningsbara påsar. Smakerna sträcker sig från Original och Smoked till Mild Habanero och Hot Naga, så lådan passar både den som vill ha sitt torkade kött milt och den som vill ha det starkt. Köttet håller sig i ungefär 11 månader och behöver inget kylskåp, inte ens efter öppning.',
     specs: [
-      '8 påsar: torkat nötkött Original, Mild Habanero, Hot Naga, Garlic och Smoked (40 g var); torkad kyckling Lemongrass och Sriracha (40 g var); Greasy Pork Smoky BBQ (50 g)',
+      'Torkat nötkött Original 40 g, Torkat nötkött Mild Habanero 40 g, Torkat nötkött Hot Naga 40 g, Torkat nötkött Garlic 40 g, Torkat nötkött Smoked 40 g, Torkad kyckling Lemongrass 40 g, Torkad kyckling Sriracha 40 g, Greasy Pork Smoky BBQ 50 g',
       'Om en smak är slut ersätter butiken den med Beef Jerky Teriyaki 40 g, Butter Chicken 40 g eller Greasy Pork Smokey Apple 50 g',
       'Ungefär 11 månader från köpet, behöver inget kylskåp ens efter öppning',
       'Återförslutningsbara påsar i en låda',

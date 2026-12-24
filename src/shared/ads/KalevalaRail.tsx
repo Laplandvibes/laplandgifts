@@ -2,6 +2,7 @@ import { ArrowRight, Gem, Truck } from 'lucide-react'
 import { hintaTuore, ilmanPaivaa, lukupaiva } from './ProductRail'
 import picks from "./data/kalevalaPicks"
 import partnerBrand from './data/partnerBrand'
+import { saatavilla } from './data/loppuneet'
 
 // ─────────────────────────────────────────────────────────────────────────────
 // KalevalaRail — a PRODUCT rail for Kulta-Center's Kalevala Koru range.
@@ -279,6 +280,9 @@ export default function KalevalaRail({
   const tuore = hintaTuore(picks.fetchedAt)
   const note = tuore ? c.priceNote.replace('{date}', lukupaiva(picks.fetchedAt, lang)) : ilmanPaivaa(c.priceNote)
   const allHref = linkFor(CATEGORY_URL[shop], `${sid}_all`)
+  // Kaupasta loppunut ei näy, ja vajaa rivi jää kokonaan pois (sääntö 115).
+  const tuotteet = saatavilla(picks.route, picks.products)
+  if (!tuotteet.length) return null
 
   return (
     <section
@@ -370,8 +374,12 @@ export default function KalevalaRail({
             dark ? 'bg-white/[0.04] ring-1 ring-white/10' : 'bg-black/[0.02] ring-1 ring-black/[0.07]'
           }`}
         >
+        {/* Kun kortit mahtuvat ruutuun, ne täyttävät rivin leveyden (li: grow), joten vajaaseen riviin ei jää tyhjää
+            päätyä. Neljä mahtuu aina lg:stä ylöspäin: silloin ei häivytystä eikä vieritysvaraa oikealla. */}
         <ul
-          className="flex snap-x snap-mandatory gap-4 overflow-x-auto py-3 pl-3 pr-10 [scrollbar-width:thin]"
+          className={`flex snap-x snap-mandatory gap-4 overflow-x-auto py-3 pl-3 pr-10 [scrollbar-width:thin] ${
+            tuotteet.length <= 4 ? 'lg:pr-3 lg:![mask-image:none] lg:![-webkit-mask-image:none]' : ''
+          }`}
           style={{
             maskImage:
               'linear-gradient(to right, transparent 0, #000 12px, #000 calc(100% - 40px), transparent 100%)',
@@ -379,14 +387,14 @@ export default function KalevalaRail({
               'linear-gradient(to right, transparent 0, #000 12px, #000 calc(100% - 40px), transparent 100%)',
           }}
         >
-          {picks.products.map((p) => {
+          {tuotteet.map((p) => {
             // shop → English → Finnish. `urls` only ever holds store views that
             // genuinely exist (the sync drops the partner's mislabelled ones).
             const dest = p.urls[shop] ?? p.urls.en ?? p.urls.fi
             const placement = `${sid}_${p.sku}`
             const href = linkFor(dest, placement)
             return (
-              <li key={p.sku} className="w-[48vw] max-w-[11rem] shrink-0 snap-start sm:w-[11rem]">
+              <li key={p.sku} className="w-[48vw] max-w-[11rem] shrink-0 snap-start sm:w-auto sm:min-w-0 sm:max-w-none sm:grow sm:basis-[10.5rem]">
                 <a
                   href={href}
                   target="_blank"
