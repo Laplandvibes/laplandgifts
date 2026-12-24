@@ -677,10 +677,10 @@ const de: ShopCopy = over({
       gear: 'Kleidung und Ausrüstung für Lappland',
     },
     intro: {
-      design: 'Moomin-Becher, Glas von Iittala, Marimekko und Holzschmuck von Aarikka. Finnisches Design, das wirklich mit nach Hause reist. Jedes Stück verschickt der finnische oder nordische Shop, der es verkauft.',
+      design: 'Mumin-Becher, Glas von Iittala, Marimekko und Holzschmuck von Aarikka. Finnisches Design, das wirklich mit nach Hause reist. Jedes Stück verschickt der finnische oder nordische Shop, der es verkauft.',
       clothing: 'Hardshelljacken von Halti, Streetwear von Makia aus Helsinki und Merinostrick von North Outdoor, gestrickt in der eigenen Fabrik in Oulu.',
       handicrafts: 'Marttiini-Messer aus Rovaniemi, Campinggeschirr von Kupilka, Leinen von Lapuan Kankurit aus Lapua und Keramik von Pentik aus Posio. Handwerk, das benutzt wird, statt im Regal zu stehen.',
-      treats: 'Finnische Süßigkeiten und kulinarische Geschenke wie Salmiak, Fazer-Schokolade, Tee von Nordqvist und Moomin, Kaffee, getrocknetes Rentierfleisch und Moltebeerkonfitüre. Die Einfuhrregeln sind von Land zu Land verschieden, beachten Sie deshalb den Lieferhinweis auf der Produktkarte.',
+      treats: 'Finnische Süßigkeiten und kulinarische Geschenke wie Salmiak, Fazer-Schokolade, Tee von Nordqvist und Mumin, Kaffee, getrocknetes Rentierfleisch und Moltebeerkonfitüre. Die Einfuhrregeln sind von Land zu Land verschieden, beachten Sie deshalb den Lieferhinweis auf der Produktkarte.',
       superfoods: 'Arktische Beerenpulver, Chaga und die in Rovaniemi hergestellten Kräuterprodukte von Arctic Warriors, von finnischen Erzeugern.',
       merch: 'Unser eigener #LAPLANDVIBES-Druck auf T-Shirts, Hoodies und Caps. Der Druckshop ist noch nicht offen, hier gibt es heute also nichts zu kaufen. Der Newsletter sagt Bescheid, wenn es so weit ist.',
       experiences: 'Nordlichttouren, Huskyschlittenfahrten und das Weihnachtsmanndorf, jetzt als Geschenk gekauft und erst gebucht, wenn die beschenkte Person ein Datum wählt.',

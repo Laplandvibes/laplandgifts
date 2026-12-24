@@ -515,7 +515,7 @@ export const PRODUCT_COPY_IT: ProductCopyMap = {
     specLabels: [undefined, 'Illustrazione'],
   },
   'arabia-moomin-figurine-moomintroll': {
-    name: 'Minifigura Arabia Moomin, Moomin',
+    name: 'Minifigura Arabia Moomin, Moomintroll',
     description:
       'Una figura in ceramica fatta a mano, disegnata da Tuulikki Pietilä negli anni novanta e venduta nella sua scatola. Abbastanza piccola da tornare a casa nella tasca di un cappotto.',
     specs: ['Tuulikki Pietilä, anni 1990', 'Ceramica fatta a mano, venduta nella sua scatola'],
@@ -1022,7 +1022,7 @@ export const PRODUCT_COPY_IT: ProductCopyMap = {
     specLabels: [undefined, undefined, undefined, 'Additivi', undefined],
   },
   'nb-little-my-beanie': {
-    name: 'Berretto a maglia grossa Mymble',
+    name: 'Berretto a maglia grossa Piccola My',
     description:
       'Berretto spesso a maglia con la Piccola My sul risvolto, in una mistura di lana che mantiene la forma dopo una settimana passata a metterlo e toglierlo. Una taglia adulto, e l unico personaggio dei Moomin che approverebbe il tempo che fa in Lapponia.',
     specs: [
@@ -1109,7 +1109,7 @@ export const PRODUCT_COPY_IT: ProductCopyMap = {
   'sk-moomin-duvet-set': {
     name: 'Set copripiumino Moomin 150 x 210 cm, Sydänkäpyset',
     description:
-      'Set letto in cotone certificato GOTS, con Moomintroll e la Signorina Snork. Il nome finlandese della fantasia, Sydänkäpyset, descrive proprio il rapporto che il disegno racconta.',
+      'Set letto in cotone certificato GOTS, con Moomintroll e Snorkmaiden. Il nome finlandese della fantasia, Sydänkäpyset, descrive proprio il rapporto che il disegno racconta.',
     specs: [
       'Copripiumino 150 x 210 cm',
       'GOTS, il Global Organic Textile Standard',
@@ -1160,9 +1160,9 @@ export const PRODUCT_COPY_IT: ProductCopyMap = {
     specLabels: [undefined, undefined, 'Illustrazione'],
   },
   'nb-little-my-mittens': {
-    name: 'Muffole Mimla la piccola',
+    name: 'Muffole Piccola My',
     description:
-      'Muffole rosse in maglia con il viso di Mimla la piccola sul dorso di ogni mano, foderate in acrilico. Sono elastiche, quindi la taglia unica va bene alla maggior parte delle persone, e sono un prodotto Moomin ufficiale.',
+      'Muffole rosse in maglia con il viso della Piccola My sul dorso di ogni mano, foderate in acrilico. Sono elastiche, quindi la taglia unica va bene alla maggior parte delle persone, e sono un prodotto Moomin ufficiale.',
     specs: [
       '49 % viscosa, 31 % poliestere, 20 % nylon; fodera 100 % acrilico',
       'Taglia unica, elasticizzate',
@@ -1182,7 +1182,7 @@ export const PRODUCT_COPY_IT: ProductCopyMap = {
     specLabels: [undefined, undefined, 'Illustrazione'],
   },
   'nb-little-my-thermal-bottle': {
-    name: 'Bottiglia termica Mimla la piccola 0,55 l',
+    name: 'Bottiglia termica Piccola My 0,55 l',
     description:
       'Acciaio a doppia parete, 550 millilitri, e il produttore dichiara sei ore di tenuta al caldo. È più o meno un safari in motoslitta, cioè esattamente la prova per cui questa bottiglia si compra.',
     specs: [
@@ -1215,9 +1215,9 @@ export const PRODUCT_COPY_IT: ProductCopyMap = {
     specLabels: [undefined, undefined, 'Licenza'],
   },
   'nb-little-my-party-poster': {
-    name: 'Poster della piccola My in festa',
+    name: 'Poster della Piccola My in festa',
     description:
-      'Un poster con la piccola My che festeggia sotto un festone di bandierine, stampato su carta patinata silk da 200 g/m². È un prodotto Moomin ufficiale di Nordicbuddies, disegnato e prodotto a Helsinki e disponibile in due formati, 30 × 40 cm e 50 × 70 cm. La cornice non è inclusa.',
+      'Un poster con la Piccola My che festeggia sotto un festone di bandierine, stampato su carta patinata silk da 200 g/m². È un prodotto Moomin ufficiale di Nordicbuddies, disegnato e prodotto a Helsinki e disponibile in due formati, 30 × 40 cm e 50 × 70 cm. La cornice non è inclusa.',
     specs: [
       'Carta patinata silk, 200 g/m²',
       '30 × 40 cm o 50 × 70 cm',
@@ -1258,7 +1258,7 @@ export const PRODUCT_COPY_IT: ProductCopyMap = {
     specLabels: ['Motivo', 'Manutenzione'],
   },
   'sk-little-my-sauna-cushion': {
-    name: 'Cuscino da sauna Mimla la piccola, Emendo',
+    name: 'Cuscino da sauna Piccola My, Emendo',
     description:
       'Un cuscino da seduta per la sauna tratto dai disegni originali di Tove Jansson, prodotto su licenza da Emendo. Ciò che sta fra te e una panca a novanta gradi.',
     specs: [
@@ -1963,7 +1963,7 @@ export const PRODUCT_COPY_IT: ProductCopyMap = {
   'arabia-moomin-love-baubles': {
     name: 'Palline di Natale Arabia Moomin Love, oro, 5 cm, set da 2',
     description:
-      'Due palline di Natale Moomin da 5 cm in vitroporcellana di Arabia, con il motivo Love («amore») di Tove Jansson. Il motivo mostra Moomintroll e la Signorina Snork, ed è diventato un simbolo dell\'amore e dei legami più stretti. Si possono appendere all\'albero o a un ramo decorativo, oppure usare per apparecchiare una tavola di festa.',
+      'Due palline di Natale Moomin da 5 cm in vitroporcellana di Arabia, con il motivo Love («amore») di Tove Jansson. Il motivo mostra Moomintroll e Snorkmaiden, ed è diventato un simbolo dell\'amore e dei legami più stretti. Si possono appendere all\'albero o a un ramo decorativo, oppure usare per apparecchiare una tavola di festa.',
     specs: [
       '2 palline',
       'Larghezza 5 cm, altezza 5 cm',

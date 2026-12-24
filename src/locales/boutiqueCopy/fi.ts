@@ -14,11 +14,11 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Keramiikka', 'Sisustus'],
   },
   'duodji-shop': {
-    description: 'Suomen laajin valikoima aitoja saamelaiskäsitöitä Sajos-kulttuurikeskuksessa.',
+    description: 'Aitoja saamelaiskäsitöitä saamelaiskulttuurikeskus Sajoksessa Inarissa.',
     tags: ['Saamenkäsityöt', 'Duodji'],
   },
   'samekki': {
-    description: 'Käsintehtyä saamelaista hopeakorumuotoilua: sormukset, soljet ja perinteiset duodji-esineet.',
+    description: 'Käsintehtyjä saamelaisia hopeakoruja, kuten sormuksia ja solkia, sekä perinteisiä duodji-esineitä.',
     tags: ['Hopea', 'Saamenkäsityöt'],
   },
   'piece-of-lapland': {
@@ -30,7 +30,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Poronsarvi', 'Käsityöt'],
   },
   'christmas-house-shop': {
-    description: 'Pajakylän suurin matkamuistomyymälä: lappilaisia tuotteita, koruja, herkkuja ja todistuksia.',
+    description: 'Matkamuistomyymälä Joulupukin Pajakylässä. Myynnissä lappilaisia tuotteita, koruja, herkkuja ja todistuksia.',
     tags: ['Matkamuistot', 'Herkut'],
   },
   'korundi-shop': {
@@ -38,7 +38,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Taide', 'Design'],
   },
   'siida-shop': {
-    description: 'Saamelaismuseon myymälä: duodji-käsitöitä, koruja ja Lapin luontoon liittyviä lahjoja.',
+    description: 'Saamelaismuseo Siidan myymälä myy duodji-käsitöitä, koruja ja Lapin luontoon liittyviä lahjoja. Verkkokauppa toimittaa Suomeen.',
     tags: ['Duodji', 'Lahjat'],
   },
   'tankavaaran-kultakyla': {
@@ -46,15 +46,15 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Kulta', 'Mineraalit'],
   },
   'mailan-putiikki': {
-    description: 'Lahjatavaroiden ja tuliaisten erikoisliike Äkäslompolon risteyksessä, lajissaan Ylläksen suurin. Perustettu 1970.',
+    description: 'Lahjatavaroiden ja tuliaisten erikoisliike Äkäslompolon risteyksessä. Perustettu vuonna 1970.',
     tags: ['Lahjatavarat', 'Matkamuistot'],
   },
   'kuukkeli-shop': {
-    description: 'Matkamuistoja, Lapin herkkuja ja tekstiilejä Saariselän kauppakeskuksessa. Omat marjajalosteet: hillot, hyytelöt, kastikkeet ja mehut.',
+    description: 'Matkamuistoja, Lapin herkkuja ja tekstiilejä Saariselän kauppakeskuksessa. Kauppa valmistaa itse marjahilloja, hyytelöitä, kastikkeita ja mehuja, ja ostoksia voi tehdä myös verkkokaupassa.',
     tags: ['Herkut', 'Matkamuistot'],
   },
   'mariellen-vaatehuone': {
-    description: 'Vaatekauppa Enontekiöllä: Anar, Nanso, Rukka ja Luhta. Valikoimassa myös koruja ja printtejä.',
+    description: 'Vaatekauppa Enontekiöllä. Merkkejä ovat Anar, Nanso, Rukka ja Luhta, ja valikoimassa on myös koruja ja printtejä.',
     tags: ['Vaatteet', 'Korut'],
   },
   'lahjapuoti-tiinuska': {

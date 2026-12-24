@@ -18,7 +18,7 @@ import { groupProducts, subgroupLabel, subgroupNote, SUBGROUP_THEME } from '../d
 import { taytaHylly } from '../data/hyllynTaydennys'
 import { THEME_COPY } from '../locales/themeCopy'
 import { themesForCategory } from '../data/themeProducts'
-import { pickHighlights } from '../data/sortProducts'
+import { byShippingBreadth, pickHighlights } from '../data/sortProducts'
 import ThemePicks from '../components/shop/ThemePicks'
 import { useShippingCountry } from '../context/ShippingCountry'
 import { countryName } from '../data/countryNames'
@@ -179,7 +179,9 @@ export default function Category() {
    */
   const shelfOrder = (items: typeof visible) => {
     const sorted = category.id === 'clothing' ? [...items].sort((a, b) => b.priceFrom - a.priceFrom) : items
-    return [...sorted.filter((p) => !lifted.has(p.slug)), ...sorted.filter((p) => lifted.has(p.slug))]
+    const jarjestys = [...sorted.filter((p) => !lifted.has(p.slug)), ...sorted.filter((p) => lifted.has(p.slug))]
+    // Hyllyssä aina koko maailma, EU, vain Suomi (Hero 24.12.2026), myös teemanostosta siirretyissä.
+    return country ? jarjestys : byShippingBreadth(jarjestys)
   }
 
   const countMeta = raja > 0 ? (

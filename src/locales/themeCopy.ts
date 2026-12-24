@@ -77,10 +77,10 @@ export const THEME_COPY: Record<Lang, ThemeCopy> = {
     count: (n) => `${n} tuotetta`,
   },
   de: {
-    name: { moomin: 'Moomin', arctic: 'Arktische Natur', sauna: 'Sauna', christmas: 'Weihnachten', winter: 'Winter' },
+    name: { moomin: 'Mumin', arctic: 'Arktische Natur', sauna: 'Sauna', christmas: 'Weihnachten', winter: 'Winter' },
     intro: {
       moomin:
-        'Becher, Fäustlinge, Bettwäsche und Poster. Moomin-Sachen stehen hier in vier Kategorien, diese Seite führt sie zusammen.',
+        'Becher, Fäustlinge, Bettwäsche und Poster. Mumin-Sachen stehen hier in vier Kategorien, diese Seite führt sie zusammen.',
       arctic:
         'Beeren, Birke, Rentier und die Pflanzen nördlich des Polarkreises, der Teil Lapplands, den man mitnehmen kann.',
       sauna:
@@ -91,7 +91,7 @@ export const THEME_COPY: Record<Lang, ThemeCopy> = {
         'Merinomützen, Wollsocken, Fäustlinge und Schals, dazu Kerzen und Becher für die dunklen Nachmittage, aus mehreren Kategorien auf einer Seite gesammelt.',
     },
     seeAll: {
-      moomin: 'Alle Moomin-Produkte ansehen',
+      moomin: 'Alle Mumin-Produkte ansehen',
       arctic: 'Alle Produkte der arktischen Natur ansehen',
       sauna: 'Alle Sauna-Produkte ansehen',
       christmas: 'Alle Weihnachtsprodukte ansehen',
@@ -125,10 +125,10 @@ export const THEME_COPY: Record<Lang, ThemeCopy> = {
     count: (n) => `${n} produkter`,
   },
   fr: {
-    name: { moomin: 'Moumine', arctic: 'Nature arctique', sauna: 'Sauna', christmas: 'Noël', winter: 'Hiver' },
+    name: { moomin: 'Moomin', arctic: 'Nature arctique', sauna: 'Sauna', christmas: 'Noël', winter: 'Hiver' },
     intro: {
       moomin:
-        'Mugs, moufles, linge de lit et affiches. Les objets Moumine sont ici répartis dans quatre catégories ; cette page les rassemble.',
+        'Mugs, moufles, linge de lit et affiches. Les objets Moomin sont ici répartis dans quatre catégories ; cette page les rassemble.',
       arctic:
         'Baies, bouleau, renne et les plantes qui poussent au nord du cercle polaire, la part de Laponie qu’on peut emporter.',
       sauna:
@@ -139,7 +139,7 @@ export const THEME_COPY: Record<Lang, ThemeCopy> = {
         'Bonnets en mérinos, chaussettes en laine, moufles et écharpes, avec bougies et mugs pour les après-midi sombres, réunis de plusieurs catégories sur une page.',
     },
     seeAll: {
-      moomin: 'Voir tous les produits Moumine',
+      moomin: 'Voir tous les produits Moomin',
       arctic: 'Voir toute la sélection nature arctique',
       sauna: 'Voir tous les produits de sauna',
       christmas: 'Voir tous les produits de Noël',
