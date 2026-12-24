@@ -1066,7 +1066,8 @@
       "ja": "Foodin｜フィンランドのギフトと商品",
       "ko": "Foodin, 핀란드 선물과 제품",
       "zh-CN": "Foodin，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-foodin.jpg"
   },
   {
     "path": "/brand/kuivalihakundi",
@@ -1113,7 +1114,8 @@
       "ja": "Kuivalihakundi",
       "ko": "Kuivalihakundi",
       "zh-CN": "Kuivalihakundi"
-    }
+    },
+    "ogImage": "/og/brand-kuivalihakundi.jpg"
   },
   {
     "path": "/brand/halti",
@@ -1160,7 +1162,8 @@
       "ja": "Halti｜フィンランドのギフトと商品",
       "ko": "Halti, 핀란드 선물과 제품",
       "zh-CN": "Halti，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-halti.jpg"
   },
   {
     "path": "/brand/north-outdoor",
@@ -1207,7 +1210,8 @@
       "ja": "North Outdoor",
       "ko": "North Outdoor",
       "zh-CN": "North Outdoor"
-    }
+    },
+    "ogImage": "/og/brand-north-outdoor.jpg"
   },
   {
     "path": "/brand/marttiini",
@@ -1254,7 +1258,8 @@
       "ja": "Marttiini",
       "ko": "Marttiini",
       "zh-CN": "Marttiini"
-    }
+    },
+    "ogImage": "/og/brand-marttiini.jpg"
   },
   {
     "path": "/brand/kupilka",
@@ -1301,7 +1306,8 @@
       "ja": "Kupilka｜フィンランドのギフトと商品",
       "ko": "Kupilka, 핀란드 선물과 제품",
       "zh-CN": "Kupilka，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-kupilka.jpg"
   },
   {
     "path": "/brand/nordicbuddies",
@@ -1348,7 +1354,8 @@
       "ja": "Nordicbuddies",
       "ko": "Nordicbuddies",
       "zh-CN": "Nordicbuddies"
-    }
+    },
+    "ogImage": "/og/brand-nordicbuddies.jpg"
   },
   {
     "path": "/brand/marimekko",
@@ -1395,7 +1402,8 @@
       "ja": "Marimekko",
       "ko": "Marimekko",
       "zh-CN": "Marimekko"
-    }
+    },
+    "ogImage": "/og/brand-marimekko.jpg"
   },
   {
     "path": "/brand/rento",
@@ -1442,7 +1450,8 @@
       "ja": "Rento｜フィンランドのギフトと商品",
       "ko": "Rento, 핀란드 선물과 제품",
       "zh-CN": "Rento，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-rento.jpg"
   },
   {
     "path": "/brand/iittala",
@@ -1489,7 +1498,8 @@
       "ja": "Iittala｜フィンランドのギフトと商品",
       "ko": "Iittala, 핀란드 선물과 제품",
       "zh-CN": "Iittala，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-iittala.jpg"
   },
   {
     "path": "/brand/arctic-warriors",
@@ -1536,7 +1546,8 @@
       "ja": "Arctic Warriors",
       "ko": "Arctic Warriors",
       "zh-CN": "Arctic Warriors"
-    }
+    },
+    "ogImage": "/og/brand-arctic-warriors.jpg"
   },
   {
     "path": "/brand/makia",
@@ -1583,7 +1594,8 @@
       "ja": "Makia｜フィンランドのギフトと商品",
       "ko": "Makia, 핀란드 선물과 제품",
       "zh-CN": "Makia，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-makia.jpg"
   },
   {
     "path": "/brand/pentik",
@@ -1630,7 +1642,8 @@
       "ja": "Pentik｜フィンランドのギフトと商品",
       "ko": "Pentik, 핀란드 선물과 제품",
       "zh-CN": "Pentik，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-pentik.jpg"
   },
   {
     "path": "/brand/arabia",
@@ -1677,7 +1690,8 @@
       "ja": "Arabia｜フィンランドのギフトと商品",
       "ko": "Arabia, 핀란드 선물과 제품",
       "zh-CN": "Arabia，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-arabia.jpg"
   },
   {
     "path": "/brand/fazer",
@@ -1724,7 +1738,8 @@
       "ja": "Fazer｜フィンランドのギフトと商品",
       "ko": "Fazer, 핀란드 선물과 제품",
       "zh-CN": "Fazer，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-fazer.jpg"
   },
   {
     "path": "/brand/moomin",
@@ -1771,7 +1786,8 @@
       "ja": "ムーミン｜フィンランドのギフトと商品",
       "ko": "무민, 핀란드 선물과 제품",
       "zh-CN": "姆明，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-moomin.jpg"
   },
   {
     "path": "/brand/wild-about-lapland",
@@ -1818,7 +1834,8 @@
       "ja": "Wild About Lapland",
       "ko": "Wild About Lapland",
       "zh-CN": "Wild About Lapland"
-    }
+    },
+    "ogImage": "/og/brand-wild-about-lapland.jpg"
   },
   {
     "path": "/brand/nordqvist",
@@ -1865,7 +1882,8 @@
       "ja": "Nordqvist",
       "ko": "Nordqvist",
       "zh-CN": "Nordqvist"
-    }
+    },
+    "ogImage": "/og/brand-nordqvist.jpg"
   },
   {
     "path": "/brand/puhdistamo",
@@ -1912,7 +1930,8 @@
       "ja": "Puhdistamo",
       "ko": "Puhdistamo",
       "zh-CN": "Puhdistamo"
-    }
+    },
+    "ogImage": "/og/brand-puhdistamo.jpg"
   },
   {
     "path": "/brand/emendo",
@@ -1959,7 +1978,8 @@
       "ja": "Emendo｜フィンランドのギフトと商品",
       "ko": "Emendo, 핀란드 선물과 제품",
       "zh-CN": "Emendo，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-emendo.jpg"
   },
   {
     "path": "/brand/kaino-drinks",
@@ -2006,7 +2026,8 @@
       "ja": "KAINO Drinks",
       "ko": "KAINO Drinks",
       "zh-CN": "KAINO Drinks"
-    }
+    },
+    "ogImage": "/og/brand-kaino-drinks.jpg"
   },
   {
     "path": "/brand/omega7",
@@ -2053,7 +2074,8 @@
       "ja": "Omega7｜フィンランドのギフトと商品",
       "ko": "Omega7, 핀란드 선물과 제품",
       "zh-CN": "Omega7，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-omega7.jpg"
   },
   {
     "path": "/brand/kaapa-mushrooms",
@@ -2100,7 +2122,8 @@
       "ja": "Kääpä Mushrooms",
       "ko": "Kääpä Mushrooms",
       "zh-CN": "Kääpä Mushrooms"
-    }
+    },
+    "ogImage": "/og/brand-kaapa-mushrooms.jpg"
   },
   {
     "path": "/brand/halva",
@@ -2147,7 +2170,8 @@
       "ja": "Halva｜フィンランドのギフトと商品",
       "ko": "Halva, 핀란드 선물과 제품",
       "zh-CN": "Halva，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-halva.jpg"
   },
   {
     "path": "/brand/kilpissafarit",
@@ -2194,7 +2218,8 @@
       "ja": "Kilpissafarit",
       "ko": "Kilpissafarit",
       "zh-CN": "Kilpissafarit"
-    }
+    },
+    "ogImage": "/og/brand-kilpissafarit.jpg"
   },
   {
     "path": "/brand/kaavi-porcini",
@@ -2241,7 +2266,8 @@
       "ja": "Kaavi Porcini",
       "ko": "Kaavi Porcini",
       "zh-CN": "Kaavi Porcini"
-    }
+    },
+    "ogImage": "/og/brand-kaavi-porcini.jpg"
   },
   {
     "path": "/brand/tammer",
@@ -2288,7 +2314,8 @@
       "ja": "Tammer｜フィンランドのギフトと商品",
       "ko": "Tammer, 핀란드 선물과 제품",
       "zh-CN": "Tammer，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-tammer.jpg"
   },
   {
     "path": "/brand/finlayson",
@@ -2335,7 +2362,8 @@
       "ja": "Finlayson",
       "ko": "Finlayson",
       "zh-CN": "Finlayson"
-    }
+    },
+    "ogImage": "/og/brand-finlayson.jpg"
   },
   {
     "path": "/brand/finnish-flavours",
@@ -2382,7 +2410,8 @@
       "ja": "Finnish Flavours",
       "ko": "Finnish Flavours",
       "zh-CN": "Finnish Flavours"
-    }
+    },
+    "ogImage": "/og/brand-finnish-flavours.jpg"
   },
   {
     "path": "/brand/aurora-borealis",
@@ -2429,7 +2458,8 @@
       "ja": "Aurora Borealis",
       "ko": "Aurora Borealis",
       "zh-CN": "Aurora Borealis"
-    }
+    },
+    "ogImage": "/og/brand-aurora-borealis.jpg"
   },
   {
     "path": "/brand/fiskars",
@@ -2476,7 +2506,8 @@
       "ja": "Fiskars｜フィンランドのギフトと商品",
       "ko": "Fiskars, 핀란드 선물과 제품",
       "zh-CN": "Fiskars，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-fiskars.jpg"
   },
   {
     "path": "/brand/golden-crown-levin-iglut",
@@ -2523,7 +2554,8 @@
       "ja": "Golden Crown Levin Iglut",
       "ko": "Golden Crown Levin Iglut",
       "zh-CN": "Golden Crown Levin Iglut"
-    }
+    },
+    "ogImage": "/og/brand-golden-crown-levin-iglut.jpg"
   },
   {
     "path": "/brand/sisu",
@@ -2570,7 +2602,8 @@
       "ja": "Sisu｜フィンランドのギフトと商品",
       "ko": "Sisu, 핀란드 선물과 제품",
       "zh-CN": "Sisu，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-sisu.jpg"
   },
   {
     "path": "/brand/kultakuume-com",
@@ -2617,7 +2650,8 @@
       "ja": "Kultakuume.com",
       "ko": "Kultakuume.com",
       "zh-CN": "Kultakuume.com"
-    }
+    },
+    "ogImage": "/og/brand-kultakuume-com.jpg"
   },
   {
     "path": "/brand/muurla",
@@ -2664,7 +2698,8 @@
       "ja": "Muurla｜フィンランドのギフトと商品",
       "ko": "Muurla, 핀란드 선물과 제품",
       "zh-CN": "Muurla，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-muurla.jpg"
   },
   {
     "path": "/brand/novita",
@@ -2711,7 +2746,8 @@
       "ja": "Novita｜フィンランドのギフトと商品",
       "ko": "Novita, 핀란드 선물과 제품",
       "zh-CN": "Novita，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-novita.jpg"
   },
   {
     "path": "/brand/mikebon",
@@ -2758,7 +2794,8 @@
       "ja": "Mikebon｜フィンランドのギフトと商品",
       "ko": "Mikebon, 핀란드 선물과 제품",
       "zh-CN": "Mikebon，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-mikebon.jpg"
   },
   {
     "path": "/brand/aromageddon",
@@ -2805,7 +2842,8 @@
       "ja": "Aromageddon",
       "ko": "Aromageddon",
       "zh-CN": "Aromageddon"
-    }
+    },
+    "ogImage": "/og/brand-aromageddon.jpg"
   },
   {
     "path": "/product/iittala-aalto-vase-160",
@@ -2852,7 +2890,8 @@
       "ja": "イッタラ アルヴァ・アアルト ベース 160 mm クリア",
       "ko": "Iittala 이딸라 알바 알토 베이스 160 mm, 투명",
       "zh-CN": "Iittala 阿尔瓦·阿尔托花瓶 160 mm，透明"
-    }
+    },
+    "ogImage": "/og/product-iittala-aalto-vase-160.jpg"
   },
   {
     "path": "/product/iittala-kivi-candleholder",
@@ -2899,7 +2938,8 @@
       "ja": "Iittala イッタラ キビ キャンドルホルダー 60 mm グレー",
       "ko": "Iittala 이딸라 키비 캔들홀더 60 mm, 그레이",
       "zh-CN": "Iittala Kivi 烛台 60 mm，灰色"
-    }
+    },
+    "ogImage": "/og/product-iittala-kivi-candleholder.jpg"
   },
   {
     "path": "/product/marimekko-unikko-mug",
@@ -2946,7 +2986,8 @@
       "ja": "Marimekko マリメッコ ウニッコ マグ 25 cl",
       "ko": "Marimekko 마리메꼬 우니꼬 머그 25 cl",
       "zh-CN": "Marimekko Unikko 马克杯 25 cl"
-    }
+    },
+    "ogImage": "/og/product-marimekko-unikko-mug.jpg"
   },
   {
     "path": "/product/halti-tokoi-dx-jacket",
@@ -2993,7 +3034,8 @@
       "ja": "Halti ハルティ Tokoi DX シェルジャケット メンズ",
       "ko": "Halti 할티 Tokoi DX 셸 재킷, 남성",
       "zh-CN": "Halti Tokoi DX 冲锋衣，男款"
-    }
+    },
+    "ogImage": "/og/product-halti-tokoi-dx-jacket.jpg"
   },
   {
     "path": "/product/makia-aurora-hoodie",
@@ -3040,7 +3082,8 @@
       "ja": "Makia マキア オーロラ フーディー",
       "ko": "Makia 마키아 오로라 후드 스웨트셔츠",
       "zh-CN": "Makia Aurora 连帽卫衣"
-    }
+    },
+    "ogImage": "/og/product-makia-aurora-hoodie.jpg"
   },
   {
     "path": "/product/halti-kroka-mitten",
@@ -3087,7 +3130,8 @@
       "ja": "Halti ハルティ Kroka II ミトン",
       "ko": "Halti 할티 Kroka II 벙어리장갑",
       "zh-CN": "Halti Kroka II 连指手套"
-    }
+    },
+    "ogImage": "/og/product-halti-kroka-mitten.jpg"
   },
   {
     "path": "/product/halti-tunturit-ski-socks",
@@ -3134,7 +3178,8 @@
       "ja": "Halti ハルティ Tunturit スキーソックス",
       "ko": "Halti 할티 Tunturit 스키 양말",
       "zh-CN": "Halti Tunturit 滑雪袜"
-    }
+    },
+    "ogImage": "/og/product-halti-tunturit-ski-socks.jpg"
   },
   {
     "path": "/product/north-outdoor-huuru-beanie",
@@ -3181,7 +3226,8 @@
       "ja": "North Outdoor ノースアウトドア Huuru メリノビーニー",
       "ko": "North Outdoor 노스아웃도어 Huuru 메리노 비니",
       "zh-CN": "North Outdoor Huuru 美利奴帽"
-    }
+    },
+    "ogImage": "/og/product-north-outdoor-huuru-beanie.jpg"
   },
   {
     "path": "/product/north-outdoor-pyry-scarf",
@@ -3228,7 +3274,8 @@
       "ja": "North Outdoor ノースアウトドア Pyry メリノスカーフ",
       "ko": "North Outdoor 노스아웃도어 Pyry 메리노 스카프",
       "zh-CN": "North Outdoor Pyry 美利奴围巾"
-    }
+    },
+    "ogImage": "/og/product-north-outdoor-pyry-scarf.jpg"
   },
   {
     "path": "/product/north-outdoor-honka-jumper",
@@ -3275,7 +3322,8 @@
       "ja": "North Outdoor ノースアウトドア Honka メリノセーター メンズ",
       "ko": "North Outdoor 노스아웃도어 Honka 메리노 스웨터, 남성",
       "zh-CN": "North Outdoor Honka 美利奴毛衣，男款"
-    }
+    },
+    "ogImage": "/og/product-north-outdoor-honka-jumper.jpg"
   },
   {
     "path": "/product/marttiini-lapinleuku-255",
@@ -3322,7 +3370,8 @@
       "ja": "Marttiini マルッティーニ ラップランドナイフ 255",
       "ko": "Marttiini 마르띠니 라플란드 나이프 255",
       "zh-CN": "Marttiini 拉普兰刀 255"
-    }
+    },
+    "ogImage": "/og/product-marttiini-lapinleuku-255.jpg"
   },
   {
     "path": "/product/marttiini-napapiirin-puukko",
@@ -3369,7 +3418,8 @@
       "ja": "Marttiini マルッティーニ 北極圏ナイフ",
       "ko": "Marttiini 마르띠니 북극권 나이프",
       "zh-CN": "Marttiini 北极圈刀"
-    }
+    },
+    "ogImage": "/og/product-marttiini-napapiirin-puukko.jpg"
   },
   {
     "path": "/product/marttiini-ilves-131",
@@ -3416,7 +3466,8 @@
       "ja": "Marttiini マルッティーニ リンクス 131",
       "ko": "Marttiini 마르띠니 Lynx 131",
       "zh-CN": "Marttiini Lynx 131"
-    }
+    },
+    "ogImage": "/og/product-marttiini-ilves-131.jpg"
   },
   {
     "path": "/product/kupilka-classic-cup-21",
@@ -3463,7 +3514,8 @@
       "ja": "Kupilka クピルカ 21 キャンプカップ 2.1 dl",
       "ko": "Kupilka 쿠필카 21 캠프 컵 2.1 dl",
       "zh-CN": "Kupilka 21 野营杯 2.1 dl"
-    }
+    },
+    "ogImage": "/og/product-kupilka-classic-cup-21.jpg"
   },
   {
     "path": "/product/kupilka-bowl-55",
@@ -3510,7 +3562,8 @@
       "ja": "Kupilka クピルカ 55 キャンプボウル 5.5 dl",
       "ko": "Kupilka 쿠필카 55 캠프 볼 5.5 dl",
       "zh-CN": "Kupilka 55 野营碗 5.5 dl"
-    }
+    },
+    "ogImage": "/og/product-kupilka-bowl-55.jpg"
   },
   {
     "path": "/product/kupilka-cutlery-set",
@@ -3557,7 +3610,8 @@
       "ja": "Kupilka クピルカ カトラリーセット",
       "ko": "Kupilka 쿠필카 커틀러리 세트",
       "zh-CN": "Kupilka 餐具套装"
-    }
+    },
+    "ogImage": "/og/product-kupilka-cutlery-set.jpg"
   },
   {
     "path": "/product/pentik-posio-mug",
@@ -3604,7 +3658,8 @@
       "ja": "Pentik ペンティック ポシオ マグ 0.3 l",
       "ko": "Pentik 펜틱 포시오 머그 0.3 l",
       "zh-CN": "Pentik Posio 马克杯 0.3 l"
-    }
+    },
+    "ogImage": "/og/product-pentik-posio-mug.jpg"
   },
   {
     "path": "/product/pentik-tunturiretki-studio-dish",
@@ -3651,7 +3706,8 @@
       "ja": "Pentik ペンティック Tunturiretki Winter Studio 深皿 三角 19 cm",
       "ko": "Pentik 펜틱 Tunturiretki Winter Studio 삼각 깊은 접시 19 cm",
       "zh-CN": "Pentik Tunturiretki Winter Studio 三角深盘 19 cm"
-    }
+    },
+    "ogImage": "/og/product-pentik-tunturiretki-studio-dish.jpg"
   },
   {
     "path": "/product/kuivalihakundi-poro-jerky",
@@ -3698,7 +3754,8 @@
       "ja": "Kuivalihakundi トナカイ干し肉 オリジナル 2 x 20 g",
       "ko": "Kuivalihakundi 순록 육포 오리지널 2 x 20 g",
       "zh-CN": "Kuivalihakundi 驯鹿肉干 原味 2 x 20 g"
-    }
+    },
+    "ogImage": "/og/product-kuivalihakundi-poro-jerky.jpg"
   },
   {
     "path": "/product/finnish-flavours-palalaku-salmiakki",
@@ -3745,7 +3802,8 @@
       "ja": "Finnish Flavours プレミアム パララク サルミアッキ 150 g",
       "ko": "Finnish Flavours 프리미엄 팔라라쿠 살미아키 150 g",
       "zh-CN": "Finnish Flavours 优选 Palalaku 咸甘草糖 150 g"
-    }
+    },
+    "ogImage": "/og/product-finnish-flavours-palalaku-salmiakki.jpg"
   },
   {
     "path": "/product/sk-poikain-parhaat-berry-jams",
@@ -3792,7 +3850,8 @@
       "ja": "フィンランド産ベリージャム 詰め合わせ 4 × 45 g",
       "ko": "Poikain Parhaat 핀란드 베리 잼 세트, 4 × 45 g",
       "zh-CN": "Poikain Parhaat 芬兰浆果果酱组合，4 × 45 g"
-    }
+    },
+    "ogImage": "/og/product-sk-poikain-parhaat-berry-jams.jpg"
   },
   {
     "path": "/product/kuivalihakundi-poro-jerky-200g",
@@ -3839,7 +3898,8 @@
       "ja": "Kuivalihakundi トナカイ干し肉 オリジナル 200 g",
       "ko": "Kuivalihakundi 순록 육포 오리지널 200 g",
       "zh-CN": "Kuivalihakundi 驯鹿肉干 原味 200 g"
-    }
+    },
+    "ogImage": "/og/product-kuivalihakundi-poro-jerky-200g.jpg"
   },
   {
     "path": "/product/kuivalihakundi-beef-jerky-smoked",
@@ -3886,7 +3946,8 @@
       "ja": "Kuivalihakundi ビーフジャーキー スモーク 40 g",
       "ko": "Kuivalihakundi 소고기 육포 스모크 40 g",
       "zh-CN": "Kuivalihakundi 牛肉干 烟熏 40 g"
-    }
+    },
+    "ogImage": "/og/product-kuivalihakundi-beef-jerky-smoked.jpg"
   },
   {
     "path": "/product/nordqvist-cranberry-toffee-tea",
@@ -3933,7 +3994,8 @@
       "ja": "ノルドクヴィスト クランベリーと塩キャラメルのお茶 20 袋",
       "ko": "노르드크비스트 크랜베리와 솔티드 토피 티, 20 티백",
       "zh-CN": "Nordqvist 蔓越莓咸太妃茶，20 包"
-    }
+    },
+    "ogImage": "/og/product-nordqvist-cranberry-toffee-tea.jpg"
   },
   {
     "path": "/product/kaapa-mushrooms-pakuri-powder",
@@ -3980,7 +4042,8 @@
       "ja": "Kääpä Mushrooms チャーガエキスパウダー 30 g",
       "ko": "Kääpä Mushrooms 차가버섯 추출 분말 30 g",
       "zh-CN": "Kääpä Mushrooms 桦褐孔菌提取物粉 30 g"
-    }
+    },
+    "ogImage": "/og/product-kaapa-mushrooms-pakuri-powder.jpg"
   },
   {
     "path": "/product/arctic-warriors-nettle-powder",
@@ -4027,7 +4090,8 @@
       "ja": "Arctic Warriors イラクサパウダー 150 g",
       "ko": "Arctic Warriors 쐐기풀 파우더 150 g",
       "zh-CN": "Arctic Warriors 荨麻粉 150 g"
-    }
+    },
+    "ogImage": "/og/product-arctic-warriors-nettle-powder.jpg"
   },
   {
     "path": "/product/rj-arctic-warriors-angelica-elixir",
@@ -4074,7 +4138,8 @@
       "ja": "アンジェリカルート エリキシル 100 ml",
       "ko": "Arctic Warriors 안젤리카 뿌리 엘릭서 100 ml",
       "zh-CN": "Arctic Warriors 欧白芷根精华液 100 ml"
-    }
+    },
+    "ogImage": "/og/product-rj-arctic-warriors-angelica-elixir.jpg"
   },
   {
     "path": "/product/omega7-sea-buckthorn-olive-oil",
@@ -4121,7 +4186,8 @@
       "ja": "SBA24 シーバックソーンとオリーブのオイル 150 ml",
       "ko": "Omega7 SBA24 산자나무와 올리브 오일 150 ml",
       "zh-CN": "Omega7 SBA24 沙棘与橄榄油 150 ml"
-    }
+    },
+    "ogImage": "/og/product-omega7-sea-buckthorn-olive-oil.jpg"
   },
   {
     "path": "/product/kaino-spruce-sprout-sparkling",
@@ -4168,7 +4234,8 @@
       "ja": "トウヒの新芽のスパークリングドリンク 0.2 l",
       "ko": "KAINO Drinks 가문비 새순 스파클링 음료 0.2 l",
       "zh-CN": "KAINO Drinks 云杉嫩芽气泡饮 0.2 l"
-    }
+    },
+    "ogImage": "/og/product-kaino-spruce-sprout-sparkling.jpg"
   },
   {
     "path": "/product/foodin-six-mushroom-blend",
@@ -4215,7 +4282,8 @@
       "ja": "Foodin 6種きのこブレンド 40 g",
       "ko": "Foodin 여섯 가지 버섯 블렌드 40 g",
       "zh-CN": "Foodin 六菇混合粉 40 g"
-    }
+    },
+    "ogImage": "/og/product-foodin-six-mushroom-blend.jpg"
   },
   {
     "path": "/product/foodin-chaga-tincture",
@@ -4262,7 +4330,8 @@
       "ja": "Foodin チャーガチンキ 50 ml",
       "ko": "Foodin 차가버섯 팅크 50 ml",
       "zh-CN": "Foodin 白桦茸酊剂 50 ml"
-    }
+    },
+    "ogImage": "/og/product-foodin-chaga-tincture.jpg"
   },
   {
     "path": "/product/kaavi-chaga-chunks",
@@ -4309,7 +4378,8 @@
       "ja": "Kaavi Porcini チャーガ塊 100 g",
       "ko": "Kaavi Porcini 차가버섯 조각 100 g",
       "zh-CN": "Kaavi Porcini 白桦茸块 100 g"
-    }
+    },
+    "ogImage": "/og/product-kaavi-chaga-chunks.jpg"
   },
   {
     "path": "/product/rj-puhdistamo-chaga-extract",
@@ -4356,7 +4426,8 @@
       "ja": "Puhdistamo チャーガエキス 50 ml",
       "ko": "Puhdistamo 차가버섯 추출액 50 ml",
       "zh-CN": "Puhdistamo 白桦茸提取液 50 ml"
-    }
+    },
+    "ogImage": "/og/product-rj-puhdistamo-chaga-extract.jpg"
   },
   {
     "path": "/product/rj-puhdistamo-conifer-drink",
@@ -4403,7 +4474,8 @@
       "ja": "Puhdistamo 針葉樹エキスドリンク 1 l",
       "ko": "Puhdistamo 침엽수 추출 음료 1 l",
       "zh-CN": "Puhdistamo 针叶树提取饮品 1 l"
-    }
+    },
+    "ogImage": "/og/product-rj-puhdistamo-conifer-drink.jpg"
   },
   {
     "path": "/product/arabia-moomin-mug-snufkin",
@@ -4450,7 +4522,8 @@
       "ja": "Arabia アラビア ムーミンマグ スナフキン",
       "ko": "Arabia 아라비아 무민 머그, 스너프킨",
       "zh-CN": "Arabia 姆明马克杯，史力奇"
-    }
+    },
+    "ogImage": "/og/product-arabia-moomin-mug-snufkin.jpg"
   },
   {
     "path": "/product/arabia-moomin-figurine-moomintroll",
@@ -4497,7 +4570,8 @@
       "ja": "アラビア ムーミン ミニフィギュア ムーミントロール",
       "ko": "Arabia 아라비아 무민 미니 피규어, 무민",
       "zh-CN": "Arabia 姆明迷你雕像，姆明"
-    }
+    },
+    "ogImage": "/og/product-arabia-moomin-figurine-moomintroll.jpg"
   },
   {
     "path": "/product/sk-fiskars-snorkmaiden-kids-scissors",
@@ -4544,7 +4618,8 @@
       "ja": "Fiskars スノークのおじょうさん 子ども用はさみ 13 cm",
       "ko": "Fiskars 피스카스 스노크메이든 어린이 가위 13 cm",
       "zh-CN": "Fiskars 可儿儿童剪刀 13 cm"
-    }
+    },
+    "ogImage": "/og/product-sk-fiskars-snorkmaiden-kids-scissors.jpg"
   },
   {
     "path": "/product/rento-tar-sauna-soap",
@@ -4591,7 +4666,8 @@
       "ja": "Rento タールのサウナソープ 150 g",
       "ko": "Rento 타르 사우나 비누 150 g",
       "zh-CN": "Rento 焦油桑拿皂 150 g"
-    }
+    },
+    "ogImage": "/og/product-rento-tar-sauna-soap.jpg"
   },
   {
     "path": "/product/rento-birch-sauna-honey",
@@ -4638,7 +4714,8 @@
       "ja": "Rento 白樺のサウナハニー 150 ml",
       "ko": "Rento 자작나무 사우나 허니 150 ml",
       "zh-CN": "Rento 桦木桑拿蜜 150 ml"
-    }
+    },
+    "ogImage": "/og/product-rento-birch-sauna-honey.jpg"
   },
   {
     "path": "/product/rento-blueberry-sauna-honey",
@@ -4685,7 +4762,8 @@
       "ja": "Rento ブルーベリーのサウナハニー 150 ml",
       "ko": "Rento 블루베리 사우나 허니 150 ml",
       "zh-CN": "Rento 蓝莓桑拿蜜 150 ml"
-    }
+    },
+    "ogImage": "/og/product-rento-blueberry-sauna-honey.jpg"
   },
   {
     "path": "/product/rento-sauna-pillow",
@@ -4732,7 +4810,8 @@
       "ja": "Rento Pino サウナピロー 50 x 22 cm",
       "ko": "Rento Pino 사우나 베개 50 x 22 cm",
       "zh-CN": "Rento Pino 桑拿枕 50 x 22 cm"
-    }
+    },
+    "ogImage": "/og/product-rento-sauna-pillow.jpg"
   },
   {
     "path": "/product/rento-linen-wash-mitt",
@@ -4779,7 +4858,8 @@
       "ja": "Rento リネンパイルのウォッシュミット 14 x 24 cm",
       "ko": "Rento 리넨 테리 목욕 장갑 14 x 24 cm",
       "zh-CN": "Rento 亚麻毛圈布沐浴手套 14 x 24 cm"
-    }
+    },
+    "ogImage": "/og/product-rento-linen-wash-mitt.jpg"
   },
   {
     "path": "/product/emendo-sauna-scents",
@@ -4826,7 +4906,8 @@
       "ja": "サウナの香り",
       "ko": "Emendo 사우나 향",
       "zh-CN": "Emendo 桑拿香氛"
-    }
+    },
+    "ogImage": "/og/product-emendo-sauna-scents.jpg"
   },
   {
     "path": "/product/aurora-mini-kuksa",
@@ -4873,7 +4954,8 @@
       "ja": "Aurora Borealis ミニククサ 革ループ付き 4 cm",
       "ko": "Aurora Borealis 미니 쿡사, 가죽 고리 포함, 4 cm",
       "zh-CN": "Aurora Borealis 迷你库克萨，带皮绳，4 cm"
-    }
+    },
+    "ogImage": "/og/product-aurora-mini-kuksa.jpg"
   },
   {
     "path": "/product/pahkataide-kuksa-bear",
@@ -4920,7 +5002,8 @@
       "ja": "Pahkataide パフカタイデ カーリーバーチのククサ 骨の象嵌入り（クマ）",
       "ko": "Pahkataide 파흐카타이데 무늬자작나무 쿡사, 곰 무늬 뼈 상감",
       "zh-CN": "Pahkataide 卷纹桦木库克萨，骨片镶嵌熊图案"
-    }
+    },
+    "ogImage": "/og/product-pahkataide-kuksa-bear.jpg"
   },
   {
     "path": "/product/pahkataide-curly-birch-kuksa",
@@ -4967,7 +5050,8 @@
       "ja": "Pahkataide パフカタイデ カーリーバーチのククサ",
       "ko": "Pahkataide 파흐카타이데 무늬자작나무 쿡사",
       "zh-CN": "Pahkataide 卷纹桦木库克萨"
-    }
+    },
+    "ogImage": "/og/product-pahkataide-curly-birch-kuksa.jpg"
   },
   {
     "path": "/product/koivumaa-kuksa-reindeer-bone",
@@ -5014,7 +5098,8 @@
       "ja": "ククサ・E・コイヴマー 白樺のこぶのククサ トナカイの骨飾り付き",
       "ko": "쿡사 E. 코이부마 자작나무 옹이 쿡사, 순록 뼈 장식",
       "zh-CN": "Kuksa E. Koivumaa 桦木瘤库克萨，驯鹿骨装饰"
-    }
+    },
+    "ogImage": "/og/product-koivumaa-kuksa-reindeer-bone.jpg"
   },
   {
     "path": "/product/koivumaa-burl-kuksa",
@@ -5061,7 +5146,8 @@
       "ja": "ククサ・E・コイヴマー 白樺のこぶのククサ 穴一つ",
       "ko": "쿡사 E. 코이부마 자작나무 옹이 쿡사, 구멍 하나",
       "zh-CN": "Kuksa E. Koivumaa 桦木瘤库克萨，单孔"
-    }
+    },
+    "ogImage": "/og/product-koivumaa-burl-kuksa.jpg"
   },
   {
     "path": "/product/fazer-super-salmiakki",
@@ -5108,7 +5194,8 @@
       "ja": "Fazer ファッツェル スーパーサルミアッキ 錠菓 80 g",
       "ko": "Fazer 파제르 슈퍼 살미아키 정과 80 g",
       "zh-CN": "Fazer Super Salmiakki 含片 80 g"
-    }
+    },
+    "ogImage": "/og/product-fazer-super-salmiakki.jpg"
   },
   {
     "path": "/product/fazer-pantteri-salmiakki",
@@ -5155,7 +5242,8 @@
       "ja": "Fazer ファッツェル パンッテリ サルミアッキ 210 g",
       "ko": "Fazer 파제르 판테리 살미아키 캔디 210 g",
       "zh-CN": "Fazer Pantteri 咸甘草软糖 210 g"
-    }
+    },
+    "ogImage": "/og/product-fazer-pantteri-salmiakki.jpg"
   },
   {
     "path": "/product/halva-salmiakkiruutu",
@@ -5202,7 +5290,8 @@
       "ja": "Halva ハルヴァ サルミアッキルーツ 170 g",
       "ko": "Halva 할바 살미아키루투 170 g",
       "zh-CN": "Halva Salmiakkiruutu 170 g"
-    }
+    },
+    "ogImage": "/og/product-halva-salmiakkiruutu.jpg"
   },
   {
     "path": "/product/sisu-xylitol-salmiakki",
@@ -5249,7 +5338,8 @@
       "ja": "Sisu シス キシリトール サルミアッキ 錠菓 36 g",
       "ko": "Sisu 시수 자일리톨 살미아키 정과 36 g",
       "zh-CN": "Sisu 木糖醇咸甘草含片 36 g"
-    }
+    },
+    "ogImage": "/og/product-sisu-xylitol-salmiakki.jpg"
   },
   {
     "path": "/product/sk-sisu-kide-menthol-salmiakki",
@@ -5296,7 +5386,8 @@
       "ja": "Sisu Kide メンソール サルミアッキ パスティル 80 g",
       "ko": "Sisu 시수 Kide 멘톨 살미아키 파스틸 80 g",
       "zh-CN": "Sisu Kide 薄荷咸甘草含片 80 g"
-    }
+    },
+    "ogImage": "/og/product-sk-sisu-kide-menthol-salmiakki.jpg"
   },
   {
     "path": "/product/sk-karl-fazer-hazelnut-crunch-bar",
@@ -5343,7 +5434,8 @@
       "ja": "Karl Fazer ヘーゼルナッツクランチ ミルクチョコレート",
       "ko": "Fazer 칼 파제르 헤이즐넛 크런치 밀크 초콜릿 180 g",
       "zh-CN": "Karl Fazer 榛子碎牛奶巧克力 180 g"
-    }
+    },
+    "ogImage": "/og/product-sk-karl-fazer-hazelnut-crunch-bar.jpg"
   },
   {
     "path": "/product/sk-karl-fazer-milk-chocolate-bar",
@@ -5390,7 +5482,8 @@
       "ja": "Karl Fazer ミルクチョコレート 180 g、Fazer Blue",
       "ko": "Fazer 칼 파제르 밀크 초콜릿 180 g, 파제르 블루",
       "zh-CN": "Karl Fazer 牛奶巧克力 180 g，Fazer Blue"
-    }
+    },
+    "ogImage": "/og/product-sk-karl-fazer-milk-chocolate-bar.jpg"
   },
   {
     "path": "/product/fazer-fazerina",
@@ -5437,7 +5530,8 @@
       "ja": "ファッツェル ファッツェリーナ オレンジトリュフ 99 g",
       "ko": "Fazer 파제르 파제리나 오렌지 트러플 바 99 g",
       "zh-CN": "Fazer Fazerina 香橙松露巧克力排 99 g"
-    }
+    },
+    "ogImage": "/og/product-fazer-fazerina.jpg"
   },
   {
     "path": "/product/fazer-jaffa-orange",
@@ -5484,7 +5578,8 @@
       "ja": "Fazer ファッツェル ヤッファ オレンジケーキ 300 g",
       "ko": "Fazer 파제르 야파 오렌지 케이크 300 g",
       "zh-CN": "Fazer Jaffa 香橙蛋糕 300 g"
-    }
+    },
+    "ogImage": "/og/product-fazer-jaffa-orange.jpg"
   },
   {
     "path": "/product/north-outdoor-arctic-250-balaclava",
@@ -5531,7 +5626,8 @@
       "ja": "North Outdoor ノースアウトドア Arctic 250 メリノ バラクラバ",
       "ko": "North Outdoor 노스아웃도어 Arctic 250 메리노 발라클라바",
       "zh-CN": "North Outdoor Arctic 250 美利奴头套"
-    }
+    },
+    "ogImage": "/og/product-north-outdoor-arctic-250-balaclava.jpg"
   },
   {
     "path": "/product/north-outdoor-heavyweight-gaiter",
@@ -5578,7 +5674,8 @@
       "ja": "ノースアウトドア Heavyweight メリノ ネックゲイター",
       "ko": "North Outdoor 노스아웃도어 Heavyweight 메리노 넥게이터",
       "zh-CN": "North Outdoor Heavyweight 美利奴围脖"
-    }
+    },
+    "ogImage": "/og/product-north-outdoor-heavyweight-gaiter.jpg"
   },
   {
     "path": "/product/north-outdoor-sointu-cardigan",
@@ -5625,7 +5722,8 @@
       "ja": "North Outdoor ノースアウトドア Sointu メリノカーディガン",
       "ko": "North Outdoor 노스아웃도어 Sointu 메리노 카디건",
       "zh-CN": "North Outdoor Sointu 美利奴开衫"
-    }
+    },
+    "ogImage": "/og/product-north-outdoor-sointu-cardigan.jpg"
   },
   {
     "path": "/product/north-outdoor-arctic-260-zip-neck",
@@ -5672,7 +5770,8 @@
       "ja": "North Outdoor ノースアウトドア Arctic 260 メリノ ジップネック",
       "ko": "North Outdoor 노스아웃도어 Arctic 260 메리노 집업",
       "zh-CN": "North Outdoor Arctic 260 美利奴拉链高领衫"
-    }
+    },
+    "ogImage": "/og/product-north-outdoor-arctic-260-zip-neck.jpg"
   },
   {
     "path": "/product/halti-hossa-baselayer-men",
@@ -5719,7 +5818,8 @@
       "ja": "Halti ハルティ Hossa II メリノ ベースレイヤーセット メンズ",
       "ko": "Halti 할티 Hossa II 메리노 베이스레이어 세트, 남성",
       "zh-CN": "Halti Hossa II 美利奴内层套装，男款"
-    }
+    },
+    "ogImage": "/og/product-halti-hossa-baselayer-men.jpg"
   },
   {
     "path": "/product/halti-hossa-baselayer-women",
@@ -5766,7 +5866,8 @@
       "ja": "ハルティ Hossa II メリノ ベースレイヤーセット ウィメンズ",
       "ko": "Halti 할티 Hossa II 메리노 베이스레이어 세트, 여성",
       "zh-CN": "Halti Hossa II 美利奴内层套装，女款"
-    }
+    },
+    "ogImage": "/og/product-halti-hossa-baselayer-women.jpg"
   },
   {
     "path": "/product/halti-heatgrid-midlayer",
@@ -5813,7 +5914,8 @@
       "ja": "Halti ハルティ HeatGrid ミドルレイヤージャケット 女性用",
       "ko": "Halti 할티 HeatGrid 중간 레이어 재킷, 여성",
       "zh-CN": "Halti HeatGrid 中层夹克，女款"
-    }
+    },
+    "ogImage": "/og/product-halti-heatgrid-midlayer.jpg"
   },
   {
     "path": "/product/halti-taival-dx-jacket",
@@ -5860,7 +5962,8 @@
       "ja": "Halti ハルティ Taival DX 3L シェルジャケット メンズ",
       "ko": "Halti 할티 Taival DX 3L 셸 재킷, 남성",
       "zh-CN": "Halti Taival DX 3L 冲锋衣，男款"
-    }
+    },
+    "ogImage": "/og/product-halti-taival-dx-jacket.jpg"
   },
   {
     "path": "/product/halti-sykli-ski-gloves",
@@ -5907,7 +6010,8 @@
       "ja": "Halti ハルティ Sykli スキーグローブ",
       "ko": "Halti 할티 Sykli 스키 장갑",
       "zh-CN": "Halti Sykli 滑雪手套"
-    }
+    },
+    "ogImage": "/og/product-halti-sykli-ski-gloves.jpg"
   },
   {
     "path": "/product/halti-merino-socks-2pack",
@@ -5954,7 +6058,8 @@
       "ja": "Halti ハルティ メリノウールソックス 2 足組",
       "ko": "Halti 할티 메리노 울 양말, 2 켤레 세트",
       "zh-CN": "Halti 美利奴羊毛袜，2 双装"
-    }
+    },
+    "ogImage": "/og/product-halti-merino-socks-2pack.jpg"
   },
   {
     "path": "/product/husky-farm-safari-rovaniemi",
@@ -6001,7 +6106,8 @@
       "ja": "Wild About Lapland ハスキー飼育場見学とハスキーサファリ 2名、ロヴァニエミ",
       "ko": "허스키 농장 방문과 허스키 사파리 2인, 로바니에미",
       "zh-CN": "Wild About Lapland 双人哈士奇农场参观与雪橇之旅，罗瓦涅米"
-    }
+    },
+    "ogImage": "/og/product-husky-farm-safari-rovaniemi.jpg"
   },
   {
     "path": "/product/reindeer-safari-rovaniemi",
@@ -6048,7 +6154,8 @@
       "ja": "トナカイサファリ 2名、ロヴァニエミ",
       "ko": "Wild About Lapland 순록 사파리 2인, 로바니에미",
       "zh-CN": "Wild About Lapland 双人驯鹿雪橇之旅，罗瓦涅米"
-    }
+    },
+    "ogImage": "/og/product-reindeer-safari-rovaniemi.jpg"
   },
   {
     "path": "/product/aurora-tour-kilpisjarvi",
@@ -6095,7 +6202,8 @@
       "ja": "Kilpissafarit スノーモービルで行くオーロラツアー 2名、キルピスヤルヴィ",
       "ko": "Kilpissafarit 스노모빌 오로라 투어 2인, 킬피스야르비",
       "zh-CN": "Kilpissafarit 双人雪地摩托极光之旅，基尔皮斯耶尔维"
-    }
+    },
+    "ogImage": "/og/product-aurora-tour-kilpisjarvi.jpg"
   },
   {
     "path": "/product/glass-igloo-night-levi",
@@ -6142,7 +6250,8 @@
       "ja": "グラスイグルーでの一泊 2名、レヴィ",
       "ko": "Golden Crown Levin Iglut 유리 이글루 1박 2인, 레비",
       "zh-CN": "Golden Crown Levin Iglut 双人玻璃冰屋之夜，莱维"
-    }
+    },
+    "ogImage": "/og/product-glass-igloo-night-levi.jpg"
   },
   {
     "path": "/product/gold-panning-day-inari",
@@ -6189,7 +6298,8 @@
       "ja": "Kultakuume.com 砂金採り体験の一日 4名、イナリ",
       "ko": "Kultakuume.com 사금 채취 체험 하루 4인, 이나리",
       "zh-CN": "Kultakuume.com 四人淘金一日游，伊纳里"
-    }
+    },
+    "ogImage": "/og/product-gold-panning-day-inari.jpg"
   },
   {
     "path": "/product/korouoma-waterfalls-rovaniemi",
@@ -6236,7 +6346,8 @@
       "ja": "コロウオマの凍った滝ツアー 2名、ロヴァニエミ発",
       "ko": "코로우오마 얼음 폭포 투어 2인, 로바니에미 출발",
       "zh-CN": "Wild About Lapland 双人科罗乌奥马冰瀑之旅，罗瓦涅米出发"
-    }
+    },
+    "ogImage": "/og/product-korouoma-waterfalls-rovaniemi.jpg"
   },
   {
     "path": "/product/amethyst-mine-snowshoe-luosto",
@@ -6283,7 +6394,8 @@
       "ja": "Wild About Lapland ルオストのアメジスト鉱山へのスノーシューツアー 2名",
       "ko": "Wild About Lapland 루오스토 자수정 광산 스노슈 투어 2인",
       "zh-CN": "Wild About Lapland 双人雪鞋徒步前往卢奥斯托紫水晶矿"
-    }
+    },
+    "ogImage": "/og/product-amethyst-mine-snowshoe-luosto.jpg"
   },
   {
     "path": "/product/midnight-sun-canoe-rovaniemi",
@@ -6330,7 +6442,8 @@
       "ja": "白夜のカヌーツアー 2名、ロヴァニエミ",
       "ko": "Wild About Lapland 백야 카누 투어 2인, 로바니에미",
       "zh-CN": "Wild About Lapland 双人午夜阳光独木舟之旅，罗瓦涅米"
-    }
+    },
+    "ogImage": "/og/product-midnight-sun-canoe-rovaniemi.jpg"
   },
   {
     "path": "/product/halti-snowmobile-kilpisjarvi",
@@ -6377,7 +6490,8 @@
       "ja": "Kilpissafarit スノーモービルでハルティ山頂へ 2名、キルピスヤルヴィ",
       "ko": "스노모빌로 오르는 할티 정상 2인, 킬피스야르비",
       "zh-CN": "Kilpissafarit 双人雪地摩托登顶哈尔蒂，基尔皮斯耶尔维"
-    }
+    },
+    "ogImage": "/og/product-halti-snowmobile-kilpisjarvi.jpg"
   },
   {
     "path": "/product/fell-ice-fishing-kilpisjarvi",
@@ -6424,7 +6538,8 @@
       "ja": "山あいでの氷上釣り 2名、キルピスヤルヴィ",
       "ko": "Kilpissafarit 툰투리 얼음낚시 2인, 킬피스야르비",
       "zh-CN": "Kilpissafarit 双人山地冰钓之旅，基尔皮斯耶尔维"
-    }
+    },
+    "ogImage": "/og/product-fell-ice-fishing-kilpisjarvi.jpg"
   },
   {
     "path": "/product/wilderness-cabin-ivalo",
@@ -6471,7 +6586,8 @@
       "ja": "原野のキャビンで 3 食付き 2 泊 2名、イヴァロ",
       "ko": "Hentan Helmi 황야 오두막 세 끼 포함 2박 2인, 이발로",
       "zh-CN": "Hentan Helmi 双人荒野小屋含全部餐食两晚，伊瓦洛"
-    }
+    },
+    "ogImage": "/og/product-wilderness-cabin-ivalo.jpg"
   },
   {
     "path": "/product/katka-snowmobile-levi",
@@ -6518,7 +6634,8 @@
       "ja": "カトカの原野へのスノーモービルサファリ、レヴィ",
       "ko": "Tokka Safaris 캇카 황야 스노모빌 사파리, 레비",
       "zh-CN": "Tokka Safaris 卡特卡荒野雪地摩托之旅，莱维"
-    }
+    },
+    "ogImage": "/og/product-katka-snowmobile-levi.jpg"
   },
   {
     "path": "/product/nb-little-my-beanie",
@@ -6565,7 +6682,8 @@
       "ja": "Nordicbuddies リトルミイ ざっくりニット帽",
       "ko": "Nordicbuddies 리틀 미이 굵은 니트 비니",
       "zh-CN": "Nordicbuddies 小不点粗针织帽"
-    }
+    },
+    "ogImage": "/og/product-nb-little-my-beanie.jpg"
   },
   {
     "path": "/product/nb-moomintroll-love-socks",
@@ -6612,7 +6730,8 @@
       "ja": "Nordicbuddies ムーミントロール Love レトロソックス",
       "ko": "Nordicbuddies 무민 Love 레트로 삭스",
       "zh-CN": "Nordicbuddies 姆明 Love 复古袜"
-    }
+    },
+    "ogImage": "/og/product-nb-moomintroll-love-socks.jpg"
   },
   {
     "path": "/product/nb-moomin-classics-tee",
@@ -6659,7 +6778,8 @@
       "ja": "Nordicbuddies Moomin Classics ヘビーTシャツ",
       "ko": "Nordicbuddies Moomin Classics 헤비 티셔츠",
       "zh-CN": "Nordicbuddies Moomin Classics 厚重T恤"
-    }
+    },
+    "ogImage": "/og/product-nb-moomin-classics-tee.jpg"
   },
   {
     "path": "/product/nb-pippi-tee",
@@ -6706,7 +6826,8 @@
       "ja": "Nordicbuddies 長くつ下のピッピ Tシャツ",
       "ko": "Nordicbuddies 말괄량이 삐삐 티셔츠",
       "zh-CN": "Nordicbuddies 长袜子皮皮T恤"
-    }
+    },
+    "ogImage": "/og/product-nb-pippi-tee.jpg"
   },
   {
     "path": "/product/nb-moomintroll-hoodie",
@@ -6753,7 +6874,8 @@
       "ja": "Nordicbuddies ムーミントロール フーディー",
       "ko": "Nordicbuddies 무민 후디",
       "zh-CN": "Nordicbuddies 姆明连帽衫"
-    }
+    },
+    "ogImage": "/og/product-nb-moomintroll-hoodie.jpg"
   },
   {
     "path": "/product/nb-kunnas-kalevala-tote",
@@ -6800,7 +6922,8 @@
       "ja": "Nordicbuddies マウリ・クンナス 犬のカレワラ トートバッグ",
       "ko": "Nordicbuddies 마우리 쿤나스 개들의 칼레발라 토트백",
       "zh-CN": "Nordicbuddies Mauri Kunnas 犬之卡勒瓦拉手提袋"
-    }
+    },
+    "ogImage": "/og/product-nb-kunnas-kalevala-tote.jpg"
   },
   {
     "path": "/product/sk-novita-wonder-wool",
@@ -6847,7 +6970,8 @@
       "ja": "Novita ノビータ Wonder Wool DK 毛糸 50 g",
       "ko": "Novita 노비타 원더 울 DK 실 50 g",
       "zh-CN": "Novita Wonder Wool DK 毛线 50 g"
-    }
+    },
+    "ogImage": "/og/product-sk-novita-wonder-wool.jpg"
   },
   {
     "path": "/product/sk-aromageddon-sauna-scent",
@@ -6894,7 +7018,8 @@
       "ja": "アロマゲドン サウナアロマ Hankihorppy 15 ml",
       "ko": "Aromageddon 아로마게돈 사우나 향 Hankihorppy 15 ml",
       "zh-CN": "Aromageddon 桑拿香氛 Hankihorppy 15 ml"
-    }
+    },
+    "ogImage": "/og/product-sk-aromageddon-sauna-scent.jpg"
   },
   {
     "path": "/product/sk-muurla-moomin-bottle",
@@ -6941,7 +7066,8 @@
       "ja": "Muurla ムールラ ムーミン ガラスボトル 1 l「りんご」",
       "ko": "Muurla 무울라 무민 유리병 1 l, 사과",
       "zh-CN": "Muurla 姆明玻璃瓶 1 l“苹果”"
-    }
+    },
+    "ogImage": "/og/product-sk-muurla-moomin-bottle.jpg"
   },
   {
     "path": "/product/nb-kunnas-kalevala-beanie",
@@ -6988,7 +7114,8 @@
       "ja": "Nordicbuddies 「犬たちのカレワラ」ニット帽",
       "ko": "Nordicbuddies 《개들의 칼레발라》 비니",
       "zh-CN": "Nordicbuddies 《狗狗的卡勒瓦拉》针织帽"
-    }
+    },
+    "ogImage": "/og/product-nb-kunnas-kalevala-beanie.jpg"
   },
   {
     "path": "/product/nb-little-my-mittens",
@@ -7035,7 +7162,8 @@
       "ja": "Nordicbuddies リトルミイ ミトン",
       "ko": "Nordicbuddies 리틀 미이 벙어리장갑",
       "zh-CN": "Nordicbuddies 小不点连指手套"
-    }
+    },
+    "ogImage": "/og/product-nb-little-my-mittens.jpg"
   },
   {
     "path": "/product/nb-kunnas-santa-mug",
@@ -7082,7 +7210,8 @@
       "ja": "Nordicbuddies サンタクロース テイクアウェイマグ",
       "ko": "Nordicbuddies 산타클로스 테이크아웃 컵",
       "zh-CN": "Nordicbuddies 圣诞老人随行杯"
-    }
+    },
+    "ogImage": "/og/product-nb-kunnas-santa-mug.jpg"
   },
   {
     "path": "/product/nb-little-my-thermal-bottle",
@@ -7129,7 +7258,8 @@
       "ja": "Nordicbuddies リトルミイ 保温ボトル 0.55 l",
       "ko": "Nordicbuddies 리틀 미이 보온병 0.55 l",
       "zh-CN": "Nordicbuddies 小不点保温瓶 0.55 l"
-    }
+    },
+    "ogImage": "/og/product-nb-little-my-thermal-bottle.jpg"
   },
   {
     "path": "/product/nb-moomin-adventure-neckpillow",
@@ -7176,7 +7306,8 @@
       "ja": "Nordicbuddies ムーミン Adventure ネックピロー",
       "ko": "Nordicbuddies 무민 Adventure 목베개",
       "zh-CN": "Nordicbuddies 姆明 Adventure 颈枕"
-    }
+    },
+    "ogImage": "/og/product-nb-moomin-adventure-neckpillow.jpg"
   },
   {
     "path": "/product/nb-moomintroll-love-cushion",
@@ -7223,7 +7354,8 @@
       "ja": "Nordicbuddies ムーミン Love クッション",
       "ko": "Nordicbuddies 무민 Love 쿠션",
       "zh-CN": "Nordicbuddies 姆明 Love 抱枕"
-    }
+    },
+    "ogImage": "/og/product-nb-moomintroll-love-cushion.jpg"
   },
   {
     "path": "/product/nb-little-my-party-poster",
@@ -7270,7 +7402,8 @@
       "ja": "Nordicbuddies リトルミイ パーティー ポスター",
       "ko": "Nordicbuddies 리틀 미이 파티 포스터",
       "zh-CN": "Nordicbuddies 小不点派对海报"
-    }
+    },
+    "ogImage": "/og/product-nb-little-my-party-poster.jpg"
   },
   {
     "path": "/product/nb-moomin-novels-poster",
@@ -7317,7 +7450,8 @@
       "ja": "Nordicbuddies ムーミン小説ポスター",
       "ko": "Nordicbuddies 무민 소설 포스터",
       "zh-CN": "Nordicbuddies 姆明小说海报"
-    }
+    },
+    "ogImage": "/og/product-nb-moomin-novels-poster.jpg"
   },
   {
     "path": "/product/sk-little-my-sauna-cushion",
@@ -7364,7 +7498,8 @@
       "ja": "Emendo エメンド リトルミイ サウナクッション",
       "ko": "Emendo 에멘도 리틀 미이 사우나 방석",
       "zh-CN": "Emendo 小不点桑拿坐垫"
-    }
+    },
+    "ogImage": "/og/product-sk-little-my-sauna-cushion.jpg"
   },
   {
     "path": "/product/sk-rento-sauna-hat",
@@ -7411,7 +7546,8 @@
       "ja": "Rento レント リネンパイル サウナハット",
       "ko": "Rento 렌토 리넨 테리 사우나 모자",
       "zh-CN": "Rento 亚麻毛圈桑拿帽"
-    }
+    },
+    "ogImage": "/og/product-sk-rento-sauna-hat.jpg"
   },
   {
     "path": "/product/sk-rento-birch-whisk",
@@ -7458,7 +7594,8 @@
       "ja": "Rento レント 白樺ヴィヒタ（乾燥）",
       "ko": "Rento 렌토 건조 자작나무 다발",
       "zh-CN": "Rento 干桦树枝束"
-    }
+    },
+    "ogImage": "/og/product-sk-rento-birch-whisk.jpg"
   },
   {
     "path": "/product/sk-suomi-hockey-jersey",
@@ -7505,7 +7642,8 @@
       "ja": "Mikebon フィンランド サポーターシャツ",
       "ko": "Mikebon 핀란드 서포터 저지",
       "zh-CN": "Mikebon 芬兰球迷球衣"
-    }
+    },
+    "ogImage": "/og/product-sk-suomi-hockey-jersey.jpg"
   },
   {
     "path": "/product/fl-lino-linen-duvet-set",
@@ -7552,7 +7690,8 @@
       "ja": "Finlayson Lino リネン掛け布団カバーセット",
       "ko": "Finlayson Lino 리넨 이불커버 세트",
       "zh-CN": "Finlayson Lino 亚麻被套组"
-    }
+    },
+    "ogImage": "/og/product-fl-lino-linen-duvet-set.jpg"
   },
   {
     "path": "/product/fl-elefantti-duvet-set",
@@ -7599,7 +7738,8 @@
       "ja": "Elefantti 掛け布団カバーセット、ダークグリーン",
       "ko": "Finlayson Elefantti 이불커버 세트, 진녹색",
       "zh-CN": "Finlayson Elefantti 被套组，深绿"
-    }
+    },
+    "ogImage": "/og/product-fl-elefantti-duvet-set.jpg"
   },
   {
     "path": "/product/fl-reino-bath-towel",
@@ -7646,7 +7786,8 @@
       "ja": "Finlayson Reino バスタオル 80 × 160 cm",
       "ko": "Finlayson Reino 목욕 타월 80 × 160 cm",
       "zh-CN": "Finlayson Reino 浴巾 80 × 160 cm"
-    }
+    },
+    "ogImage": "/og/product-fl-reino-bath-towel.jpg"
   },
   {
     "path": "/product/makia-kontio-hoodie",
@@ -7693,7 +7834,8 @@
       "ja": "Makia Kontio フーデッドスウェット",
       "ko": "Makia Kontio 후드 스웨트셔츠",
       "zh-CN": "Makia Kontio 连帽卫衣"
-    }
+    },
+    "ogImage": "/og/product-makia-kontio-hoodie.jpg"
   },
   {
     "path": "/product/makia-trademark-hoodie",
@@ -7740,7 +7882,8 @@
       "ja": "Makia Trademark フーデッドスウェット",
       "ko": "Makia Trademark 후드 스웨트셔츠",
       "zh-CN": "Makia Trademark 连帽卫衣"
-    }
+    },
+    "ogImage": "/og/product-makia-trademark-hoodie.jpg"
   },
   {
     "path": "/product/makia-moray-zip-knit",
@@ -7787,7 +7930,8 @@
       "ja": "Makia Moray ジップニットカーディガン",
       "ko": "Makia Moray 집업 니트 가디건",
       "zh-CN": "Makia Moray 拉链针织开衫"
-    }
+    },
+    "ogImage": "/og/product-makia-moray-zip-knit.jpg"
   },
   {
     "path": "/product/makia-form-jacket",
@@ -7834,7 +7978,8 @@
       "ja": "Makia Form ウィンタージャケット",
       "ko": "Makia Form 겨울 재킷",
       "zh-CN": "Makia Form 冬季外套"
-    }
+    },
+    "ogImage": "/og/product-makia-form-jacket.jpg"
   },
   {
     "path": "/product/makia-martin-beanie",
@@ -7881,7 +8026,8 @@
       "ja": "Makia Martin メリノビーニー",
       "ko": "Makia Martin 메리노 비니",
       "zh-CN": "Makia Martin 美利奴毛线帽"
-    }
+    },
+    "ogImage": "/og/product-makia-martin-beanie.jpg"
   },
   {
     "path": "/product/makia-mari-balaclava",
@@ -7928,7 +8074,8 @@
       "ja": "Makia Mari ニットバラクラバ",
       "ko": "Makia Mari 니트 바라클라바",
       "zh-CN": "Makia Mari 针织头套"
-    }
+    },
+    "ogImage": "/og/product-makia-mari-balaclava.jpg"
   },
   {
     "path": "/product/halti-pehmee-merino-beanie",
@@ -7975,7 +8122,8 @@
       "ja": "Halti Pehmee メリノビーニー",
       "ko": "Halti Pehmee 메리노 비니",
       "zh-CN": "Halti Pehmee 美利奴毛线帽"
-    }
+    },
+    "ogImage": "/og/product-halti-pehmee-merino-beanie.jpg"
   },
   {
     "path": "/product/halti-rockmoon-fleece-hoodie",
@@ -8022,7 +8170,8 @@
       "ja": "Halti Rockmoon フード付きフリース メンズ",
       "ko": "Halti Rockmoon 남성 후드 플리스",
       "zh-CN": "Halti Rockmoon 男款连帽抓绒衣"
-    }
+    },
+    "ogImage": "/og/product-halti-rockmoon-fleece-hoodie.jpg"
   },
   {
     "path": "/product/halti-viiri-fleece-gloves",
@@ -8069,7 +8218,8 @@
       "ja": "Halti Viiri フリースグローブ",
       "ko": "Halti Viiri 플리스 장갑",
       "zh-CN": "Halti Viiri 抓绒手套"
-    }
+    },
+    "ogImage": "/og/product-halti-viiri-fleece-gloves.jpg"
   },
   {
     "path": "/product/nb-moomin-classics-beanie",
@@ -8116,7 +8266,8 @@
       "ja": "Nordicbuddies ムーミン Classics ビーニー",
       "ko": "Nordicbuddies 무민 Classics 비니",
       "zh-CN": "Nordicbuddies 姆明 Classics 毛线帽"
-    }
+    },
+    "ogImage": "/og/product-nb-moomin-classics-beanie.jpg"
   },
   {
     "path": "/product/nb-snufkin-mens-socks",
@@ -8163,7 +8314,8 @@
       "ja": "Nordicbuddies スナフキン メンズソックス",
       "ko": "Nordicbuddies 스너프킨 남성 양말",
       "zh-CN": "Nordicbuddies 史力奇男袜"
-    }
+    },
+    "ogImage": "/og/product-nb-snufkin-mens-socks.jpg"
   },
   {
     "path": "/product/nb-hattifatteners-celebration-socks",
@@ -8210,7 +8362,8 @@
       "ja": "ニョロニョロ Celebration レディース アクティブソックス",
       "ko": "Nordicbuddies 해티패트너 Celebration 여성용 액티브 삭스",
       "zh-CN": "Nordicbuddies 溜溜 Celebration 女士运动袜"
-    }
+    },
+    "ogImage": "/og/product-nb-hattifatteners-celebration-socks.jpg"
   },
   {
     "path": "/product/sk-suomi-propeller-cap",
@@ -8257,7 +8410,8 @@
       "ja": "Happy Orange Suomi 応援プロペラキャップ",
       "ko": "Happy Orange Suomi 응원 프로펠러 모자",
       "zh-CN": "Happy Orange Suomi 球迷螺旋桨帽"
-    }
+    },
+    "ogImage": "/og/product-sk-suomi-propeller-cap.jpg"
   },
   {
     "path": "/product/sk-muurla-moomin-lantern-tahtihetki",
@@ -8304,7 +8458,8 @@
       "ja": "Muurla ムーミン ランタン Tähtihetki 18 cm",
       "ko": "Muurla 무민 랜턴 Tähtihetki 18 cm",
       "zh-CN": "Muurla 姆明烛灯 Tähtihetki 18 cm"
-    }
+    },
+    "ogImage": "/og/product-sk-muurla-moomin-lantern-tahtihetki.jpg"
   },
   {
     "path": "/product/sk-hukka-soapstone-candle",
@@ -8351,7 +8506,8 @@
       "ja": "Hukka Jätkänkynttilä 石のティーライトホルダー",
       "ko": "Hukka Jätkänkynttilä 돌 티라이트 홀더",
       "zh-CN": "Hukka Jätkänkynttilä 石制茶蜡烛台"
-    }
+    },
+    "ogImage": "/og/product-sk-hukka-soapstone-candle.jpg"
   },
   {
     "path": "/product/sk-muurla-moomin-enamel-mug-lumipyry",
@@ -8398,7 +8554,8 @@
       "ja": "Muurla ムーミン ホーローマグ Lumipyry 3.7 dl",
       "ko": "Muurla 무민 에나멜 머그 Lumipyry 3.7 dl",
       "zh-CN": "Muurla 姆明搪瓷杯 Lumipyry 3.7 dl"
-    }
+    },
+    "ogImage": "/og/product-sk-muurla-moomin-enamel-mug-lumipyry.jpg"
   },
   {
     "path": "/product/sk-arabia-moomin-pitcher-adventure-move",
@@ -8445,7 +8602,8 @@
       "ja": "Arabia ムーミン ピッチャー 1.0 l、Adventure Move",
       "ko": "Arabia 무민 피처 1.0 l, Adventure Move",
       "zh-CN": "Arabia 姆明水壶 1.0 l，Adventure Move"
-    }
+    },
+    "ogImage": "/og/product-sk-arabia-moomin-pitcher-adventure-move.jpg"
   },
   {
     "path": "/product/sk-moomin-duvet-set-merella",
@@ -8492,7 +8650,8 @@
       "ja": "ムーミン 布団カバーセット 140 x 200 cm、Merellä",
       "ko": "무민 이불 커버 세트 140 x 200 cm, Merellä",
       "zh-CN": "姆明被套套装 140 x 200 cm，Merellä"
-    }
+    },
+    "ogImage": "/og/product-sk-moomin-duvet-set-merella.jpg"
   },
   {
     "path": "/product/sk-arabia-moomintroll-mini-figurine",
@@ -8539,7 +8698,8 @@
       "ja": "Arabia ムーミントロール ミニフィギュア",
       "ko": "Arabia 무민트롤 미니 피규어",
       "zh-CN": "Arabia 姆明迷你摆件"
-    }
+    },
+    "ogImage": "/og/product-sk-arabia-moomintroll-mini-figurine.jpg"
   },
   {
     "path": "/product/sk-lapin-puukko-gift-box",
@@ -8586,7 +8746,8 @@
       "ja": "Samarund ラップランドのプーッコナイフ 刃カバー付き、ギフトボックス",
       "ko": "Samarund 라플란드 푸코 나이프 칼집 포함, 선물 상자",
       "zh-CN": "Samarund 拉普兰普科刀 带刀鞘，礼盒装"
-    }
+    },
+    "ogImage": "/og/product-sk-lapin-puukko-gift-box.jpg"
   },
   {
     "path": "/product/sk-loimu-sauna-thermometer",
@@ -8633,7 +8794,8 @@
       "ja": "Loimu サウナ温度計、白樺",
       "ko": "Loimu 사우나 온도계, 자작나무",
       "zh-CN": "Loimu 桑拿温度计，桦木"
-    }
+    },
+    "ogImage": "/og/product-sk-loimu-sauna-thermometer.jpg"
   },
   {
     "path": "/product/sk-helsingin-villasukkatehdas-wool-socks",
@@ -8680,7 +8842,8 @@
       "ja": "Helsingin Villasukkatehdas ウールソックス",
       "ko": "Helsingin Villasukkatehdas 울 양말",
       "zh-CN": "Helsingin Villasukkatehdas 羊毛袜"
-    }
+    },
+    "ogImage": "/og/product-sk-helsingin-villasukkatehdas-wool-socks.jpg"
   },
   {
     "path": "/product/sk-halva-salmiakkikalat",
@@ -8727,7 +8890,8 @@
       "ja": "Halva Salmiakkikalat サルミアッキの魚 230 g",
       "ko": "Halva Salmiakkikalat 짠 감초 물고기 230 g",
       "zh-CN": "Halva Salmiakkikalat 咸甘草鱼 230 g"
-    }
+    },
+    "ogImage": "/og/product-sk-halva-salmiakkikalat.jpg"
   },
   {
     "path": "/product/sk-kouvolan-lakritsi-500g",
@@ -8774,7 +8938,8 @@
       "ja": "Kouvolan Lakritsi リコリスピース 500 g",
       "ko": "Kouvolan Lakritsi 감초 조각 500 g",
       "zh-CN": "Kouvolan Lakritsi 甘草糖块 500 g"
-    }
+    },
+    "ogImage": "/og/product-sk-kouvolan-lakritsi-500g.jpg"
   },
   {
     "path": "/product/sk-fazer-omar-chocolate-bar",
@@ -8821,7 +8986,8 @@
       "ja": "Fazer Omar チョコレートバー 180 g",
       "ko": "Fazer Omar 초콜릿 바 180 g",
       "zh-CN": "Fazer Omar 巧克力排 180 g"
-    }
+    },
+    "ogImage": "/og/product-sk-fazer-omar-chocolate-bar.jpg"
   },
   {
     "path": "/product/sk-fazer-salty-suffeli-puffi",
@@ -8868,7 +9034,8 @@
       "ja": "Karl Fazer Salty Suffeli Puffi チョコレートバー 160 g",
       "ko": "Karl Fazer Salty Suffeli Puffi 초콜릿 바 160 g",
       "zh-CN": "Karl Fazer Salty Suffeli Puffi 巧克力排 160 g"
-    }
+    },
+    "ogImage": "/og/product-sk-fazer-salty-suffeli-puffi.jpg"
   },
   {
     "path": "/product/sk-tyrkisk-peber-sour-foams",
@@ -8915,7 +9082,8 @@
       "ja": "Tyrkisk Peber Sour Foams フォームキャンディー 150 g",
       "ko": "Fazer Tyrkisk Peber Sour Foams 폼 캔디 150 g",
       "zh-CN": "Fazer Tyrkisk Peber Sour Foams 棉花软糖 150 g"
-    }
+    },
+    "ogImage": "/og/product-sk-tyrkisk-peber-sour-foams.jpg"
   },
   {
     "path": "/product/sk-marianne-toffee-rae",
@@ -8962,7 +9130,8 @@
       "ja": "Fazer Marianne Toffee チョコレートドロップ 150 g",
       "ko": "Fazer Marianne Toffee 초콜릿 드롭 150 g",
       "zh-CN": "Fazer Marianne Toffee 巧克力豆 150 g"
-    }
+    },
+    "ogImage": "/og/product-sk-marianne-toffee-rae.jpg"
   },
   {
     "path": "/product/sk-fasupala-lakritsi",
@@ -9009,7 +9178,8 @@
       "ja": "Fazer Fasupala Lakritsi ウエハースビスケット 199 g",
       "ko": "Fazer Fasupala Lakritsi 웨이퍼 비스킷 199 g",
       "zh-CN": "Fazer Fasupala Lakritsi 威化饼干 199 g"
-    }
+    },
+    "ogImage": "/og/product-sk-fasupala-lakritsi.jpg"
   },
   {
     "path": "/product/sk-finnish-flavours-cloudberry-jam",
@@ -9056,7 +9226,8 @@
       "ja": "Finnish Flavours プレミアム クラウドベリージャム 250 g",
       "ko": "Finnish Flavours 프리미엄 클라우드베리 잼 250 g",
       "zh-CN": "Finnish Flavours 优质云莓果酱 250 g"
-    }
+    },
+    "ogImage": "/og/product-sk-finnish-flavours-cloudberry-jam.jpg"
   },
   {
     "path": "/product/sk-vaasan-ruispalat-5pack",
@@ -9103,7 +9274,8 @@
       "ja": "Vaasan Ruispalat ライ麦パン 660 g",
       "ko": "Vaasan Ruispalat 호밀빵 660 g 12개",
       "zh-CN": "Vaasan Ruispalat 黑麦面包 660 g"
-    }
+    },
+    "ogImage": "/og/product-sk-vaasan-ruispalat-5pack.jpg"
   },
   {
     "path": "/product/rj-arctic-warriors-blueberry-powder",
@@ -9150,7 +9322,8 @@
       "ja": "Arctic Warriors ブルーベリーパウダー 45 g",
       "ko": "Arctic Warriors 블루베리 파우더 45 g",
       "zh-CN": "Arctic Warriors 蓝莓粉 45 g"
-    }
+    },
+    "ogImage": "/og/product-rj-arctic-warriors-blueberry-powder.jpg"
   },
   {
     "path": "/product/rj-kaino-blackcurrant-leaf-sparkling-075",
@@ -9197,7 +9370,8 @@
       "ja": "カシスの葉 オーガニックスパークリング 0.75 l",
       "ko": "KAINO Drinks 블랙커런트 잎 유기농 스파클링 0.75 l",
       "zh-CN": "KAINO Drinks 黑加仑叶有机气泡饮 0.75 l"
-    }
+    },
+    "ogImage": "/og/product-rj-kaino-blackcurrant-leaf-sparkling-075.jpg"
   },
   {
     "path": "/product/rj-nordic-koivu-birch-sap",
@@ -9244,7 +9418,8 @@
       "ja": "Nordic Koivu 白樺の樹液 500 ml",
       "ko": "Nordic Koivu 자작나무 수액 500 ml",
       "zh-CN": "Nordic Koivu 桦树汁 500 ml"
-    }
+    },
+    "ogImage": "/og/product-rj-nordic-koivu-birch-sap.jpg"
   },
   {
     "path": "/product/rj-kaino-spruce-sprout-sparkling-075",
@@ -9291,7 +9466,8 @@
       "ja": "トウヒの新芽 オーガニックスパークリング 0.75 l",
       "ko": "KAINO Drinks 가문비나무 새순 유기농 스파클링 0.75 l",
       "zh-CN": "KAINO Drinks 云杉嫩芽有机气泡饮 0.75 l"
-    }
+    },
+    "ogImage": "/og/product-rj-kaino-spruce-sprout-sparkling-075.jpg"
   },
   {
     "path": "/product/rj-yrttipaja-chaga-powder",
@@ -9338,7 +9514,8 @@
       "ja": "Yrttipaja チャーガパウダー 35 g",
       "ko": "Yrttipaja 차가버섯 파우더 35 g",
       "zh-CN": "Yrttipaja 白桦茸粉 35 g"
-    }
+    },
+    "ogImage": "/og/product-rj-yrttipaja-chaga-powder.jpg"
   },
   {
     "path": "/product/rj-forestly-mushroom-chips-chili",
@@ -9385,7 +9562,8 @@
       "ja": "Forestly Foods きのこチップス チリ 50 g",
       "ko": "Forestly Foods 버섯 칩, 칠리 50 g",
       "zh-CN": "Forestly Foods 蘑菇脆片，辣椒味 50 g"
-    }
+    },
+    "ogImage": "/og/product-rj-forestly-mushroom-chips-chili.jpg"
   },
   {
     "path": "/product/sk-muurla-moomin-80v-tray",
@@ -9432,7 +9610,8 @@
       "ja": "Muurla ムーミン80周年トレイ 27 x 20 cm",
       "ko": "Muurla 무민 80주년 트레이 27 x 20 cm",
       "zh-CN": "Muurla 姆明80周年托盘 27 x 20 cm"
-    }
+    },
+    "ogImage": "/og/product-sk-muurla-moomin-80v-tray.jpg"
   },
   {
     "path": "/product/sk-muurla-moomin-glass-box-yhdessa",
@@ -9479,7 +9658,8 @@
       "ja": "Muurla ムーミン ガラスボックス Yhdessä 11.5 cm",
       "ko": "Muurla 무민 유리 상자 Yhdessä 11.5 cm",
       "zh-CN": "Muurla 姆明玻璃盒 Yhdessä 11.5 cm"
-    }
+    },
+    "ogImage": "/og/product-sk-muurla-moomin-glass-box-yhdessa.jpg"
   },
   {
     "path": "/product/sk-aurora-borealis-reindeer-tealight",
@@ -9526,7 +9706,8 @@
       "ja": "Aurora Borealis トナカイ ティーライトホルダー 10 cm",
       "ko": "Aurora Borealis 순록 티라이트 홀더 10 cm",
       "zh-CN": "Aurora Borealis 驯鹿茶蜡烛台 10 cm"
-    }
+    },
+    "ogImage": "/og/product-sk-aurora-borealis-reindeer-tealight.jpg"
   },
   {
     "path": "/product/sk-muurla-moomin-bottle-05l-marjat",
@@ -9573,7 +9754,8 @@
       "ja": "Muurla ムーミン ガラスボトル 0.5 l、ベリー",
       "ko": "Muurla 무민 유리병 0.5 l, 베리",
       "zh-CN": "Muurla 姆明玻璃瓶 0.5 l，浆果"
-    }
+    },
+    "ogImage": "/og/product-sk-muurla-moomin-bottle-05l-marjat.jpg"
   },
   {
     "path": "/product/nb-hattifatteners-cushion",
@@ -9620,7 +9802,8 @@
       "ja": "Nordicbuddies ニョロニョロ クッション",
       "ko": "Nordicbuddies 해티패트너 쿠션",
       "zh-CN": "Nordicbuddies 溜溜抱枕"
-    }
+    },
+    "ogImage": "/og/product-nb-hattifatteners-cushion.jpg"
   },
   {
     "path": "/product/sk-emendo-moomin-sauna-seat-cover",
@@ -9667,7 +9850,8 @@
       "ja": "Emendo ムーミン・ラブ サウナシートカバー 150 x 50 cm、ブラウン",
       "ko": "Emendo 무민 러브 사우나 시트 커버 150 x 50 cm, 브라운",
       "zh-CN": "Emendo 姆明之爱桑拿坐垫布 150 x 50 cm，棕色"
-    }
+    },
+    "ogImage": "/og/product-sk-emendo-moomin-sauna-seat-cover.jpg"
   },
   {
     "path": "/product/sk-rento-pino-sauna-seat-cover",
@@ -9714,7 +9898,8 @@
       "ja": "Rento Pino サウナシートカバー 50 x 150 cm、グレー",
       "ko": "Rento Pino 사우나 시트 커버 50 x 150 cm, 그레이",
       "zh-CN": "Rento Pino 桑拿坐垫布 50 x 150 cm，灰色"
-    }
+    },
+    "ogImage": "/og/product-sk-rento-pino-sauna-seat-cover.jpg"
   },
   {
     "path": "/product/rj-korpihilla-spruce-sprout-sparkling-750",
@@ -9761,7 +9946,8 @@
       "ja": "Korpihilla トウヒの新芽スパークリング 750 ml",
       "ko": "Korpihilla 가문비나무 새순 스파클링 750 ml",
       "zh-CN": "Korpihilla 云杉嫩芽气泡饮 750 ml"
-    }
+    },
+    "ogImage": "/og/product-rj-korpihilla-spruce-sprout-sparkling-750.jpg"
   },
   {
     "path": "/product/rj-raitaniemi-sea-buckthorn-powder",
@@ -9808,7 +9994,8 @@
       "ja": "Marjatila Raitaniemi シーバックソーンパウダー 100 g",
       "ko": "Marjatila Raitaniemi 비타민나무 열매 파우더 100 g",
       "zh-CN": "Marjatila Raitaniemi 沙棘粉 100 g"
-    }
+    },
+    "ogImage": "/og/product-rj-raitaniemi-sea-buckthorn-powder.jpg"
   },
   {
     "path": "/product/rj-raitaniemi-crowberry-powder",
@@ -9855,7 +10042,8 @@
       "ja": "Marjatila Raitaniemi クロウベリーパウダー 100 g",
       "ko": "Marjatila Raitaniemi 크로우베리 파우더 100 g",
       "zh-CN": "Marjatila Raitaniemi 岩高兰粉 100 g"
-    }
+    },
+    "ogImage": "/og/product-rj-raitaniemi-crowberry-powder.jpg"
   },
   {
     "path": "/product/iittala-glass-baubles-red",
@@ -9902,7 +10090,8 @@
       "ja": "Iittala イッタラ ガラスオーナメント 80 mm レッド 5個",
       "ko": "Iittala 이딸라 유리 크리스마스 볼 80 mm, 레드, 5개",
       "zh-CN": "Iittala 玻璃圣诞球 80 mm，红色，5 只"
-    }
+    },
+    "ogImage": "/og/product-iittala-glass-baubles-red.jpg"
   },
   {
     "path": "/product/iittala-toikka-annual-bird-2026",
@@ -9949,7 +10138,8 @@
       "ja": "Iittala イッタラ Birds by Toikka 2026 ラクラ",
       "ko": "Iittala 이딸라 Birds by Toikka 2026 Lakla",
       "zh-CN": "Iittala Birds by Toikka 2026 年度鸟 Lakla"
-    }
+    },
+    "ogImage": "/og/product-iittala-toikka-annual-bird-2026.jpg"
   },
   {
     "path": "/product/marimekko-siirtolapuutarha-baubles",
@@ -9996,7 +10186,8 @@
       "ja": "マリメッコ シイルトラプータルハ オーナメント 2個",
       "ko": "Marimekko 마리메꼬 시르톨라푸타르하 크리스마스 볼, 2개",
       "zh-CN": "Marimekko Siirtolapuutarha 圣诞球"
-    }
+    },
+    "ogImage": "/og/product-marimekko-siirtolapuutarha-baubles.jpg"
   },
   {
     "path": "/product/arabia-moomin-love-baubles",
@@ -10043,7 +10234,8 @@
       "ja": "Arabia ムーミンオーナメント Love 5 cm 2個",
       "ko": "Arabia 아라비아 무민 볼 Love, 골드, 5 cm, 2개",
       "zh-CN": "Arabia 姆明圣诞球 Love，金色，5 cm，2 只"
-    }
+    },
+    "ogImage": "/og/product-arabia-moomin-love-baubles.jpg"
   },
   {
     "path": "/product/sk-muurla-moomin-bauble-pyjamas",
@@ -10090,7 +10282,8 @@
       "ja": "Muurla ムーミンオーナメント 9 cm Pyjamat",
       "ko": "Muurla 무울라 무민 유리 크리스마스 볼 9 cm, 파자마",
       "zh-CN": "Muurla 姆明玻璃圣诞球 9 cm，Pyjamat"
-    }
+    },
+    "ogImage": "/og/product-sk-muurla-moomin-bauble-pyjamas.jpg"
   },
   {
     "path": "/product/sk-muurla-moomin-led-ball",
@@ -10137,7 +10330,8 @@
       "ja": "Muurla ムーミンLEDボール Tähtihetki",
       "ko": "Muurla 무울라 무민 LED 볼 11 cm, Tähtihetki",
       "zh-CN": "Muurla 姆明 LED 玻璃球 Tähtihetki"
-    }
+    },
+    "ogImage": "/og/product-sk-muurla-moomin-led-ball.jpg"
   },
   {
     "path": "/product/sk-muurla-moomin-led-candle-tree",
@@ -10184,7 +10378,8 @@
       "ja": "Muurla ムーミンLEDキャンドル トウヒの下で",
       "ko": "Muurla 무울라 무민 LED 캔들 12.5 cm, 가문비 아래",
       "zh-CN": "Muurla 姆明 LED 蜡烛 Kuusen alla"
-    }
+    },
+    "ogImage": "/og/product-sk-muurla-moomin-led-candle-tree.jpg"
   },
   {
     "path": "/product/arabia-moomin-friends-forever-mug-plate",
@@ -10231,7 +10426,8 @@
       "ja": "ムーミン Friends Forever マグ＆プレート 2 点セット",
       "ko": "Arabia 아라비아 무민 Friends Forever 머그와 접시, 2개",
       "zh-CN": "Arabia 姆明 Friends Forever 马克杯和餐盘，2 件"
-    }
+    },
+    "ogImage": "/og/product-arabia-moomin-friends-forever-mug-plate.jpg"
   },
   {
     "path": "/product/arabia-moomin-plates-winter-fire",
@@ -10278,7 +10474,8 @@
       "ja": "Arabia ムーミンプレート 冬のたき火＆セーリング",
       "ko": "Arabia 아라비아 무민 접시 19 cm, 겨울 모닥불과 항해",
       "zh-CN": "Arabia 姆明餐盘 19 cm，冬日篝火与扬帆，2 只"
-    }
+    },
+    "ogImage": "/og/product-arabia-moomin-plates-winter-fire.jpg"
   },
   {
     "path": "/product/sk-muurla-moomin-snowfall-mug",
@@ -10325,7 +10522,8 @@
       "ja": "Muurla ムーミンホーローマグ Lumisade",
       "ko": "Muurla 무울라 무민 에나멜 머그 2.5 dl, 눈 내리는 날",
       "zh-CN": "Muurla 姆明搪瓷杯 Lumisade 2.5 dl"
-    }
+    },
+    "ogImage": "/og/product-sk-muurla-moomin-snowfall-mug.jpg"
   },
   {
     "path": "/product/sk-muurla-moomin-gifts-mug",
@@ -10372,7 +10570,8 @@
       "ja": "Muurla ムーミンホーローマグ Lahjat",
       "ko": "Muurla 무울라 무민 에나멜 머그 3.7 dl, 선물",
       "zh-CN": "Muurla 姆明搪瓷杯 Lahjat 3.7 dl"
-    }
+    },
+    "ogImage": "/og/product-sk-muurla-moomin-gifts-mug.jpg"
   },
   {
     "path": "/product/rj-pesonen-beeswax-candle",
@@ -10419,7 +10618,8 @@
       "ja": "Pesosen Mehiläistarhat 蜜蝋ろうそく",
       "ko": "Pesosen Mehiläistarhat 밀랍 캔들",
       "zh-CN": "Pesosen Mehiläistarhat 蜂蜡蜡烛，大号"
-    }
+    },
+    "ogImage": "/og/product-rj-pesonen-beeswax-candle.jpg"
   },
   {
     "path": "/product/rj-pesonen-honeycomb-candle",
@@ -10466,7 +10666,8 @@
       "ja": "Pesosen Mehiläistarhat 蜂の巣ろうそく",
       "ko": "Pesosen Mehiläistarhat 벌집 캔들",
       "zh-CN": "Pesosen Mehiläistarhat 蜂巢蜡烛，大号"
-    }
+    },
+    "ogImage": "/og/product-rj-pesonen-honeycomb-candle.jpg"
   },
   {
     "path": "/product/sk-moomin-mistletoe-candle",
@@ -10513,7 +10714,8 @@
       "ja": "Havi ムーミンキャンドル 7 x 12 cm ヤドリギ",
       "ko": "Havi 하비 무민 캔들 7 x 12 cm, 겨우살이, 베이지",
       "zh-CN": "Havi 姆明蜡烛 7 x 12 cm，槲寄生，米色"
-    }
+    },
+    "ogImage": "/og/product-sk-moomin-mistletoe-candle.jpg"
   },
   {
     "path": "/product/iittala-kastehelmi-tealight",
@@ -10560,7 +10762,8 @@
       "ja": "イッタラ カステヘルミ キャンドルホルダー クリア",
       "ko": "Iittala 이딸라 카스테헬미 티라이트 홀더 64 mm, 투명",
       "zh-CN": "Iittala Kastehelmi 烛台 64 mm，透明"
-    }
+    },
+    "ogImage": "/og/product-iittala-kastehelmi-tealight.jpg"
   },
   {
     "path": "/product/halti-crostie-merino-beanie",
@@ -10607,7 +10810,8 @@
       "ja": "Halti Crostie メリノビーニー",
       "ko": "Halti 할티 Crostie 메리노 비니",
       "zh-CN": "Halti Crostie 美利奴毛线帽"
-    }
+    },
+    "ogImage": "/og/product-halti-crostie-merino-beanie.jpg"
   },
   {
     "path": "/product/halti-vuolle-mohair-beanie",
@@ -10654,7 +10858,8 @@
       "ja": "Halti Vuolle モヘアビーニー",
       "ko": "Halti 할티 Vuolle 모헤어 비니",
       "zh-CN": "Halti Vuolle 马海毛毛线帽"
-    }
+    },
+    "ogImage": "/og/product-halti-vuolle-mohair-beanie.jpg"
   },
   {
     "path": "/product/halti-tiilo-mittens",
@@ -10701,7 +10906,8 @@
       "ja": "Halti Tiilo II ミトン",
       "ko": "Halti 할티 Tiilo II 벙어리장갑",
       "zh-CN": "Halti Tiilo II 连指手套"
-    }
+    },
+    "ogImage": "/og/product-halti-tiilo-mittens.jpg"
   },
   {
     "path": "/product/halti-warm-merino-socks",
@@ -10748,7 +10954,8 @@
       "ja": "Halti 暖かいメリノソックス",
       "ko": "Halti 할티 따뜻한 메리노 울 양말",
       "zh-CN": "Halti 保暖美利奴羊毛袜"
-    }
+    },
+    "ogImage": "/og/product-halti-warm-merino-socks.jpg"
   },
   {
     "path": "/product/north-outdoor-kaisla-beanie",
@@ -10795,7 +11002,8 @@
       "ja": "North Outdoor ノースアウトドア Kaisla メリノビーニー コーヒー",
       "ko": "North Outdoor 노스아웃도어 Kaisla 메리노 비니, 커피",
       "zh-CN": "North Outdoor Kaisla 美利奴帽，咖啡色"
-    }
+    },
+    "ogImage": "/og/product-north-outdoor-kaisla-beanie.jpg"
   },
   {
     "path": "/product/north-outdoor-hirsi-socks",
@@ -10842,7 +11050,8 @@
       "ja": "ノースアウトドア Hirsi メリノソックス アーモンド",
       "ko": "North Outdoor 노스아웃도어 Hirsi 메리노 울 양말, 아몬드",
       "zh-CN": "North Outdoor Hirsi 美利奴羊毛袜，杏仁色"
-    }
+    },
+    "ogImage": "/og/product-north-outdoor-hirsi-socks.jpg"
   },
   {
     "path": "/product/north-outdoor-avery-mittens",
@@ -10889,7 +11098,8 @@
       "ja": "ノースアウトドア Avery ウールフリースミトン ラテ",
       "ko": "North Outdoor 노스아웃도어 Avery 울 플리스 벙어리장갑, 라테",
       "zh-CN": "North Outdoor Avery 羊毛连指手套，拿铁色"
-    }
+    },
+    "ogImage": "/og/product-north-outdoor-avery-mittens.jpg"
   },
   {
     "path": "/product/makia-alvar-beanie",
@@ -10936,7 +11146,8 @@
       "ja": "Makia Alvar メリノビーニー",
       "ko": "Makia 마키아 Alvar 메리노 비니",
       "zh-CN": "Makia Alvar 美利奴毛线帽"
-    }
+    },
+    "ogImage": "/og/product-makia-alvar-beanie.jpg"
   },
   {
     "path": "/product/makia-stellar-scarf",
@@ -10983,7 +11194,8 @@
       "ja": "Makia Stellar メリノスカーフ",
       "ko": "Makia 마키아 Stellar 메리노 스카프",
       "zh-CN": "Makia Stellar 美利奴围巾"
-    }
+    },
+    "ogImage": "/og/product-makia-stellar-scarf.jpg"
   },
   {
     "path": "/product/makia-freja-mittens",
@@ -11030,7 +11242,8 @@
       "ja": "Makia Freja キルティングミトン",
       "ko": "Makia 마키아 Freja 퀼팅 벙어리장갑",
       "zh-CN": "Makia Freja 绗缝连指手套"
-    }
+    },
+    "ogImage": "/og/product-makia-freja-mittens.jpg"
   },
   {
     "path": "/product/makia-sibelius-beanie",
@@ -11077,7 +11290,8 @@
       "ja": "Makia Sibelius メリノビーニー",
       "ko": "Makia 마키아 Sibelius 메리노 비니",
       "zh-CN": "Makia Sibelius 美利奴毛线帽"
-    }
+    },
+    "ogImage": "/og/product-makia-sibelius-beanie.jpg"
   },
   {
     "path": "/product/nb-moomin-christmas-sockbox",
@@ -11124,7 +11338,8 @@
       "ja": "ムーミン クリスマスソックス ギフトセット EU 36-42",
       "ko": "Nordicbuddies 무민 크리스마스 양말 박스, EU 36-42",
       "zh-CN": "Nordicbuddies 姆明圣诞袜礼盒，EU 36-42"
-    }
+    },
+    "ogImage": "/og/product-nb-moomin-christmas-sockbox.jpg"
   },
   {
     "path": "/product/nb-moomin-christmas-box-men",
@@ -11171,7 +11386,8 @@
       "ja": "Nordicbuddies ムーミン クリスマスソックス メンズ EU 40-45",
       "ko": "Nordicbuddies 무민 크리스마스 남성 양말 박스, EU 40-45",
       "zh-CN": "Nordicbuddies 姆明男士圣诞袜礼盒，EU 40-45"
-    }
+    },
+    "ogImage": "/og/product-nb-moomin-christmas-box-men.jpg"
   },
   {
     "path": "/product/nb-moomintroll-fleece-mittens",
@@ -11218,7 +11434,8 @@
       "ja": "Nordicbuddies ムーミントロール フリースミトン",
       "ko": "Nordicbuddies 무민트롤 플리스 벙어리장갑",
       "zh-CN": "Nordicbuddies 姆明抓绒连指手套"
-    }
+    },
+    "ogImage": "/og/product-nb-moomintroll-fleece-mittens.jpg"
   },
   {
     "path": "/product/nb-moomintroll-chunky-beanie",
@@ -11265,7 +11482,8 @@
       "ja": "Nordicbuddies ムーミントロール ふわふわビーニー ピンク",
       "ko": "Nordicbuddies 무민트롤 복슬복슬 청키 비니, 핑크",
       "zh-CN": "Nordicbuddies 姆明蓬松粗针织帽，粉色"
-    }
+    },
+    "ogImage": "/og/product-nb-moomintroll-chunky-beanie.jpg"
   },
   {
     "path": "/product/sk-fazer-glogg-balls",
@@ -11312,7 +11530,8 @@
       "ja": "Fazer Glögikuulat ゼリー菓子 260 g",
       "ko": "Fazer 파제르 Glögikuulat 젤리 260 g",
       "zh-CN": "Fazer Glögikuulat 软糖 260 g"
-    }
+    },
+    "ogImage": "/og/product-sk-fazer-glogg-balls.jpg"
   },
   {
     "path": "/product/sk-halva-christmas-liquorice",
@@ -11359,7 +11578,8 @@
       "ja": "Halva クリスマス リコリスミックス 250 g",
       "ko": "Halva 할바 크리스마스 감초 믹스 250 g",
       "zh-CN": "Halva 圣诞甘草糖什锦 250 g"
-    }
+    },
+    "ogImage": "/og/product-sk-halva-christmas-liquorice.jpg"
   },
   {
     "path": "/product/kuivalihakundi-jerky-box",
@@ -11406,7 +11626,8 @@
       "ja": "Kuivalihakundi Lihalaatikko ジャーキーボックス 8 袋",
       "ko": "쿠이발리하쿤디 Lihalaatikko 육포 박스, 8봉지",
       "zh-CN": "Kuivalihakundi Lihalaatikko 肉干礼盒，8 袋"
-    }
+    },
+    "ogImage": "/og/product-kuivalihakundi-jerky-box.jpg"
   },
   {
     "path": "/product/rj-christmas-coffee",
@@ -11453,7 +11674,8 @@
       "ja": "Gran Palomar クリスマスコーヒー 200 g",
       "ko": "Gran Palomar 크리스마스 커피 200 g",
       "zh-CN": "Gran Palomar 圣诞咖啡 200 g"
-    }
+    },
+    "ogImage": "/og/product-rj-christmas-coffee.jpg"
   },
   {
     "path": "/product/sk-emendo-christmas-sauna-set",
@@ -11500,7 +11722,8 @@
       "ja": "Emendo Jouluhetki サウナギフトセット",
       "ko": "Emendo Jouluhetki 사우나 선물 세트",
       "zh-CN": "Emendo Jouluhetki 桑拿礼盒"
-    }
+    },
+    "ogImage": "/og/product-sk-emendo-christmas-sauna-set.jpg"
   },
   {
     "path": "/product/sk-emendo-gingerbread-glogg-scent",
@@ -11547,7 +11770,8 @@
       "ja": "Emendo サウナアロマ ジンジャーブレッド＆グロギ",
       "ko": "Emendo 사우나 향 2종, 진저브레드와 글뢰그",
       "zh-CN": "Emendo 桑拿香氛，姜饼与热红酒，2 x 10 ml"
-    }
+    },
+    "ogImage": "/og/product-sk-emendo-gingerbread-glogg-scent.jpg"
   },
   {
     "path": "/product/sk-aromageddon-gingerbread-scent",
@@ -11594,7 +11818,8 @@
       "ja": "Aromageddon アロマゲドン サウナアロマ Piparipyörre",
       "ko": "Aromageddon 아로마게돈 사우나 향 Piparipyörre 15 ml",
       "zh-CN": "Aromageddon 桑拿香氛 Piparipyörre"
-    }
+    },
+    "ogImage": "/og/product-sk-aromageddon-gingerbread-scent.jpg"
   },
   {
     "path": "/product/makia-glacier-parka",
@@ -11641,7 +11866,8 @@
       "ja": "Makia Glacier ウィンターコート",
       "ko": "Makia 마키아 Glacier 파카",
       "zh-CN": "Makia Glacier 派克大衣"
-    }
+    },
+    "ogImage": "/og/product-makia-glacier-parka.jpg"
   },
   {
     "path": "/product/makia-maren-parka",
@@ -11688,7 +11914,8 @@
       "ja": "Makia Maren 中綿コート",
       "ko": "Makia 마키아 Maren 패딩 코트",
       "zh-CN": "Makia Maren 棉服外套"
-    }
+    },
+    "ogImage": "/og/product-makia-maren-parka.jpg"
   },
   {
     "path": "/product/makia-helsinki-parka",
@@ -11735,7 +11962,8 @@
       "ja": "Makia Helsinki ウィンターコート",
       "ko": "Makia 마키아 Helsinki 파카",
       "zh-CN": "Makia Helsinki 派克大衣"
-    }
+    },
+    "ogImage": "/og/product-makia-helsinki-parka.jpg"
   },
   {
     "path": "/product/makia-else-parka",
@@ -11782,7 +12010,8 @@
       "ja": "Makia Else ウィンターコート",
       "ko": "Makia 마키아 Else 파카",
       "zh-CN": "Makia Else 派克大衣"
-    }
+    },
+    "ogImage": "/og/product-makia-else-parka.jpg"
   },
   {
     "path": "/product/makia-frost-knit",
@@ -11829,7 +12058,8 @@
       "ja": "Makia Frost ニットセーター",
       "ko": "Makia 마키아 Frost 니트 스웨터",
       "zh-CN": "Makia Frost 针织毛衣"
-    }
+    },
+    "ogImage": "/og/product-makia-frost-knit.jpg"
   },
   {
     "path": "/product/makia-salla-knit",
@@ -11876,7 +12106,8 @@
       "ja": "Makia Salla メリノタートルネック",
       "ko": "Makia 마키아 Salla 메리노 터틀넥 니트",
       "zh-CN": "Makia Salla 美利奴高领毛衣"
-    }
+    },
+    "ogImage": "/og/product-makia-salla-knit.jpg"
   },
   {
     "path": "/product/makia-saarni-knit",
@@ -11923,7 +12154,8 @@
       "ja": "Makia Saarni メリノニット",
       "ko": "Makia 마키아 Saarni 메리노 니트",
       "zh-CN": "Makia Saarni 美利奴毛衣"
-    }
+    },
+    "ogImage": "/og/product-makia-saarni-knit.jpg"
   },
   {
     "path": "/product/makia-siina-knit",
@@ -11970,7 +12202,8 @@
       "ja": "Makia Siina ウール混ニット",
       "ko": "Makia 마키아 Siina 울 혼방 니트",
       "zh-CN": "Makia Siina 羊毛混纺毛衣"
-    }
+    },
+    "ogImage": "/og/product-makia-siina-knit.jpg"
   },
   {
     "path": "/product/halti-ascloud-ski-jacket-women",
@@ -12017,7 +12250,8 @@
       "ja": "Halti Ascloud 中綿スキージャケット 女性用",
       "ko": "Halti 할티 Ascloud 여성 스키 패딩 재킷",
       "zh-CN": "Halti Ascloud 女款滑雪棉服"
-    }
+    },
+    "ogImage": "/og/product-halti-ascloud-ski-jacket-women.jpg"
   },
   {
     "path": "/product/halti-ascale-ii-ski-jacket-men",
@@ -12064,7 +12298,8 @@
       "ja": "Halti Ascale II 中綿スキージャケット メンズ",
       "ko": "Halti 할티 Ascale II 남성 스키 패딩 재킷",
       "zh-CN": "Halti Ascale II 男款滑雪棉服"
-    }
+    },
+    "ogImage": "/og/product-halti-ascale-ii-ski-jacket-men.jpg"
   },
   {
     "path": "/product/halti-carvey-ii-ski-pants-women",
@@ -12111,7 +12346,8 @@
       "ja": "Halti Carvey II DX スキーパンツ 女性用",
       "ko": "Halti 할티 Carvey II DX 여성 스키 팬츠",
       "zh-CN": "Halti Carvey II DX 女款滑雪裤"
-    }
+    },
+    "ogImage": "/og/product-halti-carvey-ii-ski-pants-women.jpg"
   },
   {
     "path": "/product/halti-carvey-ii-ski-pants-men",
@@ -12158,7 +12394,8 @@
       "ja": "Halti Carvey II DX スキーパンツ メンズ",
       "ko": "Halti 할티 Carvey II DX 남성 스키 팬츠",
       "zh-CN": "Halti Carvey II DX 男款滑雪裤"
-    }
+    },
+    "ogImage": "/og/product-halti-carvey-ii-ski-pants-men.jpg"
   },
   {
     "path": "/product/halti-metso-mid-winter-boots-men",
@@ -12205,7 +12442,8 @@
       "ja": "Halti Metso Mid DX スノーブーツ メンズ",
       "ko": "Halti 할티 Metso Mid DX 남성 윈터 부츠",
       "zh-CN": "Halti Metso Mid DX 男款冬靴"
-    }
+    },
+    "ogImage": "/og/product-halti-metso-mid-winter-boots-men.jpg"
   },
   {
     "path": "/product/halti-skene-winter-boots-women",
@@ -12252,7 +12490,8 @@
       "ja": "Halti Skene DX スノーブーツ 女性用",
       "ko": "Halti 할티 Skene DX 여성 윈터 부츠",
       "zh-CN": "Halti Skene DX 女款冬靴"
-    }
+    },
+    "ogImage": "/og/product-halti-skene-winter-boots-women.jpg"
   },
   {
     "path": "/product/halti-sletta-zip-winter-boots-women",
@@ -12299,7 +12538,8 @@
       "ja": "Halti Sletta Zip DX スノーブーツ 女性用",
       "ko": "Halti 할티 Sletta Zip DX 여성 윈터 부츠",
       "zh-CN": "Halti Sletta Zip DX 女款冬靴"
-    }
+    },
+    "ogImage": "/og/product-halti-sletta-zip-winter-boots-women.jpg"
   },
   {
     "path": "/product/sk-suomi-foam-finger",
@@ -12346,7 +12586,8 @@
       "ja": "Happy Orange Suomi 応援フォームフィンガー 23 x 45 cm",
       "ko": "Happy Orange Suomi 응원용 폼 핑거 23 x 45 cm",
       "zh-CN": "Happy Orange Suomi 球迷助威泡沫手 23 x 45 cm"
-    }
+    },
+    "ogImage": "/og/product-sk-suomi-foam-finger.jpg"
   },
   {
     "path": "/product/sk-suomi-drawstring-bag",
@@ -12393,7 +12634,8 @@
       "ja": "Tammer Suomi ナップサック（フィンランド国旗）",
       "ko": "Tammer Suomi 스트링 백팩, 핀란드 국기",
       "zh-CN": "Tammer Suomi 芬兰国旗抽绳背包"
-    }
+    },
+    "ogImage": "/og/product-sk-suomi-drawstring-bag.jpg"
   },
   {
     "path": "/product/sk-suomi-braces",
@@ -12440,7 +12682,8 @@
       "ja": "Olkain Suomi サスペンダー（青）",
       "ko": "Olkain Suomi 멜빵, 파란색",
       "zh-CN": "Olkain Suomi 背带，蓝色"
-    }
+    },
+    "ogImage": "/og/product-sk-suomi-braces.jpg"
   },
   {
     "path": "/product/sk-suomi-spiky-wig",
@@ -12487,7 +12730,8 @@
       "ja": "Happy Orange Suomi 応援ツンツンウィッグ",
       "ko": "Happy Orange Suomi 응원용 스파이크 가발",
       "zh-CN": "Happy Orange Suomi 球迷刺猬头假发"
-    }
+    },
+    "ogImage": "/og/product-sk-suomi-spiky-wig.jpg"
   },
   {
     "path": "/product/salomon-sentry-pro-otg-goggles",
@@ -12534,7 +12778,8 @@
       "ja": "Salomon Sentry Pro OTG スキーゴーグル",
       "ko": "Salomon Sentry Pro OTG 스키 고글",
       "zh-CN": "Salomon Sentry Pro OTG 滑雪镜"
-    }
+    },
+    "ogImage": "/og/product-salomon-sentry-pro-otg-goggles.jpg"
   },
   {
     "path": "/product/smith-blazer-ski-goggles",
@@ -12581,7 +12826,8 @@
       "ja": "Smith Blazer スキーゴーグル",
       "ko": "Smith Blazer 스키 고글",
       "zh-CN": "Smith Blazer 滑雪镜"
-    }
+    },
+    "ogImage": "/og/product-smith-blazer-ski-goggles.jpg"
   },
   {
     "path": "/product/salomon-pioneer-3-ski-helmet",
@@ -12628,7 +12874,8 @@
       "ja": "Salomon Pioneer 3 スキーヘルメット",
       "ko": "Salomon Pioneer 3 스키 헬멧",
       "zh-CN": "Salomon Pioneer 3 滑雪头盔"
-    }
+    },
+    "ogImage": "/og/product-salomon-pioneer-3-ski-helmet.jpg"
   },
   {
     "path": "/product/smith-rodeo-mips-ski-helmet",
@@ -12675,7 +12922,8 @@
       "ja": "Smith Rodeo MIPS スキーヘルメット",
       "ko": "Smith Rodeo MIPS 스키 헬멧",
       "zh-CN": "Smith Rodeo MIPS 滑雪头盔"
-    }
+    },
+    "ogImage": "/og/product-smith-rodeo-mips-ski-helmet.jpg"
   },
   {
     "path": "/product/devold-expedition-zip-neck-men",
@@ -12722,7 +12970,8 @@
       "ja": "Expedition Merino 235 ジップネック メンズ",
       "ko": "Devold Expedition Merino 235 집넥 베이스레이어, 남성",
       "zh-CN": "Devold Expedition Merino 235 拉链高领衫，男款"
-    }
+    },
+    "ogImage": "/og/product-devold-expedition-zip-neck-men.jpg"
   },
   {
     "path": "/product/devold-expedition-zip-neck-women",
@@ -12769,7 +13018,8 @@
       "ja": "Expedition Merino 235 ジップネック 女性用",
       "ko": "Devold Expedition Merino 235 집넥 베이스레이어, 여성",
       "zh-CN": "Devold Expedition Merino 235 拉链高领衫，女款"
-    }
+    },
+    "ogImage": "/og/product-devold-expedition-zip-neck-women.jpg"
   },
   {
     "path": "/product/stanley-classic-bottle-094",
@@ -12816,7 +13066,8 @@
       "ja": "Stanley Legendary Classic 真空ボトル 0.94 l",
       "ko": "Stanley Legendary Classic 보온병 0.94 l",
       "zh-CN": "Stanley Legendary Classic 真空保温瓶 0.94 l"
-    }
+    },
+    "ogImage": "/og/product-stanley-classic-bottle-094.jpg"
   },
   {
     "path": "/product/petzl-tikka-core-headlamp",
@@ -12863,7 +13114,8 @@
       "ja": "Petzl Tikka Core ヘッドランプ 450 lm",
       "ko": "Petzl Tikka Core 헤드램프 450 lm",
       "zh-CN": "Petzl Tikka Core 头灯 450 lm"
-    }
+    },
+    "ogImage": "/og/product-petzl-tikka-core-headlamp.jpg"
   },
   {
     "path": "/product/black-diamond-storm-headlamp",
@@ -12910,7 +13162,8 @@
       "ja": "Black Diamond Storm ヘッドランプ",
       "ko": "Black Diamond Storm 헤드램프",
       "zh-CN": "Black Diamond Storm 头灯"
-    }
+    },
+    "ogImage": "/og/product-black-diamond-storm-headlamp.jpg"
   },
   {
     "path": "/product/kaps-alu-super-insoles",
@@ -12957,7 +13210,8 @@
       "ja": "Kaps Alu Super 保温インソール",
       "ko": "Kaps Alu Super 보온 깔창",
       "zh-CN": "Kaps Alu Super 保暖鞋垫"
-    }
+    },
+    "ogImage": "/og/product-kaps-alu-super-insoles.jpg"
   },
   {
     "path": "/product/fjallraven-nordic-heater-hat",
@@ -13004,7 +13258,8 @@
       "ja": "Fjällräven Nordic Heater トラッパーハット",
       "ko": "Fjällräven Nordic Heater 트래퍼 모자",
       "zh-CN": "Fjällräven Nordic Heater 护耳帽"
-    }
+    },
+    "ogImage": "/og/product-fjallraven-nordic-heater-hat.jpg"
   },
   {
     "path": "/product/halti-kenai-mid-2-spike-women",
@@ -13051,7 +13306,8 @@
       "ja": "Halti Kenai Mid 2 DX Spike スパイク付きウィンターシューズ 女性用",
       "ko": "Halti 할티 Kenai Mid 2 DX Spike 스파이크 겨울 신발, 여성",
       "zh-CN": "Halti Kenai Mid 2 DX Spike 女款防滑钉冬鞋"
-    }
+    },
+    "ogImage": "/og/product-halti-kenai-mid-2-spike-women.jpg"
   },
   {
     "path": "/product/icebug-moen-bugrip",
@@ -13098,7 +13354,8 @@
       "ja": "Moen BUGrip スパイク付きウィンターシューズ",
       "ko": "Icebug Moen BUGrip 스파이크 겨울 신발",
       "zh-CN": "Icebug Moen BUGrip 防滑钉冬鞋"
-    }
+    },
+    "ogImage": "/og/product-icebug-moen-bugrip.jpg"
   },
   {
     "path": "/product/devisys-studded-ice-grips",
@@ -13145,7 +13402,8 @@
       "ja": "Devisys スパイク付き滑り止め",
       "ko": "Devisys 스파이크 아이젠",
       "zh-CN": "Devisys 带钉防滑鞋套"
-    }
+    },
+    "ogImage": "/og/product-devisys-studded-ice-grips.jpg"
   },
   {
     "path": "/product/clr-sports-reflective-bands",
@@ -13192,7 +13450,8 @@
       "ja": "CLR Sports 反射バンド 2 本組",
       "ko": "CLR Sports 반사 밴드, 2개",
       "zh-CN": "CLR Sports 反光带，2 条装"
-    }
+    },
+    "ogImage": "/og/product-clr-sports-reflective-bands.jpg"
   },
   {
     "path": "/product/savotta-kahakka-15",
@@ -13239,7 +13498,8 @@
       "ja": "Savotta Kahakka 15 デイパック",
       "ko": "Savotta Kahakka 15 데이팩",
       "zh-CN": "Savotta Kahakka 15 日用背包"
-    }
+    },
+    "ogImage": "/og/product-savotta-kahakka-15.jpg"
   },
   {
     "path": "/product/fjallraven-kanken-16",
@@ -13286,7 +13546,8 @@
       "ja": "Fjällräven Kånken バックパック 16 l",
       "ko": "Fjällräven Kånken 백팩 16 l",
       "zh-CN": "Fjällräven Kånken 背包 16 l"
-    }
+    },
+    "ogImage": "/og/product-fjallraven-kanken-16.jpg"
   },
   {
     "path": "/product/gv-nyflex-expedition-snowshoes",
@@ -13333,7 +13594,8 @@
       "ja": "GV Nyflex Expedition Spin スノーシュー",
       "ko": "GV Nyflex Expedition Spin 스노슈",
       "zh-CN": "GV Nyflex Expedition Spin 雪鞋"
-    }
+    },
+    "ogImage": "/og/product-gv-nyflex-expedition-snowshoes.jpg"
   },
   {
     "path": "/product/julbo-shield-m-sunglasses",
@@ -13380,7 +13642,8 @@
       "ja": "Julbo Shield M サングラス カテゴリー 3",
       "ko": "Julbo Shield M 선글라스, 카테고리 3",
       "zh-CN": "Julbo Shield M 太阳镜，3 级"
-    }
+    },
+    "ogImage": "/og/product-julbo-shield-m-sunglasses.jpg"
   },
   {
     "path": "/product/marttiini-fire-steel",
@@ -13427,7 +13690,8 @@
       "ja": "Marttiini マルッティーニ ファイヤースターター",
       "ko": "Marttiini 마르띠니 파이어스틸",
       "zh-CN": "Marttiini 打火棒"
-    }
+    },
+    "ogImage": "/og/product-marttiini-fire-steel.jpg"
   },
   {
     "path": "/product/thermos-king-food-jar-710",
@@ -13474,7 +13738,8 @@
       "ja": "Thermos Stainless King フードジャー 710 ml",
       "ko": "Thermos Stainless King 보온죽통 710 ml",
       "zh-CN": "Thermos Stainless King 保温食物罐 710 ml"
-    }
+    },
+    "ogImage": "/og/product-thermos-king-food-jar-710.jpg"
   },
   {
     "path": "/product/reima-stavanger-overall",
@@ -13521,7 +13786,8 @@
       "ja": "Reima Stavanger 中綿スノースーツ キッズ",
       "ko": "Reima Stavanger 일체형 방한복, 어린이",
       "zh-CN": "Reima Stavanger 儿童连体棉服"
-    }
+    },
+    "ogImage": "/og/product-reima-stavanger-overall.jpg"
   },
   {
     "path": "/product/reima-kumpula-winter-jacket",
@@ -13568,7 +13834,8 @@
       "ja": "Reima Kumpula ウィンタージャケット キッズ",
       "ko": "Reima Kumpula 겨울 재킷, 어린이",
       "zh-CN": "Reima Kumpula 儿童冬季外套"
-    }
+    },
+    "ogImage": "/og/product-reima-kumpula-winter-jacket.jpg"
   },
   {
     "path": "/product/halti-tornio-jr-dx-boots",
@@ -13615,7 +13882,8 @@
       "ja": "Halti Tornio Jr DX スノーブーツ キッズ",
       "ko": "Halti 할티 Tornio Jr DX 겨울 부츠, 어린이",
       "zh-CN": "Halti Tornio Jr DX 儿童冬靴"
-    }
+    },
+    "ogImage": "/og/product-halti-tornio-jr-dx-boots.jpg"
   },
   {
     "path": "/product/atomic-four-jr-ski-helmet",
@@ -13662,7 +13930,8 @@
       "ja": "Atomic Four Jr スキーヘルメット キッズ",
       "ko": "Atomic Four Jr 스키 헬멧, 어린이",
       "zh-CN": "Atomic Four Jr 儿童滑雪头盔"
-    }
+    },
+    "ogImage": "/og/product-atomic-four-jr-ski-helmet.jpg"
   },
   {
     "path": "/product/reima-lapanen-wool-mittens",
@@ -13709,7 +13978,8 @@
       "ja": "Reima Lapanen ウールミトン キッズ",
       "ko": "Reima Lapanen 울 벙어리장갑, 어린이",
       "zh-CN": "Reima Lapanen 儿童羊毛连指手套"
-    }
+    },
+    "ogImage": "/og/product-reima-lapanen-wool-mittens.jpg"
   },
   {
     "path": "/product/reima-starrie-balaclava",
@@ -13756,7 +14026,8 @@
       "ja": "Reima Starrie バラクラバ 幼児用",
       "ko": "Reima Starrie 바라클라바, 유아",
       "zh-CN": "Reima Starrie 幼儿头套"
-    }
+    },
+    "ogImage": "/og/product-reima-starrie-balaclava.jpg"
   },
   {
     "path": "/product/north-outdoor-sensitive-jr-overall",
@@ -13803,7 +14074,8 @@
       "ja": "ノースアウトドア Sensitive 225 メリノ ベースレイヤー オールインワン キッズ",
       "ko": "North Outdoor 노스아웃도어 Sensitive 225 메리노 일체형 내복, 어린이",
       "zh-CN": "North Outdoor Sensitive 225 儿童美利奴连体内衣"
-    }
+    },
+    "ogImage": "/og/product-north-outdoor-sensitive-jr-overall.jpg"
   },
   {
     "path": "/product/north-outdoor-all-day-socks-jr",
@@ -13850,7 +14122,8 @@
       "ja": "North Outdoor ノースアウトドア All Day ボーダー メリノソックス キッズ",
       "ko": "North Outdoor 노스아웃도어 All Day 줄무늬 메리노 양말, 어린이",
       "zh-CN": "North Outdoor All Day 儿童美利奴条纹袜"
-    }
+    },
+    "ogImage": "/og/product-north-outdoor-all-day-socks-jr.jpg"
   },
   {
     "path": "/gift-guides",
@@ -14377,7 +14650,8 @@
       "ja": "Lauri Handicrafts（ロヴァニエミ）",
       "ko": "Lauri Handicrafts",
       "zh-CN": "Lauri Handicrafts（Rovaniemi）"
-    }
+    },
+    "ogImage": "/og/boutique-lauri-handicrafts.jpg"
   },
   {
     "path": "/boutique/marttiini",
@@ -14424,7 +14698,8 @@
       "ja": "Marttiini（ロヴァニエミ）",
       "ko": "Marttiini",
       "zh-CN": "Marttiini（Rovaniemi）"
-    }
+    },
+    "ogImage": "/og/boutique-marttiini.jpg"
   },
   {
     "path": "/boutique/pentik",
@@ -14471,7 +14746,8 @@
       "ja": "Pentik（ポシオ）",
       "ko": "Pentik, Posio | 기프트숍",
       "zh-CN": "Pentik（Posio）"
-    }
+    },
+    "ogImage": "/og/boutique-pentik.jpg"
   },
   {
     "path": "/boutique/duodji-shop",
@@ -14518,7 +14794,8 @@
       "ja": "Duodji Shop（イナリ）",
       "ko": "Duodji Shop",
       "zh-CN": "Duodji Shop（Inari）"
-    }
+    },
+    "ogImage": "/og/boutique-duodji-shop.jpg"
   },
   {
     "path": "/boutique/samekki",
@@ -14565,7 +14842,8 @@
       "ja": "Samekki（イナリ）",
       "ko": "Samekki, Inari | 기프트숍",
       "zh-CN": "Samekki（Inari）"
-    }
+    },
+    "ogImage": "/og/boutique-samekki.jpg"
   },
   {
     "path": "/boutique/piece-of-lapland",
@@ -14612,7 +14890,8 @@
       "ja": "Piece of Lapland（ロヴァニエミ）",
       "ko": "Piece of Lapland",
       "zh-CN": "Piece of Lapland（Rovaniemi）"
-    }
+    },
+    "ogImage": "/og/boutique-piece-of-lapland.jpg"
   },
   {
     "path": "/boutique/rovaniemi-souvenirs-shop",
@@ -14659,7 +14938,8 @@
       "ja": "Rovaniemi Souvenirs Shop（ロヴァニエミ）",
       "ko": "Rovaniemi Souvenirs Shop",
       "zh-CN": "Rovaniemi Souvenirs Shop（Rovaniemi）"
-    }
+    },
+    "ogImage": "/og/boutique-rovaniemi-souvenirs-shop.jpg"
   },
   {
     "path": "/boutique/christmas-house-shop",
@@ -14706,7 +14986,8 @@
       "ja": "Christmas House Santa’s Gift Shop",
       "ko": "Christmas House Santa’s Gift Shop",
       "zh-CN": "Christmas House Santa’s Gift Shop"
-    }
+    },
+    "ogImage": "/og/boutique-christmas-house-shop.jpg"
   },
   {
     "path": "/boutique/korundi-shop",
@@ -14753,7 +15034,8 @@
       "ja": "Korundi Shop（ロヴァニエミ）",
       "ko": "Korundi Shop",
       "zh-CN": "Korundi Shop（Rovaniemi）"
-    }
+    },
+    "ogImage": "/og/boutique-korundi-shop.jpg"
   },
   {
     "path": "/boutique/siida-shop",
@@ -14800,7 +15082,8 @@
       "ja": "Siida Shop（イナリ）",
       "ko": "Siida Shop",
       "zh-CN": "Siida Shop（Inari）"
-    }
+    },
+    "ogImage": "/og/boutique-siida-shop.jpg"
   },
   {
     "path": "/boutique/tankavaaran-kultakyla",
@@ -14847,7 +15130,8 @@
       "ja": "Tankavaaran Kultakylä（ソダンキュラ）",
       "ko": "Tankavaaran Kultakylä",
       "zh-CN": "Tankavaaran Kultakylä（Sodankylä）"
-    }
+    },
+    "ogImage": "/og/boutique-tankavaaran-kultakyla.jpg"
   },
   {
     "path": "/boutique/mailan-putiikki",
@@ -14894,7 +15178,8 @@
       "ja": "Mailan Putiikki（ユッラス）",
       "ko": "Mailan Putiikki",
       "zh-CN": "Mailan Putiikki（Ylläs）"
-    }
+    },
+    "ogImage": "/og/boutique-mailan-putiikki.jpg"
   },
   {
     "path": "/boutique/kuukkeli-shop",
@@ -14941,7 +15226,8 @@
       "ja": "Kuukkeli Shop（サーリセルカ）",
       "ko": "Kuukkeli Shop",
       "zh-CN": "Kuukkeli Shop（Saariselkä）"
-    }
+    },
+    "ogImage": "/og/boutique-kuukkeli-shop.jpg"
   },
   {
     "path": "/boutique/mariellen-vaatehuone",
@@ -14988,7 +15274,8 @@
       "ja": "Mariellen Vaatehuone（エノンテキオ）",
       "ko": "Mariellen Vaatehuone",
       "zh-CN": "Mariellen Vaatehuone（Enontekiö）"
-    }
+    },
+    "ogImage": "/og/boutique-mariellen-vaatehuone.jpg"
   },
   {
     "path": "/boutique/lahjapuoti-tiinuska",
@@ -15035,7 +15322,8 @@
       "ja": "Lahjapuoti Tiinuska（ロヴァニエミ）",
       "ko": "Lahjapuoti Tiinuska",
       "zh-CN": "Lahjapuoti Tiinuska（Rovaniemi）"
-    }
+    },
+    "ogImage": "/og/boutique-lahjapuoti-tiinuska.jpg"
   },
   {
     "path": "/boutique/lappi-shop-levi",
@@ -15082,7 +15370,8 @@
       "ja": "Lappi Shop Levi（レヴィ）",
       "ko": "Lappi Shop Levi",
       "zh-CN": "Lappi Shop Levi（Levi）"
-    }
+    },
+    "ogImage": "/og/boutique-lappi-shop-levi.jpg"
   },
   {
     "path": "/boutique/utsjoki-handicraft",
@@ -15129,7 +15418,8 @@
       "ja": "Utsjoki Handicraft（ウツヨキ）",
       "ko": "Utsjoki Handicraft",
       "zh-CN": "Utsjoki Handicraft（Utsjoki）"
-    }
+    },
+    "ogImage": "/og/boutique-utsjoki-handicraft.jpg"
   },
   {
     "path": "/privacy",
