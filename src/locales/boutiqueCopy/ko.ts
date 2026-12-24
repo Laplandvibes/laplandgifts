@@ -14,11 +14,11 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['도자기', '인테리어'],
   },
   'duodji-shop': {
-    description: 'Sajos 문화 센터에 위치. 핀란드에서 가장 폭넓은 정통 사미 공예품 셀렉션.',
+    description: '이나리의 Sajos 문화 센터에 있는 정통 사미 공예품 매장입니다.',
     tags: ['사미 공예품', '두오지'],
   },
   'samekki': {
-    description: '손으로 만든 사미 은세공: 반지, 브로치, 전통 두오지 작품.',
+    description: '반지와 브로치 등 손으로 만든 사미 은 장신구와 전통 두오지 작품을 판매합니다.',
     tags: ['은세공', '사미 공예품'],
   },
   'piece-of-lapland': {
@@ -30,7 +30,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['순록 뿔', '공예품'],
   },
   'christmas-house-shop': {
-    description: '산타클로스 마을 최대의 기념품점: 라플란드 상품, 장신구, 별미, 인증서.',
+    description: '산타클로스 마을의 기념품점으로 라플란드 상품, 장신구, 별미, 인증서를 판매합니다.',
     tags: ['기념품', '별미'],
   },
   'korundi-shop': {
@@ -38,7 +38,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['예술', '디자인'],
   },
   'siida-shop': {
-    description: '사미 박물관 매장: 두오지 공예품, 장신구, 라플란드 자연에서 영감을 받은 선물.',
+    description: '사미 박물관 매장으로 두오지 공예품과 장신구, 라플란드 자연에서 영감을 받은 선물을 판매합니다. 온라인 상점은 핀란드 국내로 배송합니다.',
     tags: ['두오지', '선물'],
   },
   'tankavaaran-kultakyla': {
@@ -46,11 +46,11 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['금', '광물'],
   },
   'mailan-putiikki': {
-    description: '애캐슬롬폴로 교차로에 있는 선물·기념품 전문점으로 윌래스에서 가장 큽니다. 1970년에 문을 열었습니다.',
+    description: '애캐슬롬폴로 교차로에 있는 선물·기념품 전문점으로 1970년에 문을 열었습니다.',
     tags: ['선물', '기념품'],
   },
   'kuukkeli-shop': {
-    description: '사리셀카 쇼핑센터에 있는 기념품·라플란드 먹거리·직물 매장입니다. 잼, 젤리, 소스, 주스 등 자체 베리 가공품도 있습니다.',
+    description: '사리셀카 쇼핑센터에 있는 기념품·라플란드 먹거리·직물 매장입니다. 베리로 잼, 젤리, 소스, 주스를 직접 만들며 온라인으로도 판매합니다.',
     tags: ['먹거리', '기념품'],
   },
   'mariellen-vaatehuone': {
