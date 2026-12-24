@@ -1,0 +1,64 @@
+name: Elävä tarkistus 390/1280/2560
+on:
+  push:
+    branches: [esikatselu-gifts-elava]
+jobs:
+  kuvat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { leveys: 390, nimi: elava-390 }
+          - { leveys: 1280, nimi: elava-1280 }
+          - { leveys: 2560, nimi: elava-2560 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Asenna
+        run: |
+          mkdir -p ../k/ulos && cp .github/kuvat/elava.mjs ../k/
+          cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk > /dev/null
+      - name: Aja
+        run: |
+          set -o pipefail
+          cd ../k && node elava.mjs https://laplandgifts.com ulos ${{ matrix.leveys }} 2>&1 | tee ulos/tulos-${{ matrix.nimi }}.txt
+      - if: always()
+        run: cp -r ../k/ulos "$GITHUB_WORKSPACE/ulos"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.nimi }}
+          path: ulos
+          retention-days: 3
+          compression-level: 0
+  lomakkeet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Asenna
+        run: |
+          mkdir -p ../k/ulos && cp .github/kuvat/lomakkeet.mjs ../k/
+          cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk > /dev/null
+      - name: Aja lomakkeet
+        run: |
+          set -o pipefail
+          cd ../k && node lomakkeet.mjs https://laplandgifts.com 2>&1 | tee ulos/tulos-lomakkeet.txt
+      - if: always()
+        run: cp -r ../k/ulos "$GITHUB_WORKSPACE/ulos"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lomakkeet
+          path: ulos
+          retention-days: 3
+          compression-level: 0

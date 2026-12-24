@@ -1,0 +1,377 @@
+/* Fontti on Schibsted Grotesk koko sivustolla (shared/uusiIlme/fontti.css, main.tsx). */
+@import "tailwindcss";
+@source "./shared/**/*.{ts,tsx}";
+/* Repo-root shared library (ads etc.) — ./shared above is the site-local copy;
+   this line covers ../../shared used by AdUnit imports. */
+@source "./shared/**/*.{ts,tsx}";
+
+@theme {
+  /* LV ecosystem tokens required by shared/ components (added 2026-08-04:
+     without them Tailwind v4 silently drops e.g. bg-vibe-pink from the build). */
+  --color-vibe-pink: #EC4899;
+  --color-deep-night: #0F172A;
+  --color-snow: #F9FAFB;
+  --color-arctic-cyan: #06B6D4;
+  --color-aurora-green: #10B981;
+  --font-heading: 'Schibsted Grotesk', sans-serif;
+  --font-body: 'Schibsted Grotesk', sans-serif;
+  --font-logo: 'Schibsted Grotesk', sans-serif;
+  --color-pink: #EC4899;
+  --color-gray: #0F172A;
+  /* 🔴 BRANDIVARIT (Vesa 6.8.2026: "kyllä tämä pitää saada meidän brändi
+   * väreihin, og kuva on jo sitä, mutta tämä ei"). Sivun korostus oli amber
+   * #F59E0B, joka ei ole verkoston väri. Token kantaa yhä nimeä `amber`,
+   * koska sitä käyttää 23 tiedostoa — ARVO on nyt vibe-pinkin syvä porras
+   * #DB2777, sama jonka hoteldeals valitsi CTA-pillereihinsä: valkoinen
+   * teksti #EC4899:n päällä on 3.53:1 (AA kaatuu pienessä koossa),
+   * #DB2777:n päällä 4.63:1. Kirkas #EC4899 on isoissa pinnoissa
+   * (`text-vibe-pink`), syvä #DB2777 pienessä tekstissä ja nappien
+   * täytöissä. Nimen vaihto `pink-deep`iksi on erillinen mekaaninen työ. */
+  --color-amber: #DB2777;
+  --color-white: #FFFFFF;
+  --color-night: #0F172A;
+  /* Verkoston vaalea pohja (uusi ilme, Vesa 18.12.2026: ei beigeä). Nimet sand, line ja muted säilyvät, koska niitä käyttää
+     koko kauppa: arvot ovat samat kuin hubissa (shared/uusiIlme/osat.css, --ev-*). */
+  --color-sand: #F4F8FD;
+  --color-sand-deep: #EAF2FB;
+  /* Korttipinta. */
+  --color-card: #FFFFFF;
+  --color-line: #9DB4D2;
+  --color-muted: #334155;
+  --color-finland: #002F6C;
+
+  /* Lahjaoppaan tilaisuusvärit.
+   *
+   * 🔴 Vesa 1.8.: "tarvitaan lisää väriä, ihan eri väriteema". Lahjaopas oli
+   * neljä valkoista laatikkoa kermalla ja sama amber-ikoni jokaisessa, joten
+   * joulu ja häät näyttivät samalta. Jokainen tilaisuus saa nyt oman sävynsä,
+   * joka toistuu kortin taustassa, ikonilevyssä ja ylänauhassa.
+   *
+   * Pari on aina sama: `-soft` on taustapinta, tunnusväri on sen päällä oleva
+   * teksti. Pohja pysyy vaaleana (sivusto on vaalea variantti), eikä yksikään
+   * väri ole puhdas musta.
+   *
+   * Mitatut kontrastisuhteet (WCAG 2.1, ei arvattu):
+   *   joulu    #14532D / #DCEBE0 = 7,38:1   valkoinen ikoni levyllä 8,72:1
+   *   häät     #9D174D / #F8DFE7 = 6,27:1   valkoinen ikoni levyllä 7,55:1
+   *   synttäri #8A4B08 / #F7E6CB = 5,54:1   valkoinen ikoni levyllä 6,50:1
+   *   yritys   #0B3D6B / #DDE8F5 = 8,94:1   valkoinen ikoni levyllä 10,61:1
+   * Leipäteksti `text-gray/80` samoilla pinnoilla 6,68…6,74:1.
+   *
+   * 🔴 Syntymäpäivän sävy on tumma amber (#8A4B08) eikä token `--color-amber`
+   * (#F59E0B). Amber valkoisella on 1,9:1 eli sivuston tunnettu kontrastivika;
+   * sitä ei monisteta tänne. */
+  --color-guide-christmas: #14532D;
+  --color-guide-christmas-soft: #DCEBE0;
+  --color-guide-wedding: #9D174D;
+  --color-guide-wedding-soft: #F8DFE7;
+  --color-guide-birthday: #8A4B08;
+  --color-guide-birthday-soft: #F7E6CB;
+  --color-guide-business: #0B3D6B;
+  --color-guide-business-soft: #DDE8F5;
+}
+
+/**
+ * 🔴 Pohjatyylit ovat `@layer base`issa, EIVÄT kerroksettomina.
+ *
+ * Kerroksettomat säännöt voittavat CSS:n kaskadissa jokaisen kerroksen
+ * riippumatta tarkkuudesta, ja Tailwindin luokat asuvat `@layer utilities`issa.
+ * Kun `h1…h6 { font-family: var(--font-heading) }` oli kerrokseton, yksikään
+ * elementille annettu `font-body`-luokka ei tehnyt mitään: tuotekortin nimi
+ * renderöityi versaalilla otsikkofonttilla vaikka luokka luki markupissa.
+ * Tämä oli aito bugi eikä tyylivalinta, ja se löytyi vasta renderöidystä
+ * DOM:ista — buildi meni läpi ja markup näytti oikealta.
+ */
+@layer base {
+  /* 🔴 Tumman headerin <select> sai text-white-luokan, mutta Windowsin
+   * Chrome piirtää natiivin PUDOTUSLISTAN valkoisella pohjalla ja perii
+   * tekstivärin — vaihtoehdot olivat valkoista valkoisella ja lista näytti
+   * tyhjältä (Vesa 6.8.: "vetolaatikot ei näy"). Optionit pakotetaan aina
+   * tummiksi vaalealla pohjalla; itse kentän suljettu tila säilyy tummana. */
+  select option {
+    color: #1F2937;
+    background-color: #FFFFFF;
+  }
+
+  body {
+    font-family: var(--font-body);
+    color: var(--color-gray);
+    background-color: var(--color-white);
+    margin: 0;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    /* Pitkä yhdyssana katkeaa ennemmin kuin leikkautuu reunaan (auditti 4.8.:
+       "Tietosuojaseloste" 411 px 311 px:n laatikossa @375). hyphens tuottaa
+       tavurajan siellä missä selaimella on sanakirja, break-word on verkko. */
+    overflow-wrap: break-word;
+    hyphens: auto;
+    /* 🔴 Mitattu blogiarkki-portilla 19.9. (transport) ja 20.9. (hubi): selaimen
+       tavutussanakirja katkoi 375 px:lla LYHYITA sanoja otsikoissa — "Nacht-zug",
+       "Rei-sende", "Lap-pland", "ve-rano". Tavutus on pitkan yhdyssanan hatavara,
+       ei ladontakeino: vain >= 12-merkkinen sana saa katketa ja kummallekin
+       riville jaa >= 5 merkkia. Selaimet jotka eivat tue tata kayttaytyvat
+       kuten ennen — ei huonone. */
+    hyphenate-limit-chars: 12 5 5;
+    font-family: var(--font-heading);
+    font-weight: 700;
+  }
+
+  /* Kaupallinen typografia. 🔴 Negatiivinen kirjainväli oli Playfairia varten.
+     otsikkofontti on jo valmiiksi kapea ja tiivis, joten miinusmerkkinen arvo
+     liimasi versaalit yhteen; positiivinen arvo avaa ne luettaviksi. Sama sääntö
+     koskee kaikkia otsikkotasoja, koska kaikki renderöityvät samalla fontilla.
+     Leipätekstifontille vaihdetut otsikot (tuotenimet, FAQ-kysymykset) kumoavat
+     tämän omalla `tracking-normal`-luokallaan. */
+  h1, h2, h3, h4, h5, h6 { letter-spacing: 0.02em; }
+  /* otsikkofonttissa ei ole alapidennyksiä, joten rivit voi ladota tiiviimmin kuin
+     sekaotsikot, mutta ei 1.0:aan asti: sulkumerkit ja pilkut leikkautuisivat. */
+  h1 { line-height: 1.05; }
+  h2 { line-height: 1.08; }
+  h3 { line-height: 1.12; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+/* Jaetun verkostovalikon kertaluontoinen vinkkikupla ("Kaikki verkoston sivut
+   täältä!") roikkuu napin alapuolella. Yläpalkissa se laskeutui pääpalkin
+   päälle ja peitti logon (Vesa 2026-08-01: "koko navigaatio on aivan pielessä").
+   shared/EcosystemMenu.tsx on 29 sivuston yhteinen tiedosto eikä sitä muokata,
+   joten kupla — komponentin ainoa role="status" — piilotetaan täällä. Valikko
+   itse toimii ennallaan.
+
+   Samaan vinkkitilaan kuuluu napin ympärillä sykkivä pinkki rengas. Se
+   sammutetaan myös: rengas loppuu vasta kun vinkki kuitataan, ja kuittaus
+   tapahtuu kuplan sulkunapista, joka ei enää näy — muuten pinkki syke jäisi
+   pyörimään yläpalkkiin ikuisesti. */
+.lv-eco-compact [role="status"] { display: none; }
+.lv-eco-compact .lv-eco-ring { animation: none; box-shadow: none; }
+
+/* Sama kuplan piilotus ylärivin verkostonapille alle xl:n (ShopNav). Kupla avautui
+   768–1279 px:ssä toimitusmaavalitsimen päälle ja peitti sen. Ei `.lv-eco-compact`-
+   kääreen tekstisääntöä, joka työnsi Valikko-napin toiselle riville. */
+.lv-eco-nohint [role="status"] { display: none; }
+.lv-eco-nohint .lv-eco-ring { animation: none; box-shadow: none; }
+
+/* 🔴 Verkostonapin tekstilabel takaisin näkyviin kaikilla leveyksillä.
+   shared/EcosystemMenu.tsx piilottaa sen luokalla `hidden sm:inline`, joten
+   alle 640 pikselin nappi oli pelkkä ruudukkoikoni ja nuoli: 58 × 30 pikselin
+   tunnistamaton kuvake, jonka ainoa selite oli aria-label (Vesa 1.8.:
+   "verkostovalikko näyttää mobiilissa pelkkää ikonia … eikä kerro mikä se on").
+   Jaettua tiedostoa ei muokata, joten label paljastetaan täältä ja nappi
+   nostetaan 44 pikselin kosketuskohteeksi. Valitsin osuu vain valikon
+   avausnappiin (`aria-haspopup`), ei pudotusvalikon riveihin. */
+/* 🔴 Verkosto-nappi on CTA, ei harmaa kehys (Vesa 6.8.: "verkosto cta ei
+   ole yhtään OK ympärillä navibaarissa"). Jaetun komponentin dark-variantti
+   piirtää lasimaisen valkoreunuksen, joka istui huonosti giftsin tummaan
+   palkkiin. Paikallinen sääntö: täysi pinkki pilleri, valkoinen teksti ja
+   ikoni. #DB2777 eikä #EC4899, koska teksti on pieni: valkoinen #EC4899:llä
+   on 3,53:1 (AA kaatuu), #DB2777:llä 4,63:1. !important tarvitaan, koska
+   komponentti asettaa värit inline-tyylinä. Jaettuun tiedostoon ei kosketa. */
+.lv-eco-compact button[aria-haspopup] {
+  min-height: 44px;
+  background: #DB2777 !important;
+  border-color: transparent !important;
+  color: #ffffff !important;
+}
+.lv-eco-compact button[aria-haspopup] svg { color: #ffffff !important; }
+.lv-eco-compact button[aria-haspopup] span { text-shadow: none !important; }
+.lv-eco-compact button[aria-haspopup] > span { display: inline; }
+
+/* Mainospaikan yläotsikko ("PÄÄKUMPPANI · MAINOSPAIKKA VAPAANA") on jaetussa
+   komponentissa `truncate`-luokalla eli yhdellä rivillä ellipsillä. 320
+   pikselin ruudulla teksti tarvitsee 234 px ja saa 212 px, joten se katkesi
+   kesken sanan. Sivustokohtainen sääntö antaa sen rivittyä: mainospaikan
+   myyntiteksti ei voi olla puolikas. Jaettuun tiedostoon ei kosketa. */
+[data-lv-main-partner] .truncate,
+[data-lv-ad-slots] [data-partner-slot="house-ad"] .truncate {
+  overflow: visible;
+  text-overflow: clip;
+  white-space: normal;
+}
+
+/* Näppäimistöfokus näkyviin ilman että hiiriklikki piirtää renkaan. */
+:focus-visible {
+  outline: 2px solid var(--color-amber);
+  outline-offset: 2px;
+}
+
+/* Yläpalkin valitsimissa rengas on tummansininen. Chrome merkitsee valitsimen
+   :focus-visible-tilaan myös kosketuksesta, ja puhelimessa rengas jää näkyviin
+   valintalistan sulkeuduttua. Pinkki rengas toimitusmaan ympärillä näytti
+   virheeltä (Vesa 1.10.2026). Näppäimistön käyttäjälle rengas näkyy yhä. */
+header select:focus-visible {
+  outline-color: #002F6C;
+}
+
+/* Tuotekuvien vakiosuhde, jotta grid ei hypi latauksen aikana.
+ *
+ * 🔴 Neliö, ei 4/5. Pystysuhde teki 358 pikselin levyisestä kortista 602
+ * pikselin korkuisen: yhdellekään mobiiliruudulle ei mahtunut kokonaista
+ * tuotetta (Vesa 1.8.). Neliö lyhentää kuvaosan 447 → 358 pikseliin, ja
+ * kortti kutistuu lisäksi kahden palstan ruudukossa.
+ *
+ * Kuva ladotaan `object-contain`illa valkoiselle: kumppanien tuotekuvat ovat
+ * studiokuvia valkoisella pohjalla ja niiden omat kuvasuhteet vaihtelevat
+ * 0,40:sta (Marttiinin puukot, 429 × 1080) 1,00:aan. `cover` rajasi näistä
+ * puukoista näkyviin vain keskiosan. `contain` näyttää tuotteen kokonaan, ja
+ * koska tausta on samaa valkoista kuin kuvassa, reunoille ei synny näkyvää
+ * palkkia. */
+.product-media { aspect-ratio: 1 / 1; }
+.category-media { aspect-ratio: 3 / 2; }
+/* Yksin jäänyt viimeinen tiili leviää koko riville: matala panoraama, ei jättikuva. */
+.category-media--wide { aspect-ratio: 3 / 1.15; }
+@media (min-width: 1024px) { .category-media--wide { aspect-ratio: 3 / 0.85; } }
+/* Kaksi viimeistä korttia 1,5-kertaisella leveydellä: 9/4 pitää korkeuden samana kuin 3/2-korteilla. */
+@media (min-width: 1024px) { .category-media--pair { aspect-ratio: 9 / 4; } }
+
+/* Cache-bust 2026-07-31: Cloudflaren reunavälimuistiin jäi deployn jälkeen
+   myrkyttynyt kopio /assets/index-*.css:stä. Origin-otsakkeen sisältävä
+   pyyntö (jollaisen selain tekee, koska Viten link-tagissa on crossorigin)
+   sai vastaukseksi SPA-fallbackin HTML:n, joka tallentui immutable-
+   merkinnällä vuodeksi. nosniff esti HTML:n käytön tyylitiedostona, joten
+   koko sivusto renderöityi tyylittömänä. Tämän kommentin muuttaminen antaa
+   tiedostolle uuden sisältöhashin eli uuden URL:n, jota myrkytys ei koske.
+   Jos sama toistuu: lämmitä välimuisti Origin-otsakkeella heti deployn
+   jälkeen ennen kuin yksikään selain ehtii pyytää tiedostoa. */
+
+:root {
+  /* Sisältöhashin pakotus: pelkkä kommentti ei riitä, minifioija poistaa sen.
+     Custom property säilyy, joten tiedosto saa uuden nimen. Nosta päivää jos
+     reunavälimuisti myrkyttyy uudelleen. */
+  --lv-build: 2026122301;
+}
+
+/* ── Ylellisyys-hero: liike ilman kirjastoa (Vesa 5.9.: "emotion graphics").
+   Vain transform/opacity/filter. 21 s kierto = 3 kohtausta × 7 s. ── */
+.lux-scene { opacity: 0; animation: lux-scene 21s linear infinite; }
+@keyframes lux-scene {
+  0% { opacity: 0; } 6% { opacity: 1; } 33% { opacity: 1; } 40% { opacity: 0; } 100% { opacity: 0; }
+}
+.lux-scene-img { transform: scale(1.06); animation: lux-kenburns 21s ease-in-out infinite; will-change: transform; }
+@keyframes lux-kenburns {
+  0% { transform: scale(1.06) translate3d(0, 0, 0); }
+  40% { transform: scale(1.16) translate3d(-1.5%, -1.5%, 0); }
+  41%, 100% { transform: scale(1.06) translate3d(0, 0, 0); }
+}
+.lux-caption { opacity: 0; transform: translateY(8px); animation: lux-caption 21s cubic-bezier(0.23, 1, 0.32, 1) infinite; }
+@keyframes lux-caption {
+  0% { opacity: 0; transform: translateY(8px); }
+  3% { opacity: 1; transform: translateY(0); }
+  33% { opacity: 1; transform: translateY(0); }
+  36% { opacity: 0; transform: translateY(-8px); }
+  100% { opacity: 0; }
+}
+.lux-word-inner { transform: translateY(110%); animation: lux-word 0.9s cubic-bezier(0.23, 1, 0.32, 1) forwards; }
+@keyframes lux-word { to { transform: translateY(0); } }
+.lux-rise { opacity: 0; transform: translateY(10px); animation: lux-rise 0.8s cubic-bezier(0.23, 1, 0.32, 1) forwards; }
+@keyframes lux-rise { to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) {
+  .lux-scene, .lux-scene-img, .lux-caption, .lux-word-inner, .lux-rise { animation: none !important; opacity: 1; transform: none; filter: none; }
+  .lux-scene:not(:first-of-type), .lux-caption:not(:first-of-type) { display: none; }
+}
+
+/* LV-ORPOSANA:alku
+   ─────────────────────────────────────────────────────────────────────────
+   ORPOSANA — verkoston asetteluportti 12.9.2026 (lv-asetteluportti-orposana)
+   Kanoninen lähde: lv-ops scripts/templates/orposana.css · jakelu scripts/rollout_orposana.mjs
+   (portti gate:orposana-jakelu). Älä muokkaa sivuston kopiota käsin.
+
+   Vesa: "korjaa noi kaikki". Portti `npm run gate:asettelu` laski 199 kohtaa
+   29 sivustolta, joissa otsikon viimeiselle riville jaa yksi sana ja se rivi
+   on alle 35 % edellisesta. Tasapainotettu rivitys (balance) jakaa sanat
+   riveille tasan ja poisti mitattuna ~90 % loydoksista (laplandgifts 9 -> 0 @412 px).
+
+   3.10.2026: `text-wrap-style: balance`, EI lyhennetta `text-wrap: balance`.
+   Lyhenne asettaa myos text-wrap-moden (= wrap), ja koska tama saanto on
+   kerrostamaton, se voitti Tailwindin `whitespace-nowrap`:n (kerroksessa)
+   jokaisessa napissa, summaryssa ja versaalirivissa: nowrap-napit rivittyivat
+   (laplandtransportin navi ja hakunappi, mitattu 2.10.). Pitkamuoto muuttaa
+   vain sita, MITEN rivittyva teksti jaetaan riveille; nowrap pysyy nowrapina.
+   Selaimet ilman pitkamuotoa (Chrome 114-129, Firefox 121-123): @supports-
+   varaus alla, nowrap-luokat ja niiden lapset rajattu pois.
+   ───────────────────────────────────────────────────────────────────────── */
+h1, h2, h3, h4, h5, h6,
+button, summary,
+[class*="uppercase"],
+/* Flex-nappi (UKK-haitari: teksti + ikoni) pitaa tekstinsa anonyymissa
+   lohkossa, johon balance ei yllä — siksi myos suora span-lapsi. */
+h1 > span, h2 > span, h3 > span, h4 > span, button > span, summary > span {
+  text-wrap-style: balance;
+}
+@supports not (text-wrap-style: balance) {
+  :where(h1, h2, h3, h4, h5, h6, button, summary, [class*="uppercase"],
+    h1 > span, h2 > span, h3 > span, h4 > span, button > span, summary > span):not(
+    .whitespace-nowrap, .whitespace-nowrap *, .text-nowrap, .text-nowrap *, .truncate, .truncate *) {
+    text-wrap: balance;
+  }
+}
+/* LV-ORPOSANA:loppu */
+
+/* ── KOSKETUSKOKO: pieni tekstilinkki ─────────────────────────────────────────
+   Mitattu 14.9.2026 (768 px): kortin lopun tekstilinkit ("Katso kaikki",
+   "Lue lisaa") ovat 15-24 px korkeita, koska laatikko on tasan tekstirivin
+   korkuinen. WCAG 2.5.5 vaatii 44x44.
+
+   🔴 Korkeutta EI kasvateta: se tyontaisi kaiken alla olevan 24 px alaspain
+   196 paikassa. Sen sijaan piirretaan nakymaton 44 px korkea osuma-alue
+   linkin paalle. Nakyva koko ja asettelu pysyvat tasmalleen ennallaan.
+
+   🔴 Vain alle 1024 px: tyopoydalla osoitin osuu 20 px:n linkkiin hyvin, eika
+   ylimaaraista osuma-aluetta kannata jattaa sinne missa se voi peittaa muuta. */
+@media (max-width: 1023px) {
+  .lv-tap { position: relative; }
+  .lv-tap::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    height: 44px;
+    transform: translateY(-50%);
+  }
+}
+
+/* LV-NAV-SANAMERKKI:alku
+   Puhelin- ja tablettinavi (hampurilainen näkyy): sanamerkki keskellä vasemman napin ja oikeiden
+   ohjainten välissä, koko --lv-wm-max (28 px; 768 px:stä --lv-wm-max-md, 30 px) tai pienempi vain sen
+   verran, että väli kumpaankin naapuriin on vähintään 11 px.
+   Rakenne: rivi .lv-navrivi > vasen ryhmä .lv-navvasen > [verkostonappi, .lv-wm-paikka > linkki > .lv-wm].
+   --lv-wm-k = sanamerkin leveys 1 px:n fontilla (otsikkofontti + tracking-wide), asetetaan .lv-wm:lle.
+   Valitsimissa kaksi luokkaa: ne voittavat Tailwindin yhden luokan apuluokat (text-*, gap-*, shrink-0)
+   myös sivustoilla, joiden @tailwind utilities tulostuu tämän lohkon jälkeen.
+   Leikkausraja 1024 px = tämän navin hampurilaisraja. */
+@media (max-width: 1023.98px) {
+  .lv-navrivi.lv-navrivi, .lv-navrivi .lv-navvasen { column-gap: 0; }
+  .lv-navrivi .lv-navvasen { flex: 1 1 0%; min-width: 0; }
+  .lv-navvasen .lv-wm-paikka { flex: 1 1 0%; min-width: 0; container-type: inline-size; display: flex; justify-content: center; align-items: center; }
+  .lv-wm-paikka .lv-wm {
+    white-space: nowrap;
+    font-size: var(--lv-wm-vara, 16px);
+    font-size: min(var(--lv-wm-max, 28px), calc((100cqi - 22px) / var(--lv-wm-k)));
+  }
+}
+@media (min-width: 768px) and (max-width: 1023.98px) {
+  .lv-wm-paikka .lv-wm { --lv-wm-max: var(--lv-wm-max-md, 30px); }
+}
+@media (min-width: 1024px) {
+  .lv-navvasen .lv-wm-paikka { display: contents; }
+}
+/* LV-NAV-SANAMERKKI:loppu */
+
+/* Tuotenimi (components/shop/Tuotenimi.tsx, sääntö 116): merkki ja tuote samalla rivillä, kun ne mahtuvat. Sanaväli on
+   sanan vasemmassa reunassa, ja säiliö on sen verran vasemmalla. Viiva on tuotteen edessä: rivin alussa se leikkautuu. */
+.lv-nimi {
+  --lv-vali: 0.26em;
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: calc(-1 * var(--lv-vali));
+  clip-path: inset(-0.3em 0 -0.3em var(--lv-vali));
+}
+.lv-nimi > span { position: relative; min-width: 0; max-width: 100%; padding-left: var(--lv-vali); }
+.lv-nimi > [data-ennen-viivaa="vali"] { padding-right: 0.5em; }
+.lv-nimi > [data-ennen-viivaa="kiinni"] { padding-right: 0.22em; }
+.lv-nimi-viiva { position: absolute; right: 100%; margin-right: calc(-1 * var(--lv-vali) + 0.02em); }
