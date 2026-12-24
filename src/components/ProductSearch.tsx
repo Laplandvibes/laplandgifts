@@ -179,7 +179,30 @@ export default function ProductSearch({
           }`}
         >
           {hits.length === 0 ? (
-            <p className="px-4 py-3 text-sm text-muted">{n.searchEmpty}</p>
+            <div className="px-4 py-3">
+              <p className="text-sm text-muted">{n.searchEmpty}</p>
+              <div className="mt-2.5 flex flex-wrap gap-1.5">
+                {(['design', 'clothing', 'treats'] as const).map((cid) => {
+                  const cat = CATEGORIES.find((c) => c.id === cid)
+                  if (!cat) return null
+                  return (
+                    <button
+                      key={cid}
+                      type="button"
+                      onClick={() => {
+                        setQ('')
+                        setOpen(false)
+                        onNavigate?.()
+                        navigate(to(cat.slug))
+                      }}
+                      className="rounded-full border border-[#9DB4D2] bg-[#F1F6FC] px-3 py-1.5 text-xs font-semibold text-[#002F6C] hover:border-[#002F6C] hover:bg-[#E4EEF9]"
+                    >
+                      {catNames[cid]}
+                    </button>
+                  )
+                })}
+              </div>
+            </div>
           ) : (
             <ul id={listId} role="listbox" aria-label={n.searchLabel}>
               {hits.map((h, i) => (
