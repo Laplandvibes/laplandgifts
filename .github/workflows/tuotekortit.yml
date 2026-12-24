@@ -1,0 +1,46 @@
+name: Tuotekortit
+on:
+  push:
+    branches: [esikatselu-gifts-tuotekortit]
+jobs:
+  kortit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        osa: [0, 1, 2]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Laplandvibes/lv-ops
+          ref: jakokuvat-vaalea-20261223
+          ssh-key: ${{ secrets.LV_OPS_DEPLOY_KEY }}
+          path: _lv-ops
+          sparse-checkout: |
+            scripts/og
+            scripts/lib
+            scripts/sivustot.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Ohjelmat ja fontit
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk > /dev/null
+          mkdir -p ~/.config/fontconfig
+          { echo '<?xml version="1.0"?><!DOCTYPE fontconfig SYSTEM "fonts.dtd"><fontconfig>'
+            for k in JP KR SC; do echo "<match target=\"pattern\"><test name=\"family\"><string>Noto Sans $k</string></test><edit name=\"family\" mode=\"assign\" binding=\"strong\"><string>Noto Sans CJK $k</string></edit></match>"; done
+            echo '</fontconfig>'; } > ~/.config/fontconfig/fonts.conf
+          fc-cache -f; fc-match "Noto Sans JP"; fc-match "Noto Sans KR"; fc-match "Noto Sans SC"
+          mkdir -p /tmp/juuri/lapland-blog-new && cd /tmp/juuri && npm init -y > /dev/null && echo '{}' > lapland-blog-new/package.json
+          npm i --no-audit --no-fund playwright@1.62.1 sharp@0.34.5 > /dev/null && npx playwright install --with-deps chromium > /dev/null
+      - name: Piirrä
+        run: LV_JUURI=/tmp/juuri LV_OG_RINNAN=4 node .github/kortit/tuotekortit.mjs _lv-ops . ${{ matrix.osa }}/3
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kortit-${{ matrix.osa }}
+          path: ulos-kortit
+          retention-days: 3
+          compression-level: 0
