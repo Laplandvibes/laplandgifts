@@ -1,0 +1,20 @@
+name: Diagnostiikka (kerrajobs)
+on:
+  push:
+    branches: [esikatselu-gifts-diag]
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Asenna
+        run: |
+          mkdir -p ../k && cp .github/kuvat/diag.mjs ../k/
+          cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk > /dev/null
+      - name: Aja
+        run: cd ../k && RINNAN=1 node diag.mjs 2>&1 | tee diag.txt

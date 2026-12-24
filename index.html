@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Merkistö ja viewport ovat headin ensimmäiset tagit. Heron esilatauslinkki luodaan
+         skriptissä, ja `imagesizes="100vw"` lasketaan viewportin mukaan vain, jos viewport
+         on jo julistettu; muuten puhelin valitsisi liian suuren version. Merkistö on ensin,
+         koska alla olevissa skripteissä on japanin- ja kiinankielisiä otsikoita. -->
+    <meta charset="UTF-8" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- LV-LOCALE-TITLE (managed by scripts/inject_locale_titles.mjs) -->
+    <script>
+      (function () {
+        try {
+          // Sama taulukko on scripts/build-routes-json.mjs:n HOME-lohkossa.
+          // Root-reitillä on kaksi metalähdettä: tämä SPA-kuori ja prerenderin
+          // scripts/routes.json. Generaattori vertaa näitä ja kaatuu, jos ne
+          // eroavat, joten muuta molemmat tai älä kumpaakaan.
+          var T = {"en":"Finnish gifts and Lapland souvenirs","fi":"Lapin tuliaiset ja suomalaiset lahjat","de":"Finnisches Design und Geschenke aus Lappland","ja":"フィンランドのお土産・ラップランドのギフト","es":"Souvenirs de Laponia, diseño finlandés y artesanía","pt-br":"Presentes finlandeses e souvenirs da Lapônia","zh-cn":"芬兰纪念品与礼物，芬兰设计和拉普兰手工艺","kr":"핀란드 기념품과 라플란드 선물","fr":"Souvenirs de Laponie et artisanat finlandais","it":"Design finlandese e artigianato della Lapponia","nl":"Fins design en Laplands ambacht thuisbezorgd","sv":"Finsk design och lappländskt hantverk"};
+          var path = location.pathname || '/';
+          var map = { fi: 'fi', de: 'de', ja: 'ja', es: 'es', br: 'pt-br', cn: 'zh-cn', kr: 'kr', fr: 'fr', it: 'it', nl: 'nl', sv: 'sv' };
+          // Vain kielijuuret: alasivuilla kuoressa on jo prerenderin kirjoittama
+          // sivukohtainen otsikko, jota ei ylikirjoiteta. (Sana title kirjoitetaan
+          // ilman kulmasulkeita, koska naiivit jäsentimet poimivat ensimmäisen osuman.)
+          var loc = null;
+          if (path === '/') loc = 'en';
+          else {
+            for (var p in map) {
+              if (path === '/' + p || path === '/' + p + '/') { loc = map[p]; break; }
+            }
+          }
+          if (loc && T[loc]) document.title = T[loc];
+        } catch (e) { /* fail silent */ }
+      })();
+    </script>
+    <!-- /LV-LOCALE-TITLE -->
+    <!-- LV-SYNC-LOCALE-REDIRECT (managed by scripts/inject_sync_redirect.mjs) -->
+    <script>
+      (function () {
+        try {
+          var path = location.pathname || '/';
+          // Already on a locale prefix? — never override
+          var prefixes = ['/fi','/de','/ja','/es','/br','/cn','/kr','/fr','/it','/nl','/sv'];
+          for (var i = 0; i < prefixes.length; i++) {
+            if (path === prefixes[i] || path.indexOf(prefixes[i] + '/') === 0) return;
+          }
+          // Only redirect from bare root or sub-pages without a locale prefix
+          var map = { fi: 'fi', de: 'de', ja: 'ja', es: 'es', 'pt-br': 'br', 'zh-cn': 'cn', ko: 'kr', fr: 'fr', it: 'it', nl: 'nl', sv: 'sv' };
+          var stored = null;
+          try { stored = localStorage.getItem('lv_locale_choice'); } catch (e) {}
+          var target = null;
+          if (stored) {
+            var k = stored.toLowerCase();
+            if (map[k]) target = '/' + map[k];
+            else if (k === 'en') return; // explicit EN choice — stay
+          }
+          if (!target) {
+            var langs = navigator.languages || [navigator.language || 'en'];
+            for (var j = 0; j < langs.length; j++) {
+              var l = (langs[j] || '').toLowerCase();
+              if (l.indexOf('en') === 0) return; // EN browser — stay on /
+              if (l.indexOf('fi') === 0) { target = '/fi'; break; }
+              if (l.indexOf('de') === 0) { target = '/de'; break; }
+              if (l.indexOf('ja') === 0) { target = '/ja'; break; }
+              if (l.indexOf('es') === 0) { target = '/es'; break; }
+              if (l.indexOf('pt') === 0) { target = '/br'; break; }
+              if (l.indexOf('zh') === 0) { target = '/cn'; break; }
+              if (l.indexOf('ko') === 0) { target = '/kr'; break; }
+              if (l.indexOf('fr') === 0) { target = '/fr'; break; }
+              if (l.indexOf('it') === 0) { target = '/it'; break; }
+              if (l.indexOf('nl') === 0) { target = '/nl'; break; }
+              if (l.indexOf('sv') === 0) { target = '/sv'; break; }
+            }
+          }
+          if (!target) return;
+          var dest = path === '/' ? target : target + path;
+          if (location.search) dest += location.search;
+          if (location.hash) dest += location.hash;
+          location.replace(dest);
+        } catch (err) { /* fail silent — fall through to React-based redirect */ }
+      })();
+    </script>
+    <!-- /LV-SYNC-LOCALE-REDIRECT -->
+
+    <!-- Fontit: yhteys auki heti ja tyylitiedosto rinnakkain sivun kanssa. @import
+         src/index.css:ssä ketjuttaisi kolme hyppyä (CSS, fonttitaulu, fontit) ennen
+         ensimmäistä tekstiruutua. gstatic tarvitsee crossoriginin, koska itse fonttitiedosto
+         haetaan CORS-tilassa. -->
+
+    <!-- Heron esilataus, vain kielijuurilla. Prerender monistaa tämän kuoren jokaiselle
+         sivulle, joten staattinen preload-tagi hakisi hero-kuvan myös sivuilla, joilla heroa
+         ei ole. Skripti ajetaan jäsennyksen aikana ennen sovelluskoodia, joten lataus alkaa
+         yhtä aikaisin kuin staattisella tagilla. Sama polkulogiikka kuin yllä olevassa
+         LV-LOCALE-TITLE-lohkossa. -->
+    <script>
+      (function () {
+        try {
+          var path = location.pathname || '/';
+          var roots = ['/', '/fi', '/de', '/ja', '/es', '/br', '/cn', '/kr', '/fr', '/it', '/nl', '/sv'];
+          var isRoot = false;
+          for (var i = 0; i < roots.length; i++) {
+            if (path === roots[i] || path === roots[i] + '/') { isRoot = true; break; }
+          }
+          if (!isRoot) return;
+          var l = document.createElement('link');
+          l.rel = 'preload';
+          l.as = 'image';
+          l.type = 'image/avif';
+          // Esilatauksen on tarjottava sama srcset ja sizes kuin Hero.tsx:n
+          // <source>-tagin, muuten kuva ladataan kahdesti. Leveydet tulevat
+          // scripts/build-image-variants.mjs:stä; jos ne muuttuvat, muuta molemmat.
+          l.setAttribute(
+            'imagesrcset',
+            '/images/hero-lahjat-800.avif 800w, /images/hero-lahjat-1200.avif 1200w, /images/hero-lahjat-1600.avif 1600w, /images/hero-lahjat-1920.avif 1920w, /images/hero-lahjat.avif 2312w'
+          );
+          l.setAttribute('imagesizes', '(min-width: 1024px) 50vw, 100vw');
+          l.href = '/images/hero-lahjat.avif';
+          l.setAttribute('fetchpriority', 'high');
+          document.head.appendChild(l);
+        } catch (e) { /* fail silent */ }
+      })();
+    </script>
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20261114" />
+    <link rel="alternate icon" href="/favicon.ico?v=20261114" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261114" sizes="180x180" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="fcaeb1ff317969b" content="eef17352895674f08513a89d315fa5f6" />
+    <title>Finnish gifts and Lapland souvenirs</title>
+    <meta name="description" content="Moomin and Arabia design, Marttiini puukko knives, Finnish sweets, Arctic berry powders and Lapland experience gifts, from the shops that ship them home." />
+    <link rel="canonical" href="https://laplandgifts.com/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Finnish gifts and Lapland souvenirs" />
+    <meta property="og:description" content="Finnish design, Lapland handicrafts, sweets and berry powders, shipped to where you live. Each one ships from the Finnish or Nordic shop that sells it." />
+    <meta property="og:url" content="https://laplandgifts.com/" />
+    <meta property="og:image" content="https://laplandgifts.com/og.jpg?v=dcfc0a91" />
+    <meta name="twitter:image:alt" content="#LAPLANDGIFTS: Finnish gifts and Lapland souvenirs" />
+    <meta property="og:image:alt" content="#LAPLANDGIFTS: Finnish gifts and Lapland souvenirs" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:secure_url" content="https://laplandgifts.com/og.jpg?v=dcfc0a91" />
+    <meta property="og:site_name" content="LaplandGifts" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Finnish gifts and Lapland souvenirs" />
+    <meta name="twitter:description" content="Finnish design, Lapland handicrafts, sweets and berry powders, shipped to where you live. Each one ships from the Finnish or Nordic shop that sells it." />
+    <meta name="twitter:image" content="https://laplandgifts.com/og.jpg?v=dcfc0a91" />
+
+    <!-- Evästelupa ja sen takana olevat mittaukset. Rakennus kirjoittaa ne seuraavan merkin kohdalle tiedostoista src/evasteasetukset.ts
+         ja src/shared/evasteet/lupa.ts. Mitään niistä ei ladata ennen lupaa. -->
+    <!-- LV-EVASTEET -->
+    <!-- GetYourGuiden kumppanianalytiikka ladataan vasta evästesuostumuksen jälkeen,
+         ks. src/lib/consent.ts. -->
+    <!-- Umami Cloud — cookieless analytics, no consent gate needed (writes nothing to the browser) -->
+    <script async src="https://cloud.umami.is/script.js" data-website-id="82a192dc-23ba-471a-bda5-d36a836331ca" data-domains="laplandgifts.com,www.laplandgifts.com" data-exclude-hash="true"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
