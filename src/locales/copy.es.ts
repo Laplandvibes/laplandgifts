@@ -90,7 +90,7 @@ const es: ChromeCopy = {
         suggestions: ['Pulsera sami duodji', 'Cuchillo puukko', 'Cesta de regalo "Arctic Taste"', 'Portavelas de asta de reno'],
       },
       {
-        name: 'Empresa',
+        name: 'Regalos de empresa',
         description: 'Impresione a clientes y socios con regalos árticos de calidad que destacan entre los regalos corporativos habituales.',
         suggestions: ['Cuchillo puukko (grabado)', 'Cesta de regalo "Lapland Luxury"', 'Copa de kuksa de madera', 'Colgante con motivo de aurora'],
       },
@@ -193,7 +193,7 @@ const es: ChromeCopy = {
       { name: 'LaplandStays', href: 'https://laplandstays.com' },
       { name: 'LaplandActivities', href: 'https://laplandactivities.fi' },
     ],
-    editorialNote: 'Mantenido de forma independiente por LaPeso Oy (ID de empresa 3309136-7) · última revisión en mayo de 2026 · colaboramos directamente con artesanos y tiendas seleccionados, con total transparencia en cada página de producto.',
+    editorialNote: 'LaPeso Oy (ID de empresa 3309136-7) mantiene este sitio de forma independiente y colabora con artesanos y tiendas seleccionados, como se indica en cada página de producto.',
     extraLegalUnsub: 'Cancelar suscripción',
   },
   notFound: {

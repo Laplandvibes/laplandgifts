@@ -6,7 +6,7 @@ import { OsionOtsikko, taustat } from './evOsat'
 /**
  * "Näin ostaminen etenee" + "Mitä LaplandGifts tekee" yhtenä lohkona.
  *
- * Kuvana oma valokuva Tenojoen varrelta (lokakuu 2026). Lohko on yksi, koska molemmat vastaavat samaan epäilyyn: voiko täältä
+ * Kuvana metsäkuvioisiin papereihin käärittyjä lahjapaketteja (Hero 24.12.2026: joki ei liittynyt ostamiseen). Lohko on yksi, koska molemmat vastaavat samaan epäilyyn: voiko täältä
  * ostaa ja kuka vastaa paketista. Vaalea pohja 23.12.2026 (sääntö 50), tekstit ennallaan 12 kielellä (SHOP_COPY).
  *
  * Lupausosan id säilyy (`#shipping`): FAQ:n vastaukset linkittävät tänne.
@@ -20,7 +20,7 @@ export default function HowItWorks() {
       <div className="ev-sisus">
         <div className="ev-paneeli ev-jako">
           <div className="ev-jako-kuva">
-            <img src="/images/hero-teno.webp" srcSet={imgSrcSet('hero-teno', 'webp')} sizes="(min-width: 1024px) 50vw, 100vw" alt="" width={1920} height={1081} loading="lazy" decoding="async" />
+            <img src="/images/hero-shop.webp" srcSet={imgSrcSet('hero-shop', 'webp')} sizes="(min-width: 1024px) 50vw, 100vw" alt="" width={2560} height={1709} loading="lazy" decoding="async" />
           </div>
           <div className="ev-jako-teksti">
             <h2 id="how-it-works-h2" className="ev-h2">{v.h2}</h2>

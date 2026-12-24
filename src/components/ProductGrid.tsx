@@ -1,8 +1,6 @@
 import { Link } from 'react-router-dom'
-import { featuredProducts } from '../data/products'
-import { PARTNERS } from '../data/partners'
-import { mergeExcept, shipsTo } from '../data/shipping'
-import { byShippingBreadth } from '../data/sortProducts'
+import { featuredProducts, PRODUCTS } from '../data/products'
+import { byShippingBreadth, kavijalle, pickHighlights } from '../data/sortProducts'
 import { useShippingCountry } from '../context/ShippingCountry'
 import { useLang, useLocalePath } from '../i18n/useLang'
 import { SHOP_COPY } from '../locales/shopCopy'
@@ -40,15 +38,9 @@ export default function ProductGrid() {
   const s = SHOP_COPY[lang]
   const { country } = useShippingCountry()
   const all = featuredProducts(Number.MAX_SAFE_INTEGER)
-  const ehdokkaat = (
-    country
-      ? all.filter((p) => {
-          const partner = PARTNERS[p.partnerId]
-          return shipsTo(partner.shipsTo, country, mergeExcept(partner.shipsExcept, p.shipsExcept))
-        })
-      : byShippingBreadth(all)
-  )
-  const products = ehdokkaat.slice(0, 8)
+  const omat = byShippingBreadth(kavijalle(all, lang, country)).slice(0, 8)
+  // Rivi pysyy täynä: puuttuvat paikat täytetään samalla rajauksella koko luettelosta.
+  const products = omat.length < 8 ? [...omat, ...pickHighlights(kavijalle(PRODUCTS, lang, country).filter((p) => !omat.includes(p)), 8 - omat.length)] : omat
   const itemListSchema = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',

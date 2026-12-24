@@ -90,7 +90,7 @@ const de: ChromeCopy = {
         suggestions: ['Sámi-Duodji-Armband', 'Puukko-Messer', 'Geschenkkorb „Arctic Taste“', 'Rentiergeweih-Kerzenhalter'],
       },
       {
-        name: 'Firmenkunden',
+        name: 'Firmengeschenke',
         description: 'Beeindrucken Sie Kunden und Partner mit hochwertigen arktischen Geschenken, die sich vom üblichen Firmenangebot abheben.',
         suggestions: ['Puukko-Messer (graviert)', 'Geschenkkorb „Lapland Luxury“', 'Holz-Kuksa-Becher', 'Polarlicht-Schmuckanhänger'],
       },
@@ -193,7 +193,7 @@ const de: ChromeCopy = {
       { name: 'LaplandStays', href: 'https://laplandstays.com' },
       { name: 'LaplandActivities', href: 'https://laplandactivities.fi' },
     ],
-    editorialNote: 'Unabhängig betreut von LaPeso Oy (Handelsregisternummer 3309136-7) · zuletzt überprüft Mai 2026 · wir kooperieren direkt mit ausgewählten Handwerkern und Geschäften und legen das auf jeder Produktseite offen.',
+    editorialNote: 'LaPeso Oy (Handelsregisternummer 3309136-7) betreibt diese Website unabhängig und arbeitet mit ausgewählten Handwerkern und Geschäften zusammen, worauf jede Produktseite hinweist.',
     extraLegalUnsub: 'Newsletter abbestellen',
   },
   notFound: {

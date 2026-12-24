@@ -1,3 +1,4 @@
+import { kavijalle } from '../data/sortProducts'
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
@@ -108,7 +109,9 @@ export default function Hero() {
         ? { href: to(`/product/${osumat[0].slug}`), teksti: c.openOne }
         : { href: `${to(slug)}${max ? `?max=${max}` : ''}`, teksti: c.cta(osumat.length) }
 
-  const esimerkit = osumat.length > 0 ? osumat.slice(0, 3) : (lahin?.esimerkit ?? [])
+  // Esimerkeissä vain kävijän maahan lähtevät. Jos niitä ei ole, haun omat osumat, jotka kertovat toimitusalueen tuotesivulla.
+  const sopivat = kavijalle(osumat, lang, country)
+  const esimerkit = osumat.length > 0 ? (sopivat.length > 0 ? sopivat : osumat).slice(0, 3) : (lahin?.esimerkit ?? [])
 
   return (
     <section className="lg-hero">

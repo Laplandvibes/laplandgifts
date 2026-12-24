@@ -404,8 +404,8 @@ export default function ProductRail({
         <div className="mt-2 flex flex-wrap items-end justify-between gap-x-6 gap-y-2">
           {note ? <p className={`max-w-xl text-base leading-snug ${faint}`}>{note}</p> : <span />}
           <span
-            className={`inline-flex items-center rounded-full px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.16em] ${
-              dark ? 'bg-white/10 text-white/60' : 'bg-black/[0.05] text-black/50'
+            className={`inline-flex items-center rounded-full px-3 py-1 text-[14px] font-semibold ${
+              dark ? 'bg-white/10 text-white/60' : 'bg-black/[0.05] text-[#334155]'
             }`}
           >
             {AD_LABEL[lang] ?? 'Ad'}

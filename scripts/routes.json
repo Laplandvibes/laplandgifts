@@ -351,6 +351,24 @@
       "ja": "北極圏のベリーパウダー",
       "ko": "북극 베리 파우더",
       "zh-CN": "北极浆果粉"
+    },
+    "ogImage": "/og/superfoods.jpg",
+    "ogCard": {
+      "hero": "/images/cat-superfoods.webp",
+      "line": "Arctic berry powders and superfoods",
+      "lineFi": "Marjajauheet ja superfoodit",
+      "lines": {
+        "sv": "Arktiska bärpulver",
+        "de": "Arktische Beerenpulver",
+        "es": "Polvos de bayas árticas",
+        "fr": "Poudres de baies arctiques",
+        "it": "Polveri di bacche artiche",
+        "nl": "Arctische bessenpoeders",
+        "pt-BR": "Pós de frutas árticas",
+        "ja": "北極圏のベリーパウダー",
+        "ko": "북극 베리 파우더",
+        "zh-CN": "北极浆果粉"
+      }
     }
   },
   {
@@ -398,6 +416,24 @@
       "ja": "ラップランドのTシャツとグッズ",
       "ko": "라플란드 티셔츠와 굿즈",
       "zh-CN": "拉普兰T恤与周边"
+    },
+    "ogImage": "/og/merch.jpg",
+    "ogCard": {
+      "hero": "/images/cat-pod-merch.webp",
+      "line": "Lapland T-⁠shirts and merch",
+      "lineFi": "Lapland-paidat ja merch",
+      "lines": {
+        "sv": "Lapplandströjor och merch",
+        "de": "Lappland-Shirts und Merch",
+        "es": "Camisetas y souvenirs de Laponia",
+        "fr": "T-shirts et souvenirs de Laponie",
+        "it": "T-shirt e souvenir della Lapponia",
+        "nl": "Lapland-shirts en merch",
+        "pt-BR": "Camisetas e souvenirs da Lapônia",
+        "ja": "ラップランドのTシャツとグッズ",
+        "ko": "라플란드 티셔츠와 굿즈",
+        "zh-CN": "拉普兰T恤与周边"
+      }
     }
   },
   {
@@ -445,6 +481,24 @@
       "ja": "ラップランドの体験ギフト",
       "ko": "라플란드 체험 선물",
       "zh-CN": "拉普兰体验礼物"
+    },
+    "ogImage": "/og/experiences.jpg",
+    "ogCard": {
+      "hero": "/images/cat-gift-experiences.webp",
+      "line": "Lapland experience gifts",
+      "lineFi": "Lapin elämyslahjat",
+      "lines": {
+        "sv": "Upplevelsepresenter från Lappland",
+        "de": "Erlebnisgeschenke aus Lappland",
+        "es": "Experiencias de Laponia para regalar",
+        "fr": "Expériences à offrir en Laponie",
+        "it": "Esperienze in Lapponia da regalare",
+        "nl": "Beleveniscadeaus uit Lapland",
+        "pt-BR": "Experiências da Lapônia para presentear",
+        "ja": "ラップランドの体験ギフト",
+        "ko": "라플란드 체험 선물",
+        "zh-CN": "拉普兰体验礼物"
+      }
     }
   },
   {
@@ -557,6 +611,24 @@
       "ja": "ムーミンのプレゼント",
       "ko": "무민 선물",
       "zh-CN": "姆明礼物，马克杯、手套与海报"
+    },
+    "ogImage": "/og/theme-moomin.jpg",
+    "ogCard": {
+      "hero": "/images/og-muumit.webp",
+      "line": "Moomin gifts",
+      "lineFi": "Muumituotteet ja -lahjat",
+      "lines": {
+        "sv": "Muminmuggar",
+        "de": "Mumin-Geschenke",
+        "es": "Regalos Moomin",
+        "fr": "Cadeaux Moomin",
+        "it": "Regali Moomin",
+        "nl": "Moomin-cadeaus",
+        "pt-BR": "Presentes Moomin",
+        "ja": "ムーミンのプレゼント",
+        "ko": "무민 선물",
+        "zh-CN": "姆明礼物，马克杯、手套与海报"
+      }
     }
   },
   {
@@ -604,6 +676,24 @@
       "ja": "北極圏の自然のギフトアイデア",
       "ko": "북극의 자연",
       "zh-CN": "北极自然礼物灵感"
+    },
+    "ogImage": "/og/theme-arctic.jpg",
+    "ogCard": {
+      "hero": "/images/exp-korouoma.webp",
+      "line": "Arctic nature",
+      "lineFi": "Lapin luonto",
+      "lines": {
+        "sv": "Arktisk natur",
+        "de": "Arktische Natur",
+        "es": "Naturaleza ártica",
+        "fr": "Nature arctique",
+        "it": "Natura artica",
+        "nl": "Arctische natuur",
+        "pt-BR": "Natureza ártica",
+        "ja": "北極圏の自然のギフトアイデア",
+        "ko": "북극의 자연",
+        "zh-CN": "北极自然礼物灵感"
+      }
     }
   },
   {
@@ -651,6 +741,24 @@
       "ja": "サウナグッズとギフト",
       "ko": "사우나 용품과 선물",
       "zh-CN": "桑拿用品与礼物"
+    },
+    "ogImage": "/og/theme-sauna.jpg",
+    "ogCard": {
+      "hero": "/images/exp-sauna-smoke.webp",
+      "line": "Sauna gifts and accessories",
+      "lineFi": "Saunatarvikkeet ja -lahjat",
+      "lines": {
+        "sv": "Bastutillbehör och presenttips",
+        "de": "Sauna-Geschenke und Sauna-Zubehör",
+        "es": "Regalos y accesorios para sauna",
+        "fr": "Cadeaux et accessoires de sauna",
+        "it": "Accessori sauna e idee regalo",
+        "nl": "Sauna-accessoires en cadeau-ideeën",
+        "pt-BR": "Presentes e acessórios para sauna",
+        "ja": "サウナグッズとギフト",
+        "ko": "사우나 용품과 선물",
+        "zh-CN": "桑拿用品与礼物"
+      }
     }
   },
   {
@@ -698,6 +806,24 @@
       "ja": "フィンランドのクリスマスギフトとお菓子",
       "ko": "핀란드 크리스마스 선물과 간식",
       "zh-CN": "芬兰圣诞礼物"
+    },
+    "ogImage": "/og/theme-christmas.jpg",
+    "ogCard": {
+      "hero": "/images/og-joulu.webp",
+      "line": "Finnish Christmas gifts and treats",
+      "lineFi": "Joululahjat ja joulukalenterit",
+      "lines": {
+        "sv": "Finska julklappar",
+        "de": "Finnische Weihnachten",
+        "es": "Navidad en Finlandia",
+        "fr": "Noël en Finlande",
+        "it": "Natale finlandese",
+        "nl": "Kerst in Finland",
+        "pt-BR": "Natal na Finlândia",
+        "ja": "フィンランドのクリスマスギフトとお菓子",
+        "ko": "핀란드 크리스마스 선물과 간식",
+        "zh-CN": "芬兰圣诞礼物"
+      }
     }
   },
   {
@@ -745,6 +871,24 @@
       "ja": "冬のギフト",
       "ko": "겨울 선물",
       "zh-CN": "冬季礼物，美利奴毛线帽、羊毛袜和蜡烛"
+    },
+    "ogImage": "/og/theme-winter-gifts.jpg",
+    "ogCard": {
+      "hero": "/images/exp-nature-park.webp",
+      "line": "Winter gifts",
+      "lineFi": "Talven lahjat",
+      "lines": {
+        "sv": "Vinterpresenter",
+        "de": "Wintergeschenke",
+        "es": "Regalos de invierno",
+        "fr": "Cadeaux d’hiver",
+        "it": "Regali invernali",
+        "nl": "Wintercadeaus",
+        "pt-BR": "Presentes de inverno",
+        "ja": "冬のギフト",
+        "ko": "겨울 선물",
+        "zh-CN": "冬季礼物，美利奴毛线帽、羊毛袜和蜡烛"
+      }
     }
   },
   {
@@ -792,6 +936,24 @@
       "ja": "取り扱いブランド",
       "ko": "취급 브랜드",
       "zh-CN": "我们的品牌"
+    },
+    "ogImage": "/og/brands.jpg",
+    "ogCard": {
+      "hero": "/images/og-brandit.webp",
+      "line": "Brands we carry",
+      "lineFi": "Brändit",
+      "lines": {
+        "sv": "Våra varumärken",
+        "de": "Unsere Marken",
+        "es": "Nuestras marcas",
+        "fr": "Nos marques",
+        "it": "I nostri marchi",
+        "nl": "Onze merken",
+        "pt-BR": "Nossas marcas",
+        "ja": "取り扱いブランド",
+        "ko": "취급 브랜드",
+        "zh-CN": "我们的品牌"
+      }
     }
   },
   {
@@ -839,6 +1001,24 @@
       "ja": "ラップランドの高級ギフト",
       "ko": "라플란드 고급 선물",
       "zh-CN": "拉普兰奢华礼物"
+    },
+    "ogImage": "/og/luxury.jpg",
+    "ogCard": {
+      "hero": "/images/exp-reindeer-farm.webp",
+      "line": "Luxury gifts from Lapland",
+      "lineFi": "Luksuslahjat Lapista",
+      "lines": {
+        "sv": "Lyxiga presenter från Lappland",
+        "de": "Luxusgeschenke aus Lappland",
+        "es": "Regalos de lujo de Laponia",
+        "fr": "Cadeaux de luxe de Laponie",
+        "it": "Regali di lusso dalla Lapponia",
+        "nl": "Luxe cadeaus uit Lapland",
+        "pt-BR": "Presentes de luxo da Lapônia",
+        "ja": "ラップランドの高級ギフト",
+        "ko": "라플란드 고급 선물",
+        "zh-CN": "拉普兰奢华礼物"
+      }
     }
   },
   {
@@ -13721,6 +13901,13 @@
       "it": "Lapland gift guides",
       "nl": "Lapland gift guides",
       "sv": "Lapland gift guides"
+    },
+    "ogImage": "/og/gift-guides.jpg",
+    "ogCard": {
+      "hero": "/images/hero-shop.webp",
+      "line": "Lapland gift guides",
+      "lineFi": "Lapin lahjaoppaat",
+      "lines": {}
     }
   },
   {
@@ -13772,6 +13959,15 @@
       "it": "Finnish specialities",
       "nl": "Finnish specialities",
       "sv": "Finnish specialities"
+    },
+    "ogImage": "/og/finnish-specialties.jpg",
+    "ogCard": {
+      "hero": "/images/og-herkut.webp",
+      "line": "Finnish specialities",
+      "lineFi": "Finnish specialities",
+      "lines": {
+        "de": "Finnische Spezialitäten"
+      }
     }
   },
   {
@@ -13823,6 +14019,13 @@
       "it": "Rare Arabia Moomin mugs and their value",
       "nl": "Rare Arabia Moomin mugs and their value",
       "sv": "Rare Arabia Moomin mugs and their value"
+    },
+    "ogImage": "/og/harvinaiset-muumimukit.jpg",
+    "ogCard": {
+      "hero": "/images/og-muumimukit.webp",
+      "line": "Rare Arabia Moomin mugs and their value",
+      "lineFi": "Harvinaiset muumimukit ja niiden arvo",
+      "lines": {}
     }
   },
   {
@@ -13874,6 +14077,13 @@
       "it": "Chaga. What it is and how to use it",
       "nl": "Chaga. What it is and how to use it",
       "sv": "Chaga. What it is and how to use it"
+    },
+    "ogImage": "/og/pakuri.jpg",
+    "ogCard": {
+      "hero": "/images/og-pakuri.webp",
+      "line": "Chaga. What it is and how to use it",
+      "lineFi": "Pakuri. Käyttö, tutkimus ja pohjoinen keruu",
+      "lines": {}
     }
   },
   {
@@ -13972,6 +14182,24 @@
       "ja": "ラップランドのブティック",
       "ko": "라플란드 부티크",
       "zh-CN": "拉普兰精品店"
+    },
+    "ogImage": "/og/boutiques.jpg",
+    "ogCard": {
+      "hero": "/images/guide-craft.webp",
+      "line": "Lapland boutiques",
+      "lineFi": "Lapin putiikit",
+      "lines": {
+        "sv": "Butiker i Lappland",
+        "de": "Boutiquen in Lappland",
+        "es": "Boutiques de Laponia",
+        "fr": "Boutiques de Laponie",
+        "it": "Boutique della Lapponia",
+        "nl": "Boetieks in Lapland",
+        "pt-BR": "Boutiques da Lapônia",
+        "ja": "ラップランドのブティック",
+        "ko": "라플란드 부티크",
+        "zh-CN": "拉普兰精品店"
+      }
     }
   },
   {
@@ -14019,6 +14247,24 @@
       "ja": "イナリ｜ラップランドのブティック",
       "ko": "Inari, 라플란드 부티크",
       "zh-CN": "Inari，拉普兰精品店"
+    },
+    "ogImage": "/og/boutiques-inari.jpg",
+    "ogCard": {
+      "hero": "/images/guide-craft.webp",
+      "line": "Inari. Lapland boutiques",
+      "lineFi": "Inari. Lapin putiikit",
+      "lines": {
+        "sv": "Inari. Butiker i Lappland",
+        "de": "Inari. Boutiquen in Lappland",
+        "es": "Inari. Boutiques de Laponia",
+        "fr": "Inari. Boutiques de Laponie",
+        "it": "Inari. Boutique della Lapponia",
+        "nl": "Inari. Boetieks in Lapland",
+        "pt-BR": "Inari. Boutiques da Lapônia",
+        "ja": "イナリ｜ラップランドのブティック",
+        "ko": "Inari, 라플란드 부티크",
+        "zh-CN": "Inari，拉普兰精品店"
+      }
     }
   },
   {
@@ -14066,6 +14312,24 @@
       "ja": "ロヴァニエミ",
       "ko": "Rovaniemi",
       "zh-CN": "Rovaniemi"
+    },
+    "ogImage": "/og/boutiques-rovaniemi.jpg",
+    "ogCard": {
+      "hero": "/images/exp-culture-aalto.webp",
+      "line": "Rovaniemi. Lapland boutiques",
+      "lineFi": "Rovaniemi. Lapin putiikit",
+      "lines": {
+        "sv": "Rovaniemi. Butiker i Lappland",
+        "de": "Rovaniemi. Boutiquen in Lappland",
+        "es": "Rovaniemi. Boutiques de Laponia",
+        "fr": "Rovaniemi. Boutiques de Laponie",
+        "it": "Rovaniemi. Boutique della Lapponia",
+        "nl": "Rovaniemi. Boetieks in Lapland",
+        "pt-BR": "Rovaniemi. Boutiques da Lapônia",
+        "ja": "ロヴァニエミ. ラップランドのブティック",
+        "ko": "Rovaniemi. 라플란드 부티크",
+        "zh-CN": "Rovaniemi. 拉普兰精品店"
+      }
     }
   },
   {

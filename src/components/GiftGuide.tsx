@@ -1,6 +1,8 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { productsForOccasion } from '../data/occasions'
+import { kavijalle } from '../data/sortProducts'
+import { useShippingCountry } from '../context/ShippingCountry'
 import { useLang, useLocalePath } from '../i18n/useLang'
 import type { Lang } from '../i18n/useLang'
 import { COPY } from '../locales/copy'
@@ -62,6 +64,7 @@ function jarjestys(nyt = new Date()): number[] {
 
 function GiftGuide() {
   const lang = useLang()
+  const { country } = useShippingCountry()
   const to = useLocalePath()
   // Puhelimella yksi tilaisuus on auki ja muut avautuvat napauttamalla (SAANNOT 53). Tuotteet ovat sivulla koko ajan.
   const [auki, setAuki] = useState(() => jarjestys()[0])
@@ -79,7 +82,7 @@ function GiftGuide() {
             const occasion = t.occasions[i]
             if (!occasion) return null
             /* Etusivulla neljä ensimmäistä ehdotusta, sivulla kaikki kuusi. */
-            const picks = productsForOccasion(i).slice(0, 4)
+            const picks = kavijalle(productsForOccasion(i), lang, country).slice(0, 4)
             if (picks.length === 0) return null
             // Haarukka ja korttien hinnat vain tuoreista hinnoista saatavilla olevilta (lib/hinnanTuoreus, lib/saatavuus).
             const priceList = picks.filter((p) => hintaNakyy(p)).map((p) => p.priceFrom)
