@@ -13710,7 +13710,17 @@
     },
     "fallbackH1ByLang": {
       "fi": "Lapin lahjaoppaat",
-      "en": "Lapland gift guides"
+      "en": "Lapland gift guides",
+      "de": "Lapland gift guides",
+      "ja": "Lapland gift guides",
+      "es": "Lapland gift guides",
+      "pt-BR": "Lapland gift guides",
+      "zh-CN": "Lapland gift guides",
+      "ko": "Lapland gift guides",
+      "fr": "Lapland gift guides",
+      "it": "Lapland gift guides",
+      "nl": "Lapland gift guides",
+      "sv": "Lapland gift guides"
     }
   },
   {
@@ -13751,7 +13761,17 @@
     },
     "fallbackH1ByLang": {
       "en": "Finnish specialities",
-      "de": "Finnische Spezialitäten"
+      "de": "Finnische Spezialitäten",
+      "fi": "Finnish specialities",
+      "ja": "Finnish specialities",
+      "es": "Finnish specialities",
+      "pt-BR": "Finnish specialities",
+      "zh-CN": "Finnish specialities",
+      "ko": "Finnish specialities",
+      "fr": "Finnish specialities",
+      "it": "Finnish specialities",
+      "nl": "Finnish specialities",
+      "sv": "Finnish specialities"
     }
   },
   {
@@ -13792,7 +13812,17 @@
     },
     "fallbackH1ByLang": {
       "fi": "Harvinaiset muumimukit ja niiden arvo",
-      "en": "Rare Arabia Moomin mugs and their value"
+      "en": "Rare Arabia Moomin mugs and their value",
+      "de": "Rare Arabia Moomin mugs and their value",
+      "ja": "Rare Arabia Moomin mugs and their value",
+      "es": "Rare Arabia Moomin mugs and their value",
+      "pt-BR": "Rare Arabia Moomin mugs and their value",
+      "zh-CN": "Rare Arabia Moomin mugs and their value",
+      "ko": "Rare Arabia Moomin mugs and their value",
+      "fr": "Rare Arabia Moomin mugs and their value",
+      "it": "Rare Arabia Moomin mugs and their value",
+      "nl": "Rare Arabia Moomin mugs and their value",
+      "sv": "Rare Arabia Moomin mugs and their value"
     }
   },
   {
@@ -13833,7 +13863,17 @@
     },
     "fallbackH1ByLang": {
       "fi": "Pakuri. Käyttö, tutkimus ja pohjoinen keruu",
-      "en": "Chaga. What it is and how to use it"
+      "en": "Chaga. What it is and how to use it",
+      "de": "Chaga. What it is and how to use it",
+      "ja": "Chaga. What it is and how to use it",
+      "es": "Chaga. What it is and how to use it",
+      "pt-BR": "Chaga. What it is and how to use it",
+      "zh-CN": "Chaga. What it is and how to use it",
+      "ko": "Chaga. What it is and how to use it",
+      "fr": "Chaga. What it is and how to use it",
+      "it": "Chaga. What it is and how to use it",
+      "nl": "Chaga. What it is and how to use it",
+      "sv": "Chaga. What it is and how to use it"
     }
   },
   {
@@ -13874,13 +13914,23 @@
     },
     "fallbackH1ByLang": {
       "fi": "Toimitusalueet ja elintarvikesäännöt",
-      "en": "Delivery areas and food rules"
+      "en": "Delivery areas and food rules",
+      "de": "Delivery areas and food rules",
+      "ja": "Delivery areas and food rules",
+      "es": "Delivery areas and food rules",
+      "pt-BR": "Delivery areas and food rules",
+      "zh-CN": "Delivery areas and food rules",
+      "ko": "Delivery areas and food rules",
+      "fr": "Delivery areas and food rules",
+      "it": "Delivery areas and food rules",
+      "nl": "Delivery areas and food rules",
+      "sv": "Delivery areas and food rules"
     }
   },
   {
     "path": "/boutiques",
     "fallbackTitle": "Lapland boutiques",
-    "fallbackDescription": "Where to buy Lapland crafts, in the shops themselves. 17 boutiques: Rovaniemi, Inari, Posio, Levi, Sodankylä, Ylläs, Saariselkä, Enontekiö, Utsjoki.",
+    "fallbackDescription": "Where to buy Lapland crafts, in the shops themselves. 14 boutiques: Rovaniemi, Inari, Posio, Levi, Sodankylä, Ylläs, Saariselkä, Enontekiö, Utsjoki.",
     "fallbackTitleByLang": {
       "en": "Lapland boutiques",
       "fi": "Lapin putiikit",
