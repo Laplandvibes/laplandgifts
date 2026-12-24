@@ -126,6 +126,10 @@ async function captureJob(browser, base, name, route, W, dir, savePng) {
       const b = n.getBoundingClientRect(); const g = document.createRange(); g.selectNodeContents(n); const r = g.getBoundingClientRect();
       if (r.right > b.right + 0.5 || r.bottom > b.bottom + 3) leikkaus.push(`nimi "${n.textContent}"`);
     });
+    document.querySelectorAll('.asa-taulukko-kehys').forEach((x) => { if (x.scrollWidth > x.clientWidth + 1) leikkaus.push(`taulukko +${x.scrollWidth - x.clientWidth}`); });
+    const vali = [...document.querySelectorAll('.asa-valilehdet button')];
+    if (new Set(vali.map((x) => Math.round(x.getBoundingClientRect().top))).size > 1) leikkaus.push('valinnat eri riveillä');
+    vali.forEach((x) => { if (x.scrollWidth > x.clientWidth + 1 || x.offsetHeight > 64) leikkaus.push(`valinta "${x.innerText}" ${x.offsetHeight}px`); });
     return { overflow, h1, brokenImgs, leikkaus, height: document.body.scrollHeight };
   });
   if (savePng) {
@@ -152,6 +156,10 @@ if (mode === 'all') {
     for (const W of [390, 1280]) jobs.push({ name, route, W, savePng: true });
   }
 } else if (mode === 'sweep') {
+  for (const [code, route] of KAIKKI_12) {
+    for (const W of [360, 390]) jobs.push({ name: `putiikit-${code}`, route: `${route}boutiques/`, W, savePng: code !== 'fi' && W === 390 });
+  }
+  for (const W of [360, 390, 768]) { jobs.push({ name: 'toimitus-en', route: '/shipping/', W, savePng: W === 390 }); jobs.push({ name: 'toimitus-fi', route: '/fi/shipping/', W, savePng: false }); }
   for (const [code, route] of KAIKKI_12) {
     for (const W of [360, 390, 768, 1280, 2560]) jobs.push({ name: `sweep-${code}`, route, W, savePng: false });
   }

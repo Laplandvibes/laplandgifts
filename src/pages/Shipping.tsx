@@ -5,6 +5,7 @@ import { PARTNERS } from '../data/partners'
 import { PRODUCTS } from '../data/products'
 import { countryNames } from '../data/countryNames'
 import { useLang } from '../i18n/useLang'
+import { lukupaiva } from '../lib/lukupaiva'
 import { SHOP_COPY } from '../locales/shopCopy'
 
 export default function Shipping() {
@@ -56,7 +57,7 @@ export default function Shipping() {
                         </span>
                       ) : null}
                     </td>
-                    <td className="whitespace-nowrap text-[14.5px] text-[#334155]">{p.verifiedAt}</td>
+                    <td className="text-[14.5px] text-[#334155] sm:whitespace-nowrap">{lukupaiva(p.verifiedAt, lang)}</td>
                   </tr>
                 ))}
               </tbody>
