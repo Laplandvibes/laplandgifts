@@ -1,0 +1,78 @@
+name: Kuvat, lomakkeet ja brändiportti esikatselusta
+on:
+  push:
+    branches: [esikatselu-gifts-kuvat]
+jobs:
+  kuvat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { nimi: nyt-kapea, komento: 'LEVEYDET=390 node kuvaa.mjs https://uusi-ilme.laplandgifts.pages.dev ulos/nyt all' }
+          - { nimi: nyt-leveat, komento: 'LEVEYDET=1280,2560 node kuvaa.mjs https://uusi-ilme.laplandgifts.pages.dev ulos/nyt all' }
+          - { nimi: nyt-kielet, komento: 'node kuvaa.mjs https://uusi-ilme.laplandgifts.pages.dev ulos/nyt-kielet locales' }
+          - { nimi: lomakkeet, komento: 'node lomakkeet.mjs https://uusi-ilme.laplandgifts.pages.dev' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Asenna
+        run: |
+          mkdir -p ../k/ulos && cp .github/kuvat/kuvaa.mjs .github/kuvat/lomakkeet.mjs ../k/
+          cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk > /dev/null
+      - name: Aja
+        run: |
+          set -o pipefail
+          cd ../k && RINNAN=4 ${{ matrix.komento }} 2>&1 | tee ulos/tulos-${{ matrix.nimi }}.txt
+      - if: always()
+        run: cp -r ../k/ulos "$GITHUB_WORKSPACE/ulos"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.nimi }}
+          path: ulos
+          retention-days: 3
+          compression-level: 0
+  brandiportti:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Valmistele kuvausohjelmat ja yhteiset osat
+        run: |
+          mkdir -p ../k && cp .github/kuvat/brandi/brandiportti.mjs .github/kuvat/brandi/yhteiset-osat.mjs ../k/
+          cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56
+          mkdir -p /tmp/fake-brandi/vanha-ennen-20261220
+          printf '<svg viewBox="0 0 1 1"></svg>' > /tmp/fake-brandi/vanha-ennen-20261220/old.svg
+          printf '<svg viewBox="0 0 2 2"></svg>' > /tmp/fake-brandi/logo-vaalealle.svg
+          mkdir -p /tmp/fake-lvops/shared/uutiskirje
+          cp "$GITHUB_WORKSPACE/src/shared/NewsletterPopup.tsx" /tmp/fake-lvops/shared/NewsletterPopup.tsx
+          cp "$GITHUB_WORKSPACE/src/shared/EcosystemMenu.tsx" /tmp/fake-lvops/shared/EcosystemMenu.tsx
+          cp "$GITHUB_WORKSPACE/src/shared/uutiskirje/"* /tmp/fake-lvops/shared/uutiskirje/
+          git -C /tmp/fake-lvops init -q
+          git -C /tmp/fake-lvops config user.email fake@example.com
+          git -C /tmp/fake-lvops config user.name fake
+          git -C /tmp/fake-lvops add .
+          git -C /tmp/fake-lvops commit -q -m fake
+          git -C /tmp/fake-lvops update-ref refs/remotes/origin/main HEAD
+      - name: Brändiportti sivu (etusivu, kategoria, putiikit)
+        run: |
+          cd ../k && node brandiportti.mjs sivu "https://uusi-ilme.laplandgifts.pages.dev/fi/" "https://uusi-ilme.laplandgifts.pages.dev/fi/design/" "https://uusi-ilme.laplandgifts.pages.dev/fi/boutiques/" --ulos brandi-kuvat | tee tulos-brandi.txt
+      - name: Pakkaa kuvat
+        if: always()
+        run: |
+          mkdir -p "$GITHUB_WORKSPACE/ulos"
+          cp -r ../k/brandi-kuvat ../k/tulos-brandi.txt "$GITHUB_WORKSPACE/ulos/" 2>/dev/null || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: brandi
+          path: ulos
+          retention-days: 3
