@@ -2566,39 +2566,6 @@
     }
   },
   {
-    "path": "/product/nordqvist-moomin-forest-berry-tea",
-    "fallbackTitle": "Nordqvist Moomin forest berry hibiscus tea, 20 bags",
-    "fallbackDescription": "Organic hibiscus with apple and forest berries, naturally caffeine free, blended at the Nordqvist factory in Nurmijärvi. The delivery area is on this page.",
-    "fallbackTitleByLang": {
-      "en": "Nordqvist Moomin forest berry hibiscus tea, 20 bags",
-      "fi": "Nordqvist Muumi metsämarjainen hibiskustee, 20 pussia",
-      "de": "Nordqvist Moomin Waldbeeren-Hibiskustee, 20 Beutel",
-      "ja": "Nordqvist ノルドクヴィスト ムーミン 森のベリーとハイビスカスティー 20 袋",
-      "es": "Infusión Nordqvist Moomin de hibisco y bayas del bosque.",
-      "pt-BR": "Chá Nordqvist Moomin de frutas do bosque e hibisco.",
-      "zh-CN": "Nordqvist 姆明 森林浆果洛神花茶，20 包｜甜食与美食礼品",
-      "ko": "노르드크비스트 무민 숲 베리 히비스커스 티, 20 티백: 과자와 식품 선물",
-      "fr": "Infusion Nordqvist Moomin hibiscus et baies des bois.",
-      "it": "Infuso Nordqvist Moomin ai frutti di bosco e ibisco.",
-      "nl": "Nordqvist Moomin bosvruchten- en hibiscusthee, 20 zakjes",
-      "sv": "Nordqvist Moomin skogsbär- och hibiskuste, 20 påsar"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "Organic hibiscus with apple and forest berries, naturally caffeine free, blended at the Nordqvist factory in Nurmijärvi. The delivery area is on this page.",
-      "fi": "Luomuhibiskusta omenan ja metsämarjojen kanssa, luonnostaan kofeiiniton, sekoitettu Nordqvistin tehtaalla Nurmijärvellä. Hinta on luettu kumppanin kaupasta.",
-      "de": "Bio-Hibiskus mit Apfel und Waldbeeren, von Natur aus koffeinfrei, gemischt in der Nordqvist-Fabrik in Nurmijärvi. Preis vom Partnershop, dort erfolgt der Kauf.",
-      "ja": "りんごと森のベリーを合わせたオーガニックのハイビスカス、もともとカフェインを含みません。ヌルミヤルヴィのノルドクヴィスト工場でブレンドされています。20 袋で 35 グラム、この店でいちばん軽い贈り物です。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
-      "es": "Hibisco ecológico con manzana y bayas del bosque, naturalmente sin cafeína, mezclado en la fábrica de Nordqvist en Nurmijärvi. Se compra en la tienda asociada.",
-      "pt-BR": "Hibisco orgânico com maçã e frutas do bosque, naturalmente sem cafeína, misturado na fábrica da Nordqvist em Nurmijärvi. O preço é consultado na loja parceira.",
-      "zh-CN": "有机洛神花配苹果和森林浆果，天然不含咖啡因，在努尔米耶尔维的 Nordqvist 工厂调配。二十包重 35 克，是这家店里最轻的礼物。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "사과와 숲 베리를 더한 유기농 히비스커스로, 본래 카페인이 없습니다. 누르미야르비의 노르드크비스트 공장에서 블렌딩합니다. 스무 개 티백이 35 그램이라 이 가게에서 가장 가벼운 선물입니다. 가격은 구매가 이루어지는 제휴 상점에서 확인합니다. 배송 지역은 이 페이지에 표시되어 있습니다.",
-      "fr": "Hibiscus biologique avec pomme et baies des bois, naturellement sans caféine, assemblé à l’usine Nordqvist de Nurmijärvi. Achat dans la boutique partenaire.",
-      "it": "Ibisco biologico con mela e frutti di bosco, naturalmente senza caffeina, miscelato nello stabilimento Nordqvist di Nurmijärvi. Si acquista nel negozio partner.",
-      "nl": "Biologische hibiscus met appel en bosvruchten, van nature cafeïnevrij, gemengd in de fabriek van Nordqvist in Nurmijärvi. Het bezorggebied staat op deze pagina.",
-      "sv": "Ekologisk hibiskus med äpple och skogsbär, naturligt koffeinfritt, blandat i Nordqvists fabrik i Nurmijärvi. Priset hämtas från partnerbutiken, där köpet sker."
-    }
-  },
-  {
     "path": "/product/nordqvist-cranberry-toffee-tea",
     "fallbackTitle": "Nordqvist cranberry and salted toffee tea, 20 bags",
     "fallbackDescription": "Tart cranberry against salted toffee on a hibiscus and rooibos base, so it is caffeine free and still tastes of something in the evening. Delivery area shown.",
@@ -6229,39 +6196,6 @@
     }
   },
   {
-    "path": "/product/sk-riipinen-reindeer-spread",
-    "fallbackTitle": "Reindeer meat spread 125 g: Finnish sweets and food gifts",
-    "fallbackDescription": "A reindeer meat spread in a tube, made with 30 per cent Finnish reindeer meat. The price is read from the partner shop and the purchase is made there.",
-    "fallbackTitleByLang": {
-      "en": "Reindeer meat spread 125 g: Finnish sweets and food gifts",
-      "fi": "Riipinen Riipisen poronlihalevite 125 g: suomalaiset herkut",
-      "de": "Rentierfleisch-Aufstrich: Süßes und kulinarische Geschenke",
-      "ja": "Riipinen トナカイ肉スプレッド 125 g｜お菓子と食の贈り物",
-      "es": "Paté de carne de reno Riipinen: dulces y regalos gourmet",
-      "pt-BR": "Patê de carne de rena Riipinen 125 g",
-      "zh-CN": "Riipinen 驯鹿肉酱 125 g｜甜食与美食礼品",
-      "ko": "Riipinen 순록 고기 스프레드 125 g: 과자와 식품 선물",
-      "fr": "Tartinade de viande de renne Riipinen 125 g",
-      "it": "Crema spalmabile di carne di renna Riipinen 125 g",
-      "nl": "Rendiervleesspread 125 g: lekkers en eetbare cadeaus",
-      "sv": "Bredbart renköttspålägg 125 g: sötsaker och matpresenter"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "A reindeer meat spread in a tube, made with 30 per cent Finnish reindeer meat. The price is read from the partner shop and the purchase is made there.",
-      "fi": "Tuubiin pakattu poronlihalevite, jossa on 30 prosenttia suomalaista poronlihaa. Hinta on luettu kumppanin kaupasta, ja osto tapahtuu siellä. Toimitusalue näkyy.",
-      "de": "Ein Rentierfleisch-Aufstrich in der Tube, mit 30 Prozent finnischem Rentierfleisch. Der Preis wird im Partnershop abgelesen, dort erfolgt auch der Kauf.",
-      "ja": "チューブ入りのトナカイ肉スプレッドで、フィンランド産トナカイ肉を 30 パーセント使っています。ライ麦パンやクラッカーに絞り出したり、タパスのスプレッドにしたり、ミートローフに混ぜ込んだりできます。残りの肉はフィンランド産の豚肉と豚の脂身で、乳と卵を含みます。価格は提携ショップのもので、ご購入もそちらで行います。",
-      "es": "Paté de carne de reno en tubo, elaborado con un 30 por ciento de carne de reno finlandesa. El precio procede de la tienda asociada, donde también se compra.",
-      "pt-BR": "Patê de carne de rena em bisnaga, feito com 30 por cento de carne de rena finlandesa. O preço é consultado na loja parceira, onde também é feita a compra.",
-      "zh-CN": "管装驯鹿肉酱，含 30% 芬兰驯鹿肉。可以挤在黑麦面包或咸饼干上，当作开胃小食的抹酱，也可以拌进烘肉卷里。其余的肉是芬兰猪肉和猪膘，肉酱中含有牛奶和鸡蛋。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "핀란드산 순록 고기를 30퍼센트 넣은 튜브형 순록 고기 스프레드입니다. 호밀빵이나 크래커에 짜서 올리거나, 타파스용 스프레드로 내거나, 미트로프 반죽에 섞어 쓸 수 있습니다. 나머지 고기는 핀란드산 돼지고기와 돼지비계이며, 우유와 달걀이 들어 있습니다. 제휴 상점에서 구매합니다.",
-      "fr": "Une tartinade de viande de renne en tube, préparée avec 30 pour cent de renne finlandais. Le prix vient de la boutique partenaire, où se fait aussi votre achat.",
-      "it": "Una crema spalmabile di carne di renna in tubetto, preparata con il 30 per cento di carne di renna finlandese. L'area di consegna è indicata in questa pagina.",
-      "nl": "Een spread van rendiervlees in een tube, gemaakt met 30 procent Fins rendiervlees. De prijs is overgenomen van de partnerwinkel en de aankoop gebeurt daar.",
-      "sv": "Bredbart renköttspålägg på tub, med 30 procent finskt renkött. Kläm ut det på rågbröd eller kex, servera det till tapas eller blanda ner det i en köttfärslimpa."
-    }
-  },
-  {
     "path": "/product/sk-vaasan-ruispalat-5pack",
     "fallbackTitle": "Vaasan Ruispalat rye bread 660 g, 12 pcs",
     "fallbackDescription": "Vaasan Ruispalat, whole grain rye bread baked on a real sourdough from 100 per cent Finnish grain, 12 pieces in a 660 gram bag. You buy it in the partner shop.",
@@ -7483,39 +7417,6 @@
     }
   },
   {
-    "path": "/product/north-outdoor-polku-neck-tube",
-    "fallbackTitle": "North Outdoor Polku merino neck tube, almond",
-    "fallbackDescription": "A chunky neck tube in 100 per cent mulesing-free merino wool, knitted in a dense 1x1 rib. The price comes from the partner shop, where you also buy it.",
-    "fallbackTitleByLang": {
-      "en": "North Outdoor Polku merino neck tube, almond",
-      "fi": "North Outdoor Polku -merinotuubihuivi, manteli",
-      "de": "Polku Merino-Schlauchschal, Almond: Kleidung und Strick",
-      "ja": "ノースアウトドア Polku メリノネックチューブ アーモンド｜衣類とニット",
-      "es": "Cuello tubular de merino North Outdoor Polku, almendra",
-      "pt-BR": "Gola tubular de merino North Outdoor Polku, amêndoa",
-      "zh-CN": "North Outdoor Polku 美利奴围脖，杏仁色｜服装与针织",
-      "ko": "North Outdoor 노스아웃도어 Polku 메리노 넥게이터, 아몬드: 의류와 니트",
-      "fr": "Tour de cou en mérinos North Outdoor Polku, amande",
-      "it": "Scaldacollo in merino North Outdoor Polku, mandorla",
-      "nl": "Polku merinonekwarmer, Almond: kleding en breigoed",
-      "sv": "Polku tubhalsduk i merino, mandel: kläder och stickat"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "A chunky neck tube in 100 per cent mulesing-free merino wool, knitted in a dense 1x1 rib. The price comes from the partner shop, where you also buy it.",
-      "fi": "Muhkea tuubihuivi 100-prosenttisesta mulesing-vapaasta merinovillasta, neulottu tiheäksi 1x1-ribbineulokseksi. Myyjänä kumppanin kauppa. Toimitusalue kerrotaan.",
-      "de": "Ein dicker Schlauchschal aus 100 Prozent mulesingfreier Merinowolle, dicht im 1x1-Rippmuster gestrickt. Verkauf durch den Partnershop. Liefergebiet angegeben.",
-      "ja": "ミュールシングフリーのメリノウール 100 パーセントを、目の詰まった 1x1 のゴム編みにした厚手のネックチューブです。スカーフとして巻くことも、引き上げてフードにすることも、顔を覆うこともできる高さがあります。ワンサイズ、色はアーモンドです。価格は提携ショップから取得し、ご購入も同じショップで行います。",
-      "es": "Un cuello tubular grueso de 100 % lana merina libre de mulesing, tejido en un canalé 1x1 denso. El precio es el de la tienda asociada, donde se compra.",
-      "pt-BR": "Gola tubular grossa de 100 % lã merino livre de mulesing, em malha canelada 1x1 bem fechada. O preço é consultado na loja parceira. Área de entrega indicada.",
-      "zh-CN": "厚实的围脖，采用 100% 不使用剪皮法的美利奴羊毛，织成紧密的 1x1 罗纹。高度足够，可以当围巾、拉起来当兜帽，或用来遮住脸。均码，颜色为杏仁色。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "뮬싱 프리 메리노 울 100퍼센트를 촘촘한 1x1 립으로 짠 도톰한 넥게이터입니다. 길이가 넉넉해 머플러처럼 두르거나 후드처럼 끌어올리거나 얼굴을 가릴 수 있습니다. 원사이즈, 아몬드 색입니다. 가격은 제휴 상점 기준이며 구매도 그곳에서 이루어집니다. 배송 지역은 이 페이지에 있습니다.",
-      "fr": "Un tour de cou épais en laine mérinos 100 % sans mulesing, tricoté en côtes 1x1 serrées. Le prix vient de la boutique partenaire, où se fait aussi votre achat.",
-      "it": "Uno scaldacollo spesso in 100 % lana merino senza mulesing, lavorato a coste 1x1 fitte. Il prezzo proviene dal negozio partner, dove si effettua l'acquisto.",
-      "nl": "Een dikke nekwarmer van 100 procent mulesingvrije merinowol, gebreid in een dichte 1x1-rib. Gekocht bij de partnerwinkel. Het bezorggebied staat op deze pagina.",
-      "sv": "En grov tubhalsduk i 100 procent mulesingfri merinoull, stickad i tät 1x1-ribbstickning. Priset är hämtat från partnerbutiken och köpet görs i samma butik."
-    }
-  },
-  {
     "path": "/product/north-outdoor-hirsi-socks",
     "fallbackTitle": "North Outdoor Hirsi merino wool socks, almond",
     "fallbackDescription": "Light merino wool socks from North Outdoor's own knitting mill in Oulu, 80 per cent mulesing-free merino and 20 per cent polyamide for durability.",
@@ -7846,39 +7747,6 @@
     }
   },
   {
-    "path": "/product/sk-karl-fazer-collection-chocolates",
-    "fallbackTitle": "Karl Fazer Collection chocolate box 160 g",
-    "fallbackDescription": "A small box of Karl Fazer Collection chocolates: 18 pieces in nine flavours, mixing Fazer favourites, newer fillings and classics that date back to 1908.",
-    "fallbackTitleByLang": {
-      "en": "Karl Fazer Collection chocolate box 160 g",
-      "fi": "Karl Fazer Collection -konvehtirasia: suomalaiset herkut",
-      "de": "Karl Fazer Collection Pralinenschachtel 160 g",
-      "ja": "Karl Fazer Collection ボンボンショコラ 詰め合わせ 160 g｜お菓子と食の贈り物",
-      "es": "Caja de bombones Karl Fazer Collection 160 g",
-      "pt-BR": "Caixa de bombons Karl Fazer Collection 160 g",
-      "zh-CN": "Karl Fazer Collection 夹心巧克力礼盒 160 g｜甜食与美食礼品",
-      "ko": "Karl Fazer Collection 초콜릿 박스 160 g: 과자와 식품 선물",
-      "fr": "Boîte de chocolats Karl Fazer Collection 160 g",
-      "it": "Scatola di cioccolatini Karl Fazer Collection 160 g",
-      "nl": "Karl Fazer Collection bonbondoos: lekkers en eetbare cadeaus",
-      "sv": "Karl Fazer Collection pralinask: sötsaker och matpresenter"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "A small box of Karl Fazer Collection chocolates: 18 pieces in nine flavours, mixing Fazer favourites, newer fillings and classics that date back to 1908.",
-      "fi": "Pieni rasia Karl Fazer Collection -konvehteja: 18 konvehtia, yhdeksän eri makua, joukossa Fazerin suosikkeja. Myyjänä kumppanin kauppa. Toimitusalue kerrotaan.",
-      "de": "Eine kleine Schachtel Pralinen der Karl Fazer Collection: 18 Stück in neun Sorten, eine Mischung aus Fazer-Lieblingen, neueren Füllungen und Klassikern.",
-      "ja": "Karl Fazer Collection のボンボンショコラの小箱です。9 種類の味が合わせて 18 個入っていて、Fazer の人気の味、新しいフィリング、1908 年から続く定番が揃っています。ダークチョコレートはカカオ分 47 パーセント以上、ミルクチョコレートは 30 パーセント以上です。",
-      "es": "Una cajita de bombones Karl Fazer Collection: 18 bombones de nueve sabores, entre favoritos de Fazer, rellenos más recientes y clásicos que se remontan a 1908.",
-      "pt-BR": "Uma caixinha de bombons Karl Fazer Collection: 18 bombons em nove sabores, entre favoritos da Fazer, recheios mais novos e clássicos que remontam a 1908.",
-      "zh-CN": "一小盒 Karl Fazer Collection 夹心巧克力：九种口味共 18 颗，有 Fazer 的人气口味、较新的夹心，也有可追溯到 1908 年的经典款。黑巧克力的可可含量至少 47%，牛奶巧克力至少 30%。盒子小巧，放得进行李箱，也装得进圣诞包裹。价格取自合作商店，购买同样在该商店完成。",
-      "ko": "Karl Fazer Collection 초콜릿이 든 작은 상자입니다. 아홉 가지 맛의 초콜릿 18개가 들어 있으며, 파제르의 인기 맛과 새로운 필링, 1908년부터 이어진 클래식이 섞여 있습니다. 다크 초콜릿은 코코아 함량이 47퍼센트 이상, 밀크 초콜릿은 30퍼센트 이상입니다.",
-      "fr": "Une petite boîte de chocolats Karl Fazer Collection : 18 pièces en neuf saveurs, entre grands favoris de Fazer. Vous achetez dans la boutique partenaire.",
-      "it": "Una piccola scatola di cioccolatini Karl Fazer Collection: 18 pezzi in nove gusti, tra i preferiti di Fazer. L'area di consegna è indicata in questa pagina.",
-      "nl": "Een klein doosje bonbons uit de Karl Fazer Collection: 18 stuks in negen smaken, een mix van Fazer-favorieten. De prijs is overgenomen van de partnerwinkel.",
-      "sv": "En liten ask praliner ur Karl Fazer Collection: 18 praliner i nio smaker, en blandning av Fazers favoriter. Priset hämtas från partnerbutiken, där köpet sker."
-    }
-  },
-  {
     "path": "/product/sk-fazer-glogg-balls",
     "fallbackTitle": "Glögikuulat jelly sweets: Finnish sweets and food gifts",
     "fallbackDescription": "A 260 g box of Fazer Glögikuulat, soft and sweet jelly balls named after glögi, the Nordic mulled drink. Bought in the partner shop. Delivery area on this page.",
@@ -8008,39 +7876,6 @@
       "it": "Il caffè natalizio Gran Palomar di Cafetoria Roastery è un caffè biologico equo e solidale, aromatizzato con cannella e cardamomo biologici.",
       "nl": "Gran Palomar-kerstkoffie van Cafetoria Roastery, een biologische fairtradekoffie, gekruid met biologische kaneel en kardemom. U koopt het bij de partnerwinkel.",
       "sv": "Gran Palomar julkaffe från Cafetoria Roastery, ett ekologiskt och rättvisemärkt kaffe kryddat med ekologisk kanel och kardemumma. Köpet görs i partnerbutiken."
-    }
-  },
-  {
-    "path": "/product/sk-emendo-santa-sauna-scent",
-    "fallbackTitle": "Official Santa Claus sauna scent 500 ml: Finnish handicrafts",
-    "fallbackDescription": "The official Santa Claus sauna scent from Emendo, 500 ml, made with genuine 100 per cent essential oils and no synthetic fragrance. Bought in the partner shop.",
-    "fallbackTitleByLang": {
-      "en": "Official Santa Claus sauna scent 500 ml: Finnish handicrafts",
-      "fi": "Joulupukin virallinen löylytuoksu: suomalaiset käsityöt",
-      "de": "Offizieller Weihnachtsmann-Saunaduft: finnisches Handwerk",
-      "ja": "Emendo サンタクロース公式サウナアロマ 500 ml｜フィンランドの手仕事",
-      "es": "Aroma de sauna oficial de Papá Noel Emendo 500 ml",
-      "pt-BR": "Aroma de sauna oficial do Papai Noel Emendo 500 ml",
-      "zh-CN": "Emendo 圣诞老人官方桑拿香氛 500 ml｜芬兰手工艺",
-      "ko": "Emendo 산타클로스 공식 사우나 향 500 ml: 핀란드 수공예",
-      "fr": "Parfum de sauna officiel du Père Noël Emendo 500 ml",
-      "it": "Profumo da sauna ufficiale di Babbo Natale Emendo 500 ml",
-      "nl": "Emendo officiële Kerstman-saunageur 500 ml: Fins ambacht",
-      "sv": "Jultomtens officiella bastudoft 500 ml: finskt hantverk"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "The official Santa Claus sauna scent from Emendo, 500 ml, made with genuine 100 per cent essential oils and no synthetic fragrance. Bought in the partner shop.",
-      "fi": "Emendon Joulupukin virallinen löylytuoksu (500 ml) on tehty aidoista 100-prosenttisista eteerisistä öljyistä, eikä siinä ole synteettisiä hajusteita.",
-      "de": "Der offizielle Saunaduft des Weihnachtsmanns von Emendo, 500 ml mit 100 % echten ätherischen Ölen und ohne synthetische Duftstoffe. Sie kaufen im Partnershop.",
-      "ja": "Emendo のサンタクロース公式サウナアロマ 500 ml で、本物の 100 パーセントのエッセンシャルオイルを含み、合成香料は使っていません。約 3 l の水を入れたバケツに約 ½ dl を混ぜ、ふつうのサウナ用の水と同じように使います。価格は提携ショップから取得し、ご購入も同じショップで行います。",
-      "es": "Aroma de sauna oficial de Papá Noel de Emendo, 500 ml, con 100 % de aceites esenciales auténticos y sin fragancias sintéticas. Se compra en la tienda asociada.",
-      "pt-BR": "O aroma de sauna oficial do Papai Noel, da Emendo, traz 500 ml com 100 % de óleos essenciais genuínos e nenhuma fragrância sintética. Comprado na loja parceira.",
-      "zh-CN": "Emendo 的圣诞老人官方桑拿香氛，500 ml，含真正的 100% 精油，不含合成香精。在一桶约 3 l 的水中加入约 ½ dl，和平时泼在桑拿石上的水一样使用。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "Emendo의 산타클로스 공식 사우나 향으로, 500 ml에 100퍼센트 순수 에센셜 오일이 들어 있고 합성 향료는 없습니다. 물 약 3 l가 든 양동이에 약 ½ dl를 섞어 보통 사우나 물처럼 쓰세요. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다.",
-      "fr": "Le parfum de sauna officiel du Père Noël d’Emendo, 500 ml contenant 100 % d’huiles essentielles authentiques et aucune fragrance de synthèse.",
-      "it": "Il profumo da sauna ufficiale di Babbo Natale di Emendo, 500 ml con oli essenziali autentici al 100 % e senza fragranze sintetiche. Area di consegna indicata.",
-      "nl": "De officiële saunageur van de Kerstman van Emendo, 500 ml met 100 procent echte etherische oliën en zonder synthetische geurstoffen. Bezorggebied is vermeld.",
-      "sv": "Jultomtens officiella bastudoft från Emendo, 500 ml med 100 procent äkta eteriska oljor och utan syntetiska doftämnen. Leveransområdet står på den här sidan."
     }
   },
   {
@@ -9064,39 +8899,6 @@
       "it": "550 lumen, un fascio che arriva a 137 metri e quattro colori di luce. Il prezzo è rilevato dal negozio partner, dove viene effettuato anche l'acquisto.",
       "nl": "550 lumen en een lichtbundel die tot 137 meter ver reikt, met vier lichtkleuren. De prijs is overgenomen van de partnerwinkel en de aankoop gebeurt daar.",
       "sv": "550 lumen och en ljuskägla som når 137 meter, med fyra ljusfärger. Laddningsbar och 102 gram, för promenaden från stugan till bastun en kväll under polarnatten."
-    }
-  },
-  {
-    "path": "/product/thaw-rc-handwarmer-10k",
-    "fallbackTitle": "Thaw rechargeable hand warmer and light, 10,000 mAh",
-    "fallbackDescription": "Heats on both sides to 45, 50 or 60 °C, so you can hold it between your palms. The price is read from the partner shop and the purchase is made there.",
-    "fallbackTitleByLang": {
-      "en": "Thaw rechargeable hand warmer and light, 10,000 mAh",
-      "fi": "Thaw ladattava käsienlämmitin ja valo, 10 000 mAh",
-      "de": "Thaw wiederaufladbarer Handwärmer mit Licht, 10.000 mAh",
-      "ja": "Thaw 充電式ハンドウォーマー＆ライト 10000 mAh｜フィンランドの冬の服装と装備",
-      "es": "Calentador de manos recargable y linterna Thaw, 10 000 mAh",
-      "pt-BR": "Aquecedor de mãos recarregável e lanterna Thaw, 10 000 mAh",
-      "zh-CN": "Thaw 充电暖手宝兼照明灯 10000 mAh｜芬兰冬天穿搭与装备",
-      "ko": "Thaw 충전식 손난로 겸 조명, 10,000 mAh: 핀란드 라플란드 옷차림과 준비물",
-      "fr": "Chauffe-mains rechargeable Thaw avec lampe, 10 000 mAh",
-      "it": "Scaldamani ricaricabile Thaw con luce, 10.000 mAh",
-      "nl": "Thaw oplaadbare handwarmer en lamp, 10.000 mAh",
-      "sv": "Thaw laddningsbar handvärmare och lampa, 10 000 mAh"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "Heats on both sides to 45, 50 or 60 °C, so you can hold it between your palms. The price is read from the partner shop and the purchase is made there.",
-      "fi": "Lämpenee molemmilta puolilta 45, 50 tai 60 asteeseen, joten sitä voi pitää kämmenten välissä. Hinta on luettu kumppanin kaupasta, ja osto tapahtuu siellä.",
-      "de": "Heizt auf beiden Seiten auf 45, 50 oder 60 °C, sodass Sie ihn zwischen den Handflächen halten können. Der Preis kommt aus dem Partnershop, dort kaufen Sie ein.",
-      "ja": "両面が 45、50、60 °C のいずれかに温まるので、両手のひらで挟んで持てます。本体は懐中電灯にもなり、10000 mAh のバッテリーはスマートフォン用のモバイルバッテリーとしても使えます。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
-      "es": "Calienta por ambas caras a 45, 50 o 60 °C, así que puede sostenerlo entre las palmas. El precio procede de la tienda asociada, donde también se compra.",
-      "pt-BR": "Aquece dos dois lados a 45, 50 ou 60 °C, então dá para segurá-lo entre as palmas das mãos. O preço é consultado na loja parceira, onde também é feita a compra.",
-      "zh-CN": "两面都会发热，可选 45、50 或 60 °C，所以可以夹在两只手掌之间。它还能当手电筒用，10000 mAh 的电池也能当充电宝给手机充电。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "양면이 45, 50 또는 60 °C까지 데워져서 두 손바닥 사이에 쥐고 있을 수 있습니다. 본체는 손전등으로도 쓸 수 있고, 10,000 mAh 배터리로 휴대폰을 충전할 수도 있습니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역은 이 페이지에 있습니다.",
-      "fr": "Il chauffe sur ses deux faces à 45, 50 ou 60 °C : vous pouvez donc le tenir entre vos paumes. Le prix est celui de la boutique partenaire, où vous achetez.",
-      "it": "Si scalda su entrambi i lati a 45, 50 o 60 °C, quindi si può tenere tra i palmi. Acquisto nel negozio partner. L'area di consegna è indicata in questa pagina.",
-      "nl": "Wordt aan beide kanten warm tot 45, 50 of 60 °C, zodat u hem tussen uw handpalmen kunt houden. De prijs komt van de partnerwinkel, waar u het ook koopt.",
-      "sv": "Värmer på båda sidorna till 45, 50 eller 60 °C, så att du kan hålla den mellan handflatorna. Priset är hämtat från partnerbutiken och köpet görs i samma butik."
     }
   },
   {
