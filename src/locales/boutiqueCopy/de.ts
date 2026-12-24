@@ -14,11 +14,11 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Keramik', 'Wohnen'],
   },
   'duodji-shop': {
-    description: 'Finnlands größte Auswahl an authentischem Sámi-Handwerk im Kulturzentrum Sajos.',
+    description: 'Authentisches samisches Handwerk im Kulturzentrum Sajos in Inari.',
     tags: ['Sámi-Handwerk', 'Duodji'],
   },
   'samekki': {
-    description: 'Handgefertigter Sámi-Silberschmuck: Ringe, Broschen und traditionelle Duodji-Stücke.',
+    description: 'Handgefertigter samischer Silberschmuck wie Ringe und Broschen sowie traditionelle Duodji-Stücke.',
     tags: ['Silber', 'Sámi-Handwerk'],
   },
   'piece-of-lapland': {
@@ -30,7 +30,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Rentiergeweih', 'Handwerk'],
   },
   'christmas-house-shop': {
-    description: 'Das größte Souvenirgeschäft im Weihnachtsmanndorf: Lappland-Produkte, Schmuck, Spezialitäten und Zertifikate.',
+    description: 'Ein Souvenirgeschäft im Weihnachtsmanndorf mit Produkten aus Lappland, Schmuck, Spezialitäten und Zertifikaten.',
     tags: ['Souvenirs', 'Spezialitäten'],
   },
   'korundi-shop': {
@@ -38,7 +38,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Kunst', 'Design'],
   },
   'siida-shop': {
-    description: 'Der Museumsshop des Sámi-Museums: Duodji-Handwerk, Schmuck und Geschenke mit Lappland-Bezug.',
+    description: 'Der Shop des Sámi-Museums verkauft Duodji-Handwerk, Schmuck und Geschenke mit Bezug zur Natur Lapplands. Der Onlineshop liefert innerhalb Finnlands.',
     tags: ['Duodji', 'Geschenke'],
   },
   'tankavaaran-kultakyla': {
@@ -46,11 +46,11 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Gold', 'Mineralien'],
   },
   'mailan-putiikki': {
-    description: 'Fachgeschäft für Geschenke und Mitbringsel an der Kreuzung von Äkäslompolo, das größte seiner Art in Ylläs. 1970 gegründet.',
+    description: 'Fachgeschäft für Geschenke und Mitbringsel an der Kreuzung von Äkäslompolo, gegründet 1970.',
     tags: ['Geschenke', 'Souvenirs'],
   },
   'kuukkeli-shop': {
-    description: 'Souvenirs, lappländische Delikatessen und Textilien im Einkaufszentrum von Saariselkä. Eigene Beerenprodukte: Marmeladen, Gelees, Saucen und Säfte.',
+    description: 'Souvenirs, lappländische Delikatessen und Textilien im Einkaufszentrum von Saariselkä. Marmeladen, Gelees, Saucen und Säfte aus Beeren stellt der Laden selbst her, und er verkauft auch online.',
     tags: ['Delikatessen', 'Souvenirs'],
   },
   'mariellen-vaatehuone': {
@@ -58,7 +58,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Kleidung', 'Schmuck'],
   },
   'lahjapuoti-tiinuska': {
-    description: 'Geschenkeladen aus Rovaniemi, gegründet 1987, mit Läden in der Rovakatu und im Einkaufszentrum Sampokeskus. Aarikka- und Moomin-Artikel, Schmuck, Textilien und Leckereien, auch im Onlineshop.',
+    description: 'Geschenkeladen aus Rovaniemi, gegründet 1987, mit Läden in der Rovakatu und im Einkaufszentrum Sampokeskus. Aarikka- und Mumin-Artikel, Schmuck, Textilien und Leckereien, auch im Onlineshop.',
     tags: ['Design', 'Geschenke'],
   },
   'lappi-shop-levi': {

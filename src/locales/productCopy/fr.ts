@@ -516,7 +516,7 @@ export const PRODUCT_COPY_FR: ProductCopyMap = {
     specLabels: [undefined, 'Illustration'],
   },
   'arabia-moomin-figurine-moomintroll': {
-    name: 'Mini-figurine Arabia Moomin, Moomin',
+    name: 'Mini-figurine Arabia Moomin, Moomintroll',
     description:
       'Une figurine en céramique faite main, dessinée par Tuulikki Pietilä dans les années 1990 et vendue dans sa propre boîte. Assez petite pour rentrer à la maison dans une poche de manteau.',
     specs: ['Tuulikki Pietilä, années 1990', 'Céramique faite main, vendue dans sa propre boîte'],
@@ -1025,7 +1025,7 @@ export const PRODUCT_COPY_FR: ProductCopyMap = {
   'nb-little-my-beanie': {
     name: 'Bonnet en grosse maille Petite Mu',
     description:
-      'Bonnet épais en maille avec la Petite Mu sur le revers, dans un mélange de laine qui garde sa forme après une semaine à être enfilé et retiré. Une taille adulte, et le seul personnage des Moumines qui approuverait le temps qu\'il fait en Laponie.',
+      'Bonnet épais en maille avec la Petite Mu sur le revers, dans un mélange de laine qui garde sa forme après une semaine à être enfilé et retiré. Une taille adulte, et le seul personnage des Moomins qui approuverait le temps qu\'il fait en Laponie.',
     specs: [
       'Acrylique, nylon et laine',
       'Adulte, taille unique',
@@ -1034,7 +1034,7 @@ export const PRODUCT_COPY_FR: ProductCopyMap = {
     specLabels: [undefined, undefined, 'Licence'],
   },
   'nb-moomintroll-mittens': {
-    name: 'Moufles Moumine',
+    name: 'Moufles Moomintroll',
     description:
       'Moufles tricotées doublées de polaire douce, 24 centimètres de haut pour que la manchette dépasse la manche du manteau. Taille adulte, et assez abordables pour survivre à en perdre une sur un traîneau à chiens.',
     specs: [
@@ -1045,9 +1045,9 @@ export const PRODUCT_COPY_FR: ProductCopyMap = {
     specLabels: [undefined, undefined, 'Licence'],
   },
   'nb-moomintroll-love-socks': {
-    name: 'Chaussettes rétro Moumine Love',
+    name: 'Chaussettes rétro Moomintroll Love',
     description:
-      'Chaussettes côtelées bleu clair avec Moumine brodé dans un cœur rose sur le tibia, brodé et non imprimé, ce qui lui permet de résister au lavage. Une taille couvre du EU 36 au 42.',
+      'Chaussettes côtelées bleu clair avec Moomintroll brodé dans un cœur rose sur le tibia, brodé et non imprimé, ce qui lui permet de résister au lavage. Une taille couvre du EU 36 au 42.',
     specs: [
       '67 % coton, 25 % polyester, 4 % élastodiène, 3 % nylon, 1 % élasthanne',
       'Taille unique, EU 36-42',
@@ -1058,7 +1058,7 @@ export const PRODUCT_COPY_FR: ProductCopyMap = {
   'nb-moomin-classics-tee': {
     name: 'T-shirt épais Moomin Classics',
     description:
-      'Un t-shirt en coton de 260 grammes coloris lavande, coupe carrée, avec un petit Moumine brodé sur la poitrine plutôt qu\'un grand imprimé. Assez épais pour tomber droit au lieu de mouler.',
+      'Un t-shirt en coton de 260 grammes coloris lavande, coupe carrée, avec un petit Moomintroll brodé sur la poitrine plutôt qu\'un grand imprimé. Assez épais pour tomber droit au lieu de mouler.',
     specs: [
       '100 % coton, 260 g/m2',
       'Unisexe, coupe carrée, du XS au XXL',
@@ -1069,7 +1069,7 @@ export const PRODUCT_COPY_FR: ProductCopyMap = {
   'nb-pippi-tee': {
     name: 'T-shirt Fifi Brindacier',
     description:
-      'Fifi imprimée en Finlande sur un t-shirt en coton de 240 grammes, coupe droite unisexe avec un ourlet plus long que la moyenne. Astrid Lindgren voyage plus loin que les Moumines dans certains foyers.',
+      'Fifi imprimée en Finlande sur un t-shirt en coton de 240 grammes, coupe droite unisexe avec un ourlet plus long que la moyenne. Astrid Lindgren voyage plus loin que les Moomins dans certains foyers.',
     specs: [
       '100 % coton, 240 g/m2',
       'Unisexe, coupe droite, du M au XXL',
@@ -1077,7 +1077,7 @@ export const PRODUCT_COPY_FR: ProductCopyMap = {
     ],
   },
   'nb-moomintroll-hoodie': {
-    name: 'Sweat à capuche Moumine',
+    name: 'Sweat à capuche Moomintroll',
     description:
       'Un sweat à capuche de 300 grammes en coton et polyester, imprimé en Finlande, coupe droite unisexe. Exactement la couche dans laquelle on vit le soir au chalet, une fois le sauna refroidi.',
     specs: [
@@ -1110,7 +1110,7 @@ export const PRODUCT_COPY_FR: ProductCopyMap = {
   'sk-moomin-duvet-set': {
     name: 'Parure de lit Moomin 150 x 210 cm, Sydänkäpyset',
     description:
-      'Parure de lit en coton certifiée GOTS, avec Moumine et Mademoiselle Snorque. Le nom finnois du motif, Sydänkäpyset, décrit exactement la relation que le motif représente.',
+      'Parure de lit en coton certifiée GOTS, avec Moomintroll et Snorkmaiden. Le nom finnois du motif, Sydänkäpyset, décrit exactement la relation que le motif représente.',
     specs: [
       'Housse de couette 150 x 210 cm',
       'GOTS, le Global Organic Textile Standard',
@@ -1139,7 +1139,7 @@ export const PRODUCT_COPY_FR: ProductCopyMap = {
     specLabels: [undefined, 'Utilisation'],
   },
   'sk-muurla-moomin-bottle': {
-    name: 'Bouteille en verre Moumine Muurla 1 l, Pommes',
+    name: 'Bouteille en verre Moomin Muurla 1 l, Pommes',
     description:
       'Une bouteille en verre sodocalcique à bouchon mécanique, pour l’eau ou le jus sur la table plutôt qu’une brique. Passe au lave-vaisselle, un litre, et le motif Pommes est celui de l’été.',
     specs: [
@@ -1205,9 +1205,9 @@ export const PRODUCT_COPY_FR: ProductCopyMap = {
     specLabels: [undefined, undefined, 'Licence'],
   },
   'nb-moomintroll-love-cushion': {
-    name: 'Coussin Moumine Love',
+    name: 'Coussin Moomintroll Love',
     description:
-      'Un coussin découpé à la forme de Moumine plutôt qu’un carré imprimé, proposé en plusieurs tailles de 45 à 75 centimètres de haut. Le genre d’objet qui atterrit sur le canapé du chalet et n’en repart plus.',
+      'Un coussin découpé à la forme de Moomintroll plutôt qu’un carré imprimé, proposé en plusieurs tailles de 45 à 75 centimètres de haut. Le genre d’objet qui atterrit sur le canapé du chalet et n’en repart plus.',
     specs: [
       'Polyester',
       'Plusieurs tailles, hauteur 45–75 cm',
@@ -1228,9 +1228,9 @@ export const PRODUCT_COPY_FR: ProductCopyMap = {
     specLabels: [undefined, undefined, undefined, 'Cadre'],
   },
   'nb-moomin-novels-poster': {
-    name: 'Affiche des romans Moumine',
+    name: 'Affiche des romans Moomin',
     description:
-      'Les couvertures des romans Moumine de Tove Jansson sur une seule feuille, même impression helsinkienne et mêmes deux formats que les affiches de personnages. Pour la lectrice de la famille plutôt que pour le collectionneur de mugs.',
+      'Les couvertures des romans Moomin de Tove Jansson sur une seule feuille, même impression helsinkienne et mêmes deux formats que les affiches de personnages. Pour la lectrice de la famille plutôt que pour le collectionneur de mugs.',
     specs: [
       'Papier couché satiné, 200 g',
       '30 × 40 cm ou 50 × 70 cm',
@@ -1964,7 +1964,7 @@ export const PRODUCT_COPY_FR: ProductCopyMap = {
   'arabia-moomin-love-baubles': {
     name: 'Boules de Noël Moomin Arabia Amour, or, 5 cm, 2 pièces',
     description:
-      'Deux boules de Noël Moomin de 5 cm en vitro-porcelaine d’Arabia, décorées du motif Amour de Tove Jansson avec Moumine et Mademoiselle Snorque. Le motif en est venu à symboliser l’amour et les relations proches. Suspendez-les au sapin ou à une branche décorative, ou utilisez-les pour décorer une table de fête.',
+      'Deux boules de Noël Moomin de 5 cm en vitro-porcelaine d’Arabia, décorées du motif Amour de Tove Jansson avec Moomintroll et Snorkmaiden. Le motif en est venu à symboliser l’amour et les relations proches. Suspendez-les au sapin ou à une branche décorative, ou utilisez-les pour décorer une table de fête.',
     specs: [
       '2 boules',
       'Largeur 5 cm, hauteur 5 cm',
@@ -2053,7 +2053,7 @@ export const PRODUCT_COPY_FR: ProductCopyMap = {
   'sk-muurla-moomin-snowfall-mug': {
     name: 'Mug émaillé Moomin Muurla Lumisade 2,5 dl',
     description:
-      'Un mug émaillé Moomin de 2,5 dl de Muurla au motif Lumisade (chute de neige), la première neige et les jeux de neige dans la vallée des Moumines. Muurla construit ses articles émaillés autour d’un cœur en acier au carbone recouvert d’un double émaillage, si bien que le mug convient à la randonnée, au chalet ou au bateau aussi bien qu’à la table. Il convient aux boissons chaudes et froides et passe au lave-vaisselle, mais pas au micro-ondes.',
+      'Un mug émaillé Moomin de 2,5 dl de Muurla au motif Lumisade (chute de neige), la première neige et les jeux de neige dans la vallée des Moomins. Muurla construit ses articles émaillés autour d’un cœur en acier au carbone recouvert d’un double émaillage, si bien que le mug convient à la randonnée, au chalet ou au bateau aussi bien qu’à la table. Il convient aux boissons chaudes et froides et passe au lave-vaisselle, mais pas au micro-ondes.',
     specs: [
       '2,5 dl',
       'Acier au carbone avec double émaillage',
@@ -2384,9 +2384,9 @@ export const PRODUCT_COPY_FR: ProductCopyMap = {
     specLabels: [undefined, undefined, undefined, 'Licence'],
   },
   'nb-moomintroll-fleece-mittens': {
-    name: 'Moufles en polaire Moumine',
+    name: 'Moufles en polaire Moomintroll',
     description:
-      'Des moufles Moumine en polaire de polyester 100 % recyclé, avec une doublure en acrylique. Elles sont extensibles, donc une taille unique convient à la plupart des mains, et il s’agit d’un produit Moomin officiel.',
+      'Des moufles Moomintroll en polaire de polyester 100 % recyclé, avec une doublure en acrylique. Elles sont extensibles, donc une taille unique convient à la plupart des mains, et il s’agit d’un produit Moomin officiel.',
     specs: [
       '100 % polyester recyclé',
       '100 % acrylique',
@@ -2396,9 +2396,9 @@ export const PRODUCT_COPY_FR: ProductCopyMap = {
     specLabels: [undefined, 'Doublure', undefined, 'Licence'],
   },
   'nb-moomintroll-chunky-beanie': {
-    name: 'Bonnet pelucheux en grosse maille Moumine, rose',
+    name: 'Bonnet pelucheux en grosse maille Moomintroll, rose',
     description:
-      'Un bonnet Moumine pelucheux en grosse maille, rose, en taille unique adulte qui convient à tous. La matière mélange polyester, nylon, acrylique, laine et élasthanne, et il s’agit d’un produit Moomin officiel.',
+      'Un bonnet Moomintroll pelucheux en grosse maille, rose, en taille unique adulte qui convient à tous. La matière mélange polyester, nylon, acrylique, laine et élasthanne, et il s’agit d’un produit Moomin officiel.',
     specs: [
       'Polyester, nylon, acrylique, laine et élasthanne',
       'Adulte, taille unique',
@@ -2422,7 +2422,7 @@ export const PRODUCT_COPY_FR: ProductCopyMap = {
   'sk-nordqvist-moomin-tea-calendar': {
     name: 'Calendrier de thé Moomin Nordqvist, 24 sachets, lilas',
     description:
-      'Un calendrier de l’Avent de thé Moomin lilas de Nordqvist, avec 24 sachets pyramide en 12 saveurs, deux de chaque. Les thés noirs et verts côtoient un rooibos sans caféine, et chaque saveur porte son propre nom, d’Olet Ihana (Tu es adorable) à Muumimamman Voimajuoma (la boisson énergisante de Maman Moumine). Le couvercle s’ouvre de façon à garder le calendrier debout, et il est certifié Rainforest Alliance.',
+      'Un calendrier de l’Avent de thé Moomin lilas de Nordqvist, avec 24 sachets pyramide en 12 saveurs, deux de chaque. Les thés noirs et verts côtoient un rooibos sans caféine, et chaque saveur porte son propre nom, d’Olet Ihana (Tu es adorable) à Muumimamman Voimajuoma (la boisson énergisante de Maman Moomin). Le couvercle s’ouvre de façon à garder le calendrier debout, et il est certifié Rainforest Alliance.',
     specs: [
       '24 sachets pyramide, 12 saveurs, 2 de chaque',
       '41,5 g',

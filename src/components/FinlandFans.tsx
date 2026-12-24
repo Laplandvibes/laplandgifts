@@ -1,7 +1,8 @@
 import { useLang } from '../i18n/useLang'
 import { PRODUCTS } from '../data/products'
 import { subgroupLabel, subgroupOf } from '../data/subgroups'
-import { byShippingBreadth } from '../data/sortProducts'
+import { byShippingBreadth, kavijalle } from '../data/sortProducts'
+import { useShippingCountry } from '../context/ShippingCountry'
 import { FINLAND_FAN_COPY } from '../locales/finlandFanCopy'
 import { OsionOtsikko, Tuotelista, taustat } from './evOsat'
 import ProductGridSection from './shop/ProductGridSection'
@@ -19,7 +20,8 @@ export const FINLAND_FAN_SLUGS = PRODUCTS.filter((p) => subgroupOf(p.slug) === '
  */
 export default function FinlandFans() {
   const lang = useLang()
-  const items = byShippingBreadth(PRODUCTS.filter((p) => FINLAND_FAN_SLUGS.includes(p.slug)))
+  const { country } = useShippingCountry()
+  const items = byShippingBreadth(kavijalle(PRODUCTS.filter((p) => FINLAND_FAN_SLUGS.includes(p.slug)), lang, country))
   if (!items.length) return null
   return (
     <section className="ev-osio" style={taustat('jaa', 'lumi')} aria-labelledby="finland-fans-h2">

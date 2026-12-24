@@ -67,7 +67,7 @@
     "fallbackDescriptionByLang": {
       "en": "Moomin mugs, Iittala glass, Marimekko and Aarikka wooden jewellery. The Finnish design that actually travels home.",
       "fi": "Muumimukeja, Iittalan lasia, Marimekkoa ja Aarikan puukoruja. Sitä suomalaista designia, joka oikeasti lähtee matkaan.",
-      "de": "Moomin-Becher, Glas von Iittala, Marimekko und Holzschmuck von Aarikka. Das finnische Design, das wirklich mit nach Hause reist.",
+      "de": "Mumin-Becher, Glas von Iittala, Marimekko und Holzschmuck von Aarikka. Das finnische Design, das wirklich mit nach Hause reist.",
       "ja": "ムーミンのマグ、イッタラのガラス、マリメッコ、アアリッカの木のアクセサリー。本当に持ち帰りたくなるフィンランドデザインです。どの品も、それを販売するフィンランドまたは北欧のショップから発送されます。価格はすべて提携ショップから取得したもので、取得日を併記しています。配送エリアは各カードに記載しています。",
       "es": "Tazas Moomin, vidrio de Iittala, Marimekko y joyas de madera de Aarikka. El diseño finlandés que de verdad tiene un lugar en su casa.",
       "pt-BR": "Canecas Moomin, vidro da Iittala, Marimekko e joias de madeira da Aarikka. O design finlandês que realmente vai para casa com você.",
@@ -76,7 +76,7 @@
       "fr": "Mugs Moomin, verre Iittala, Marimekko et bijoux en bois Aarikka. Le design finlandais qui rentre vraiment à la maison.",
       "it": "Tazze Moomin, vetro Iittala, Marimekko e gioielli in legno Aarikka. Il design finlandese che torna davvero a casa con Lei.",
       "nl": "Moomin-mokken, glas van Iittala, Marimekko en houten sieraden van Aarikka. Het Finse design dat echt mee naar huis gaat.",
-      "sv": "Moominmuggar, glas från Iittala, Marimekko och träsmycken från Aarikka. Den finska design som faktiskt följer med hem."
+      "sv": "Muminmuggar, glas från Iittala, Marimekko och träsmycken från Aarikka. Den finska design som faktiskt följer med hem."
     },
     "fallbackH1ByLang": {
       "fi": "Suomalainen design",
@@ -262,7 +262,7 @@
     "fallbackDescriptionByLang": {
       "en": "Finnish sweets and food gifts. Salmiakki, Fazer chocolate, Nordqvist and Moomin teas, coffee, reindeer jerky and cloudberry jam.",
       "fi": "Suomalaisia herkkuja. Salmiakkia, Fazerin suklaata, Nordqvistin ja Muumien teetä, kahvia, poron kuivalihaa ja lakkahilloa.",
-      "de": "Finnische Süßigkeiten und Essgeschenke. Salmiak, Fazer-Schokolade, Tee von Nordqvist und Moomin, Kaffee, Rentier-Trockenfleisch und Moltebeerenkonfitüre.",
+      "de": "Finnische Süßigkeiten und Essgeschenke. Salmiak, Fazer-Schokolade, Tee von Nordqvist und Mumin, Kaffee, Rentier-Trockenfleisch und Moltebeerenkonfitüre.",
       "ja": "フィンランドのお菓子と食の贈り物。サルミアッキ、ファッツェルのチョコレート、ノルドクヴィストとムーミンの紅茶、コーヒー、トナカイの干し肉、クラウドベリーのジャム。輸入規則は国ごとに異なるため、各カードの配送に関する記載をご確認ください。価格はすべて提携ショップから取得したもので、取得日を併記しています。",
       "es": "Dulces y regalos gourmet finlandeses. Salmiakki, chocolate de Fazer, tés de Nordqvist y Moomin, café, cecina de reno y mermelada de mora ártica.",
       "pt-BR": "Doces e presentes gastronômicos finlandeses. Salmiakki, chocolate da Fazer, chás da Nordqvist e Moomin, café, carne seca de rena e geleia de amora-ártica.",
@@ -271,7 +271,7 @@
       "fr": "Douceurs et cadeaux gourmands finlandais. Salmiakki, chocolat Fazer, thés Nordqvist et Moomin, café, viande de renne séchée et confiture de plaquebière.",
       "it": "Dolci e regali gastronomici finlandesi. Salmiakki, cioccolato Fazer, tè Nordqvist e Moomin, caffè, carne di renna essiccata e confettura di mora artica.",
       "nl": "Fins lekkers en eetbare cadeaus. Salmiak, chocolade van Fazer, thee van Nordqvist en Moomin, koffie, gedroogd rendiervlees en kruipbramenjam.",
-      "sv": "Finska sötsaker och matgåvor. Salmiak, choklad från Fazer, te från Nordqvist och Moomin, kaffe, torkat renkött och hjortronsylt."
+      "sv": "Finska sötsaker och matgåvor. Salmiak, choklad från Fazer, te från Nordqvist och Mumin, kaffe, torkat renkött och hjortronsylt."
     },
     "fallbackH1ByLang": {
       "fi": "Suomalaiset herkut",
@@ -351,6 +351,24 @@
       "ja": "北極圏のベリーパウダー",
       "ko": "북극 베리 파우더",
       "zh-CN": "北极浆果粉"
+    },
+    "ogImage": "/og/superfoods.jpg",
+    "ogCard": {
+      "hero": "/images/cat-superfoods.webp",
+      "line": "Arctic berry powders and superfoods",
+      "lineFi": "Marjajauheet ja superfoodit",
+      "lines": {
+        "sv": "Arktiska bärpulver",
+        "de": "Arktische Beerenpulver",
+        "es": "Polvos de bayas árticas",
+        "fr": "Poudres de baies arctiques",
+        "it": "Polveri di bacche artiche",
+        "nl": "Arctische bessenpoeders",
+        "pt-BR": "Pós de frutas árticas",
+        "ja": "北極圏のベリーパウダー",
+        "ko": "북극 베리 파우더",
+        "zh-CN": "北极浆果粉"
+      }
     }
   },
   {
@@ -398,6 +416,24 @@
       "ja": "ラップランドのTシャツとグッズ",
       "ko": "라플란드 티셔츠와 굿즈",
       "zh-CN": "拉普兰T恤与周边"
+    },
+    "ogImage": "/og/merch.jpg",
+    "ogCard": {
+      "hero": "/images/cat-pod-merch.webp",
+      "line": "Lapland T-⁠shirts and merch",
+      "lineFi": "Lapland-paidat ja merch",
+      "lines": {
+        "sv": "Lapplandströjor och merch",
+        "de": "Lappland-Shirts und Merch",
+        "es": "Camisetas y souvenirs de Laponia",
+        "fr": "T-shirts et souvenirs de Laponie",
+        "it": "T-shirt e souvenir della Lapponia",
+        "nl": "Lapland-shirts en merch",
+        "pt-BR": "Camisetas e souvenirs da Lapônia",
+        "ja": "ラップランドのTシャツとグッズ",
+        "ko": "라플란드 티셔츠와 굿즈",
+        "zh-CN": "拉普兰T恤与周边"
+      }
     }
   },
   {
@@ -445,6 +481,24 @@
       "ja": "ラップランドの体験ギフト",
       "ko": "라플란드 체험 선물",
       "zh-CN": "拉普兰体验礼物"
+    },
+    "ogImage": "/og/experiences.jpg",
+    "ogCard": {
+      "hero": "/images/cat-gift-experiences.webp",
+      "line": "Lapland experience gifts",
+      "lineFi": "Lapin elämyslahjat",
+      "lines": {
+        "sv": "Upplevelsepresenter från Lappland",
+        "de": "Erlebnisgeschenke aus Lappland",
+        "es": "Experiencias de Laponia para regalar",
+        "fr": "Expériences à offrir en Laponie",
+        "it": "Esperienze in Lapponia da regalare",
+        "nl": "Beleveniscadeaus uit Lapland",
+        "pt-BR": "Experiências da Lapônia para presentear",
+        "ja": "ラップランドの体験ギフト",
+        "ko": "라플란드 체험 선물",
+        "zh-CN": "拉普兰体验礼物"
+      }
     }
   },
   {
@@ -533,16 +587,16 @@
     "fallbackDescriptionByLang": {
       "en": "Mugs, mittens, bedlinen and posters. Moomin things sit in four different categories here, so this page gathers them into one. Prices are read from the shops.",
       "fi": "Mukeja, lapasia, lakanoita ja julisteita. Muumitavara on täällä neljässä eri kategoriassa, joten tämä sivu kerää sen yhteen. Hinnat tulevat kumppanikaupoista.",
-      "de": "Becher, Fäustlinge, Bettwäsche und Poster. Moomin-Sachen stehen hier in vier Kategorien, diese Seite führt sie zusammen. Jeder Preis stammt aus dem Partnershop.",
+      "de": "Becher, Fäustlinge, Bettwäsche und Poster. Mumin-Sachen stehen hier in vier Kategorien, diese Seite führt sie zusammen. Jeder Preis stammt aus dem Partnershop.",
       "ja": "マグ、ミトン、寝具、ポスター。ムーミンのものはこのサイトでは四つのカテゴリーに散らばっているので、このページで一つにまとめています。価格はすべて提携ショップから取得したもので、取得日を併記しています。配送エリアは各カードに記載しています。",
       "es": "Tazas, manoplas, ropa de cama y pósteres. Lo de Moomin está aquí en cuatro categorías; esta página lo reúne. Cada precio se consulta en la tienda asociada.",
       "pt-BR": "Canecas, luvas, roupa de cama e pôsteres. As coisas Moomin estão aqui em quatro categorias; esta página reúne tudo. A área de entrega é indicada em cada cartão.",
       "zh-CN": "马克杯、连指手套、床品和海报。姆明的东西分散在四个分类里，这一页把它们收在一起。每件商品的价格均取自合作商店，并注明读取日期。每张卡片上都标注了配送区域。",
       "ko": "머그, 벙어리장갑, 침구, 포스터. 무민 물건은 이곳에서 네 개 분류에 흩어져 있어, 이 페이지에 한데 모았습니다. 모든 가격은 표시된 날짜에 제휴 상점에서 확인한 것입니다. 배송 지역은 모든 상품 카드에 표시됩니다.",
-      "fr": "Mugs, moufles, linge de lit et affiches. Les objets Moumine sont ici répartis dans quatre catégories ; cette page les rassemble. Zones de livraison indiquées.",
+      "fr": "Mugs, moufles, linge de lit et affiches. Les objets Moomin sont ici répartis dans quatre catégories ; cette page les rassemble. Zones de livraison indiquées.",
       "it": "Tazze, muffole, biancheria e poster. Le cose Moomin qui stanno in quattro categorie; questa pagina le mette insieme. Ogni prezzo è rilevato dal negozio partner.",
       "nl": "Mokken, wanten, beddengoed en posters. Moomin-spullen staan hier in vier categorieën; deze pagina brengt ze samen. De prijzen komen van de partnerwinkels.",
-      "sv": "Muggar, vantar, sängkläder och affischer. Moominsakerna finns här i fyra kategorier, den här sidan samlar dem. Varje pris är hämtat från partnerbutiken."
+      "sv": "Muggar, vantar, sängkläder och affischer. Muminsakerna finns här i fyra kategorier, den här sidan samlar dem. Varje pris är hämtat från partnerbutiken."
     },
     "fallbackH1ByLang": {
       "fi": "Muumituotteet ja -lahjat",
@@ -557,6 +611,24 @@
       "ja": "ムーミンのプレゼント",
       "ko": "무민 선물",
       "zh-CN": "姆明礼物，马克杯、手套与海报"
+    },
+    "ogImage": "/og/theme-moomin.jpg",
+    "ogCard": {
+      "hero": "/images/og-muumit.webp",
+      "line": "Moomin gifts",
+      "lineFi": "Muumituotteet ja -lahjat",
+      "lines": {
+        "sv": "Muminmuggar",
+        "de": "Mumin-Geschenke",
+        "es": "Regalos Moomin",
+        "fr": "Cadeaux Moomin",
+        "it": "Regali Moomin",
+        "nl": "Moomin-cadeaus",
+        "pt-BR": "Presentes Moomin",
+        "ja": "ムーミンのプレゼント",
+        "ko": "무민 선물",
+        "zh-CN": "姆明礼物，马克杯、手套与海报"
+      }
     }
   },
   {
@@ -604,6 +676,24 @@
       "ja": "北極圏の自然のギフトアイデア",
       "ko": "북극의 자연",
       "zh-CN": "北极自然礼物灵感"
+    },
+    "ogImage": "/og/theme-arctic.jpg",
+    "ogCard": {
+      "hero": "/images/exp-korouoma.webp",
+      "line": "Arctic nature",
+      "lineFi": "Lapin luonto",
+      "lines": {
+        "sv": "Arktisk natur",
+        "de": "Arktische Natur",
+        "es": "Naturaleza ártica",
+        "fr": "Nature arctique",
+        "it": "Natura artica",
+        "nl": "Arctische natuur",
+        "pt-BR": "Natureza ártica",
+        "ja": "北極圏の自然のギフトアイデア",
+        "ko": "북극의 자연",
+        "zh-CN": "北极自然礼物灵感"
+      }
     }
   },
   {
@@ -651,6 +741,24 @@
       "ja": "サウナグッズとギフト",
       "ko": "사우나 용품과 선물",
       "zh-CN": "桑拿用品与礼物"
+    },
+    "ogImage": "/og/theme-sauna.jpg",
+    "ogCard": {
+      "hero": "/images/exp-sauna-smoke.webp",
+      "line": "Sauna gifts and accessories",
+      "lineFi": "Saunatarvikkeet ja -lahjat",
+      "lines": {
+        "sv": "Bastutillbehör och presenttips",
+        "de": "Sauna-Geschenke und Sauna-Zubehör",
+        "es": "Regalos y accesorios para sauna",
+        "fr": "Cadeaux et accessoires de sauna",
+        "it": "Accessori sauna e idee regalo",
+        "nl": "Sauna-accessoires en cadeau-ideeën",
+        "pt-BR": "Presentes e acessórios para sauna",
+        "ja": "サウナグッズとギフト",
+        "ko": "사우나 용품과 선물",
+        "zh-CN": "桑拿用品与礼物"
+      }
     }
   },
   {
@@ -698,6 +806,24 @@
       "ja": "フィンランドのクリスマスギフトとお菓子",
       "ko": "핀란드 크리스마스 선물과 간식",
       "zh-CN": "芬兰圣诞礼物"
+    },
+    "ogImage": "/og/theme-christmas.jpg",
+    "ogCard": {
+      "hero": "/images/og-joulu.webp",
+      "line": "Finnish Christmas gifts and treats",
+      "lineFi": "Joululahjat ja joulukalenterit",
+      "lines": {
+        "sv": "Finska julklappar",
+        "de": "Finnische Weihnachten",
+        "es": "Navidad en Finlandia",
+        "fr": "Noël en Finlande",
+        "it": "Natale finlandese",
+        "nl": "Kerst in Finland",
+        "pt-BR": "Natal na Finlândia",
+        "ja": "フィンランドのクリスマスギフトとお菓子",
+        "ko": "핀란드 크리스마스 선물과 간식",
+        "zh-CN": "芬兰圣诞礼物"
+      }
     }
   },
   {
@@ -745,6 +871,24 @@
       "ja": "冬のギフト",
       "ko": "겨울 선물",
       "zh-CN": "冬季礼物，美利奴毛线帽、羊毛袜和蜡烛"
+    },
+    "ogImage": "/og/theme-winter-gifts.jpg",
+    "ogCard": {
+      "hero": "/images/exp-nature-park.webp",
+      "line": "Winter gifts",
+      "lineFi": "Talven lahjat",
+      "lines": {
+        "sv": "Vinterpresenter",
+        "de": "Wintergeschenke",
+        "es": "Regalos de invierno",
+        "fr": "Cadeaux d’hiver",
+        "it": "Regali invernali",
+        "nl": "Wintercadeaus",
+        "pt-BR": "Presentes de inverno",
+        "ja": "冬のギフト",
+        "ko": "겨울 선물",
+        "zh-CN": "冬季礼物，美利奴毛线帽、羊毛袜和蜡烛"
+      }
     }
   },
   {
@@ -792,6 +936,24 @@
       "ja": "取り扱いブランド",
       "ko": "취급 브랜드",
       "zh-CN": "我们的品牌"
+    },
+    "ogImage": "/og/brands.jpg",
+    "ogCard": {
+      "hero": "/images/og-brandit.webp",
+      "line": "Brands we carry",
+      "lineFi": "Brändit",
+      "lines": {
+        "sv": "Våra varumärken",
+        "de": "Unsere Marken",
+        "es": "Nuestras marcas",
+        "fr": "Nos marques",
+        "it": "I nostri marchi",
+        "nl": "Onze merken",
+        "pt-BR": "Nossas marcas",
+        "ja": "取り扱いブランド",
+        "ko": "취급 브랜드",
+        "zh-CN": "我们的品牌"
+      }
     }
   },
   {
@@ -839,6 +1001,24 @@
       "ja": "ラップランドの高級ギフト",
       "ko": "라플란드 고급 선물",
       "zh-CN": "拉普兰奢华礼物"
+    },
+    "ogImage": "/og/luxury.jpg",
+    "ogCard": {
+      "hero": "/images/exp-reindeer-farm.webp",
+      "line": "Luxury gifts from Lapland",
+      "lineFi": "Luksuslahjat Lapista",
+      "lines": {
+        "sv": "Lyxiga presenter från Lappland",
+        "de": "Luxusgeschenke aus Lappland",
+        "es": "Regalos de lujo de Laponia",
+        "fr": "Cadeaux de luxe de Laponie",
+        "it": "Regali di lusso dalla Lapponia",
+        "nl": "Luxe cadeaus uit Lapland",
+        "pt-BR": "Presentes de luxo da Lapônia",
+        "ja": "ラップランドの高級ギフト",
+        "ko": "라플란드 고급 선물",
+        "zh-CN": "拉普兰奢华礼物"
+      }
     }
   },
   {
@@ -886,7 +1066,8 @@
       "ja": "Foodin｜フィンランドのギフトと商品",
       "ko": "Foodin, 핀란드 선물과 제품",
       "zh-CN": "Foodin，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-foodin.jpg"
   },
   {
     "path": "/brand/kuivalihakundi",
@@ -933,7 +1114,8 @@
       "ja": "Kuivalihakundi",
       "ko": "Kuivalihakundi",
       "zh-CN": "Kuivalihakundi"
-    }
+    },
+    "ogImage": "/og/brand-kuivalihakundi.jpg"
   },
   {
     "path": "/brand/halti",
@@ -980,7 +1162,8 @@
       "ja": "Halti｜フィンランドのギフトと商品",
       "ko": "Halti, 핀란드 선물과 제품",
       "zh-CN": "Halti，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-halti.jpg"
   },
   {
     "path": "/brand/north-outdoor",
@@ -1027,7 +1210,8 @@
       "ja": "North Outdoor",
       "ko": "North Outdoor",
       "zh-CN": "North Outdoor"
-    }
+    },
+    "ogImage": "/og/brand-north-outdoor.jpg"
   },
   {
     "path": "/brand/marttiini",
@@ -1074,7 +1258,8 @@
       "ja": "Marttiini",
       "ko": "Marttiini",
       "zh-CN": "Marttiini"
-    }
+    },
+    "ogImage": "/og/brand-marttiini.jpg"
   },
   {
     "path": "/brand/kupilka",
@@ -1121,7 +1306,8 @@
       "ja": "Kupilka｜フィンランドのギフトと商品",
       "ko": "Kupilka, 핀란드 선물과 제품",
       "zh-CN": "Kupilka，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-kupilka.jpg"
   },
   {
     "path": "/brand/nordicbuddies",
@@ -1144,16 +1330,16 @@
     "fallbackDescriptionByLang": {
       "en": "Nordicbuddies is a Helsinki-based Finnish design company (registered as Oy Bisly Ltd) and an official licensee of Moomin, Pippi Longstocking and Mauri Kunnas.",
       "fi": "Nordicbuddies on helsinkiläinen suomalainen designyritys (Oy Bisly Ltd) ja virallinen Muumi-, Peppi Pitkätossu- ja Mauri Kunnas -lisenssinhaltija.",
-      "de": "Nordicbuddies ist ein finnisches Designunternehmen mit Sitz in Helsinki (eingetragen als Oy Bisly Ltd) und offizieller Lizenznehmer von Moomin.",
+      "de": "Nordicbuddies ist ein finnisches Designunternehmen mit Sitz in Helsinki (eingetragen als Oy Bisly Ltd) und offizieller Lizenznehmer von Mumin. Mit Liefergebiet.",
       "ja": "Nordicbuddiesをフィンランドのショップで。各カードに商品、提携ショップの価格、配送先を表示しています。",
       "es": "Nordicbuddies es una empresa finlandesa de diseño con sede en Helsinki (registrada como Oy Bisly Ltd) y licenciataria oficial de Moomin. Precios de las tiendas.",
       "pt-BR": "A Nordicbuddies é uma empresa de design finlandesa sediada em Helsinque (registrada como Oy Bisly Ltd) e licenciada oficial de Moomin. Com área de entrega.",
       "zh-CN": "Nordicbuddies 是总部位于赫尔辛基的芬兰设计公司（注册名为 Oy Bisly Ltd），也是姆明、长袜子皮皮和 Mauri Kunnas 的官方被许可方，销售袜子、衬衫、帽子、包袋等配饰。每件商品的价格均取自合作商店，并注明读取日期。每张卡片上都标注了配送区域。",
       "ko": "Nordicbuddies는 헬싱키에 자리한 핀란드 디자인 회사(등록명 Oy Bisly Ltd)이자 무민, Pippi Longstocking, Mauri Kunnas의 공식 라이선시로, 양말, 셔츠, 모자, 가방 등 액세서리를 판매합니다. 가격은 제휴 상점에서 확인하며 날짜를 표시합니다.",
-      "fr": "Nordicbuddies est une entreprise de design finlandaise basée à Helsinki (immatriculée sous le nom d'Oy Bisly Ltd) et licenciée officielle de Moumine.",
+      "fr": "Nordicbuddies est une entreprise de design finlandaise basée à Helsinki (immatriculée sous le nom d'Oy Bisly Ltd) et licenciée officielle de Moomin.",
       "it": "Nordicbuddies è un'azienda di design finlandese con sede a Helsinki (registrata come Oy Bisly Ltd) e licenziataria ufficiale di Moomin. Aree di consegna.",
       "nl": "Nordicbuddies is een Fins designbedrijf uit Helsinki (geregistreerd als Oy Bisly Ltd) en officieel licentiehouder van Moomin, Pippi Langkous en Mauri Kunnas.",
-      "sv": "Nordicbuddies är ett finländskt designföretag i Helsingfors (registrerat som Oy Bisly Ltd) och officiell licenstagare för Moomin. Priser hämtas från butikerna."
+      "sv": "Nordicbuddies är ett finländskt designföretag i Helsingfors (registrerat som Oy Bisly Ltd) och officiell licenstagare för Mumin. Priser hämtas från butikerna."
     },
     "fallbackH1ByLang": {
       "fi": "Nordicbuddies",
@@ -1168,7 +1354,8 @@
       "ja": "Nordicbuddies",
       "ko": "Nordicbuddies",
       "zh-CN": "Nordicbuddies"
-    }
+    },
+    "ogImage": "/og/brand-nordicbuddies.jpg"
   },
   {
     "path": "/brand/marimekko",
@@ -1215,7 +1402,8 @@
       "ja": "Marimekko",
       "ko": "Marimekko",
       "zh-CN": "Marimekko"
-    }
+    },
+    "ogImage": "/og/brand-marimekko.jpg"
   },
   {
     "path": "/brand/rento",
@@ -1262,7 +1450,8 @@
       "ja": "Rento｜フィンランドのギフトと商品",
       "ko": "Rento, 핀란드 선물과 제품",
       "zh-CN": "Rento，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-rento.jpg"
   },
   {
     "path": "/brand/iittala",
@@ -1309,7 +1498,8 @@
       "ja": "Iittala｜フィンランドのギフトと商品",
       "ko": "Iittala, 핀란드 선물과 제품",
       "zh-CN": "Iittala，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-iittala.jpg"
   },
   {
     "path": "/brand/arctic-warriors",
@@ -1356,7 +1546,8 @@
       "ja": "Arctic Warriors",
       "ko": "Arctic Warriors",
       "zh-CN": "Arctic Warriors"
-    }
+    },
+    "ogImage": "/og/brand-arctic-warriors.jpg"
   },
   {
     "path": "/brand/makia",
@@ -1403,7 +1594,8 @@
       "ja": "Makia｜フィンランドのギフトと商品",
       "ko": "Makia, 핀란드 선물과 제품",
       "zh-CN": "Makia，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-makia.jpg"
   },
   {
     "path": "/brand/pentik",
@@ -1450,7 +1642,8 @@
       "ja": "Pentik｜フィンランドのギフトと商品",
       "ko": "Pentik, 핀란드 선물과 제품",
       "zh-CN": "Pentik，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-pentik.jpg"
   },
   {
     "path": "/brand/arabia",
@@ -1497,7 +1690,8 @@
       "ja": "Arabia｜フィンランドのギフトと商品",
       "ko": "Arabia, 핀란드 선물과 제품",
       "zh-CN": "Arabia，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-arabia.jpg"
   },
   {
     "path": "/brand/fazer",
@@ -1544,7 +1738,8 @@
       "ja": "Fazer｜フィンランドのギフトと商品",
       "ko": "Fazer, 핀란드 선물과 제품",
       "zh-CN": "Fazer，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-fazer.jpg"
   },
   {
     "path": "/brand/moomin",
@@ -1552,46 +1747,47 @@
     "fallbackDescription": "Moomin Characters Oy Ltd is the Helsinki family company that owns and supervises the rights to Tove Jansson's Moomin characters. Prices are read from the shops.",
     "fallbackTitleByLang": {
       "en": "Moomin. Gifts and products from Finland",
-      "fi": "Moomin. Lahjat ja tuotteet Suomesta",
-      "de": "Moomin. Geschenke und Produkte aus Finnland",
-      "ja": "Moomin｜フィンランドのギフトと商品",
+      "fi": "Muumi. Lahjat ja tuotteet Suomesta",
+      "de": "Mumin. Geschenke und Produkte aus Finnland",
+      "ja": "ムーミン｜フィンランドのギフトと商品",
       "es": "Moomin. Regalos y productos de Finlandia",
       "pt-BR": "Moomin. Presentes e produtos da Finlândia",
-      "zh-CN": "Moomin，芬兰礼物与产品",
-      "ko": "Moomin, 핀란드 선물과 제품",
+      "zh-CN": "姆明，芬兰礼物与产品",
+      "ko": "무민, 핀란드 선물과 제품",
       "fr": "Moomin. Cadeaux et produits de Finlande",
       "it": "Moomin. Regali e prodotti dalla Finlandia",
       "nl": "Moomin. Cadeaus en producten uit Finland",
-      "sv": "Moomin. Presenter och produkter från Finland"
+      "sv": "Mumin. Presenter och produkter från Finland"
     },
     "fallbackDescriptionByLang": {
       "en": "Moomin Characters Oy Ltd is the Helsinki family company that owns and supervises the rights to Tove Jansson's Moomin characters. Prices are read from the shops.",
       "fi": "Moomin Characters Oy Ltd on helsinkiläinen perheyhtiö, joka omistaa ja valvoo Tove Janssonin muumihahmojen oikeuksia.",
-      "de": "Moomin Characters Oy Ltd ist das Helsinkier Familienunternehmen, das die Rechte an Tove Janssons Moomin-Figuren besitzt und verwaltet. Liefergebiete angegeben.",
+      "de": "Moomin Characters Oy Ltd ist das Helsinkier Familienunternehmen, das die Rechte an Tove Janssons Mumin-Figuren besitzt und verwaltet. Liefergebiete angegeben.",
       "ja": "Moomin Characters Oy Ltdは、Tove Janssonのムーミンのキャラクターの権利を所有・管理するヘルシンキの家族経営会社である。ムーミンは1945年の書籍『小さなトロールと大きな洪水』で初めて登場した。各価格は提携ショップから取得し、日付を記載しています。配送エリアは各カードに記載しています。",
       "es": "Moomin Characters Oy Ltd es la empresa familiar de Helsinki que posee y supervisa los derechos de los personajes Moomin de Tove Jansson. Precios de las tiendas.",
       "pt-BR": "A Moomin Characters Oy Ltd é a empresa familiar de Helsinque que detém e supervisiona os direitos sobre os personagens Moomin de Tove Jansson.",
       "zh-CN": "Moomin Characters Oy Ltd 是位于赫尔辛基的家族公司，拥有并管理 Tove Jansson 笔下姆明角色的权利；这些角色首次出现在 1945 年的《姆明和大洪水》一书中。公司数十年前就不再自行生产商品：以姆明产品名义出售的每一件物品都来自被许可方，这一网络在全球有 800 多家。",
-      "ko": "핀란드 상점의 Moomin. 카드마다 제품, 제휴 상점 가격, 배송 지역을 표시합니다.",
-      "fr": "Moomin Characters Oy Ltd est l'entreprise familiale d'Helsinki qui détient et supervise les droits sur les personnages des Moumines de Tove Jansson.",
+      "ko": "핀란드 상점의 무민. 카드마다 제품, 제휴 상점 가격, 배송 지역을 표시합니다.",
+      "fr": "Moomin Characters Oy Ltd est l'entreprise familiale d'Helsinki qui détient et supervise les droits sur les personnages des Moomins de Tove Jansson.",
       "it": "Moomin Characters Oy Ltd è l'azienda familiare di Helsinki che possiede e sorveglia i diritti sui personaggi Moomin di Tove Jansson. Prezzi rilevati dai negozi.",
       "nl": "Moomin Characters Oy Ltd is het familiebedrijf uit Helsinki dat de rechten op de Moomin-figuren van Tove Jansson bezit en beheert. Prijzen komen van de winkels.",
       "sv": "Moomin Characters Oy Ltd är det familjeföretag i Helsingfors som äger och övervakar rättigheterna till Tove Janssons muminfigurer. Priser hämtas från butikerna."
     },
     "fallbackH1ByLang": {
-      "fi": "Moomin. Lahjat ja tuotteet Suomesta",
+      "fi": "Muumi. Lahjat ja tuotteet Suomesta",
       "en": "Moomin. Gifts and products from Finland",
-      "sv": "Moomin. Presenter och produkter från Finland",
-      "de": "Moomin. Geschenke und Produkte aus Finnland",
+      "sv": "Mumin. Presenter och produkter från Finland",
+      "de": "Mumin. Geschenke und Produkte aus Finnland",
       "es": "Moomin. Regalos y productos de Finlandia",
       "fr": "Moomin. Cadeaux et produits de Finlande",
       "it": "Moomin. Regali e prodotti dalla Finlandia",
       "nl": "Moomin. Cadeaus en producten uit Finland",
       "pt-BR": "Moomin. Presentes e produtos da Finlândia",
-      "ja": "Moomin｜フィンランドのギフトと商品",
-      "ko": "Moomin, 핀란드 선물과 제품",
-      "zh-CN": "Moomin，芬兰礼物与产品"
-    }
+      "ja": "ムーミン｜フィンランドのギフトと商品",
+      "ko": "무민, 핀란드 선물과 제품",
+      "zh-CN": "姆明，芬兰礼物与产品"
+    },
+    "ogImage": "/og/brand-moomin.jpg"
   },
   {
     "path": "/brand/wild-about-lapland",
@@ -1638,7 +1834,8 @@
       "ja": "Wild About Lapland",
       "ko": "Wild About Lapland",
       "zh-CN": "Wild About Lapland"
-    }
+    },
+    "ogImage": "/og/brand-wild-about-lapland.jpg"
   },
   {
     "path": "/brand/nordqvist",
@@ -1685,7 +1882,8 @@
       "ja": "Nordqvist",
       "ko": "Nordqvist",
       "zh-CN": "Nordqvist"
-    }
+    },
+    "ogImage": "/og/brand-nordqvist.jpg"
   },
   {
     "path": "/brand/puhdistamo",
@@ -1732,7 +1930,8 @@
       "ja": "Puhdistamo",
       "ko": "Puhdistamo",
       "zh-CN": "Puhdistamo"
-    }
+    },
+    "ogImage": "/og/brand-puhdistamo.jpg"
   },
   {
     "path": "/brand/emendo",
@@ -1779,7 +1978,8 @@
       "ja": "Emendo｜フィンランドのギフトと商品",
       "ko": "Emendo, 핀란드 선물과 제품",
       "zh-CN": "Emendo，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-emendo.jpg"
   },
   {
     "path": "/brand/kaino-drinks",
@@ -1826,7 +2026,8 @@
       "ja": "KAINO Drinks",
       "ko": "KAINO Drinks",
       "zh-CN": "KAINO Drinks"
-    }
+    },
+    "ogImage": "/og/brand-kaino-drinks.jpg"
   },
   {
     "path": "/brand/omega7",
@@ -1873,7 +2074,8 @@
       "ja": "Omega7｜フィンランドのギフトと商品",
       "ko": "Omega7, 핀란드 선물과 제품",
       "zh-CN": "Omega7，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-omega7.jpg"
   },
   {
     "path": "/brand/kaapa-mushrooms",
@@ -1920,7 +2122,8 @@
       "ja": "Kääpä Mushrooms",
       "ko": "Kääpä Mushrooms",
       "zh-CN": "Kääpä Mushrooms"
-    }
+    },
+    "ogImage": "/og/brand-kaapa-mushrooms.jpg"
   },
   {
     "path": "/brand/halva",
@@ -1967,7 +2170,8 @@
       "ja": "Halva｜フィンランドのギフトと商品",
       "ko": "Halva, 핀란드 선물과 제품",
       "zh-CN": "Halva，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-halva.jpg"
   },
   {
     "path": "/brand/kilpissafarit",
@@ -2014,7 +2218,8 @@
       "ja": "Kilpissafarit",
       "ko": "Kilpissafarit",
       "zh-CN": "Kilpissafarit"
-    }
+    },
+    "ogImage": "/og/brand-kilpissafarit.jpg"
   },
   {
     "path": "/brand/kaavi-porcini",
@@ -2061,7 +2266,8 @@
       "ja": "Kaavi Porcini",
       "ko": "Kaavi Porcini",
       "zh-CN": "Kaavi Porcini"
-    }
+    },
+    "ogImage": "/og/brand-kaavi-porcini.jpg"
   },
   {
     "path": "/brand/tammer",
@@ -2108,7 +2314,8 @@
       "ja": "Tammer｜フィンランドのギフトと商品",
       "ko": "Tammer, 핀란드 선물과 제품",
       "zh-CN": "Tammer，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-tammer.jpg"
   },
   {
     "path": "/brand/finlayson",
@@ -2155,7 +2362,8 @@
       "ja": "Finlayson",
       "ko": "Finlayson",
       "zh-CN": "Finlayson"
-    }
+    },
+    "ogImage": "/og/brand-finlayson.jpg"
   },
   {
     "path": "/brand/finnish-flavours",
@@ -2202,7 +2410,8 @@
       "ja": "Finnish Flavours",
       "ko": "Finnish Flavours",
       "zh-CN": "Finnish Flavours"
-    }
+    },
+    "ogImage": "/og/brand-finnish-flavours.jpg"
   },
   {
     "path": "/brand/aurora-borealis",
@@ -2249,7 +2458,8 @@
       "ja": "Aurora Borealis",
       "ko": "Aurora Borealis",
       "zh-CN": "Aurora Borealis"
-    }
+    },
+    "ogImage": "/og/brand-aurora-borealis.jpg"
   },
   {
     "path": "/brand/fiskars",
@@ -2296,7 +2506,8 @@
       "ja": "Fiskars｜フィンランドのギフトと商品",
       "ko": "Fiskars, 핀란드 선물과 제품",
       "zh-CN": "Fiskars，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-fiskars.jpg"
   },
   {
     "path": "/brand/golden-crown-levin-iglut",
@@ -2343,7 +2554,8 @@
       "ja": "Golden Crown Levin Iglut",
       "ko": "Golden Crown Levin Iglut",
       "zh-CN": "Golden Crown Levin Iglut"
-    }
+    },
+    "ogImage": "/og/brand-golden-crown-levin-iglut.jpg"
   },
   {
     "path": "/brand/sisu",
@@ -2390,7 +2602,8 @@
       "ja": "Sisu｜フィンランドのギフトと商品",
       "ko": "Sisu, 핀란드 선물과 제품",
       "zh-CN": "Sisu，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-sisu.jpg"
   },
   {
     "path": "/brand/kultakuume-com",
@@ -2437,7 +2650,8 @@
       "ja": "Kultakuume.com",
       "ko": "Kultakuume.com",
       "zh-CN": "Kultakuume.com"
-    }
+    },
+    "ogImage": "/og/brand-kultakuume-com.jpg"
   },
   {
     "path": "/brand/muurla",
@@ -2484,7 +2698,8 @@
       "ja": "Muurla｜フィンランドのギフトと商品",
       "ko": "Muurla, 핀란드 선물과 제품",
       "zh-CN": "Muurla，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-muurla.jpg"
   },
   {
     "path": "/brand/novita",
@@ -2531,7 +2746,8 @@
       "ja": "Novita｜フィンランドのギフトと商品",
       "ko": "Novita, 핀란드 선물과 제품",
       "zh-CN": "Novita，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-novita.jpg"
   },
   {
     "path": "/brand/mikebon",
@@ -2578,7 +2794,8 @@
       "ja": "Mikebon｜フィンランドのギフトと商品",
       "ko": "Mikebon, 핀란드 선물과 제품",
       "zh-CN": "Mikebon，芬兰礼物与产品"
-    }
+    },
+    "ogImage": "/og/brand-mikebon.jpg"
   },
   {
     "path": "/brand/aromageddon",
@@ -2625,7 +2842,8 @@
       "ja": "Aromageddon",
       "ko": "Aromageddon",
       "zh-CN": "Aromageddon"
-    }
+    },
+    "ogImage": "/og/brand-aromageddon.jpg"
   },
   {
     "path": "/product/iittala-aalto-vase-160",
@@ -2672,7 +2890,8 @@
       "ja": "イッタラ アルヴァ・アアルト ベース 160 mm クリア",
       "ko": "Iittala 이딸라 알바 알토 베이스 160 mm, 투명",
       "zh-CN": "Iittala 阿尔瓦·阿尔托花瓶 160 mm，透明"
-    }
+    },
+    "ogImage": "/og/product-iittala-aalto-vase-160.jpg"
   },
   {
     "path": "/product/iittala-kivi-candleholder",
@@ -2719,7 +2938,8 @@
       "ja": "Iittala イッタラ キビ キャンドルホルダー 60 mm グレー",
       "ko": "Iittala 이딸라 키비 캔들홀더 60 mm, 그레이",
       "zh-CN": "Iittala Kivi 烛台 60 mm，灰色"
-    }
+    },
+    "ogImage": "/og/product-iittala-kivi-candleholder.jpg"
   },
   {
     "path": "/product/marimekko-unikko-mug",
@@ -2766,7 +2986,8 @@
       "ja": "Marimekko マリメッコ ウニッコ マグ 25 cl",
       "ko": "Marimekko 마리메꼬 우니꼬 머그 25 cl",
       "zh-CN": "Marimekko Unikko 马克杯 25 cl"
-    }
+    },
+    "ogImage": "/og/product-marimekko-unikko-mug.jpg"
   },
   {
     "path": "/product/halti-tokoi-dx-jacket",
@@ -2813,7 +3034,8 @@
       "ja": "Halti ハルティ Tokoi DX シェルジャケット メンズ",
       "ko": "Halti 할티 Tokoi DX 셸 재킷, 남성",
       "zh-CN": "Halti Tokoi DX 冲锋衣，男款"
-    }
+    },
+    "ogImage": "/og/product-halti-tokoi-dx-jacket.jpg"
   },
   {
     "path": "/product/makia-aurora-hoodie",
@@ -2860,7 +3082,8 @@
       "ja": "Makia マキア オーロラ フーディー",
       "ko": "Makia 마키아 오로라 후드 스웨트셔츠",
       "zh-CN": "Makia Aurora 连帽卫衣"
-    }
+    },
+    "ogImage": "/og/product-makia-aurora-hoodie.jpg"
   },
   {
     "path": "/product/halti-kroka-mitten",
@@ -2907,7 +3130,8 @@
       "ja": "Halti ハルティ Kroka II ミトン",
       "ko": "Halti 할티 Kroka II 벙어리장갑",
       "zh-CN": "Halti Kroka II 连指手套"
-    }
+    },
+    "ogImage": "/og/product-halti-kroka-mitten.jpg"
   },
   {
     "path": "/product/halti-tunturit-ski-socks",
@@ -2954,7 +3178,8 @@
       "ja": "Halti ハルティ Tunturit スキーソックス",
       "ko": "Halti 할티 Tunturit 스키 양말",
       "zh-CN": "Halti Tunturit 滑雪袜"
-    }
+    },
+    "ogImage": "/og/product-halti-tunturit-ski-socks.jpg"
   },
   {
     "path": "/product/north-outdoor-huuru-beanie",
@@ -3001,7 +3226,8 @@
       "ja": "North Outdoor ノースアウトドア Huuru メリノビーニー",
       "ko": "North Outdoor 노스아웃도어 Huuru 메리노 비니",
       "zh-CN": "North Outdoor Huuru 美利奴帽"
-    }
+    },
+    "ogImage": "/og/product-north-outdoor-huuru-beanie.jpg"
   },
   {
     "path": "/product/north-outdoor-pyry-scarf",
@@ -3048,7 +3274,8 @@
       "ja": "North Outdoor ノースアウトドア Pyry メリノスカーフ",
       "ko": "North Outdoor 노스아웃도어 Pyry 메리노 스카프",
       "zh-CN": "North Outdoor Pyry 美利奴围巾"
-    }
+    },
+    "ogImage": "/og/product-north-outdoor-pyry-scarf.jpg"
   },
   {
     "path": "/product/north-outdoor-honka-jumper",
@@ -3095,7 +3322,8 @@
       "ja": "North Outdoor ノースアウトドア Honka メリノセーター メンズ",
       "ko": "North Outdoor 노스아웃도어 Honka 메리노 스웨터, 남성",
       "zh-CN": "North Outdoor Honka 美利奴毛衣，男款"
-    }
+    },
+    "ogImage": "/og/product-north-outdoor-honka-jumper.jpg"
   },
   {
     "path": "/product/marttiini-lapinleuku-255",
@@ -3142,7 +3370,8 @@
       "ja": "Marttiini マルッティーニ ラップランドナイフ 255",
       "ko": "Marttiini 마르띠니 라플란드 나이프 255",
       "zh-CN": "Marttiini 拉普兰刀 255"
-    }
+    },
+    "ogImage": "/og/product-marttiini-lapinleuku-255.jpg"
   },
   {
     "path": "/product/marttiini-napapiirin-puukko",
@@ -3189,7 +3418,8 @@
       "ja": "Marttiini マルッティーニ 北極圏ナイフ",
       "ko": "Marttiini 마르띠니 북극권 나이프",
       "zh-CN": "Marttiini 北极圈刀"
-    }
+    },
+    "ogImage": "/og/product-marttiini-napapiirin-puukko.jpg"
   },
   {
     "path": "/product/marttiini-ilves-131",
@@ -3236,7 +3466,8 @@
       "ja": "Marttiini マルッティーニ リンクス 131",
       "ko": "Marttiini 마르띠니 Lynx 131",
       "zh-CN": "Marttiini Lynx 131"
-    }
+    },
+    "ogImage": "/og/product-marttiini-ilves-131.jpg"
   },
   {
     "path": "/product/kupilka-classic-cup-21",
@@ -3283,7 +3514,8 @@
       "ja": "Kupilka クピルカ 21 キャンプカップ 2.1 dl",
       "ko": "Kupilka 쿠필카 21 캠프 컵 2.1 dl",
       "zh-CN": "Kupilka 21 野营杯 2.1 dl"
-    }
+    },
+    "ogImage": "/og/product-kupilka-classic-cup-21.jpg"
   },
   {
     "path": "/product/kupilka-bowl-55",
@@ -3330,7 +3562,8 @@
       "ja": "Kupilka クピルカ 55 キャンプボウル 5.5 dl",
       "ko": "Kupilka 쿠필카 55 캠프 볼 5.5 dl",
       "zh-CN": "Kupilka 55 野营碗 5.5 dl"
-    }
+    },
+    "ogImage": "/og/product-kupilka-bowl-55.jpg"
   },
   {
     "path": "/product/kupilka-cutlery-set",
@@ -3377,7 +3610,8 @@
       "ja": "Kupilka クピルカ カトラリーセット",
       "ko": "Kupilka 쿠필카 커틀러리 세트",
       "zh-CN": "Kupilka 餐具套装"
-    }
+    },
+    "ogImage": "/og/product-kupilka-cutlery-set.jpg"
   },
   {
     "path": "/product/pentik-posio-mug",
@@ -3424,7 +3658,8 @@
       "ja": "Pentik ペンティック ポシオ マグ 0.3 l",
       "ko": "Pentik 펜틱 포시오 머그 0.3 l",
       "zh-CN": "Pentik Posio 马克杯 0.3 l"
-    }
+    },
+    "ogImage": "/og/product-pentik-posio-mug.jpg"
   },
   {
     "path": "/product/pentik-tunturiretki-studio-dish",
@@ -3471,7 +3706,8 @@
       "ja": "Pentik ペンティック Tunturiretki Winter Studio 深皿 三角 19 cm",
       "ko": "Pentik 펜틱 Tunturiretki Winter Studio 삼각 깊은 접시 19 cm",
       "zh-CN": "Pentik Tunturiretki Winter Studio 三角深盘 19 cm"
-    }
+    },
+    "ogImage": "/og/product-pentik-tunturiretki-studio-dish.jpg"
   },
   {
     "path": "/product/kuivalihakundi-poro-jerky",
@@ -3518,7 +3754,8 @@
       "ja": "Kuivalihakundi トナカイ干し肉 オリジナル 2 x 20 g",
       "ko": "Kuivalihakundi 순록 육포 오리지널 2 x 20 g",
       "zh-CN": "Kuivalihakundi 驯鹿肉干 原味 2 x 20 g"
-    }
+    },
+    "ogImage": "/og/product-kuivalihakundi-poro-jerky.jpg"
   },
   {
     "path": "/product/finnish-flavours-palalaku-salmiakki",
@@ -3565,7 +3802,8 @@
       "ja": "Finnish Flavours プレミアム パララク サルミアッキ 150 g",
       "ko": "Finnish Flavours 프리미엄 팔라라쿠 살미아키 150 g",
       "zh-CN": "Finnish Flavours 优选 Palalaku 咸甘草糖 150 g"
-    }
+    },
+    "ogImage": "/og/product-finnish-flavours-palalaku-salmiakki.jpg"
   },
   {
     "path": "/product/sk-poikain-parhaat-berry-jams",
@@ -3612,7 +3850,8 @@
       "ja": "フィンランド産ベリージャム 詰め合わせ 4 × 45 g",
       "ko": "Poikain Parhaat 핀란드 베리 잼 세트, 4 × 45 g",
       "zh-CN": "Poikain Parhaat 芬兰浆果果酱组合，4 × 45 g"
-    }
+    },
+    "ogImage": "/og/product-sk-poikain-parhaat-berry-jams.jpg"
   },
   {
     "path": "/product/kuivalihakundi-poro-jerky-200g",
@@ -3659,7 +3898,8 @@
       "ja": "Kuivalihakundi トナカイ干し肉 オリジナル 200 g",
       "ko": "Kuivalihakundi 순록 육포 오리지널 200 g",
       "zh-CN": "Kuivalihakundi 驯鹿肉干 原味 200 g"
-    }
+    },
+    "ogImage": "/og/product-kuivalihakundi-poro-jerky-200g.jpg"
   },
   {
     "path": "/product/kuivalihakundi-beef-jerky-smoked",
@@ -3706,7 +3946,8 @@
       "ja": "Kuivalihakundi ビーフジャーキー スモーク 40 g",
       "ko": "Kuivalihakundi 소고기 육포 스모크 40 g",
       "zh-CN": "Kuivalihakundi 牛肉干 烟熏 40 g"
-    }
+    },
+    "ogImage": "/og/product-kuivalihakundi-beef-jerky-smoked.jpg"
   },
   {
     "path": "/product/nordqvist-cranberry-toffee-tea",
@@ -3753,7 +3994,8 @@
       "ja": "ノルドクヴィスト クランベリーと塩キャラメルのお茶 20 袋",
       "ko": "노르드크비스트 크랜베리와 솔티드 토피 티, 20 티백",
       "zh-CN": "Nordqvist 蔓越莓咸太妃茶，20 包"
-    }
+    },
+    "ogImage": "/og/product-nordqvist-cranberry-toffee-tea.jpg"
   },
   {
     "path": "/product/kaapa-mushrooms-pakuri-powder",
@@ -3800,7 +4042,8 @@
       "ja": "Kääpä Mushrooms チャーガエキスパウダー 30 g",
       "ko": "Kääpä Mushrooms 차가버섯 추출 분말 30 g",
       "zh-CN": "Kääpä Mushrooms 桦褐孔菌提取物粉 30 g"
-    }
+    },
+    "ogImage": "/og/product-kaapa-mushrooms-pakuri-powder.jpg"
   },
   {
     "path": "/product/arctic-warriors-nettle-powder",
@@ -3847,7 +4090,8 @@
       "ja": "Arctic Warriors イラクサパウダー 150 g",
       "ko": "Arctic Warriors 쐐기풀 파우더 150 g",
       "zh-CN": "Arctic Warriors 荨麻粉 150 g"
-    }
+    },
+    "ogImage": "/og/product-arctic-warriors-nettle-powder.jpg"
   },
   {
     "path": "/product/rj-arctic-warriors-angelica-elixir",
@@ -3894,7 +4138,8 @@
       "ja": "アンジェリカルート エリキシル 100 ml",
       "ko": "Arctic Warriors 안젤리카 뿌리 엘릭서 100 ml",
       "zh-CN": "Arctic Warriors 欧白芷根精华液 100 ml"
-    }
+    },
+    "ogImage": "/og/product-rj-arctic-warriors-angelica-elixir.jpg"
   },
   {
     "path": "/product/omega7-sea-buckthorn-olive-oil",
@@ -3941,7 +4186,8 @@
       "ja": "SBA24 シーバックソーンとオリーブのオイル 150 ml",
       "ko": "Omega7 SBA24 산자나무와 올리브 오일 150 ml",
       "zh-CN": "Omega7 SBA24 沙棘与橄榄油 150 ml"
-    }
+    },
+    "ogImage": "/og/product-omega7-sea-buckthorn-olive-oil.jpg"
   },
   {
     "path": "/product/kaino-spruce-sprout-sparkling",
@@ -3988,7 +4234,8 @@
       "ja": "トウヒの新芽のスパークリングドリンク 0.2 l",
       "ko": "KAINO Drinks 가문비 새순 스파클링 음료 0.2 l",
       "zh-CN": "KAINO Drinks 云杉嫩芽气泡饮 0.2 l"
-    }
+    },
+    "ogImage": "/og/product-kaino-spruce-sprout-sparkling.jpg"
   },
   {
     "path": "/product/foodin-six-mushroom-blend",
@@ -4035,7 +4282,8 @@
       "ja": "Foodin 6種きのこブレンド 40 g",
       "ko": "Foodin 여섯 가지 버섯 블렌드 40 g",
       "zh-CN": "Foodin 六菇混合粉 40 g"
-    }
+    },
+    "ogImage": "/og/product-foodin-six-mushroom-blend.jpg"
   },
   {
     "path": "/product/foodin-chaga-tincture",
@@ -4082,7 +4330,8 @@
       "ja": "Foodin チャーガチンキ 50 ml",
       "ko": "Foodin 차가버섯 팅크 50 ml",
       "zh-CN": "Foodin 白桦茸酊剂 50 ml"
-    }
+    },
+    "ogImage": "/og/product-foodin-chaga-tincture.jpg"
   },
   {
     "path": "/product/kaavi-chaga-chunks",
@@ -4129,7 +4378,8 @@
       "ja": "Kaavi Porcini チャーガ塊 100 g",
       "ko": "Kaavi Porcini 차가버섯 조각 100 g",
       "zh-CN": "Kaavi Porcini 白桦茸块 100 g"
-    }
+    },
+    "ogImage": "/og/product-kaavi-chaga-chunks.jpg"
   },
   {
     "path": "/product/rj-puhdistamo-chaga-extract",
@@ -4176,7 +4426,8 @@
       "ja": "Puhdistamo チャーガエキス 50 ml",
       "ko": "Puhdistamo 차가버섯 추출액 50 ml",
       "zh-CN": "Puhdistamo 白桦茸提取液 50 ml"
-    }
+    },
+    "ogImage": "/og/product-rj-puhdistamo-chaga-extract.jpg"
   },
   {
     "path": "/product/rj-puhdistamo-conifer-drink",
@@ -4223,7 +4474,8 @@
       "ja": "Puhdistamo 針葉樹エキスドリンク 1 l",
       "ko": "Puhdistamo 침엽수 추출 음료 1 l",
       "zh-CN": "Puhdistamo 针叶树提取饮品 1 l"
-    }
+    },
+    "ogImage": "/og/product-rj-puhdistamo-conifer-drink.jpg"
   },
   {
     "path": "/product/arabia-moomin-mug-snufkin",
@@ -4232,7 +4484,7 @@
     "fallbackTitleByLang": {
       "en": "Arabia Moomin mug, Snufkin. Finnish design gifts",
       "fi": "Arabia Muumimuki, Nuuskamuikkunen. Suomalainen design",
-      "de": "Arabia Moomin-Becher, Snufkin. Finnisches Design",
+      "de": "Arabia Mumin-Becher, Schnupferich. Finnisches Design",
       "ja": "Arabia アラビア ムーミンマグ スナフキン｜フィンランドデザイン",
       "es": "Taza Arabia Moomin, Snufkin. Diseño finlandés",
       "pt-BR": "Caneca Arabia Moomin, Snufkin. Design finlandês",
@@ -4241,7 +4493,7 @@
       "fr": "Mug Arabia Moomin, Snufkin. Design finlandais",
       "it": "Tazza Arabia Moomin, Snufkin. Design finlandese",
       "nl": "Arabia Moomin mok, Snufkin. Fins design",
-      "sv": "Arabia Moominmugg, Snusmumriken. Finsk design"
+      "sv": "Arabia Muminmugg, Snusmumriken. Finsk design"
     },
     "fallbackDescriptionByLang": {
       "en": "Arabia has printed Tove Jansson’s drawings on these mugs since 1990, and collectors track the retired ones by year. The price is read from the partner shop.",
@@ -4260,8 +4512,8 @@
     "fallbackH1ByLang": {
       "fi": "Arabia Muumimuki, Nuuskamuikkunen",
       "en": "Arabia Moomin mug, Snufkin",
-      "sv": "Arabia Moominmugg, Snusmumriken",
-      "de": "Arabia Moomin-Becher, Snufkin",
+      "sv": "Arabia Muminmugg, Snusmumriken",
+      "de": "Arabia Mumin-Becher, Schnupferich",
       "es": "Taza Arabia Moomin, Snufkin",
       "fr": "Mug Arabia Moomin, Snufkin",
       "it": "Tazza Arabia Moomin, Snufkin",
@@ -4270,7 +4522,8 @@
       "ja": "Arabia アラビア ムーミンマグ スナフキン",
       "ko": "Arabia 아라비아 무민 머그, 스너프킨",
       "zh-CN": "Arabia 姆明马克杯，史力奇"
-    }
+    },
+    "ogImage": "/og/product-arabia-moomin-mug-snufkin.jpg"
   },
   {
     "path": "/product/arabia-moomin-figurine-moomintroll",
@@ -4279,16 +4532,16 @@
     "fallbackTitleByLang": {
       "en": "Moomin mini figurine, Moomintroll. Finnish design gifts",
       "fi": "Arabia Muumi-minifiguriini, Muumipeikko. Suomalainen design",
-      "de": "Arabia Moomin-Minifigur, Moomintroll. Finnisches Design",
+      "de": "Arabia Mumin-Minifigur, Mumintroll. Finnisches Design",
       "ja": "アラビア ムーミン ミニフィギュア ムーミントロール",
       "es": "Minifigura Arabia Moomin, Moomin. Diseño finlandés",
       "pt-BR": "Miniatura Arabia Moomin, Moomin. Design finlandês",
       "zh-CN": "Arabia 姆明迷你雕像，姆明｜芬兰设计",
       "ko": "Arabia 아라비아 무민 미니 피규어, 무민 | 핀란드 디자인",
-      "fr": "Mini-figurine Arabia Moomin, Moomin. Design finlandais",
-      "it": "Minifigura Arabia Moomin, Moomin. Design finlandese",
+      "fr": "Mini-figurine Arabia Moomin, Moomintroll. Design finlandais",
+      "it": "Minifigura Arabia Moomin, Moomintroll. Design finlandese",
       "nl": "Arabia Moomin minifiguur, Moomin. Fins design",
-      "sv": "Arabia Moomin minifigur, Moomintrollet. Finsk design"
+      "sv": "Arabia Mumin minifigur, Mumintrollet. Finsk design"
     },
     "fallbackDescriptionByLang": {
       "en": "A hand made ceramic figurine drawn up by Tuulikki Pietilä in the 1990s and sold in its own box. Small enough that it travels home in a coat pocket.",
@@ -4307,17 +4560,18 @@
     "fallbackH1ByLang": {
       "fi": "Arabia Muumi-minifiguriini, Muumipeikko",
       "en": "Moomin mini figurine, Moomintroll",
-      "sv": "Arabia Moomin minifigur, Moomintrollet",
-      "de": "Arabia Moomin-Minifigur, Moomintroll",
+      "sv": "Arabia Mumin minifigur, Mumintrollet",
+      "de": "Arabia Mumin-Minifigur, Mumintroll",
       "es": "Minifigura Arabia Moomin, Moomin",
-      "fr": "Mini-figurine Arabia Moomin, Moomin",
-      "it": "Minifigura Arabia Moomin, Moomin",
+      "fr": "Mini-figurine Arabia Moomin, Moomintroll",
+      "it": "Minifigura Arabia Moomin, Moomintroll",
       "nl": "Arabia Moomin minifiguur, Moomin",
       "pt-BR": "Miniatura Arabia Moomin, Moomin",
       "ja": "アラビア ムーミン ミニフィギュア ムーミントロール",
       "ko": "Arabia 아라비아 무민 미니 피규어, 무민",
       "zh-CN": "Arabia 姆明迷你雕像，姆明"
-    }
+    },
+    "ogImage": "/og/product-arabia-moomin-figurine-moomintroll.jpg"
   },
   {
     "path": "/product/sk-fiskars-snorkmaiden-kids-scissors",
@@ -4329,7 +4583,7 @@
       "de": "Fiskars Snorkfräulein Kinderschere 13 cm. Finnisches Design",
       "ja": "Fiskars スノークのおじょうさん 子ども用はさみ 13 cm",
       "es": "Tijeras infantiles Fiskars Snorkmaiden 13 cm",
-      "pt-BR": "Tesoura infantil Fiskars Senhorita Snork 13 cm",
+      "pt-BR": "Tesoura infantil Fiskars Snorkmaiden 13 cm: design finlandês",
       "zh-CN": "Fiskars 可儿儿童剪刀 13 cm｜芬兰设计",
       "ko": "Fiskars 피스카스 스노크메이든 어린이 가위 13 cm, 핀란드 디자인",
       "fr": "Ciseaux pour enfants Fiskars Snorkmaiden 13 cm",
@@ -4360,11 +4614,12 @@
       "fr": "Ciseaux pour enfants Fiskars Snorkmaiden 13 cm",
       "it": "Forbici per bambini Fiskars Snorkmaiden 13 cm",
       "nl": "Fiskars Snorkjuffrouw kinderschaar 13 cm",
-      "pt-BR": "Tesoura infantil Fiskars Senhorita Snork 13 cm",
+      "pt-BR": "Tesoura infantil Fiskars Snorkmaiden 13 cm",
       "ja": "Fiskars スノークのおじょうさん 子ども用はさみ 13 cm",
       "ko": "Fiskars 피스카스 스노크메이든 어린이 가위 13 cm",
       "zh-CN": "Fiskars 可儿儿童剪刀 13 cm"
-    }
+    },
+    "ogImage": "/og/product-sk-fiskars-snorkmaiden-kids-scissors.jpg"
   },
   {
     "path": "/product/rento-tar-sauna-soap",
@@ -4411,7 +4666,8 @@
       "ja": "Rento タールのサウナソープ 150 g",
       "ko": "Rento 타르 사우나 비누 150 g",
       "zh-CN": "Rento 焦油桑拿皂 150 g"
-    }
+    },
+    "ogImage": "/og/product-rento-tar-sauna-soap.jpg"
   },
   {
     "path": "/product/rento-birch-sauna-honey",
@@ -4458,7 +4714,8 @@
       "ja": "Rento 白樺のサウナハニー 150 ml",
       "ko": "Rento 자작나무 사우나 허니 150 ml",
       "zh-CN": "Rento 桦木桑拿蜜 150 ml"
-    }
+    },
+    "ogImage": "/og/product-rento-birch-sauna-honey.jpg"
   },
   {
     "path": "/product/rento-blueberry-sauna-honey",
@@ -4505,7 +4762,8 @@
       "ja": "Rento ブルーベリーのサウナハニー 150 ml",
       "ko": "Rento 블루베리 사우나 허니 150 ml",
       "zh-CN": "Rento 蓝莓桑拿蜜 150 ml"
-    }
+    },
+    "ogImage": "/og/product-rento-blueberry-sauna-honey.jpg"
   },
   {
     "path": "/product/rento-sauna-pillow",
@@ -4552,7 +4810,8 @@
       "ja": "Rento Pino サウナピロー 50 x 22 cm",
       "ko": "Rento Pino 사우나 베개 50 x 22 cm",
       "zh-CN": "Rento Pino 桑拿枕 50 x 22 cm"
-    }
+    },
+    "ogImage": "/og/product-rento-sauna-pillow.jpg"
   },
   {
     "path": "/product/rento-linen-wash-mitt",
@@ -4599,7 +4858,8 @@
       "ja": "Rento リネンパイルのウォッシュミット 14 x 24 cm",
       "ko": "Rento 리넨 테리 목욕 장갑 14 x 24 cm",
       "zh-CN": "Rento 亚麻毛圈布沐浴手套 14 x 24 cm"
-    }
+    },
+    "ogImage": "/og/product-rento-linen-wash-mitt.jpg"
   },
   {
     "path": "/product/emendo-sauna-scents",
@@ -4646,7 +4906,8 @@
       "ja": "サウナの香り",
       "ko": "Emendo 사우나 향",
       "zh-CN": "Emendo 桑拿香氛"
-    }
+    },
+    "ogImage": "/og/product-emendo-sauna-scents.jpg"
   },
   {
     "path": "/product/aurora-mini-kuksa",
@@ -4693,7 +4954,8 @@
       "ja": "Aurora Borealis ミニククサ 革ループ付き 4 cm",
       "ko": "Aurora Borealis 미니 쿡사, 가죽 고리 포함, 4 cm",
       "zh-CN": "Aurora Borealis 迷你库克萨，带皮绳，4 cm"
-    }
+    },
+    "ogImage": "/og/product-aurora-mini-kuksa.jpg"
   },
   {
     "path": "/product/pahkataide-kuksa-bear",
@@ -4740,7 +5002,8 @@
       "ja": "Pahkataide パフカタイデ カーリーバーチのククサ 骨の象嵌入り（クマ）",
       "ko": "Pahkataide 파흐카타이데 무늬자작나무 쿡사, 곰 무늬 뼈 상감",
       "zh-CN": "Pahkataide 卷纹桦木库克萨，骨片镶嵌熊图案"
-    }
+    },
+    "ogImage": "/og/product-pahkataide-kuksa-bear.jpg"
   },
   {
     "path": "/product/pahkataide-curly-birch-kuksa",
@@ -4787,7 +5050,8 @@
       "ja": "Pahkataide パフカタイデ カーリーバーチのククサ",
       "ko": "Pahkataide 파흐카타이데 무늬자작나무 쿡사",
       "zh-CN": "Pahkataide 卷纹桦木库克萨"
-    }
+    },
+    "ogImage": "/og/product-pahkataide-curly-birch-kuksa.jpg"
   },
   {
     "path": "/product/koivumaa-kuksa-reindeer-bone",
@@ -4834,7 +5098,8 @@
       "ja": "ククサ・E・コイヴマー 白樺のこぶのククサ トナカイの骨飾り付き",
       "ko": "쿡사 E. 코이부마 자작나무 옹이 쿡사, 순록 뼈 장식",
       "zh-CN": "Kuksa E. Koivumaa 桦木瘤库克萨，驯鹿骨装饰"
-    }
+    },
+    "ogImage": "/og/product-koivumaa-kuksa-reindeer-bone.jpg"
   },
   {
     "path": "/product/koivumaa-burl-kuksa",
@@ -4881,7 +5146,8 @@
       "ja": "ククサ・E・コイヴマー 白樺のこぶのククサ 穴一つ",
       "ko": "쿡사 E. 코이부마 자작나무 옹이 쿡사, 구멍 하나",
       "zh-CN": "Kuksa E. Koivumaa 桦木瘤库克萨，单孔"
-    }
+    },
+    "ogImage": "/og/product-koivumaa-burl-kuksa.jpg"
   },
   {
     "path": "/product/fazer-super-salmiakki",
@@ -4928,7 +5194,8 @@
       "ja": "Fazer ファッツェル スーパーサルミアッキ 錠菓 80 g",
       "ko": "Fazer 파제르 슈퍼 살미아키 정과 80 g",
       "zh-CN": "Fazer Super Salmiakki 含片 80 g"
-    }
+    },
+    "ogImage": "/og/product-fazer-super-salmiakki.jpg"
   },
   {
     "path": "/product/fazer-pantteri-salmiakki",
@@ -4975,7 +5242,8 @@
       "ja": "Fazer ファッツェル パンッテリ サルミアッキ 210 g",
       "ko": "Fazer 파제르 판테리 살미아키 캔디 210 g",
       "zh-CN": "Fazer Pantteri 咸甘草软糖 210 g"
-    }
+    },
+    "ogImage": "/og/product-fazer-pantteri-salmiakki.jpg"
   },
   {
     "path": "/product/halva-salmiakkiruutu",
@@ -5022,7 +5290,8 @@
       "ja": "Halva ハルヴァ サルミアッキルーツ 170 g",
       "ko": "Halva 할바 살미아키루투 170 g",
       "zh-CN": "Halva Salmiakkiruutu 170 g"
-    }
+    },
+    "ogImage": "/og/product-halva-salmiakkiruutu.jpg"
   },
   {
     "path": "/product/sisu-xylitol-salmiakki",
@@ -5069,7 +5338,8 @@
       "ja": "Sisu シス キシリトール サルミアッキ 錠菓 36 g",
       "ko": "Sisu 시수 자일리톨 살미아키 정과 36 g",
       "zh-CN": "Sisu 木糖醇咸甘草含片 36 g"
-    }
+    },
+    "ogImage": "/og/product-sisu-xylitol-salmiakki.jpg"
   },
   {
     "path": "/product/sk-sisu-kide-menthol-salmiakki",
@@ -5116,7 +5386,8 @@
       "ja": "Sisu Kide メンソール サルミアッキ パスティル 80 g",
       "ko": "Sisu 시수 Kide 멘톨 살미아키 파스틸 80 g",
       "zh-CN": "Sisu Kide 薄荷咸甘草含片 80 g"
-    }
+    },
+    "ogImage": "/og/product-sk-sisu-kide-menthol-salmiakki.jpg"
   },
   {
     "path": "/product/sk-karl-fazer-hazelnut-crunch-bar",
@@ -5163,7 +5434,8 @@
       "ja": "Karl Fazer ヘーゼルナッツクランチ ミルクチョコレート",
       "ko": "Fazer 칼 파제르 헤이즐넛 크런치 밀크 초콜릿 180 g",
       "zh-CN": "Karl Fazer 榛子碎牛奶巧克力 180 g"
-    }
+    },
+    "ogImage": "/og/product-sk-karl-fazer-hazelnut-crunch-bar.jpg"
   },
   {
     "path": "/product/sk-karl-fazer-milk-chocolate-bar",
@@ -5210,7 +5482,8 @@
       "ja": "Karl Fazer ミルクチョコレート 180 g、Fazer Blue",
       "ko": "Fazer 칼 파제르 밀크 초콜릿 180 g, 파제르 블루",
       "zh-CN": "Karl Fazer 牛奶巧克力 180 g，Fazer Blue"
-    }
+    },
+    "ogImage": "/og/product-sk-karl-fazer-milk-chocolate-bar.jpg"
   },
   {
     "path": "/product/fazer-fazerina",
@@ -5257,7 +5530,8 @@
       "ja": "ファッツェル ファッツェリーナ オレンジトリュフ 99 g",
       "ko": "Fazer 파제르 파제리나 오렌지 트러플 바 99 g",
       "zh-CN": "Fazer Fazerina 香橙松露巧克力排 99 g"
-    }
+    },
+    "ogImage": "/og/product-fazer-fazerina.jpg"
   },
   {
     "path": "/product/fazer-jaffa-orange",
@@ -5304,7 +5578,8 @@
       "ja": "Fazer ファッツェル ヤッファ オレンジケーキ 300 g",
       "ko": "Fazer 파제르 야파 오렌지 케이크 300 g",
       "zh-CN": "Fazer Jaffa 香橙蛋糕 300 g"
-    }
+    },
+    "ogImage": "/og/product-fazer-jaffa-orange.jpg"
   },
   {
     "path": "/product/north-outdoor-arctic-250-balaclava",
@@ -5351,7 +5626,8 @@
       "ja": "North Outdoor ノースアウトドア Arctic 250 メリノ バラクラバ",
       "ko": "North Outdoor 노스아웃도어 Arctic 250 메리노 발라클라바",
       "zh-CN": "North Outdoor Arctic 250 美利奴头套"
-    }
+    },
+    "ogImage": "/og/product-north-outdoor-arctic-250-balaclava.jpg"
   },
   {
     "path": "/product/north-outdoor-heavyweight-gaiter",
@@ -5398,7 +5674,8 @@
       "ja": "ノースアウトドア Heavyweight メリノ ネックゲイター",
       "ko": "North Outdoor 노스아웃도어 Heavyweight 메리노 넥게이터",
       "zh-CN": "North Outdoor Heavyweight 美利奴围脖"
-    }
+    },
+    "ogImage": "/og/product-north-outdoor-heavyweight-gaiter.jpg"
   },
   {
     "path": "/product/north-outdoor-sointu-cardigan",
@@ -5445,7 +5722,8 @@
       "ja": "North Outdoor ノースアウトドア Sointu メリノカーディガン",
       "ko": "North Outdoor 노스아웃도어 Sointu 메리노 카디건",
       "zh-CN": "North Outdoor Sointu 美利奴开衫"
-    }
+    },
+    "ogImage": "/og/product-north-outdoor-sointu-cardigan.jpg"
   },
   {
     "path": "/product/north-outdoor-arctic-260-zip-neck",
@@ -5492,7 +5770,8 @@
       "ja": "North Outdoor ノースアウトドア Arctic 260 メリノ ジップネック",
       "ko": "North Outdoor 노스아웃도어 Arctic 260 메리노 집업",
       "zh-CN": "North Outdoor Arctic 260 美利奴拉链高领衫"
-    }
+    },
+    "ogImage": "/og/product-north-outdoor-arctic-260-zip-neck.jpg"
   },
   {
     "path": "/product/halti-hossa-baselayer-men",
@@ -5539,7 +5818,8 @@
       "ja": "Halti ハルティ Hossa II メリノ ベースレイヤーセット メンズ",
       "ko": "Halti 할티 Hossa II 메리노 베이스레이어 세트, 남성",
       "zh-CN": "Halti Hossa II 美利奴内层套装，男款"
-    }
+    },
+    "ogImage": "/og/product-halti-hossa-baselayer-men.jpg"
   },
   {
     "path": "/product/halti-hossa-baselayer-women",
@@ -5586,7 +5866,8 @@
       "ja": "ハルティ Hossa II メリノ ベースレイヤーセット ウィメンズ",
       "ko": "Halti 할티 Hossa II 메리노 베이스레이어 세트, 여성",
       "zh-CN": "Halti Hossa II 美利奴内层套装，女款"
-    }
+    },
+    "ogImage": "/og/product-halti-hossa-baselayer-women.jpg"
   },
   {
     "path": "/product/halti-heatgrid-midlayer",
@@ -5633,7 +5914,8 @@
       "ja": "Halti ハルティ HeatGrid ミドルレイヤージャケット 女性用",
       "ko": "Halti 할티 HeatGrid 중간 레이어 재킷, 여성",
       "zh-CN": "Halti HeatGrid 中层夹克，女款"
-    }
+    },
+    "ogImage": "/og/product-halti-heatgrid-midlayer.jpg"
   },
   {
     "path": "/product/halti-taival-dx-jacket",
@@ -5680,7 +5962,8 @@
       "ja": "Halti ハルティ Taival DX 3L シェルジャケット メンズ",
       "ko": "Halti 할티 Taival DX 3L 셸 재킷, 남성",
       "zh-CN": "Halti Taival DX 3L 冲锋衣，男款"
-    }
+    },
+    "ogImage": "/og/product-halti-taival-dx-jacket.jpg"
   },
   {
     "path": "/product/halti-sykli-ski-gloves",
@@ -5727,7 +6010,8 @@
       "ja": "Halti ハルティ Sykli スキーグローブ",
       "ko": "Halti 할티 Sykli 스키 장갑",
       "zh-CN": "Halti Sykli 滑雪手套"
-    }
+    },
+    "ogImage": "/og/product-halti-sykli-ski-gloves.jpg"
   },
   {
     "path": "/product/halti-merino-socks-2pack",
@@ -5774,7 +6058,8 @@
       "ja": "Halti ハルティ メリノウールソックス 2 足組",
       "ko": "Halti 할티 메리노 울 양말, 2 켤레 세트",
       "zh-CN": "Halti 美利奴羊毛袜，2 双装"
-    }
+    },
+    "ogImage": "/og/product-halti-merino-socks-2pack.jpg"
   },
   {
     "path": "/product/husky-farm-safari-rovaniemi",
@@ -5821,7 +6106,8 @@
       "ja": "Wild About Lapland ハスキー飼育場見学とハスキーサファリ 2名、ロヴァニエミ",
       "ko": "허스키 농장 방문과 허스키 사파리 2인, 로바니에미",
       "zh-CN": "Wild About Lapland 双人哈士奇农场参观与雪橇之旅，罗瓦涅米"
-    }
+    },
+    "ogImage": "/og/product-husky-farm-safari-rovaniemi.jpg"
   },
   {
     "path": "/product/reindeer-safari-rovaniemi",
@@ -5868,7 +6154,8 @@
       "ja": "トナカイサファリ 2名、ロヴァニエミ",
       "ko": "Wild About Lapland 순록 사파리 2인, 로바니에미",
       "zh-CN": "Wild About Lapland 双人驯鹿雪橇之旅，罗瓦涅米"
-    }
+    },
+    "ogImage": "/og/product-reindeer-safari-rovaniemi.jpg"
   },
   {
     "path": "/product/aurora-tour-kilpisjarvi",
@@ -5915,7 +6202,8 @@
       "ja": "Kilpissafarit スノーモービルで行くオーロラツアー 2名、キルピスヤルヴィ",
       "ko": "Kilpissafarit 스노모빌 오로라 투어 2인, 킬피스야르비",
       "zh-CN": "Kilpissafarit 双人雪地摩托极光之旅，基尔皮斯耶尔维"
-    }
+    },
+    "ogImage": "/og/product-aurora-tour-kilpisjarvi.jpg"
   },
   {
     "path": "/product/glass-igloo-night-levi",
@@ -5962,7 +6250,8 @@
       "ja": "グラスイグルーでの一泊 2名、レヴィ",
       "ko": "Golden Crown Levin Iglut 유리 이글루 1박 2인, 레비",
       "zh-CN": "Golden Crown Levin Iglut 双人玻璃冰屋之夜，莱维"
-    }
+    },
+    "ogImage": "/og/product-glass-igloo-night-levi.jpg"
   },
   {
     "path": "/product/gold-panning-day-inari",
@@ -6009,7 +6298,8 @@
       "ja": "Kultakuume.com 砂金採り体験の一日 4名、イナリ",
       "ko": "Kultakuume.com 사금 채취 체험 하루 4인, 이나리",
       "zh-CN": "Kultakuume.com 四人淘金一日游，伊纳里"
-    }
+    },
+    "ogImage": "/og/product-gold-panning-day-inari.jpg"
   },
   {
     "path": "/product/korouoma-waterfalls-rovaniemi",
@@ -6056,7 +6346,8 @@
       "ja": "コロウオマの凍った滝ツアー 2名、ロヴァニエミ発",
       "ko": "코로우오마 얼음 폭포 투어 2인, 로바니에미 출발",
       "zh-CN": "Wild About Lapland 双人科罗乌奥马冰瀑之旅，罗瓦涅米出发"
-    }
+    },
+    "ogImage": "/og/product-korouoma-waterfalls-rovaniemi.jpg"
   },
   {
     "path": "/product/amethyst-mine-snowshoe-luosto",
@@ -6103,7 +6394,8 @@
       "ja": "Wild About Lapland ルオストのアメジスト鉱山へのスノーシューツアー 2名",
       "ko": "Wild About Lapland 루오스토 자수정 광산 스노슈 투어 2인",
       "zh-CN": "Wild About Lapland 双人雪鞋徒步前往卢奥斯托紫水晶矿"
-    }
+    },
+    "ogImage": "/og/product-amethyst-mine-snowshoe-luosto.jpg"
   },
   {
     "path": "/product/midnight-sun-canoe-rovaniemi",
@@ -6150,7 +6442,8 @@
       "ja": "白夜のカヌーツアー 2名、ロヴァニエミ",
       "ko": "Wild About Lapland 백야 카누 투어 2인, 로바니에미",
       "zh-CN": "Wild About Lapland 双人午夜阳光独木舟之旅，罗瓦涅米"
-    }
+    },
+    "ogImage": "/og/product-midnight-sun-canoe-rovaniemi.jpg"
   },
   {
     "path": "/product/halti-snowmobile-kilpisjarvi",
@@ -6197,7 +6490,8 @@
       "ja": "Kilpissafarit スノーモービルでハルティ山頂へ 2名、キルピスヤルヴィ",
       "ko": "스노모빌로 오르는 할티 정상 2인, 킬피스야르비",
       "zh-CN": "Kilpissafarit 双人雪地摩托登顶哈尔蒂，基尔皮斯耶尔维"
-    }
+    },
+    "ogImage": "/og/product-halti-snowmobile-kilpisjarvi.jpg"
   },
   {
     "path": "/product/fell-ice-fishing-kilpisjarvi",
@@ -6244,7 +6538,8 @@
       "ja": "山あいでの氷上釣り 2名、キルピスヤルヴィ",
       "ko": "Kilpissafarit 툰투리 얼음낚시 2인, 킬피스야르비",
       "zh-CN": "Kilpissafarit 双人山地冰钓之旅，基尔皮斯耶尔维"
-    }
+    },
+    "ogImage": "/og/product-fell-ice-fishing-kilpisjarvi.jpg"
   },
   {
     "path": "/product/wilderness-cabin-ivalo",
@@ -6291,7 +6586,8 @@
       "ja": "原野のキャビンで 3 食付き 2 泊 2名、イヴァロ",
       "ko": "Hentan Helmi 황야 오두막 세 끼 포함 2박 2인, 이발로",
       "zh-CN": "Hentan Helmi 双人荒野小屋含全部餐食两晚，伊瓦洛"
-    }
+    },
+    "ogImage": "/og/product-wilderness-cabin-ivalo.jpg"
   },
   {
     "path": "/product/katka-snowmobile-levi",
@@ -6338,7 +6634,8 @@
       "ja": "カトカの原野へのスノーモービルサファリ、レヴィ",
       "ko": "Tokka Safaris 캇카 황야 스노모빌 사파리, 레비",
       "zh-CN": "Tokka Safaris 卡特卡荒野雪地摩托之旅，莱维"
-    }
+    },
+    "ogImage": "/og/product-katka-snowmobile-levi.jpg"
   },
   {
     "path": "/product/nb-little-my-beanie",
@@ -6354,8 +6651,8 @@
       "zh-CN": "Nordicbuddies 小不点粗针织帽｜服装与针织",
       "ko": "Nordicbuddies 리틀 미이 굵은 니트 비니, 의류와 니트",
       "fr": "Bonnet en grosse maille Petite Mu. Vêtements et tricots",
-      "it": "Berretto a maglia grossa Mymble. Abbigliamento e maglieria",
-      "nl": "Kleine Mij grofgebreide muts. Kleding en breigoed",
+      "it": "Berretto a maglia Piccola My. Abbigliamento e maglieria",
+      "nl": "Kleine My grofgebreide muts. Kleding en breigoed",
       "sv": "Nordicbuddies Lilla My grovstickad mössa. Kläder och stickat"
     },
     "fallbackDescriptionByLang": {
@@ -6363,13 +6660,13 @@
       "fi": "Paksu neulepipo, jonka käänteessä on Pikku Myy, villasekoitteessa, joka pitää muotonsa viikon vetämisen jälkeenkin. Hinta on luettu kumppanin kaupasta.",
       "de": "Dicke Strickmütze mit der Kleinen My am Umschlag, aus einer Wollmischung, die auch nach einer Woche ständigen Auf- und Absetzens ihre Form hält.",
       "ja": "折り返しにリトルミイをあしらった厚手のニット帽。ウール混で、一週間かぶったり脱いだりしても形が崩れません。大人用フリーサイズ。ラップランドの天気を気に入りそうな唯一のムーミンのキャラクターです。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
-      "es": "Gorro grueso de punto con Little My en la vuelta, en una mezcla de lana que mantiene la forma después de una semana de ponerlo y quitarlo.",
-      "pt-BR": "Gorro grosso de tricô com a Little My na dobra, em uma mistura de lã que mantém o formato depois de uma semana sendo colocado e tirado. Venda na loja parceira.",
+      "es": "Gorro grueso de punto con la Pequeña My en la vuelta, en una mezcla de lana que mantiene la forma después de una semana de ponerlo y quitarlo.",
+      "pt-BR": "Gorro grosso de tricô com a Pequena My na dobra, em uma mistura de lã que mantém o formato depois de uma semana sendo colocado e tirado. Venda na loja parceira.",
       "zh-CN": "厚实的针织帽，翻边处是小不点，羊毛混纺，连着一周戴上摘下也不走形。成人均码，也是唯一会认可拉普兰天气的姆明角色。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
       "ko": "접단에 리틀 미이가 들어간 두꺼운 니트 비니. 울 혼방이라 일주일 내내 썼다 벗었다 해도 모양이 무너지지 않습니다. 성인 원사이즈이며, 라플란드 날씨를 좋아할 유일한 무민 캐릭터이기도 합니다. 가격은 제휴 상점 기준이며 구매도 그곳에서 이루어집니다. 배송 지역은 이 페이지에 있습니다.",
       "fr": "Bonnet épais en maille avec la Petite Mu sur le revers, dans un mélange de laine qui garde sa forme après une semaine à être enfilé et retiré.",
       "it": "Berretto spesso a maglia con la Piccola My sul risvolto, in una mistura di lana che mantiene la forma dopo una settimana passata a metterlo e toglierlo.",
-      "nl": "Dikke gebreide muts met Kleine Mij op de omslag, in een wolmix die zijn vorm houdt na een week van op- en afzetten. Het bezorggebied staat op deze pagina.",
+      "nl": "Dikke gebreide muts met Kleine My op de omslag, in een wolmix die zijn vorm houdt na een week van op- en afzetten. De prijs is overgenomen van de partnerwinkel.",
       "sv": "Tjock stickad mössa med Lilla My på uppvikningen, i en ullblandning som håller formen även efter en vecka av att dras på och av. Leveransområdet finns på sidan."
     },
     "fallbackH1ByLang": {
@@ -6379,13 +6676,14 @@
       "de": "Nordicbuddies Kleine My Grobstrickmütze",
       "es": "Gorro de punto grueso de Pequeña My",
       "fr": "Bonnet en grosse maille Petite Mu",
-      "it": "Berretto a maglia grossa Mymble",
-      "nl": "Kleine Mij grofgebreide muts",
+      "it": "Berretto a maglia grossa Piccola My",
+      "nl": "Kleine My grofgebreide muts",
       "pt-BR": "Gorro de tricô grosso da Pequena My",
       "ja": "Nordicbuddies リトルミイ ざっくりニット帽",
       "ko": "Nordicbuddies 리틀 미이 굵은 니트 비니",
       "zh-CN": "Nordicbuddies 小不点粗针织帽"
-    }
+    },
+    "ogImage": "/og/product-nb-little-my-beanie.jpg"
   },
   {
     "path": "/product/nb-moomintroll-love-socks",
@@ -6394,45 +6692,46 @@
     "fallbackTitleByLang": {
       "en": "Moomintroll Love retro socks. Finnish clothing and knitwear",
       "fi": "Nordicbuddies Muumipeikko Love -retrosukat",
-      "de": "Moomintroll Love Retrosocken. Kleidung und Strick",
+      "de": "Mumintroll Love Retrosocken. Kleidung und Strick",
       "ja": "Nordicbuddies ムーミントロール Love レトロソックス",
       "es": "Calcetines retro Moomintroll Love. Ropa y punto",
       "pt-BR": "Nordicbuddies Meias retrô Moomintroll Love. Roupas e tricô",
       "zh-CN": "Nordicbuddies 姆明 Love 复古袜｜服装与针织",
       "ko": "Nordicbuddies 무민 Love 레트로 삭스, 의류와 니트",
-      "fr": "Chaussettes rétro Moumine Love. Vêtements et tricots",
+      "fr": "Chaussettes rétro Moomintroll Love. Vêtements et tricots",
       "it": "Calzini retro Moomintroll Love. Abbigliamento e maglieria",
       "nl": "Moomintroll Love retrosokken. Kleding en breigoed",
-      "sv": "Moomintrollet Love retrostrumpor. Kläder och stickat"
+      "sv": "Mumintrollet Love retrostrumpor. Kläder och stickat"
     },
     "fallbackDescriptionByLang": {
       "en": "Light blue ribbed socks with Moomintroll embroidered into a pink heart on the shin, not printed on, so it survives the wash. One size covers EU 36 to 42.",
       "fi": "Vaaleansiniset resorisukat, joissa Muumipeikko on kirjottu pinkkiin sydämeen säären kohdalle, ei painettu, joten se kestää pesun. Yksi koko kattaa EU 36-42.",
-      "de": "Hellblaue Rippsocken mit Moomintroll, in ein rosa Herz am Schienbein gestickt statt aufgedruckt, deshalb übersteht das Motiv die Wäsche. Liefergebiet angegeben.",
+      "de": "Hellblaue Rippsocken mit Mumintroll, in ein rosa Herz am Schienbein gestickt statt aufgedruckt, deshalb übersteht das Motiv die Wäsche. Liefergebiet angegeben.",
       "ja": "すねの部分にピンクのハートとムーミントロールを刺繍した水色のリブソックス。プリントではなく刺繍なので洗濯にも耐えます。フリーサイズで EU 36-42 に対応。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
       "es": "Calcetines celestes de canalé con Moomintroll bordado dentro de un corazón rosa en la espinilla, bordado y no estampado, así que aguanta los lavados.",
       "pt-BR": "Meias caneladas azul-claro com o Moomintroll bordado dentro de um coração rosa na canela, bordado e não estampado, então resiste à lavagem.",
       "zh-CN": "浅蓝色罗纹袜，小腿处以粉色爱心刺绣出姆明，是刺绣而非印花，因此经得起水洗。均码覆盖 EU 36 至 42。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
       "ko": "정강이 부분에 분홍 하트와 무민을 자수로 넣은 하늘색 골지 양말. 프린트가 아니라 자수라 세탁에도 견딥니다. 원사이즈로 EU 36에서 42까지 지원합니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역은 이 페이지에 표시되어 있습니다.",
-      "fr": "Chaussettes côtelées bleu clair avec Moumine brodé dans un cœur rose sur le tibia, brodé et non imprimé, ce qui lui permet de résister au lavage.",
+      "fr": "Chaussettes côtelées bleu clair avec Moomintroll brodé dans un cœur rose sur le tibia, brodé et non imprimé, ce qui lui permet de résister au lavage.",
       "it": "Calzini azzurri a coste con Moomintroll ricamato dentro un cuore rosa sullo stinco, ricamato e non stampato, quindi resiste al lavaggio. Venduto dal partner.",
       "nl": "Lichtblauwe geribbelde sokken met Moomintroll geborduurd in een roze hart op het scheenbeen, geborduurd en niet bedrukt, dus het motief overleeft de was.",
-      "sv": "Ljusblå ribbade strumpor med Moomintrollet broderat i ett rosa hjärta på smalbenet, inte tryckt, så motivet klarar tvätten. En storlek täcker EU 36 till 42."
+      "sv": "Ljusblå ribbade strumpor med Mumintrollet broderat i ett rosa hjärta på smalbenet, inte tryckt, så motivet klarar tvätten. En storlek täcker EU 36 till 42."
     },
     "fallbackH1ByLang": {
       "fi": "Nordicbuddies Muumipeikko Love -retrosukat",
       "en": "Moomintroll Love retro socks",
-      "sv": "Moomintrollet Love retrostrumpor",
-      "de": "Moomintroll Love Retrosocken",
+      "sv": "Mumintrollet Love retrostrumpor",
+      "de": "Mumintroll Love Retrosocken",
       "es": "Calcetines retro Moomintroll Love",
-      "fr": "Chaussettes rétro Moumine Love",
+      "fr": "Chaussettes rétro Moomintroll Love",
       "it": "Calzini retro Moomintroll Love",
       "nl": "Moomintroll Love retrosokken",
       "pt-BR": "Nordicbuddies Meias retrô Moomintroll Love",
       "ja": "Nordicbuddies ムーミントロール Love レトロソックス",
       "ko": "Nordicbuddies 무민 Love 레트로 삭스",
       "zh-CN": "Nordicbuddies 姆明 Love 复古袜"
-    }
+    },
+    "ogImage": "/og/product-nb-moomintroll-love-socks.jpg"
   },
   {
     "path": "/product/nb-moomin-classics-tee",
@@ -6455,16 +6754,16 @@
     "fallbackDescriptionByLang": {
       "en": "A 260 gram cotton T-shirt in lavender, box fit, with a small embroidered Moomintroll at the chest instead of a large print. The delivery area is on this page.",
       "fi": "260 gramman puuvillainen t-paita laventelinvärisenä, väljä leikkaus, ja rinnassa pieni kirjottu Muumipeikko ison painatuksen sijaan. Toimitusalue näkyy sivulla.",
-      "de": "Ein 260 Gramm schweres Baumwoll-T-Shirt in Lavendel, kastiger Schnitt, mit einem kleinen gestickten Moomintroll auf der Brust statt eines großen Drucks.",
+      "de": "Ein 260 Gramm schweres Baumwoll-T-Shirt in Lavendel, kastiger Schnitt, mit einem kleinen gestickten Mumintroll auf der Brust statt eines großen Drucks.",
       "ja": "260 グラムのコットンを使ったラベンダー色のTシャツ。ボックスシルエットで、大きなプリントではなく胸元に小さなムーミントロールの刺繍が入ります。体に張り付かず、まっすぐ落ちる厚みです。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
       "es": "Una camiseta de algodón de 260 gramos en color lavanda, corte holgado, con un pequeño Moomintroll bordado en el pecho en lugar de un estampado grande.",
       "pt-BR": "Uma camiseta de algodão de 260 gramas na cor lavanda, caimento quadrado, com um pequeno Moomintroll bordado no peito em vez de uma estampa grande.",
       "zh-CN": "260 克棉质T恤，薰衣草色，箱型剪裁，胸前是小小的姆明刺绣而非大幅印花。厚度足以垂直落下，而不会贴身。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
       "ko": "260 그램 면 티셔츠, 라벤더 색상, 박시한 핏이며 큰 프린트 대신 가슴에 작은 무민 자수가 들어갑니다. 몸에 붙지 않고 곧게 떨어질 만큼 두껍습니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역은 이 페이지에 표시되어 있습니다.",
-      "fr": "Un t-shirt en coton de 260 grammes coloris lavande, coupe carrée, avec un petit Moumine brodé sur la poitrine plutôt qu'un grand imprimé.",
+      "fr": "Un t-shirt en coton de 260 grammes coloris lavande, coupe carrée, avec un petit Moomintroll brodé sur la poitrine plutôt qu'un grand imprimé.",
       "it": "Una t-shirt in cotone da 260 grammi color lavanda, vestibilità squadrata, con un piccolo Moomintroll ricamato sul petto invece di una stampa grande.",
       "nl": "Een katoenen T-shirt van 260 gram in lavendel, boxy pasvorm, met een klein geborduurd Moomintroll op de borst in plaats van een grote print.",
-      "sv": "En t-shirt i 260 gram bomull i lavendel, boxig passform, med ett litet broderat Moomintroll på bröstet i stället för ett stort tryck. Säljs av partnerbutiken."
+      "sv": "En t-shirt i 260 gram bomull i lavendel, boxig passform, med ett litet broderat Mumintroll på bröstet i stället för ett stort tryck. Säljs av partnerbutiken."
     },
     "fallbackH1ByLang": {
       "fi": "Nordicbuddies Moomin Classics -paksu t-paita",
@@ -6479,7 +6778,8 @@
       "ja": "Nordicbuddies Moomin Classics ヘビーTシャツ",
       "ko": "Nordicbuddies Moomin Classics 헤비 티셔츠",
       "zh-CN": "Nordicbuddies Moomin Classics 厚重T恤"
-    }
+    },
+    "ogImage": "/og/product-nb-moomin-classics-tee.jpg"
   },
   {
     "path": "/product/nb-pippi-tee",
@@ -6526,7 +6826,8 @@
       "ja": "Nordicbuddies 長くつ下のピッピ Tシャツ",
       "ko": "Nordicbuddies 말괄량이 삐삐 티셔츠",
       "zh-CN": "Nordicbuddies 长袜子皮皮T恤"
-    }
+    },
+    "ogImage": "/og/product-nb-pippi-tee.jpg"
   },
   {
     "path": "/product/nb-moomintroll-hoodie",
@@ -6535,16 +6836,16 @@
     "fallbackTitleByLang": {
       "en": "Moomintroll hoodie. Finnish clothing and knitwear",
       "fi": "Muumipeikko-huppari. Suomalaiset vaatteet ja neuleet",
-      "de": "Nordicbuddies Moomintroll Hoodie. Kleidung und Strick",
+      "de": "Nordicbuddies Mumintroll Hoodie. Kleidung und Strick",
       "ja": "Nordicbuddies ムーミントロール フーディー｜衣類とニット",
       "es": "Sudadera con capucha de Moomintroll. Ropa y punto",
       "pt-BR": "Nordicbuddies Moletom com capuz Moomintroll. Roupas e tricô",
       "zh-CN": "Nordicbuddies 姆明连帽衫｜服装与针织",
       "ko": "Nordicbuddies 무민 후디, 의류와 니트",
-      "fr": "Nordicbuddies Sweat à capuche Moumine. Vêtements et tricots",
+      "fr": "Sweat à capuche Moomintroll. Vêtements et tricots",
       "it": "Felpa con cappuccio Moomintroll. Abbigliamento e maglieria",
       "nl": "Nordicbuddies Moomintroll hoodie. Kleding en breigoed",
-      "sv": "Nordicbuddies Moomintrollet hoodie. Kläder och stickat"
+      "sv": "Nordicbuddies Mumintrollet hoodie. Kläder och stickat"
     },
     "fallbackDescriptionByLang": {
       "en": "A 300 gram cotton and polyester hoodie printed in Finland, unisex straight fit. The layer people actually live in on a cabin evening once the sauna has cooled.",
@@ -6563,17 +6864,18 @@
     "fallbackH1ByLang": {
       "fi": "Muumipeikko-huppari",
       "en": "Moomintroll hoodie",
-      "sv": "Nordicbuddies Moomintrollet hoodie",
-      "de": "Nordicbuddies Moomintroll Hoodie",
+      "sv": "Nordicbuddies Mumintrollet hoodie",
+      "de": "Nordicbuddies Mumintroll Hoodie",
       "es": "Sudadera con capucha de Moomintroll",
-      "fr": "Nordicbuddies Sweat à capuche Moumine",
+      "fr": "Nordicbuddies Sweat à capuche Moomintroll",
       "it": "Felpa con cappuccio Moomintroll",
       "nl": "Nordicbuddies Moomintroll hoodie",
       "pt-BR": "Nordicbuddies Moletom com capuz Moomintroll",
       "ja": "Nordicbuddies ムーミントロール フーディー",
       "ko": "Nordicbuddies 무민 후디",
       "zh-CN": "Nordicbuddies 姆明连帽衫"
-    }
+    },
+    "ogImage": "/og/product-nb-moomintroll-hoodie.jpg"
   },
   {
     "path": "/product/nb-kunnas-kalevala-tote",
@@ -6620,7 +6922,8 @@
       "ja": "Nordicbuddies マウリ・クンナス 犬のカレワラ トートバッグ",
       "ko": "Nordicbuddies 마우리 쿤나스 개들의 칼레발라 토트백",
       "zh-CN": "Nordicbuddies Mauri Kunnas 犬之卡勒瓦拉手提袋"
-    }
+    },
+    "ogImage": "/og/product-nb-kunnas-kalevala-tote.jpg"
   },
   {
     "path": "/product/sk-novita-wonder-wool",
@@ -6667,7 +6970,8 @@
       "ja": "Novita ノビータ Wonder Wool DK 毛糸 50 g",
       "ko": "Novita 노비타 원더 울 DK 실 50 g",
       "zh-CN": "Novita Wonder Wool DK 毛线 50 g"
-    }
+    },
+    "ogImage": "/og/product-sk-novita-wonder-wool.jpg"
   },
   {
     "path": "/product/sk-aromageddon-sauna-scent",
@@ -6714,7 +7018,8 @@
       "ja": "アロマゲドン サウナアロマ Hankihorppy 15 ml",
       "ko": "Aromageddon 아로마게돈 사우나 향 Hankihorppy 15 ml",
       "zh-CN": "Aromageddon 桑拿香氛 Hankihorppy 15 ml"
-    }
+    },
+    "ogImage": "/og/product-sk-aromageddon-sauna-scent.jpg"
   },
   {
     "path": "/product/sk-muurla-moomin-bottle",
@@ -6723,16 +7028,16 @@
     "fallbackTitleByLang": {
       "en": "Muurla Moomin glass bottle 1 l, Apples. Finnish design gifts",
       "fi": "Muurla Muumi-lasipullo 1 l, Omenat. Suomalainen design",
-      "de": "Muurla Moomin-Glasflasche 1 l, Äpfel. Finnisches Design",
+      "de": "Muurla Mumin-Glasflasche 1 l, Äpfel. Finnisches Design",
       "ja": "Muurla ムールラ ムーミン ガラスボトル 1 l「りんご」",
       "es": "Botella de vidrio Moomin de Muurla 1 l, Manzanas",
       "pt-BR": "Garrafa de vidro Moomin Muurla 1 l, Maçãs. Design finlandês",
       "zh-CN": "Muurla 姆明玻璃瓶 1 l“苹果”｜芬兰设计",
       "ko": "Muurla 무울라 무민 유리병 1 l, 사과 | 핀란드 디자인",
-      "fr": "Bouteille en verre Moumine Muurla 1 l, Pommes",
+      "fr": "Bouteille en verre Moomin Muurla 1 l, Pommes",
       "it": "Bottiglia di vetro Moomin Muurla 1 l, Mele",
       "nl": "Muurla Moomin glazen fles 1 l, Appels. Fins design",
-      "sv": "Muurla Moominglasflaska 1 l, Äpplen. Finsk design"
+      "sv": "Muurla Muminglasflaska 1 l, Äpplen. Finsk design"
     },
     "fallbackDescriptionByLang": {
       "en": "A soda-glass bottle with a patent stopper, for water or juice on the table rather than a carton. The price comes from the partner shop, where you also buy it.",
@@ -6751,17 +7056,18 @@
     "fallbackH1ByLang": {
       "fi": "Muurla Muumi-lasipullo 1 l, Omenat",
       "en": "Muurla Moomin glass bottle 1 l, Apples",
-      "sv": "Muurla Moominglasflaska 1 l, Äpplen",
-      "de": "Muurla Moomin-Glasflasche 1 l, Äpfel",
+      "sv": "Muurla Muminglasflaska 1 l, Äpplen",
+      "de": "Muurla Mumin-Glasflasche 1 l, Äpfel",
       "es": "Botella de vidrio Moomin de Muurla 1 l, Manzanas",
-      "fr": "Bouteille en verre Moumine Muurla 1 l, Pommes",
+      "fr": "Bouteille en verre Moomin Muurla 1 l, Pommes",
       "it": "Bottiglia di vetro Moomin Muurla 1 l, Mele",
       "nl": "Muurla Moomin glazen fles 1 l, Appels",
       "pt-BR": "Garrafa de vidro Moomin Muurla 1 l, Maçãs",
       "ja": "Muurla ムールラ ムーミン ガラスボトル 1 l「りんご」",
       "ko": "Muurla 무울라 무민 유리병 1 l, 사과",
       "zh-CN": "Muurla 姆明玻璃瓶 1 l“苹果”"
-    }
+    },
+    "ogImage": "/og/product-sk-muurla-moomin-bottle.jpg"
   },
   {
     "path": "/product/nb-kunnas-kalevala-beanie",
@@ -6808,7 +7114,8 @@
       "ja": "Nordicbuddies 「犬たちのカレワラ」ニット帽",
       "ko": "Nordicbuddies 《개들의 칼레발라》 비니",
       "zh-CN": "Nordicbuddies 《狗狗的卡勒瓦拉》针织帽"
-    }
+    },
+    "ogImage": "/og/product-nb-kunnas-kalevala-beanie.jpg"
   },
   {
     "path": "/product/nb-little-my-mittens",
@@ -6824,8 +7131,8 @@
       "zh-CN": "Nordicbuddies 小不点连指手套｜服装与针织",
       "ko": "Nordicbuddies 리틀 미이 벙어리장갑, 의류와 니트",
       "fr": "Nordicbuddies Moufles Petite Mu. Vêtements et tricots",
-      "it": "Muffole Mimla la piccola. Abbigliamento e maglieria",
-      "nl": "Nordicbuddies Kleine Mij wanten. Kleding en breigoed",
+      "it": "Muffole Piccola My. Abbigliamento e maglieria",
+      "nl": "Nordicbuddies Kleine My wanten. Kleding en breigoed",
       "sv": "Nordicbuddies Lilla My-vantar. Kläder och stickat"
     },
     "fallbackDescriptionByLang": {
@@ -6838,8 +7145,8 @@
       "zh-CN": "红色针织连指手套，每只手背上都有小不点的脸，内衬为腈纶。手套有弹性，均码适合大多数人，而且是姆明官方产品。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
       "ko": "손등마다 리틀 미이의 얼굴이 들어간 빨간색 니트 벙어리장갑이며, 안감은 아크릴입니다. 신축성이 있어 원 사이즈로 대부분의 사람에게 맞고, 무민 공식 제품입니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역은 이 페이지에 표시되어 있습니다.",
       "fr": "Moufles rouges en tricot avec le visage de la Petite Mu sur le dos de chaque main, doublées d’acrylique. Le prix est relevé auprès de la boutique partenaire.",
-      "it": "Muffole rosse in maglia con il viso di Mimla la piccola sul dorso di ogni mano, foderate in acrilico. Acquisto nel negozio partner. Area di consegna indicata.",
-      "nl": "Rode gebreide wanten met het gezicht van Kleine Mij op de rug van elke hand, gevoerd met acryl. De prijs komt van de partnerwinkel, waar u het ook koopt.",
+      "it": "Muffole rosse in maglia con il viso della Piccola My sul dorso di ogni mano, foderate in acrilico. Il prezzo è rilevato dal negozio partner, dove si acquista.",
+      "nl": "Rode gebreide wanten met het gezicht van Kleine My op de rug van elke hand, gevoerd met acryl. De prijs komt van de partnerwinkel, waar u het ook koopt.",
       "sv": "Röda stickade vantar med Lilla Mys ansikte på varje handrygg, fodrade med akryl. Priset kommer från partnerbutiken, där du också handlar. Leveransområdet anges."
     },
     "fallbackH1ByLang": {
@@ -6849,13 +7156,14 @@
       "de": "Nordicbuddies Kleine My Fäustlinge",
       "es": "Nordicbuddies Manoplas Pequeña My",
       "fr": "Nordicbuddies Moufles Petite Mu",
-      "it": "Muffole Mimla la piccola",
-      "nl": "Nordicbuddies Kleine Mij wanten",
+      "it": "Muffole Piccola My",
+      "nl": "Nordicbuddies Kleine My wanten",
       "pt-BR": "Nordicbuddies Luvas Pequena My",
       "ja": "Nordicbuddies リトルミイ ミトン",
       "ko": "Nordicbuddies 리틀 미이 벙어리장갑",
       "zh-CN": "Nordicbuddies 小不点连指手套"
-    }
+    },
+    "ogImage": "/og/product-nb-little-my-mittens.jpg"
   },
   {
     "path": "/product/nb-kunnas-santa-mug",
@@ -6902,7 +7210,8 @@
       "ja": "Nordicbuddies サンタクロース テイクアウェイマグ",
       "ko": "Nordicbuddies 산타클로스 테이크아웃 컵",
       "zh-CN": "Nordicbuddies 圣诞老人随行杯"
-    }
+    },
+    "ogImage": "/og/product-nb-kunnas-santa-mug.jpg"
   },
   {
     "path": "/product/nb-little-my-thermal-bottle",
@@ -6918,8 +7227,8 @@
       "zh-CN": "Nordicbuddies 小不点保温瓶 0.55 l｜芬兰设计",
       "ko": "Nordicbuddies 리틀 미이 보온병 0.55 l, 핀란드 디자인",
       "fr": "Bouteille isotherme Petite Mu 0,55 l. Design finlandais",
-      "it": "Bottiglia termica Mimla la piccola 0,55 l. Design finlandese",
-      "nl": "Nordicbuddies Kleine Mij thermosfles 0,55 l. Fins design",
+      "it": "Bottiglia termica Piccola My 0,55 l. Design finlandese",
+      "nl": "Nordicbuddies Kleine My thermosfles 0,55 l. Fins design",
       "sv": "Nordicbuddies Lilla My termosflaska 0,55 l. Finsk design"
     },
     "fallbackDescriptionByLang": {
@@ -6943,13 +7252,14 @@
       "de": "Kleine My Thermosflasche 0,55 l",
       "es": "Nordicbuddies Termo Pequeña My 0,55 l",
       "fr": "Bouteille isotherme Petite Mu 0,55 l",
-      "it": "Bottiglia termica Mimla la piccola 0,55 l",
-      "nl": "Nordicbuddies Kleine Mij thermosfles 0,55 l",
+      "it": "Bottiglia termica Piccola My 0,55 l",
+      "nl": "Nordicbuddies Kleine My thermosfles 0,55 l",
       "pt-BR": "Garrafa térmica Pequena My 0,55 l",
       "ja": "Nordicbuddies リトルミイ 保温ボトル 0.55 l",
       "ko": "Nordicbuddies 리틀 미이 보온병 0.55 l",
       "zh-CN": "Nordicbuddies 小不点保温瓶 0.55 l"
-    }
+    },
+    "ogImage": "/og/product-nb-little-my-thermal-bottle.jpg"
   },
   {
     "path": "/product/nb-moomin-adventure-neckpillow",
@@ -6957,7 +7267,7 @@
     "fallbackDescription": "A neck pillow with a super soft cover in petrol blue, printed with the Moomins on a camping trip among their tents. The price is read from the partner shop.",
     "fallbackTitleByLang": {
       "en": "Moomin Adventure neck pillow. Finnish design gifts",
-      "fi": "Muumi Adventure -niskatyyny. Suomalainen design",
+      "fi": "Moomin Adventure -niskatyyny. Suomalainen design",
       "de": "Moomin Adventure Nackenkissen. Finnisches Design",
       "ja": "Nordicbuddies ムーミン Adventure ネックピロー",
       "es": "Almohada cervical Moomin Adventure. Diseño finlandés",
@@ -6984,7 +7294,7 @@
       "sv": "En nackkudde med superlent överdrag i petrolblått, med tryck av mumintrollen på campingtur bland sina tält. Priset hämtas från partnerbutiken, där köpet sker."
     },
     "fallbackH1ByLang": {
-      "fi": "Muumi Adventure -niskatyyny",
+      "fi": "Moomin Adventure -niskatyyny",
       "en": "Moomin Adventure neck pillow",
       "sv": "Nordicbuddies Moomin Adventure nackkudde",
       "de": "Moomin Adventure Nackenkissen",
@@ -6996,7 +7306,8 @@
       "ja": "Nordicbuddies ムーミン Adventure ネックピロー",
       "ko": "Nordicbuddies 무민 Adventure 목베개",
       "zh-CN": "Nordicbuddies 姆明 Adventure 颈枕"
-    }
+    },
+    "ogImage": "/og/product-nb-moomin-adventure-neckpillow.jpg"
   },
   {
     "path": "/product/nb-moomintroll-love-cushion",
@@ -7005,45 +7316,46 @@
     "fallbackTitleByLang": {
       "en": "Nordicbuddies Moomintroll Love cushion. Finnish design gifts",
       "fi": "Nordicbuddies Muumipeikko Love -tyyny. Suomalainen design",
-      "de": "Nordicbuddies Moomintroll Love Kissen. Finnisches Design",
+      "de": "Nordicbuddies Mumintroll Love Kissen. Finnisches Design",
       "ja": "Nordicbuddies ムーミン Love クッション｜フィンランドデザイン",
       "es": "Nordicbuddies Cojín Moomin Love. Diseño finlandés",
       "pt-BR": "Nordicbuddies Almofada Moomin Love. Design finlandês",
       "zh-CN": "Nordicbuddies 姆明 Love 抱枕｜芬兰设计",
       "ko": "Nordicbuddies 무민 Love 쿠션, 핀란드 디자인",
-      "fr": "Nordicbuddies Coussin Moumine Love. Design finlandais",
+      "fr": "Nordicbuddies Coussin Moomintroll Love. Design finlandais",
       "it": "Nordicbuddies Cuscino Moomin Love. Design finlandese",
       "nl": "Nordicbuddies Moomin Love kussen. Fins design",
-      "sv": "Nordicbuddies Moomintrollet Love-kudde. Finsk design"
+      "sv": "Nordicbuddies Mumintrollet Love-kudde. Finsk design"
     },
     "fallbackDescriptionByLang": {
       "en": "A shaped Moomintroll cushion rather than a square with a print on it, sold in several sizes from 45 to 75 centimetres tall. The delivery area is on this page.",
       "fi": "Muumipeikon muotoinen tyyny, ei neliö, jossa on kuva, ja saatavana useassa koossa 45:stä 75 senttiin. Sellainen tavara, joka päätyy mökin sohvalle ja jää sinne.",
-      "de": "Ein Kissen in Moomintroll-Form statt eines Quadrats mit Aufdruck, in mehreren Größen von 45 bis 75 Zentimetern Höhe. Das Liefergebiet steht auf dieser Seite.",
+      "de": "Ein Kissen in Mumintroll-Form statt eines Quadrats mit Aufdruck, in mehreren Größen von 45 bis 75 Zentimetern Höhe. Das Liefergebiet steht auf dieser Seite.",
       "ja": "プリントを載せた四角ではなく、ムーミンの形に裁ったクッション。高さ 45〜75 センチの複数サイズがあります。コテージのソファに置かれたら、そのまま居着くたぐいのものです。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
       "es": "Un cojín con la silueta de Moomin en lugar de un cuadrado estampado, en varias tallas de 45 a 75 centímetros de alto. La zona de entrega figura en esta página.",
       "pt-BR": "Uma almofada recortada no formato do Moomin em vez de um quadrado estampado, em vários tamanhos de 45 a 75 centímetros de altura. Área de entrega nesta página.",
       "zh-CN": "按姆明的轮廓裁出来的抱枕，不是印了图案的方枕，有 45 到 75 厘米高的多个尺寸。这种东西一旦落到木屋沙发上，就不会再挪走了。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
       "ko": "무늬를 찍은 사각형이 아니라 무민 모양으로 재단한 쿠션이며, 높이 45~75센티미터의 여러 크기가 있습니다. 오두막 소파에 한 번 놓이면 그대로 눌러앉는 물건입니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역은 이 페이지에 표시되어 있습니다.",
-      "fr": "Un coussin découpé à la forme de Moumine plutôt qu’un carré imprimé, proposé en plusieurs tailles de 45 à 75 centimètres de haut. Zone de livraison indiquée.",
+      "fr": "Un coussin découpé à la forme de Moomintroll plutôt qu’un carré imprimé, proposé en plusieurs tailles de 45 à 75 centimètres de haut. Vendu par le partenaire.",
       "it": "Un cuscino sagomato come Moomin invece del solito quadrato stampato, in più misure dai 45 ai 75 centimetri di altezza. Il prezzo è rilevato dal negozio partner.",
       "nl": "Een kussen in de vorm van Moomin in plaats van een vierkant met opdruk, in meerdere maten van 45 tot 75 centimeter hoog. Het bezorggebied staat op deze pagina.",
-      "sv": "En kudde formad som Moomintrollet i stället för en fyrkant med tryck, i flera storlekar från 45 till 75 centimeter hög. Leveransområdet står på den här sidan."
+      "sv": "En kudde formad som Mumintrollet i stället för en fyrkant med tryck, i flera storlekar från 45 till 75 centimeter hög. Leveransområdet står på den här sidan."
     },
     "fallbackH1ByLang": {
       "fi": "Nordicbuddies Muumipeikko Love -tyyny",
       "en": "Nordicbuddies Moomintroll Love cushion",
-      "sv": "Nordicbuddies Moomintrollet Love-kudde",
-      "de": "Nordicbuddies Moomintroll Love Kissen",
+      "sv": "Nordicbuddies Mumintrollet Love-kudde",
+      "de": "Nordicbuddies Mumintroll Love Kissen",
       "es": "Nordicbuddies Cojín Moomin Love",
-      "fr": "Nordicbuddies Coussin Moumine Love",
+      "fr": "Nordicbuddies Coussin Moomintroll Love",
       "it": "Nordicbuddies Cuscino Moomin Love",
       "nl": "Nordicbuddies Moomin Love kussen",
       "pt-BR": "Nordicbuddies Almofada Moomin Love",
       "ja": "Nordicbuddies ムーミン Love クッション",
       "ko": "Nordicbuddies 무민 Love 쿠션",
       "zh-CN": "Nordicbuddies 姆明 Love 抱枕"
-    }
+    },
+    "ogImage": "/og/product-nb-moomintroll-love-cushion.jpg"
   },
   {
     "path": "/product/nb-little-my-party-poster",
@@ -7059,8 +7371,8 @@
       "zh-CN": "Nordicbuddies 小不点派对海报｜芬兰设计",
       "ko": "Nordicbuddies 리틀 미이 파티 포스터, 핀란드 디자인",
       "fr": "Nordicbuddies Affiche Petite Mu en fête. Design finlandais",
-      "it": "Poster della piccola My in festa. Design finlandese",
-      "nl": "Nordicbuddies Kleine Mij feestposter. Fins design",
+      "it": "Poster della Piccola My in festa. Design finlandese",
+      "nl": "Nordicbuddies Kleine My feestposter. Fins design",
       "sv": "Nordicbuddies Festaffisch med Lilla My. Finsk design"
     },
     "fallbackDescriptionByLang": {
@@ -7073,8 +7385,8 @@
       "zh-CN": "小不点在一串派对彩旗下庆祝，印在 200 g/m² 的丝面纸上。这是 Nordicbuddies 出品的姆明官方授权产品，在赫尔辛基设计和制作，有 30 × 40 cm 和 50 × 70 cm 两种尺寸。不含画框。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
       "ko": "파티 가랜드 아래에서 축하하는 리틀 미이를 200 g/m² 실크지에 인쇄한 포스터입니다. Nordicbuddies의 무민 공식 제품으로, 헬싱키에서 디자인하고 제작했습니다. 크기는 30 × 40 cm와 50 × 70 cm 두 가지이며, 액자는 포함되지 않습니다. 배송 지역을 표시합니다.",
       "fr": "Une affiche de la Petite Mu qui fait la fête sous une guirlande de fanions, imprimée sur papier couché satiné de 200 g/m². Achat dans la boutique partenaire.",
-      "it": "Un poster con la piccola My che festeggia sotto un festone di bandierine, stampato su carta patinata silk da 200 g/m². Il prezzo è rilevato dal negozio partner.",
-      "nl": "De poster toont Kleine Mij, die onder een vlaggenlijn feest viert, en is gedrukt op zijdemat papier van 200 g/m². De prijs is overgenomen van de partnerwinkel.",
+      "it": "Un poster con la Piccola My che festeggia sotto un festone di bandierine, stampato su carta patinata silk da 200 g/m². Il prezzo è rilevato dal negozio partner.",
+      "nl": "De poster toont Kleine My, die onder een vlaggenlijn feest viert, en is gedrukt op zijdemat papier van 200 g/m². De prijs is overgenomen van de partnerwinkel.",
       "sv": "Affischen visar Lilla My som firar under en vimpelgirlang och är tryckt på silkesmatt papper (200 g/m²). Priset hämtas från partnerbutiken, där köpet sker."
     },
     "fallbackH1ByLang": {
@@ -7084,13 +7396,14 @@
       "de": "Nordicbuddies Kleine My Partyposter",
       "es": "Nordicbuddies Póster Pequeña My de fiesta",
       "fr": "Nordicbuddies Affiche Petite Mu en fête",
-      "it": "Poster della piccola My in festa",
-      "nl": "Nordicbuddies Kleine Mij feestposter",
+      "it": "Poster della Piccola My in festa",
+      "nl": "Nordicbuddies Kleine My feestposter",
       "pt-BR": "Nordicbuddies Pôster Pequena My em festa",
       "ja": "Nordicbuddies リトルミイ パーティー ポスター",
       "ko": "Nordicbuddies 리틀 미이 파티 포스터",
       "zh-CN": "Nordicbuddies 小不点派对海报"
-    }
+    },
+    "ogImage": "/og/product-nb-little-my-party-poster.jpg"
   },
   {
     "path": "/product/nb-moomin-novels-poster",
@@ -7099,13 +7412,13 @@
     "fallbackTitleByLang": {
       "en": "Nordicbuddies Moomin novels poster. Finnish design gifts",
       "fi": "Nordicbuddies Muumikirjat-juliste. Suomalainen design",
-      "de": "Nordicbuddies Poster der Moomin-Romane. Finnisches Design",
+      "de": "Nordicbuddies Poster der Mumin-Romane. Finnisches Design",
       "ja": "Nordicbuddies ムーミン小説ポスター｜フィンランドデザイン",
       "es": "Nordicbuddies Póster de las novelas Moomin. Diseño finlandés",
       "pt-BR": "Nordicbuddies Pôster dos romances Moomin. Design finlandês",
       "zh-CN": "Nordicbuddies 姆明小说海报｜芬兰设计",
       "ko": "Nordicbuddies 무민 소설 포스터, 핀란드 디자인",
-      "fr": "Nordicbuddies Affiche des romans Moumine. Design finlandais",
+      "fr": "Nordicbuddies Affiche des romans Moomin. Design finlandais",
       "it": "Nordicbuddies Poster dei romanzi Moomin. Design finlandese",
       "nl": "Nordicbuddies Poster van de Moomin-romans. Fins design",
       "sv": "Nordicbuddies Affisch med muminböckerna. Finsk design"
@@ -7113,13 +7426,13 @@
     "fallbackDescriptionByLang": {
       "en": "The covers of Tove Jansson’s Moomin novels on one sheet, same Helsinki printing and same two sizes as the character posters. The delivery area is on this page.",
       "fi": "Tove Janssonin muumikirjojen kannet yhdessä arkissa, sama helsinkiläinen painatus ja samat kaksi kokoa kuin hahmojulisteissa. Ostat tuotteen kumppanin kaupasta.",
-      "de": "Die Buchcover von Tove Janssons Moomin-Romanen auf einem Blatt, gleicher Druck aus Helsinki und dieselben zwei Größen wie die Figurenposter.",
+      "de": "Die Buchcover von Tove Janssons Mumin-Romanen auf einem Blatt, gleicher Druck aus Helsinki und dieselben zwei Größen wie die Figurenposter. Kauf im Partnershop.",
       "ja": "トーベ・ヤンソンのムーミン小説の表紙を 1 枚に。印刷はキャラクターポスターと同じヘルシンキ、サイズも同じ 2 種類です。マグを集める人ではなく、家族のなかの読み手に向いています。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
       "es": "Las portadas de las novelas Moomin de Tove Jansson en una sola lámina, misma impresión de Helsinki y los mismos dos tamaños que los pósteres de personajes.",
       "pt-BR": "As capas dos romances Moomin de Tove Jansson em uma única folha, mesma impressão de Helsinque e os mesmos dois tamanhos dos pôsteres de personagem.",
       "zh-CN": "托芙·扬松姆明小说的封面集于一张，同样在赫尔辛基印制，尺寸也与角色海报相同。适合家里读书的那一位，而不是收集马克杯的那一位。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
       "ko": "토베 얀손의 무민 소설 표지를 한 장에 모았습니다. 인쇄는 캐릭터 포스터와 같은 헬싱키, 크기도 같은 두 가지입니다. 머그를 모으는 사람이 아니라 집에서 책을 읽는 사람에게 어울립니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역은 이 페이지에 있습니다.",
-      "fr": "Les couvertures des romans Moumine de Tove Jansson sur une seule feuille, même impression helsinkienne et mêmes deux formats que les affiches de personnages.",
+      "fr": "Les couvertures des romans Moomin de Tove Jansson sur une seule feuille, même impression helsinkienne et mêmes deux formats que les affiches de personnages.",
       "it": "Le copertine dei romanzi Moomin di Tove Jansson su un unico foglio, stessa stampa di Helsinki e stessi due formati dei poster dei personaggi.",
       "nl": "De omslagen van Tove Janssons Moomin-romans op één vel, dezelfde druk uit Helsinki en dezelfde twee formaten als de personageposters. Bezorggebied is vermeld.",
       "sv": "Omslagen till Tove Janssons muminböcker på ett ark, samma tryck i Helsingfors och samma två storlekar som figuraffischerna. Du köper varan i partnerbutiken."
@@ -7128,16 +7441,17 @@
       "fi": "Nordicbuddies Muumikirjat-juliste",
       "en": "Nordicbuddies Moomin novels poster",
       "sv": "Nordicbuddies Affisch med muminböckerna",
-      "de": "Nordicbuddies Poster der Moomin-Romane",
+      "de": "Nordicbuddies Poster der Mumin-Romane",
       "es": "Nordicbuddies Póster de las novelas Moomin",
-      "fr": "Nordicbuddies Affiche des romans Moumine",
+      "fr": "Nordicbuddies Affiche des romans Moomin",
       "it": "Nordicbuddies Poster dei romanzi Moomin",
       "nl": "Nordicbuddies Poster van de Moomin-romans",
       "pt-BR": "Nordicbuddies Pôster dos romances Moomin",
       "ja": "Nordicbuddies ムーミン小説ポスター",
       "ko": "Nordicbuddies 무민 소설 포스터",
       "zh-CN": "Nordicbuddies 姆明小说海报"
-    }
+    },
+    "ogImage": "/og/product-nb-moomin-novels-poster.jpg"
   },
   {
     "path": "/product/sk-little-my-sauna-cushion",
@@ -7153,8 +7467,8 @@
       "zh-CN": "Emendo 小不点桑拿坐垫｜芬兰手工艺",
       "ko": "Emendo 에멘도 리틀 미이 사우나 방석, 핀란드 수공예",
       "fr": "Coussin de sauna Petite Mu, Emendo. Artisanat finlandais",
-      "it": "Cuscino da sauna Mimla la piccola, Emendo",
-      "nl": "Emendo saunakussen Kleine Mij. Fins ambacht",
+      "it": "Cuscino da sauna Piccola My, Emendo: artigianato finlandese",
+      "nl": "Emendo saunakussen Kleine My. Fins ambacht",
       "sv": "Emendo bastudyna Lilla My. Finskt hantverk"
     },
     "fallbackDescriptionByLang": {
@@ -7178,13 +7492,14 @@
       "de": "Emendo Saunakissen Kleine My",
       "es": "Cojín de sauna Pequeña My, Emendo",
       "fr": "Coussin de sauna Petite Mu, Emendo",
-      "it": "Cuscino da sauna Mimla la piccola, Emendo",
-      "nl": "Emendo saunakussen Kleine Mij",
+      "it": "Cuscino da sauna Piccola My, Emendo",
+      "nl": "Emendo saunakussen Kleine My",
       "pt-BR": "Almofada de sauna Pequena My, Emendo",
       "ja": "Emendo エメンド リトルミイ サウナクッション",
       "ko": "Emendo 에멘도 리틀 미이 사우나 방석",
       "zh-CN": "Emendo 小不点桑拿坐垫"
-    }
+    },
+    "ogImage": "/og/product-sk-little-my-sauna-cushion.jpg"
   },
   {
     "path": "/product/sk-rento-sauna-hat",
@@ -7231,7 +7546,8 @@
       "ja": "Rento レント リネンパイル サウナハット",
       "ko": "Rento 렌토 리넨 테리 사우나 모자",
       "zh-CN": "Rento 亚麻毛圈桑拿帽"
-    }
+    },
+    "ogImage": "/og/product-sk-rento-sauna-hat.jpg"
   },
   {
     "path": "/product/sk-rento-birch-whisk",
@@ -7278,7 +7594,8 @@
       "ja": "Rento レント 白樺ヴィヒタ（乾燥）",
       "ko": "Rento 렌토 건조 자작나무 다발",
       "zh-CN": "Rento 干桦树枝束"
-    }
+    },
+    "ogImage": "/og/product-sk-rento-birch-whisk.jpg"
   },
   {
     "path": "/product/sk-suomi-hockey-jersey",
@@ -7325,7 +7642,8 @@
       "ja": "Mikebon フィンランド サポーターシャツ",
       "ko": "Mikebon 핀란드 서포터 저지",
       "zh-CN": "Mikebon 芬兰球迷球衣"
-    }
+    },
+    "ogImage": "/og/product-sk-suomi-hockey-jersey.jpg"
   },
   {
     "path": "/product/fl-lino-linen-duvet-set",
@@ -7372,7 +7690,8 @@
       "ja": "Finlayson Lino リネン掛け布団カバーセット",
       "ko": "Finlayson Lino 리넨 이불커버 세트",
       "zh-CN": "Finlayson Lino 亚麻被套组"
-    }
+    },
+    "ogImage": "/og/product-fl-lino-linen-duvet-set.jpg"
   },
   {
     "path": "/product/fl-elefantti-duvet-set",
@@ -7419,7 +7738,8 @@
       "ja": "Elefantti 掛け布団カバーセット、ダークグリーン",
       "ko": "Finlayson Elefantti 이불커버 세트, 진녹색",
       "zh-CN": "Finlayson Elefantti 被套组，深绿"
-    }
+    },
+    "ogImage": "/og/product-fl-elefantti-duvet-set.jpg"
   },
   {
     "path": "/product/fl-reino-bath-towel",
@@ -7466,7 +7786,8 @@
       "ja": "Finlayson Reino バスタオル 80 × 160 cm",
       "ko": "Finlayson Reino 목욕 타월 80 × 160 cm",
       "zh-CN": "Finlayson Reino 浴巾 80 × 160 cm"
-    }
+    },
+    "ogImage": "/og/product-fl-reino-bath-towel.jpg"
   },
   {
     "path": "/product/makia-kontio-hoodie",
@@ -7513,7 +7834,8 @@
       "ja": "Makia Kontio フーデッドスウェット",
       "ko": "Makia Kontio 후드 스웨트셔츠",
       "zh-CN": "Makia Kontio 连帽卫衣"
-    }
+    },
+    "ogImage": "/og/product-makia-kontio-hoodie.jpg"
   },
   {
     "path": "/product/makia-trademark-hoodie",
@@ -7560,7 +7882,8 @@
       "ja": "Makia Trademark フーデッドスウェット",
       "ko": "Makia Trademark 후드 스웨트셔츠",
       "zh-CN": "Makia Trademark 连帽卫衣"
-    }
+    },
+    "ogImage": "/og/product-makia-trademark-hoodie.jpg"
   },
   {
     "path": "/product/makia-moray-zip-knit",
@@ -7607,7 +7930,8 @@
       "ja": "Makia Moray ジップニットカーディガン",
       "ko": "Makia Moray 집업 니트 가디건",
       "zh-CN": "Makia Moray 拉链针织开衫"
-    }
+    },
+    "ogImage": "/og/product-makia-moray-zip-knit.jpg"
   },
   {
     "path": "/product/makia-form-jacket",
@@ -7654,7 +7978,8 @@
       "ja": "Makia Form ウィンタージャケット",
       "ko": "Makia Form 겨울 재킷",
       "zh-CN": "Makia Form 冬季外套"
-    }
+    },
+    "ogImage": "/og/product-makia-form-jacket.jpg"
   },
   {
     "path": "/product/makia-martin-beanie",
@@ -7701,7 +8026,8 @@
       "ja": "Makia Martin メリノビーニー",
       "ko": "Makia Martin 메리노 비니",
       "zh-CN": "Makia Martin 美利奴毛线帽"
-    }
+    },
+    "ogImage": "/og/product-makia-martin-beanie.jpg"
   },
   {
     "path": "/product/makia-mari-balaclava",
@@ -7748,7 +8074,8 @@
       "ja": "Makia Mari ニットバラクラバ",
       "ko": "Makia Mari 니트 바라클라바",
       "zh-CN": "Makia Mari 针织头套"
-    }
+    },
+    "ogImage": "/og/product-makia-mari-balaclava.jpg"
   },
   {
     "path": "/product/halti-pehmee-merino-beanie",
@@ -7795,7 +8122,8 @@
       "ja": "Halti Pehmee メリノビーニー",
       "ko": "Halti Pehmee 메리노 비니",
       "zh-CN": "Halti Pehmee 美利奴毛线帽"
-    }
+    },
+    "ogImage": "/og/product-halti-pehmee-merino-beanie.jpg"
   },
   {
     "path": "/product/halti-rockmoon-fleece-hoodie",
@@ -7842,7 +8170,8 @@
       "ja": "Halti Rockmoon フード付きフリース メンズ",
       "ko": "Halti Rockmoon 남성 후드 플리스",
       "zh-CN": "Halti Rockmoon 男款连帽抓绒衣"
-    }
+    },
+    "ogImage": "/og/product-halti-rockmoon-fleece-hoodie.jpg"
   },
   {
     "path": "/product/halti-viiri-fleece-gloves",
@@ -7889,7 +8218,8 @@
       "ja": "Halti Viiri フリースグローブ",
       "ko": "Halti Viiri 플리스 장갑",
       "zh-CN": "Halti Viiri 抓绒手套"
-    }
+    },
+    "ogImage": "/og/product-halti-viiri-fleece-gloves.jpg"
   },
   {
     "path": "/product/nb-moomin-classics-beanie",
@@ -7897,8 +8227,8 @@
     "fallbackDescription": "An adult beanie from the Moomin Classics collection in 100 per cent recycled polyester, brown, one size. Bought in the partner shop. Delivery area on this page.",
     "fallbackTitleByLang": {
       "en": "Moomin Classics beanie. Finnish clothing and knitwear",
-      "fi": "Muumi Classics -pipo. Suomalaiset vaatteet ja neuleet",
-      "de": "Nordicbuddies Mumin Classics Mütze. Kleidung und Strick",
+      "fi": "Moomin Classics -pipo. Suomalaiset vaatteet ja neuleet",
+      "de": "Nordicbuddies Moomin Classics Mütze. Kleidung und Strick",
       "ja": "Nordicbuddies ムーミン Classics ビーニー｜衣類とニット",
       "es": "Nordicbuddies Gorro Moomin Classics. Ropa y punto",
       "pt-BR": "Nordicbuddies Gorro Moomin Classics. Roupas e tricô",
@@ -7907,7 +8237,7 @@
       "fr": "Nordicbuddies Bonnet Moomin Classics. Vêtements et tricots",
       "it": "Berretto Moomin Classics. Abbigliamento e maglieria",
       "nl": "Nordicbuddies Moomin Classics muts. Kleding en breigoed",
-      "sv": "Nordicbuddies Mumin Classics mössa. Kläder och stickat"
+      "sv": "Nordicbuddies Moomin Classics mössa. Kläder och stickat"
     },
     "fallbackDescriptionByLang": {
       "en": "An adult beanie from the Moomin Classics collection in 100 per cent recycled polyester, brown, one size. Bought in the partner shop. Delivery area on this page.",
@@ -7924,10 +8254,10 @@
       "sv": "Vuxenmössa ur kollektionen Moomin Classics i 100 procent återvunnen polyester, brun, en storlek. Priset kommer från partnerbutiken, där du också handlar."
     },
     "fallbackH1ByLang": {
-      "fi": "Muumi Classics -pipo",
+      "fi": "Moomin Classics -pipo",
       "en": "Moomin Classics beanie",
-      "sv": "Nordicbuddies Mumin Classics mössa",
-      "de": "Nordicbuddies Mumin Classics Mütze",
+      "sv": "Nordicbuddies Moomin Classics mössa",
+      "de": "Nordicbuddies Moomin Classics Mütze",
       "es": "Nordicbuddies Gorro Moomin Classics",
       "fr": "Nordicbuddies Bonnet Moomin Classics",
       "it": "Berretto Moomin Classics",
@@ -7936,7 +8266,8 @@
       "ja": "Nordicbuddies ムーミン Classics ビーニー",
       "ko": "Nordicbuddies 무민 Classics 비니",
       "zh-CN": "Nordicbuddies 姆明 Classics 毛线帽"
-    }
+    },
+    "ogImage": "/og/product-nb-moomin-classics-beanie.jpg"
   },
   {
     "path": "/product/nb-snufkin-mens-socks",
@@ -7983,7 +8314,8 @@
       "ja": "Nordicbuddies スナフキン メンズソックス",
       "ko": "Nordicbuddies 스너프킨 남성 양말",
       "zh-CN": "Nordicbuddies 史力奇男袜"
-    }
+    },
+    "ogImage": "/og/product-nb-snufkin-mens-socks.jpg"
   },
   {
     "path": "/product/nb-hattifatteners-celebration-socks",
@@ -8030,7 +8362,8 @@
       "ja": "ニョロニョロ Celebration レディース アクティブソックス",
       "ko": "Nordicbuddies 해티패트너 Celebration 여성용 액티브 삭스",
       "zh-CN": "Nordicbuddies 溜溜 Celebration 女士运动袜"
-    }
+    },
+    "ogImage": "/og/product-nb-hattifatteners-celebration-socks.jpg"
   },
   {
     "path": "/product/sk-suomi-propeller-cap",
@@ -8077,7 +8410,8 @@
       "ja": "Happy Orange Suomi 応援プロペラキャップ",
       "ko": "Happy Orange Suomi 응원 프로펠러 모자",
       "zh-CN": "Happy Orange Suomi 球迷螺旋桨帽"
-    }
+    },
+    "ogImage": "/og/product-sk-suomi-propeller-cap.jpg"
   },
   {
     "path": "/product/sk-muurla-moomin-lantern-tahtihetki",
@@ -8124,7 +8458,8 @@
       "ja": "Muurla ムーミン ランタン Tähtihetki 18 cm",
       "ko": "Muurla 무민 랜턴 Tähtihetki 18 cm",
       "zh-CN": "Muurla 姆明烛灯 Tähtihetki 18 cm"
-    }
+    },
+    "ogImage": "/og/product-sk-muurla-moomin-lantern-tahtihetki.jpg"
   },
   {
     "path": "/product/sk-hukka-soapstone-candle",
@@ -8171,7 +8506,8 @@
       "ja": "Hukka Jätkänkynttilä 石のティーライトホルダー",
       "ko": "Hukka Jätkänkynttilä 돌 티라이트 홀더",
       "zh-CN": "Hukka Jätkänkynttilä 石制茶蜡烛台"
-    }
+    },
+    "ogImage": "/og/product-sk-hukka-soapstone-candle.jpg"
   },
   {
     "path": "/product/sk-muurla-moomin-enamel-mug-lumipyry",
@@ -8218,7 +8554,8 @@
       "ja": "Muurla ムーミン ホーローマグ Lumipyry 3.7 dl",
       "ko": "Muurla 무민 에나멜 머그 Lumipyry 3.7 dl",
       "zh-CN": "Muurla 姆明搪瓷杯 Lumipyry 3.7 dl"
-    }
+    },
+    "ogImage": "/og/product-sk-muurla-moomin-enamel-mug-lumipyry.jpg"
   },
   {
     "path": "/product/sk-arabia-moomin-pitcher-adventure-move",
@@ -8265,7 +8602,8 @@
       "ja": "Arabia ムーミン ピッチャー 1.0 l、Adventure Move",
       "ko": "Arabia 무민 피처 1.0 l, Adventure Move",
       "zh-CN": "Arabia 姆明水壶 1.0 l，Adventure Move"
-    }
+    },
+    "ogImage": "/og/product-sk-arabia-moomin-pitcher-adventure-move.jpg"
   },
   {
     "path": "/product/sk-moomin-duvet-set-merella",
@@ -8279,11 +8617,11 @@
       "es": "Juego de funda nórdica Moomin 140 x 200 cm, Merellä",
       "pt-BR": "Jogo de capa de edredom Moomin 140 x 200 cm, Merellä",
       "zh-CN": "Moomin 姆明被套套装 140 x 200 cm，Merellä｜芬兰设计",
-      "ko": "Moomin 무민 이불 커버 세트 140 x 200 cm, Merellä",
+      "ko": "무민 이불 커버 세트 140 x 200 cm, Merellä",
       "fr": "Parure de lit Moomin 140 x 200 cm, Merellä",
       "it": "Set copripiumino Moomin 140 x 200 cm, Merellä",
       "nl": "Moomin dekbedovertrekset 140 x 200 cm, Merellä. Fins design",
-      "sv": "Moomin Mumin påslakanset 140 x 200 cm, Merellä. Finsk design"
+      "sv": "Mumin påslakanset 140 x 200 cm, Merellä. Finsk design"
     },
     "fallbackDescriptionByLang": {
       "en": "A cotton duvet cover and pillowcase set with the Moomins at sea, 140 by 200 cm cover and 50 by 70 cm pillowcase, zip closure. The delivery area is on this page.",
@@ -8300,19 +8638,20 @@
       "sv": "Påslakan och örngott i bomull med Muminfamiljen till havs, påslakan 140 x 200 cm och örngott 50 x 70 cm, dragkedja. Leveransområdet står på den här sidan."
     },
     "fallbackH1ByLang": {
-      "fi": "Moomin Muumi-pussilakanasetti 140 x 200 cm, Merellä",
+      "fi": "Muumi-pussilakanasetti 140 x 200 cm, Merellä",
       "en": "Duvet cover set 140 x 200 cm, Merellä",
-      "sv": "Moomin Mumin påslakanset 140 x 200 cm, Merellä",
-      "de": "Moomin Mumin Bettwäsche-Set 140 x 200 cm, Merellä",
+      "sv": "Mumin påslakanset 140 x 200 cm, Merellä",
+      "de": "Mumin Bettwäsche-Set 140 x 200 cm, Merellä",
       "es": "Juego de funda nórdica Moomin 140 x 200 cm, Merellä",
       "fr": "Parure de lit Moomin 140 x 200 cm, Merellä",
       "it": "Set copripiumino Moomin 140 x 200 cm, Merellä",
       "nl": "Moomin dekbedovertrekset 140 x 200 cm, Merellä",
       "pt-BR": "Jogo de capa de edredom Moomin 140 x 200 cm, Merellä",
       "ja": "ムーミン 布団カバーセット 140 x 200 cm、Merellä",
-      "ko": "Moomin 무민 이불 커버 세트 140 x 200 cm, Merellä",
-      "zh-CN": "Moomin 姆明被套套装 140 x 200 cm，Merellä"
-    }
+      "ko": "무민 이불 커버 세트 140 x 200 cm, Merellä",
+      "zh-CN": "姆明被套套装 140 x 200 cm，Merellä"
+    },
+    "ogImage": "/og/product-sk-moomin-duvet-set-merella.jpg"
   },
   {
     "path": "/product/sk-arabia-moomintroll-mini-figurine",
@@ -8359,7 +8698,8 @@
       "ja": "Arabia ムーミントロール ミニフィギュア",
       "ko": "Arabia 무민트롤 미니 피규어",
       "zh-CN": "Arabia 姆明迷你摆件"
-    }
+    },
+    "ogImage": "/og/product-sk-arabia-moomintroll-mini-figurine.jpg"
   },
   {
     "path": "/product/sk-lapin-puukko-gift-box",
@@ -8406,7 +8746,8 @@
       "ja": "Samarund ラップランドのプーッコナイフ 刃カバー付き、ギフトボックス",
       "ko": "Samarund 라플란드 푸코 나이프 칼집 포함, 선물 상자",
       "zh-CN": "Samarund 拉普兰普科刀 带刀鞘，礼盒装"
-    }
+    },
+    "ogImage": "/og/product-sk-lapin-puukko-gift-box.jpg"
   },
   {
     "path": "/product/sk-loimu-sauna-thermometer",
@@ -8453,7 +8794,8 @@
       "ja": "Loimu サウナ温度計、白樺",
       "ko": "Loimu 사우나 온도계, 자작나무",
       "zh-CN": "Loimu 桑拿温度计，桦木"
-    }
+    },
+    "ogImage": "/og/product-sk-loimu-sauna-thermometer.jpg"
   },
   {
     "path": "/product/sk-helsingin-villasukkatehdas-wool-socks",
@@ -8500,7 +8842,8 @@
       "ja": "Helsingin Villasukkatehdas ウールソックス",
       "ko": "Helsingin Villasukkatehdas 울 양말",
       "zh-CN": "Helsingin Villasukkatehdas 羊毛袜"
-    }
+    },
+    "ogImage": "/og/product-sk-helsingin-villasukkatehdas-wool-socks.jpg"
   },
   {
     "path": "/product/sk-halva-salmiakkikalat",
@@ -8547,7 +8890,8 @@
       "ja": "Halva Salmiakkikalat サルミアッキの魚 230 g",
       "ko": "Halva Salmiakkikalat 짠 감초 물고기 230 g",
       "zh-CN": "Halva Salmiakkikalat 咸甘草鱼 230 g"
-    }
+    },
+    "ogImage": "/og/product-sk-halva-salmiakkikalat.jpg"
   },
   {
     "path": "/product/sk-kouvolan-lakritsi-500g",
@@ -8594,7 +8938,8 @@
       "ja": "Kouvolan Lakritsi リコリスピース 500 g",
       "ko": "Kouvolan Lakritsi 감초 조각 500 g",
       "zh-CN": "Kouvolan Lakritsi 甘草糖块 500 g"
-    }
+    },
+    "ogImage": "/og/product-sk-kouvolan-lakritsi-500g.jpg"
   },
   {
     "path": "/product/sk-fazer-omar-chocolate-bar",
@@ -8641,7 +8986,8 @@
       "ja": "Fazer Omar チョコレートバー 180 g",
       "ko": "Fazer Omar 초콜릿 바 180 g",
       "zh-CN": "Fazer Omar 巧克力排 180 g"
-    }
+    },
+    "ogImage": "/og/product-sk-fazer-omar-chocolate-bar.jpg"
   },
   {
     "path": "/product/sk-fazer-salty-suffeli-puffi",
@@ -8688,7 +9034,8 @@
       "ja": "Karl Fazer Salty Suffeli Puffi チョコレートバー 160 g",
       "ko": "Karl Fazer Salty Suffeli Puffi 초콜릿 바 160 g",
       "zh-CN": "Karl Fazer Salty Suffeli Puffi 巧克力排 160 g"
-    }
+    },
+    "ogImage": "/og/product-sk-fazer-salty-suffeli-puffi.jpg"
   },
   {
     "path": "/product/sk-tyrkisk-peber-sour-foams",
@@ -8735,7 +9082,8 @@
       "ja": "Tyrkisk Peber Sour Foams フォームキャンディー 150 g",
       "ko": "Fazer Tyrkisk Peber Sour Foams 폼 캔디 150 g",
       "zh-CN": "Fazer Tyrkisk Peber Sour Foams 棉花软糖 150 g"
-    }
+    },
+    "ogImage": "/og/product-sk-tyrkisk-peber-sour-foams.jpg"
   },
   {
     "path": "/product/sk-marianne-toffee-rae",
@@ -8782,7 +9130,8 @@
       "ja": "Fazer Marianne Toffee チョコレートドロップ 150 g",
       "ko": "Fazer Marianne Toffee 초콜릿 드롭 150 g",
       "zh-CN": "Fazer Marianne Toffee 巧克力豆 150 g"
-    }
+    },
+    "ogImage": "/og/product-sk-marianne-toffee-rae.jpg"
   },
   {
     "path": "/product/sk-fasupala-lakritsi",
@@ -8829,7 +9178,8 @@
       "ja": "Fazer Fasupala Lakritsi ウエハースビスケット 199 g",
       "ko": "Fazer Fasupala Lakritsi 웨이퍼 비스킷 199 g",
       "zh-CN": "Fazer Fasupala Lakritsi 威化饼干 199 g"
-    }
+    },
+    "ogImage": "/og/product-sk-fasupala-lakritsi.jpg"
   },
   {
     "path": "/product/sk-finnish-flavours-cloudberry-jam",
@@ -8876,7 +9226,8 @@
       "ja": "Finnish Flavours プレミアム クラウドベリージャム 250 g",
       "ko": "Finnish Flavours 프리미엄 클라우드베리 잼 250 g",
       "zh-CN": "Finnish Flavours 优质云莓果酱 250 g"
-    }
+    },
+    "ogImage": "/og/product-sk-finnish-flavours-cloudberry-jam.jpg"
   },
   {
     "path": "/product/sk-vaasan-ruispalat-5pack",
@@ -8923,7 +9274,8 @@
       "ja": "Vaasan Ruispalat ライ麦パン 660 g",
       "ko": "Vaasan Ruispalat 호밀빵 660 g 12개",
       "zh-CN": "Vaasan Ruispalat 黑麦面包 660 g"
-    }
+    },
+    "ogImage": "/og/product-sk-vaasan-ruispalat-5pack.jpg"
   },
   {
     "path": "/product/rj-arctic-warriors-blueberry-powder",
@@ -8970,7 +9322,8 @@
       "ja": "Arctic Warriors ブルーベリーパウダー 45 g",
       "ko": "Arctic Warriors 블루베리 파우더 45 g",
       "zh-CN": "Arctic Warriors 蓝莓粉 45 g"
-    }
+    },
+    "ogImage": "/og/product-rj-arctic-warriors-blueberry-powder.jpg"
   },
   {
     "path": "/product/rj-kaino-blackcurrant-leaf-sparkling-075",
@@ -9017,7 +9370,8 @@
       "ja": "カシスの葉 オーガニックスパークリング 0.75 l",
       "ko": "KAINO Drinks 블랙커런트 잎 유기농 스파클링 0.75 l",
       "zh-CN": "KAINO Drinks 黑加仑叶有机气泡饮 0.75 l"
-    }
+    },
+    "ogImage": "/og/product-rj-kaino-blackcurrant-leaf-sparkling-075.jpg"
   },
   {
     "path": "/product/rj-nordic-koivu-birch-sap",
@@ -9064,7 +9418,8 @@
       "ja": "Nordic Koivu 白樺の樹液 500 ml",
       "ko": "Nordic Koivu 자작나무 수액 500 ml",
       "zh-CN": "Nordic Koivu 桦树汁 500 ml"
-    }
+    },
+    "ogImage": "/og/product-rj-nordic-koivu-birch-sap.jpg"
   },
   {
     "path": "/product/rj-kaino-spruce-sprout-sparkling-075",
@@ -9111,7 +9466,8 @@
       "ja": "トウヒの新芽 オーガニックスパークリング 0.75 l",
       "ko": "KAINO Drinks 가문비나무 새순 유기농 스파클링 0.75 l",
       "zh-CN": "KAINO Drinks 云杉嫩芽有机气泡饮 0.75 l"
-    }
+    },
+    "ogImage": "/og/product-rj-kaino-spruce-sprout-sparkling-075.jpg"
   },
   {
     "path": "/product/rj-yrttipaja-chaga-powder",
@@ -9158,7 +9514,8 @@
       "ja": "Yrttipaja チャーガパウダー 35 g",
       "ko": "Yrttipaja 차가버섯 파우더 35 g",
       "zh-CN": "Yrttipaja 白桦茸粉 35 g"
-    }
+    },
+    "ogImage": "/og/product-rj-yrttipaja-chaga-powder.jpg"
   },
   {
     "path": "/product/rj-forestly-mushroom-chips-chili",
@@ -9205,7 +9562,8 @@
       "ja": "Forestly Foods きのこチップス チリ 50 g",
       "ko": "Forestly Foods 버섯 칩, 칠리 50 g",
       "zh-CN": "Forestly Foods 蘑菇脆片，辣椒味 50 g"
-    }
+    },
+    "ogImage": "/og/product-rj-forestly-mushroom-chips-chili.jpg"
   },
   {
     "path": "/product/sk-muurla-moomin-80v-tray",
@@ -9252,7 +9610,8 @@
       "ja": "Muurla ムーミン80周年トレイ 27 x 20 cm",
       "ko": "Muurla 무민 80주년 트레이 27 x 20 cm",
       "zh-CN": "Muurla 姆明80周年托盘 27 x 20 cm"
-    }
+    },
+    "ogImage": "/og/product-sk-muurla-moomin-80v-tray.jpg"
   },
   {
     "path": "/product/sk-muurla-moomin-glass-box-yhdessa",
@@ -9299,7 +9658,8 @@
       "ja": "Muurla ムーミン ガラスボックス Yhdessä 11.5 cm",
       "ko": "Muurla 무민 유리 상자 Yhdessä 11.5 cm",
       "zh-CN": "Muurla 姆明玻璃盒 Yhdessä 11.5 cm"
-    }
+    },
+    "ogImage": "/og/product-sk-muurla-moomin-glass-box-yhdessa.jpg"
   },
   {
     "path": "/product/sk-aurora-borealis-reindeer-tealight",
@@ -9346,7 +9706,8 @@
       "ja": "Aurora Borealis トナカイ ティーライトホルダー 10 cm",
       "ko": "Aurora Borealis 순록 티라이트 홀더 10 cm",
       "zh-CN": "Aurora Borealis 驯鹿茶蜡烛台 10 cm"
-    }
+    },
+    "ogImage": "/og/product-sk-aurora-borealis-reindeer-tealight.jpg"
   },
   {
     "path": "/product/sk-muurla-moomin-bottle-05l-marjat",
@@ -9393,7 +9754,8 @@
       "ja": "Muurla ムーミン ガラスボトル 0.5 l、ベリー",
       "ko": "Muurla 무민 유리병 0.5 l, 베리",
       "zh-CN": "Muurla 姆明玻璃瓶 0.5 l，浆果"
-    }
+    },
+    "ogImage": "/og/product-sk-muurla-moomin-bottle-05l-marjat.jpg"
   },
   {
     "path": "/product/nb-hattifatteners-cushion",
@@ -9440,7 +9802,8 @@
       "ja": "Nordicbuddies ニョロニョロ クッション",
       "ko": "Nordicbuddies 해티패트너 쿠션",
       "zh-CN": "Nordicbuddies 溜溜抱枕"
-    }
+    },
+    "ogImage": "/og/product-nb-hattifatteners-cushion.jpg"
   },
   {
     "path": "/product/sk-emendo-moomin-sauna-seat-cover",
@@ -9487,7 +9850,8 @@
       "ja": "Emendo ムーミン・ラブ サウナシートカバー 150 x 50 cm、ブラウン",
       "ko": "Emendo 무민 러브 사우나 시트 커버 150 x 50 cm, 브라운",
       "zh-CN": "Emendo 姆明之爱桑拿坐垫布 150 x 50 cm，棕色"
-    }
+    },
+    "ogImage": "/og/product-sk-emendo-moomin-sauna-seat-cover.jpg"
   },
   {
     "path": "/product/sk-rento-pino-sauna-seat-cover",
@@ -9534,7 +9898,8 @@
       "ja": "Rento Pino サウナシートカバー 50 x 150 cm、グレー",
       "ko": "Rento Pino 사우나 시트 커버 50 x 150 cm, 그레이",
       "zh-CN": "Rento Pino 桑拿坐垫布 50 x 150 cm，灰色"
-    }
+    },
+    "ogImage": "/og/product-sk-rento-pino-sauna-seat-cover.jpg"
   },
   {
     "path": "/product/rj-korpihilla-spruce-sprout-sparkling-750",
@@ -9581,7 +9946,8 @@
       "ja": "Korpihilla トウヒの新芽スパークリング 750 ml",
       "ko": "Korpihilla 가문비나무 새순 스파클링 750 ml",
       "zh-CN": "Korpihilla 云杉嫩芽气泡饮 750 ml"
-    }
+    },
+    "ogImage": "/og/product-rj-korpihilla-spruce-sprout-sparkling-750.jpg"
   },
   {
     "path": "/product/rj-raitaniemi-sea-buckthorn-powder",
@@ -9628,7 +9994,8 @@
       "ja": "Marjatila Raitaniemi シーバックソーンパウダー 100 g",
       "ko": "Marjatila Raitaniemi 비타민나무 열매 파우더 100 g",
       "zh-CN": "Marjatila Raitaniemi 沙棘粉 100 g"
-    }
+    },
+    "ogImage": "/og/product-rj-raitaniemi-sea-buckthorn-powder.jpg"
   },
   {
     "path": "/product/rj-raitaniemi-crowberry-powder",
@@ -9675,7 +10042,8 @@
       "ja": "Marjatila Raitaniemi クロウベリーパウダー 100 g",
       "ko": "Marjatila Raitaniemi 크로우베리 파우더 100 g",
       "zh-CN": "Marjatila Raitaniemi 岩高兰粉 100 g"
-    }
+    },
+    "ogImage": "/og/product-rj-raitaniemi-crowberry-powder.jpg"
   },
   {
     "path": "/product/iittala-glass-baubles-red",
@@ -9722,7 +10090,8 @@
       "ja": "Iittala イッタラ ガラスオーナメント 80 mm レッド 5個",
       "ko": "Iittala 이딸라 유리 크리스마스 볼 80 mm, 레드, 5개",
       "zh-CN": "Iittala 玻璃圣诞球 80 mm，红色，5 只"
-    }
+    },
+    "ogImage": "/og/product-iittala-glass-baubles-red.jpg"
   },
   {
     "path": "/product/iittala-toikka-annual-bird-2026",
@@ -9769,7 +10138,8 @@
       "ja": "Iittala イッタラ Birds by Toikka 2026 ラクラ",
       "ko": "Iittala 이딸라 Birds by Toikka 2026 Lakla",
       "zh-CN": "Iittala Birds by Toikka 2026 年度鸟 Lakla"
-    }
+    },
+    "ogImage": "/og/product-iittala-toikka-annual-bird-2026.jpg"
   },
   {
     "path": "/product/marimekko-siirtolapuutarha-baubles",
@@ -9816,7 +10186,8 @@
       "ja": "マリメッコ シイルトラプータルハ オーナメント 2個",
       "ko": "Marimekko 마리메꼬 시르톨라푸타르하 크리스마스 볼, 2개",
       "zh-CN": "Marimekko Siirtolapuutarha 圣诞球"
-    }
+    },
+    "ogImage": "/og/product-marimekko-siirtolapuutarha-baubles.jpg"
   },
   {
     "path": "/product/arabia-moomin-love-baubles",
@@ -9842,10 +10213,10 @@
       "de": "Zwei Mumin-Weihnachtskugeln aus Vitro-Porzellan von Arabia, 5 cm groß, mit Tove Janssons Motiv Love, das Mumintroll und Snorkfräulein zeigt.",
       "ja": "Arabia のヴィトロポーセリン製ムーミンオーナメントの二個組で、大きさは 5 cm、絵柄はトーベ・ヤンソンの Love です。描かれているのはムーミントロールとスノークのおじょうさんで、この絵柄は愛と親しい人とのつながりを表すものになりました。価格は提携ショップから取得し、ご購入も同じショップで行います。",
       "es": "Dos esferas navideñas Moomin de 5 cm en vitroporcelana de Arabia, con el motivo Love («amor») de Tove Jansson. El precio se consulta en la tienda asociada.",
-      "pt-BR": "Duas bolas de Natal Moomin de 5 cm em vitroporcelana da Arabia, com o motivo Love de Tove Jansson, que mostra o Moomintroll e a Senhorita Snork.",
+      "pt-BR": "Duas bolas de Natal Moomin de 5 cm em vitroporcelana da Arabia, com o motivo Love de Tove Jansson, que mostra o Moomintroll e a Snorkmaiden.",
       "zh-CN": "Arabia 的两只 5 cm 玻化瓷姆明圣诞球，饰有托芙·扬松的 Love 图案，画的是姆明和可儿。这个图案已成为爱与亲密关系的象征。可以挂在圣诞树或装饰枝条上，也可以用来点缀节日餐桌。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
       "ko": "아라비아의 5 cm 비트로 포슬린 무민 크리스마스 볼 두 개로, 토베 얀손의 Love 그림이 들어가 있습니다. 무민트롤과 스노크메이든이 함께 있는 이 그림은 사랑과 가까운 관계를 상징하게 되었습니다. 트리나 장식용 나뭇가지에 걸거나 특별한 날의 식탁 장식으로 쓰세요.",
-      "fr": "Deux boules de Noël Moomin de 5 cm en vitro-porcelaine d’Arabia, décorées du motif Amour de Tove Jansson avec Moumine et Mademoiselle Snorque.",
+      "fr": "Deux boules de Noël Moomin de 5 cm en vitro-porcelaine d’Arabia, décorées du motif Amour de Tove Jansson avec Moomintroll et Snorkmaiden.",
       "it": "Due palline di Natale Moomin da 5 cm in vitroporcellana di Arabia, con il motivo Love («amore») di Tove Jansson. L'area di consegna è indicata in questa pagina.",
       "nl": "Twee Moomin-kerstballen van 5 cm in vitroporselein van Arabia, versierd met Tove Janssons motief Love met Moomintroll en de Snorkjuffrouw.",
       "sv": "Två julgranskulor på 5 cm i vitroporslin från Arabia, dekorerade med Tove Janssons Muminmotiv Kärlek med Mumintrollet och Snorkfröken. Säljs av partnerbutiken."
@@ -9863,7 +10234,8 @@
       "ja": "Arabia ムーミンオーナメント Love 5 cm 2個",
       "ko": "Arabia 아라비아 무민 볼 Love, 골드, 5 cm, 2개",
       "zh-CN": "Arabia 姆明圣诞球 Love，金色，5 cm，2 只"
-    }
+    },
+    "ogImage": "/og/product-arabia-moomin-love-baubles.jpg"
   },
   {
     "path": "/product/sk-muurla-moomin-bauble-pyjamas",
@@ -9910,7 +10282,8 @@
       "ja": "Muurla ムーミンオーナメント 9 cm Pyjamat",
       "ko": "Muurla 무울라 무민 유리 크리스마스 볼 9 cm, 파자마",
       "zh-CN": "Muurla 姆明玻璃圣诞球 9 cm，Pyjamat"
-    }
+    },
+    "ogImage": "/og/product-sk-muurla-moomin-bauble-pyjamas.jpg"
   },
   {
     "path": "/product/sk-muurla-moomin-led-ball",
@@ -9957,7 +10330,8 @@
       "ja": "Muurla ムーミンLEDボール Tähtihetki",
       "ko": "Muurla 무울라 무민 LED 볼 11 cm, Tähtihetki",
       "zh-CN": "Muurla 姆明 LED 玻璃球 Tähtihetki"
-    }
+    },
+    "ogImage": "/og/product-sk-muurla-moomin-led-ball.jpg"
   },
   {
     "path": "/product/sk-muurla-moomin-led-candle-tree",
@@ -10004,7 +10378,8 @@
       "ja": "Muurla ムーミンLEDキャンドル トウヒの下で",
       "ko": "Muurla 무울라 무민 LED 캔들 12.5 cm, 가문비 아래",
       "zh-CN": "Muurla 姆明 LED 蜡烛 Kuusen alla"
-    }
+    },
+    "ogImage": "/og/product-sk-muurla-moomin-led-candle-tree.jpg"
   },
   {
     "path": "/product/arabia-moomin-friends-forever-mug-plate",
@@ -10051,7 +10426,8 @@
       "ja": "ムーミン Friends Forever マグ＆プレート 2 点セット",
       "ko": "Arabia 아라비아 무민 Friends Forever 머그와 접시, 2개",
       "zh-CN": "Arabia 姆明 Friends Forever 马克杯和餐盘，2 件"
-    }
+    },
+    "ogImage": "/og/product-arabia-moomin-friends-forever-mug-plate.jpg"
   },
   {
     "path": "/product/arabia-moomin-plates-winter-fire",
@@ -10098,7 +10474,8 @@
       "ja": "Arabia ムーミンプレート 冬のたき火＆セーリング",
       "ko": "Arabia 아라비아 무민 접시 19 cm, 겨울 모닥불과 항해",
       "zh-CN": "Arabia 姆明餐盘 19 cm，冬日篝火与扬帆，2 只"
-    }
+    },
+    "ogImage": "/og/product-arabia-moomin-plates-winter-fire.jpg"
   },
   {
     "path": "/product/sk-muurla-moomin-snowfall-mug",
@@ -10127,7 +10504,7 @@
       "pt-BR": "Caneca esmaltada Moomin de 2,5 dl da Muurla com o motivo Queda de neve, a primeira neve no Vale dos Moomins e a hora das brincadeiras na neve.",
       "zh-CN": "Muurla 的 2.5 dl 姆明搪瓷杯，图案为 Lumisade（降雪），姆明谷下了初雪，正是玩雪的时候。Muurla 的搪瓷制品以碳钢为芯，外覆双层搪瓷，所以这只杯子既能上餐桌，也适合徒步、度假小屋和船上使用。冷热饮品皆可，可用洗碗机，但不能放进微波炉。价格取自合作商店，购买同样在该商店完成。",
       "ko": "무울라의 2.5 dl 무민 에나멜 머그로, 눈 내리는 날 그림이 들어가 있습니다. 무민 골짜기에 첫눈이 내려 눈놀이를 할 때가 된 장면입니다. 무울라의 에나멜 제품은 탄소강 심에 에나멜을 두 겹 입혀 만들기 때문에, 이 머그는 식탁뿐 아니라 하이킹, 별장, 보트에서도 쓰기 좋습니다.",
-      "fr": "Un mug émaillé Moomin de 2,5 dl de Muurla au motif Lumisade (chute de neige), la première neige et les jeux de neige dans la vallée des Moumines.",
+      "fr": "Un mug émaillé Moomin de 2,5 dl de Muurla au motif Lumisade (chute de neige), la première neige et les jeux de neige dans la vallée des Moomins.",
       "it": "Tazza smaltata Moomin di Muurla da 2,5 dl con il motivo Lumisade («nevicata»), la prima neve nella valle dei Moomin e il tempo dei giochi sulla neve.",
       "nl": "Een emaillen Moomin-mok van 2,5 dl van Muurla met het motief Sneeuwval, de eerste sneeuw in de Moominvallei en tijd om in de sneeuw te spelen.",
       "sv": "En emaljmugg på 2,5 dl ur Muurlas Muminsortiment med motivet Lumisade (snöfall), den första snön i Mumindalen och dags för snölekar. Säljs av partnerbutiken."
@@ -10145,7 +10522,8 @@
       "ja": "Muurla ムーミンホーローマグ Lumisade",
       "ko": "Muurla 무울라 무민 에나멜 머그 2.5 dl, 눈 내리는 날",
       "zh-CN": "Muurla 姆明搪瓷杯 Lumisade 2.5 dl"
-    }
+    },
+    "ogImage": "/og/product-sk-muurla-moomin-snowfall-mug.jpg"
   },
   {
     "path": "/product/sk-muurla-moomin-gifts-mug",
@@ -10192,7 +10570,8 @@
       "ja": "Muurla ムーミンホーローマグ Lahjat",
       "ko": "Muurla 무울라 무민 에나멜 머그 3.7 dl, 선물",
       "zh-CN": "Muurla 姆明搪瓷杯 Lahjat 3.7 dl"
-    }
+    },
+    "ogImage": "/og/product-sk-muurla-moomin-gifts-mug.jpg"
   },
   {
     "path": "/product/rj-pesonen-beeswax-candle",
@@ -10239,7 +10618,8 @@
       "ja": "Pesosen Mehiläistarhat 蜜蝋ろうそく",
       "ko": "Pesosen Mehiläistarhat 밀랍 캔들",
       "zh-CN": "Pesosen Mehiläistarhat 蜂蜡蜡烛，大号"
-    }
+    },
+    "ogImage": "/og/product-rj-pesonen-beeswax-candle.jpg"
   },
   {
     "path": "/product/rj-pesonen-honeycomb-candle",
@@ -10286,7 +10666,8 @@
       "ja": "Pesosen Mehiläistarhat 蜂の巣ろうそく",
       "ko": "Pesosen Mehiläistarhat 벌집 캔들",
       "zh-CN": "Pesosen Mehiläistarhat 蜂巢蜡烛，大号"
-    }
+    },
+    "ogImage": "/og/product-rj-pesonen-honeycomb-candle.jpg"
   },
   {
     "path": "/product/sk-moomin-mistletoe-candle",
@@ -10333,7 +10714,8 @@
       "ja": "Havi ムーミンキャンドル 7 x 12 cm ヤドリギ",
       "ko": "Havi 하비 무민 캔들 7 x 12 cm, 겨우살이, 베이지",
       "zh-CN": "Havi 姆明蜡烛 7 x 12 cm，槲寄生，米色"
-    }
+    },
+    "ogImage": "/og/product-sk-moomin-mistletoe-candle.jpg"
   },
   {
     "path": "/product/iittala-kastehelmi-tealight",
@@ -10380,7 +10762,8 @@
       "ja": "イッタラ カステヘルミ キャンドルホルダー クリア",
       "ko": "Iittala 이딸라 카스테헬미 티라이트 홀더 64 mm, 투명",
       "zh-CN": "Iittala Kastehelmi 烛台 64 mm，透明"
-    }
+    },
+    "ogImage": "/og/product-iittala-kastehelmi-tealight.jpg"
   },
   {
     "path": "/product/halti-crostie-merino-beanie",
@@ -10427,7 +10810,8 @@
       "ja": "Halti Crostie メリノビーニー",
       "ko": "Halti 할티 Crostie 메리노 비니",
       "zh-CN": "Halti Crostie 美利奴毛线帽"
-    }
+    },
+    "ogImage": "/og/product-halti-crostie-merino-beanie.jpg"
   },
   {
     "path": "/product/halti-vuolle-mohair-beanie",
@@ -10474,7 +10858,8 @@
       "ja": "Halti Vuolle モヘアビーニー",
       "ko": "Halti 할티 Vuolle 모헤어 비니",
       "zh-CN": "Halti Vuolle 马海毛毛线帽"
-    }
+    },
+    "ogImage": "/og/product-halti-vuolle-mohair-beanie.jpg"
   },
   {
     "path": "/product/halti-tiilo-mittens",
@@ -10521,7 +10906,8 @@
       "ja": "Halti Tiilo II ミトン",
       "ko": "Halti 할티 Tiilo II 벙어리장갑",
       "zh-CN": "Halti Tiilo II 连指手套"
-    }
+    },
+    "ogImage": "/og/product-halti-tiilo-mittens.jpg"
   },
   {
     "path": "/product/halti-warm-merino-socks",
@@ -10568,7 +10954,8 @@
       "ja": "Halti 暖かいメリノソックス",
       "ko": "Halti 할티 따뜻한 메리노 울 양말",
       "zh-CN": "Halti 保暖美利奴羊毛袜"
-    }
+    },
+    "ogImage": "/og/product-halti-warm-merino-socks.jpg"
   },
   {
     "path": "/product/north-outdoor-kaisla-beanie",
@@ -10615,7 +11002,8 @@
       "ja": "North Outdoor ノースアウトドア Kaisla メリノビーニー コーヒー",
       "ko": "North Outdoor 노스아웃도어 Kaisla 메리노 비니, 커피",
       "zh-CN": "North Outdoor Kaisla 美利奴帽，咖啡色"
-    }
+    },
+    "ogImage": "/og/product-north-outdoor-kaisla-beanie.jpg"
   },
   {
     "path": "/product/north-outdoor-hirsi-socks",
@@ -10662,7 +11050,8 @@
       "ja": "ノースアウトドア Hirsi メリノソックス アーモンド",
       "ko": "North Outdoor 노스아웃도어 Hirsi 메리노 울 양말, 아몬드",
       "zh-CN": "North Outdoor Hirsi 美利奴羊毛袜，杏仁色"
-    }
+    },
+    "ogImage": "/og/product-north-outdoor-hirsi-socks.jpg"
   },
   {
     "path": "/product/north-outdoor-avery-mittens",
@@ -10709,7 +11098,8 @@
       "ja": "ノースアウトドア Avery ウールフリースミトン ラテ",
       "ko": "North Outdoor 노스아웃도어 Avery 울 플리스 벙어리장갑, 라테",
       "zh-CN": "North Outdoor Avery 羊毛连指手套，拿铁色"
-    }
+    },
+    "ogImage": "/og/product-north-outdoor-avery-mittens.jpg"
   },
   {
     "path": "/product/makia-alvar-beanie",
@@ -10756,7 +11146,8 @@
       "ja": "Makia Alvar メリノビーニー",
       "ko": "Makia 마키아 Alvar 메리노 비니",
       "zh-CN": "Makia Alvar 美利奴毛线帽"
-    }
+    },
+    "ogImage": "/og/product-makia-alvar-beanie.jpg"
   },
   {
     "path": "/product/makia-stellar-scarf",
@@ -10803,7 +11194,8 @@
       "ja": "Makia Stellar メリノスカーフ",
       "ko": "Makia 마키아 Stellar 메리노 스카프",
       "zh-CN": "Makia Stellar 美利奴围巾"
-    }
+    },
+    "ogImage": "/og/product-makia-stellar-scarf.jpg"
   },
   {
     "path": "/product/makia-freja-mittens",
@@ -10850,7 +11242,8 @@
       "ja": "Makia Freja キルティングミトン",
       "ko": "Makia 마키아 Freja 퀼팅 벙어리장갑",
       "zh-CN": "Makia Freja 绗缝连指手套"
-    }
+    },
+    "ogImage": "/og/product-makia-freja-mittens.jpg"
   },
   {
     "path": "/product/makia-sibelius-beanie",
@@ -10897,7 +11290,8 @@
       "ja": "Makia Sibelius メリノビーニー",
       "ko": "Makia 마키아 Sibelius 메리노 비니",
       "zh-CN": "Makia Sibelius 美利奴毛线帽"
-    }
+    },
+    "ogImage": "/og/product-makia-sibelius-beanie.jpg"
   },
   {
     "path": "/product/nb-moomin-christmas-sockbox",
@@ -10944,7 +11338,8 @@
       "ja": "ムーミン クリスマスソックス ギフトセット EU 36-42",
       "ko": "Nordicbuddies 무민 크리스마스 양말 박스, EU 36-42",
       "zh-CN": "Nordicbuddies 姆明圣诞袜礼盒，EU 36-42"
-    }
+    },
+    "ogImage": "/og/product-nb-moomin-christmas-sockbox.jpg"
   },
   {
     "path": "/product/nb-moomin-christmas-box-men",
@@ -10991,7 +11386,8 @@
       "ja": "Nordicbuddies ムーミン クリスマスソックス メンズ EU 40-45",
       "ko": "Nordicbuddies 무민 크리스마스 남성 양말 박스, EU 40-45",
       "zh-CN": "Nordicbuddies 姆明男士圣诞袜礼盒，EU 40-45"
-    }
+    },
+    "ogImage": "/og/product-nb-moomin-christmas-box-men.jpg"
   },
   {
     "path": "/product/nb-moomintroll-fleece-mittens",
@@ -11006,7 +11402,7 @@
       "pt-BR": "Luva mitene de fleece Moomintroll. Roupas e tricô",
       "zh-CN": "Nordicbuddies 姆明抓绒连指手套｜服装与针织",
       "ko": "Nordicbuddies 무민트롤 플리스 벙어리장갑, 의류와 니트",
-      "fr": "Moufles en polaire Moumine. Vêtements et tricots",
+      "fr": "Moufles en polaire Moomintroll. Vêtements et tricots",
       "it": "Muffole in pile Moomintroll. Abbigliamento e maglieria",
       "nl": "Moomintroll wanten van fleece. Kleding en breigoed",
       "sv": "Nordicbuddies Mumintrollet fleecevantar. Kläder och stickat"
@@ -11020,7 +11416,7 @@
       "pt-BR": "Luvas mitene Moomintroll em fleece de poliéster 100 % reciclado, com forro de acrílico. O preço é consultado na loja parceira, onde também é feita a compra.",
       "zh-CN": "姆明连指手套，抓绒面料由 100% 再生涤纶制成，内衬为腈纶。手套有弹性，均码适合大多数人，为姆明官方产品。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
       "ko": "재활용 폴리에스터 100퍼센트 플리스로 만든 무민트롤 벙어리장갑으로, 안감은 아크릴입니다. 잘 늘어나서 원사이즈로 대부분 맞으며, 무민 공식 제품입니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역은 이 페이지에 표시되어 있습니다.",
-      "fr": "Des moufles Moumine en polaire de polyester 100 % recyclé, avec une doublure en acrylique. Le prix est celui de la boutique partenaire, où vous achetez.",
+      "fr": "Des moufles Moomintroll en polaire de polyester 100 % recyclé, avec une doublure en acrylique. Le prix est celui de la boutique partenaire, où vous achetez.",
       "it": "Muffole Moomintroll in pile di poliestere riciclato al 100 %, con fodera in acrilico. Il prezzo proviene dal negozio partner, dove si effettua l'acquisto.",
       "nl": "Moomintroll-wanten van fleece, gemaakt van 100 procent gerecycled polyester, met een voering van acryl. De prijs komt van de partnerwinkel, waar u bestelt.",
       "sv": "Vantar med Mumintrollet i fleece av 100 procent återvunnen polyester, med foder i akryl. Priset är hämtat från partnerbutiken och köpet görs i samma butik."
@@ -11031,14 +11427,15 @@
       "sv": "Nordicbuddies Mumintrollet fleecevantar",
       "de": "Mumintroll Fleece-Fäustlinge",
       "es": "Nordicbuddies Manoplas polares de Moomintroll",
-      "fr": "Moufles en polaire Moumine",
+      "fr": "Moufles en polaire Moomintroll",
       "it": "Muffole in pile Moomintroll",
       "nl": "Moomintroll wanten van fleece",
       "pt-BR": "Luva mitene de fleece Moomintroll",
       "ja": "Nordicbuddies ムーミントロール フリースミトン",
       "ko": "Nordicbuddies 무민트롤 플리스 벙어리장갑",
       "zh-CN": "Nordicbuddies 姆明抓绒连指手套"
-    }
+    },
+    "ogImage": "/og/product-nb-moomintroll-fleece-mittens.jpg"
   },
   {
     "path": "/product/nb-moomintroll-chunky-beanie",
@@ -11053,7 +11450,7 @@
       "pt-BR": "Gorro grosso e felpudo Moomintroll, rosa. Roupas e tricô",
       "zh-CN": "Nordicbuddies 姆明蓬松粗针织帽，粉色｜服装与针织",
       "ko": "Nordicbuddies 무민트롤 복슬복슬 청키 비니, 핑크 | 의류와 니트",
-      "fr": "Bonnet pelucheux en grosse maille Moumine, rose",
+      "fr": "Bonnet pelucheux en grosse maille Moomintroll, rose",
       "it": "Nordicbuddies Berretto spesso e soffice Moomintroll, rosa",
       "nl": "Pluizige dikke Moomintroll-muts, roze. Kleding en breigoed",
       "sv": "Nordicbuddies Mumintrollet fluffig grovstickad mössa, rosa"
@@ -11067,7 +11464,7 @@
       "pt-BR": "Gorro Moomintroll felpudo e grosso, rosa, em tamanho único adulto. O material mistura poliéster, náilon, acrílico, lã e elastano, e é um produto Moomin oficial.",
       "zh-CN": "蓬松厚实的粉色姆明毛线帽，成人均码，人人可戴。材质混合了涤纶、尼龙、腈纶、羊毛和氨纶，为姆明官方产品。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
       "ko": "보송보송하고 도톰한 핑크색 무민트롤 비니로, 성인용 원사이즈입니다. 소재는 폴리에스터, 나일론, 아크릴, 울, 엘라스테인 혼방이며 무민 공식 제품입니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역은 이 페이지에 표시되어 있습니다.",
-      "fr": "Un bonnet Moumine pelucheux en grosse maille, rose, en taille unique adulte qui convient à tous. Le prix est celui de la boutique partenaire, où vous achetez.",
+      "fr": "Un bonnet Moomintroll pelucheux en grosse maille, rose, en taille unique adulte qui convient à tous. Le prix est relevé auprès de la boutique partenaire.",
       "it": "Un berretto Moomintroll soffice e spesso, rosa, in una taglia unica da adulto che va bene per tutti. Il prezzo è rilevato dal negozio partner, dove si acquista.",
       "nl": "Een pluizige, dikke Moomintroll-muts in roze, in één volwassenmaat die iedereen past. De prijs is overgenomen van de partnerwinkel en de aankoop gebeurt daar.",
       "sv": "En fluffig och grov mössa med Mumintrollet, i rosa och i en vuxenstorlek som passar alla. Priset är hämtat från partnerbutiken och köpet görs i samma butik."
@@ -11078,14 +11475,15 @@
       "sv": "Nordicbuddies Mumintrollet fluffig grovstickad mössa, rosa",
       "de": "Flauschige dicke Mumintroll-Mütze, rosa",
       "es": "Gorro grueso y esponjoso de Moomintroll, rosa",
-      "fr": "Bonnet pelucheux en grosse maille Moumine, rose",
+      "fr": "Bonnet pelucheux en grosse maille Moomintroll, rose",
       "it": "Nordicbuddies Berretto spesso e soffice Moomintroll, rosa",
       "nl": "Pluizige dikke Moomintroll-muts, roze",
       "pt-BR": "Gorro grosso e felpudo Moomintroll, rosa",
       "ja": "Nordicbuddies ムーミントロール ふわふわビーニー ピンク",
       "ko": "Nordicbuddies 무민트롤 복슬복슬 청키 비니, 핑크",
       "zh-CN": "Nordicbuddies 姆明蓬松粗针织帽，粉色"
-    }
+    },
+    "ogImage": "/og/product-nb-moomintroll-chunky-beanie.jpg"
   },
   {
     "path": "/product/sk-fazer-glogg-balls",
@@ -11132,7 +11530,8 @@
       "ja": "Fazer Glögikuulat ゼリー菓子 260 g",
       "ko": "Fazer 파제르 Glögikuulat 젤리 260 g",
       "zh-CN": "Fazer Glögikuulat 软糖 260 g"
-    }
+    },
+    "ogImage": "/og/product-sk-fazer-glogg-balls.jpg"
   },
   {
     "path": "/product/sk-halva-christmas-liquorice",
@@ -11179,7 +11578,8 @@
       "ja": "Halva クリスマス リコリスミックス 250 g",
       "ko": "Halva 할바 크리스마스 감초 믹스 250 g",
       "zh-CN": "Halva 圣诞甘草糖什锦 250 g"
-    }
+    },
+    "ogImage": "/og/product-sk-halva-christmas-liquorice.jpg"
   },
   {
     "path": "/product/kuivalihakundi-jerky-box",
@@ -11226,7 +11626,8 @@
       "ja": "Kuivalihakundi Lihalaatikko ジャーキーボックス 8 袋",
       "ko": "쿠이발리하쿤디 Lihalaatikko 육포 박스, 8봉지",
       "zh-CN": "Kuivalihakundi Lihalaatikko 肉干礼盒，8 袋"
-    }
+    },
+    "ogImage": "/og/product-kuivalihakundi-jerky-box.jpg"
   },
   {
     "path": "/product/rj-christmas-coffee",
@@ -11273,7 +11674,8 @@
       "ja": "Gran Palomar クリスマスコーヒー 200 g",
       "ko": "Gran Palomar 크리스마스 커피 200 g",
       "zh-CN": "Gran Palomar 圣诞咖啡 200 g"
-    }
+    },
+    "ogImage": "/og/product-rj-christmas-coffee.jpg"
   },
   {
     "path": "/product/sk-emendo-christmas-sauna-set",
@@ -11320,7 +11722,8 @@
       "ja": "Emendo Jouluhetki サウナギフトセット",
       "ko": "Emendo Jouluhetki 사우나 선물 세트",
       "zh-CN": "Emendo Jouluhetki 桑拿礼盒"
-    }
+    },
+    "ogImage": "/og/product-sk-emendo-christmas-sauna-set.jpg"
   },
   {
     "path": "/product/sk-emendo-gingerbread-glogg-scent",
@@ -11367,7 +11770,8 @@
       "ja": "Emendo サウナアロマ ジンジャーブレッド＆グロギ",
       "ko": "Emendo 사우나 향 2종, 진저브레드와 글뢰그",
       "zh-CN": "Emendo 桑拿香氛，姜饼与热红酒，2 x 10 ml"
-    }
+    },
+    "ogImage": "/og/product-sk-emendo-gingerbread-glogg-scent.jpg"
   },
   {
     "path": "/product/sk-aromageddon-gingerbread-scent",
@@ -11414,7 +11818,8 @@
       "ja": "Aromageddon アロマゲドン サウナアロマ Piparipyörre",
       "ko": "Aromageddon 아로마게돈 사우나 향 Piparipyörre 15 ml",
       "zh-CN": "Aromageddon 桑拿香氛 Piparipyörre"
-    }
+    },
+    "ogImage": "/og/product-sk-aromageddon-gingerbread-scent.jpg"
   },
   {
     "path": "/product/makia-glacier-parka",
@@ -11461,7 +11866,8 @@
       "ja": "Makia Glacier ウィンターコート",
       "ko": "Makia 마키아 Glacier 파카",
       "zh-CN": "Makia Glacier 派克大衣"
-    }
+    },
+    "ogImage": "/og/product-makia-glacier-parka.jpg"
   },
   {
     "path": "/product/makia-maren-parka",
@@ -11508,7 +11914,8 @@
       "ja": "Makia Maren 中綿コート",
       "ko": "Makia 마키아 Maren 패딩 코트",
       "zh-CN": "Makia Maren 棉服外套"
-    }
+    },
+    "ogImage": "/og/product-makia-maren-parka.jpg"
   },
   {
     "path": "/product/makia-helsinki-parka",
@@ -11555,7 +11962,8 @@
       "ja": "Makia Helsinki ウィンターコート",
       "ko": "Makia 마키아 Helsinki 파카",
       "zh-CN": "Makia Helsinki 派克大衣"
-    }
+    },
+    "ogImage": "/og/product-makia-helsinki-parka.jpg"
   },
   {
     "path": "/product/makia-else-parka",
@@ -11602,7 +12010,8 @@
       "ja": "Makia Else ウィンターコート",
       "ko": "Makia 마키아 Else 파카",
       "zh-CN": "Makia Else 派克大衣"
-    }
+    },
+    "ogImage": "/og/product-makia-else-parka.jpg"
   },
   {
     "path": "/product/makia-frost-knit",
@@ -11649,7 +12058,8 @@
       "ja": "Makia Frost ニットセーター",
       "ko": "Makia 마키아 Frost 니트 스웨터",
       "zh-CN": "Makia Frost 针织毛衣"
-    }
+    },
+    "ogImage": "/og/product-makia-frost-knit.jpg"
   },
   {
     "path": "/product/makia-salla-knit",
@@ -11696,7 +12106,8 @@
       "ja": "Makia Salla メリノタートルネック",
       "ko": "Makia 마키아 Salla 메리노 터틀넥 니트",
       "zh-CN": "Makia Salla 美利奴高领毛衣"
-    }
+    },
+    "ogImage": "/og/product-makia-salla-knit.jpg"
   },
   {
     "path": "/product/makia-saarni-knit",
@@ -11743,7 +12154,8 @@
       "ja": "Makia Saarni メリノニット",
       "ko": "Makia 마키아 Saarni 메리노 니트",
       "zh-CN": "Makia Saarni 美利奴毛衣"
-    }
+    },
+    "ogImage": "/og/product-makia-saarni-knit.jpg"
   },
   {
     "path": "/product/makia-siina-knit",
@@ -11790,7 +12202,8 @@
       "ja": "Makia Siina ウール混ニット",
       "ko": "Makia 마키아 Siina 울 혼방 니트",
       "zh-CN": "Makia Siina 羊毛混纺毛衣"
-    }
+    },
+    "ogImage": "/og/product-makia-siina-knit.jpg"
   },
   {
     "path": "/product/halti-ascloud-ski-jacket-women",
@@ -11837,7 +12250,8 @@
       "ja": "Halti Ascloud 中綿スキージャケット 女性用",
       "ko": "Halti 할티 Ascloud 여성 스키 패딩 재킷",
       "zh-CN": "Halti Ascloud 女款滑雪棉服"
-    }
+    },
+    "ogImage": "/og/product-halti-ascloud-ski-jacket-women.jpg"
   },
   {
     "path": "/product/halti-ascale-ii-ski-jacket-men",
@@ -11884,7 +12298,8 @@
       "ja": "Halti Ascale II 中綿スキージャケット メンズ",
       "ko": "Halti 할티 Ascale II 남성 스키 패딩 재킷",
       "zh-CN": "Halti Ascale II 男款滑雪棉服"
-    }
+    },
+    "ogImage": "/og/product-halti-ascale-ii-ski-jacket-men.jpg"
   },
   {
     "path": "/product/halti-carvey-ii-ski-pants-women",
@@ -11931,7 +12346,8 @@
       "ja": "Halti Carvey II DX スキーパンツ 女性用",
       "ko": "Halti 할티 Carvey II DX 여성 스키 팬츠",
       "zh-CN": "Halti Carvey II DX 女款滑雪裤"
-    }
+    },
+    "ogImage": "/og/product-halti-carvey-ii-ski-pants-women.jpg"
   },
   {
     "path": "/product/halti-carvey-ii-ski-pants-men",
@@ -11978,7 +12394,8 @@
       "ja": "Halti Carvey II DX スキーパンツ メンズ",
       "ko": "Halti 할티 Carvey II DX 남성 스키 팬츠",
       "zh-CN": "Halti Carvey II DX 男款滑雪裤"
-    }
+    },
+    "ogImage": "/og/product-halti-carvey-ii-ski-pants-men.jpg"
   },
   {
     "path": "/product/halti-metso-mid-winter-boots-men",
@@ -12025,7 +12442,8 @@
       "ja": "Halti Metso Mid DX スノーブーツ メンズ",
       "ko": "Halti 할티 Metso Mid DX 남성 윈터 부츠",
       "zh-CN": "Halti Metso Mid DX 男款冬靴"
-    }
+    },
+    "ogImage": "/og/product-halti-metso-mid-winter-boots-men.jpg"
   },
   {
     "path": "/product/halti-skene-winter-boots-women",
@@ -12072,7 +12490,8 @@
       "ja": "Halti Skene DX スノーブーツ 女性用",
       "ko": "Halti 할티 Skene DX 여성 윈터 부츠",
       "zh-CN": "Halti Skene DX 女款冬靴"
-    }
+    },
+    "ogImage": "/og/product-halti-skene-winter-boots-women.jpg"
   },
   {
     "path": "/product/halti-sletta-zip-winter-boots-women",
@@ -12119,7 +12538,8 @@
       "ja": "Halti Sletta Zip DX スノーブーツ 女性用",
       "ko": "Halti 할티 Sletta Zip DX 여성 윈터 부츠",
       "zh-CN": "Halti Sletta Zip DX 女款冬靴"
-    }
+    },
+    "ogImage": "/og/product-halti-sletta-zip-winter-boots-women.jpg"
   },
   {
     "path": "/product/sk-suomi-foam-finger",
@@ -12166,7 +12586,8 @@
       "ja": "Happy Orange Suomi 応援フォームフィンガー 23 x 45 cm",
       "ko": "Happy Orange Suomi 응원용 폼 핑거 23 x 45 cm",
       "zh-CN": "Happy Orange Suomi 球迷助威泡沫手 23 x 45 cm"
-    }
+    },
+    "ogImage": "/og/product-sk-suomi-foam-finger.jpg"
   },
   {
     "path": "/product/sk-suomi-drawstring-bag",
@@ -12213,7 +12634,8 @@
       "ja": "Tammer Suomi ナップサック（フィンランド国旗）",
       "ko": "Tammer Suomi 스트링 백팩, 핀란드 국기",
       "zh-CN": "Tammer Suomi 芬兰国旗抽绳背包"
-    }
+    },
+    "ogImage": "/og/product-sk-suomi-drawstring-bag.jpg"
   },
   {
     "path": "/product/sk-suomi-braces",
@@ -12260,7 +12682,8 @@
       "ja": "Olkain Suomi サスペンダー（青）",
       "ko": "Olkain Suomi 멜빵, 파란색",
       "zh-CN": "Olkain Suomi 背带，蓝色"
-    }
+    },
+    "ogImage": "/og/product-sk-suomi-braces.jpg"
   },
   {
     "path": "/product/sk-suomi-spiky-wig",
@@ -12307,7 +12730,8 @@
       "ja": "Happy Orange Suomi 応援ツンツンウィッグ",
       "ko": "Happy Orange Suomi 응원용 스파이크 가발",
       "zh-CN": "Happy Orange Suomi 球迷刺猬头假发"
-    }
+    },
+    "ogImage": "/og/product-sk-suomi-spiky-wig.jpg"
   },
   {
     "path": "/product/salomon-sentry-pro-otg-goggles",
@@ -12354,7 +12778,8 @@
       "ja": "Salomon Sentry Pro OTG スキーゴーグル",
       "ko": "Salomon Sentry Pro OTG 스키 고글",
       "zh-CN": "Salomon Sentry Pro OTG 滑雪镜"
-    }
+    },
+    "ogImage": "/og/product-salomon-sentry-pro-otg-goggles.jpg"
   },
   {
     "path": "/product/smith-blazer-ski-goggles",
@@ -12401,7 +12826,8 @@
       "ja": "Smith Blazer スキーゴーグル",
       "ko": "Smith Blazer 스키 고글",
       "zh-CN": "Smith Blazer 滑雪镜"
-    }
+    },
+    "ogImage": "/og/product-smith-blazer-ski-goggles.jpg"
   },
   {
     "path": "/product/salomon-pioneer-3-ski-helmet",
@@ -12448,7 +12874,8 @@
       "ja": "Salomon Pioneer 3 スキーヘルメット",
       "ko": "Salomon Pioneer 3 스키 헬멧",
       "zh-CN": "Salomon Pioneer 3 滑雪头盔"
-    }
+    },
+    "ogImage": "/og/product-salomon-pioneer-3-ski-helmet.jpg"
   },
   {
     "path": "/product/smith-rodeo-mips-ski-helmet",
@@ -12495,7 +12922,8 @@
       "ja": "Smith Rodeo MIPS スキーヘルメット",
       "ko": "Smith Rodeo MIPS 스키 헬멧",
       "zh-CN": "Smith Rodeo MIPS 滑雪头盔"
-    }
+    },
+    "ogImage": "/og/product-smith-rodeo-mips-ski-helmet.jpg"
   },
   {
     "path": "/product/devold-expedition-zip-neck-men",
@@ -12542,7 +12970,8 @@
       "ja": "Expedition Merino 235 ジップネック メンズ",
       "ko": "Devold Expedition Merino 235 집넥 베이스레이어, 남성",
       "zh-CN": "Devold Expedition Merino 235 拉链高领衫，男款"
-    }
+    },
+    "ogImage": "/og/product-devold-expedition-zip-neck-men.jpg"
   },
   {
     "path": "/product/devold-expedition-zip-neck-women",
@@ -12589,7 +13018,8 @@
       "ja": "Expedition Merino 235 ジップネック 女性用",
       "ko": "Devold Expedition Merino 235 집넥 베이스레이어, 여성",
       "zh-CN": "Devold Expedition Merino 235 拉链高领衫，女款"
-    }
+    },
+    "ogImage": "/og/product-devold-expedition-zip-neck-women.jpg"
   },
   {
     "path": "/product/stanley-classic-bottle-094",
@@ -12636,7 +13066,8 @@
       "ja": "Stanley Legendary Classic 真空ボトル 0.94 l",
       "ko": "Stanley Legendary Classic 보온병 0.94 l",
       "zh-CN": "Stanley Legendary Classic 真空保温瓶 0.94 l"
-    }
+    },
+    "ogImage": "/og/product-stanley-classic-bottle-094.jpg"
   },
   {
     "path": "/product/petzl-tikka-core-headlamp",
@@ -12683,7 +13114,8 @@
       "ja": "Petzl Tikka Core ヘッドランプ 450 lm",
       "ko": "Petzl Tikka Core 헤드램프 450 lm",
       "zh-CN": "Petzl Tikka Core 头灯 450 lm"
-    }
+    },
+    "ogImage": "/og/product-petzl-tikka-core-headlamp.jpg"
   },
   {
     "path": "/product/black-diamond-storm-headlamp",
@@ -12730,7 +13162,8 @@
       "ja": "Black Diamond Storm ヘッドランプ",
       "ko": "Black Diamond Storm 헤드램프",
       "zh-CN": "Black Diamond Storm 头灯"
-    }
+    },
+    "ogImage": "/og/product-black-diamond-storm-headlamp.jpg"
   },
   {
     "path": "/product/kaps-alu-super-insoles",
@@ -12777,7 +13210,8 @@
       "ja": "Kaps Alu Super 保温インソール",
       "ko": "Kaps Alu Super 보온 깔창",
       "zh-CN": "Kaps Alu Super 保暖鞋垫"
-    }
+    },
+    "ogImage": "/og/product-kaps-alu-super-insoles.jpg"
   },
   {
     "path": "/product/fjallraven-nordic-heater-hat",
@@ -12824,7 +13258,8 @@
       "ja": "Fjällräven Nordic Heater トラッパーハット",
       "ko": "Fjällräven Nordic Heater 트래퍼 모자",
       "zh-CN": "Fjällräven Nordic Heater 护耳帽"
-    }
+    },
+    "ogImage": "/og/product-fjallraven-nordic-heater-hat.jpg"
   },
   {
     "path": "/product/halti-kenai-mid-2-spike-women",
@@ -12871,7 +13306,8 @@
       "ja": "Halti Kenai Mid 2 DX Spike スパイク付きウィンターシューズ 女性用",
       "ko": "Halti 할티 Kenai Mid 2 DX Spike 스파이크 겨울 신발, 여성",
       "zh-CN": "Halti Kenai Mid 2 DX Spike 女款防滑钉冬鞋"
-    }
+    },
+    "ogImage": "/og/product-halti-kenai-mid-2-spike-women.jpg"
   },
   {
     "path": "/product/icebug-moen-bugrip",
@@ -12918,7 +13354,8 @@
       "ja": "Moen BUGrip スパイク付きウィンターシューズ",
       "ko": "Icebug Moen BUGrip 스파이크 겨울 신발",
       "zh-CN": "Icebug Moen BUGrip 防滑钉冬鞋"
-    }
+    },
+    "ogImage": "/og/product-icebug-moen-bugrip.jpg"
   },
   {
     "path": "/product/devisys-studded-ice-grips",
@@ -12965,7 +13402,8 @@
       "ja": "Devisys スパイク付き滑り止め",
       "ko": "Devisys 스파이크 아이젠",
       "zh-CN": "Devisys 带钉防滑鞋套"
-    }
+    },
+    "ogImage": "/og/product-devisys-studded-ice-grips.jpg"
   },
   {
     "path": "/product/clr-sports-reflective-bands",
@@ -13012,7 +13450,8 @@
       "ja": "CLR Sports 反射バンド 2 本組",
       "ko": "CLR Sports 반사 밴드, 2개",
       "zh-CN": "CLR Sports 反光带，2 条装"
-    }
+    },
+    "ogImage": "/og/product-clr-sports-reflective-bands.jpg"
   },
   {
     "path": "/product/savotta-kahakka-15",
@@ -13059,7 +13498,8 @@
       "ja": "Savotta Kahakka 15 デイパック",
       "ko": "Savotta Kahakka 15 데이팩",
       "zh-CN": "Savotta Kahakka 15 日用背包"
-    }
+    },
+    "ogImage": "/og/product-savotta-kahakka-15.jpg"
   },
   {
     "path": "/product/fjallraven-kanken-16",
@@ -13106,7 +13546,8 @@
       "ja": "Fjällräven Kånken バックパック 16 l",
       "ko": "Fjällräven Kånken 백팩 16 l",
       "zh-CN": "Fjällräven Kånken 背包 16 l"
-    }
+    },
+    "ogImage": "/og/product-fjallraven-kanken-16.jpg"
   },
   {
     "path": "/product/gv-nyflex-expedition-snowshoes",
@@ -13153,7 +13594,8 @@
       "ja": "GV Nyflex Expedition Spin スノーシュー",
       "ko": "GV Nyflex Expedition Spin 스노슈",
       "zh-CN": "GV Nyflex Expedition Spin 雪鞋"
-    }
+    },
+    "ogImage": "/og/product-gv-nyflex-expedition-snowshoes.jpg"
   },
   {
     "path": "/product/julbo-shield-m-sunglasses",
@@ -13200,7 +13642,8 @@
       "ja": "Julbo Shield M サングラス カテゴリー 3",
       "ko": "Julbo Shield M 선글라스, 카테고리 3",
       "zh-CN": "Julbo Shield M 太阳镜，3 级"
-    }
+    },
+    "ogImage": "/og/product-julbo-shield-m-sunglasses.jpg"
   },
   {
     "path": "/product/marttiini-fire-steel",
@@ -13247,7 +13690,8 @@
       "ja": "Marttiini マルッティーニ ファイヤースターター",
       "ko": "Marttiini 마르띠니 파이어스틸",
       "zh-CN": "Marttiini 打火棒"
-    }
+    },
+    "ogImage": "/og/product-marttiini-fire-steel.jpg"
   },
   {
     "path": "/product/thermos-king-food-jar-710",
@@ -13294,7 +13738,8 @@
       "ja": "Thermos Stainless King フードジャー 710 ml",
       "ko": "Thermos Stainless King 보온죽통 710 ml",
       "zh-CN": "Thermos Stainless King 保温食物罐 710 ml"
-    }
+    },
+    "ogImage": "/og/product-thermos-king-food-jar-710.jpg"
   },
   {
     "path": "/product/reima-stavanger-overall",
@@ -13341,7 +13786,8 @@
       "ja": "Reima Stavanger 中綿スノースーツ キッズ",
       "ko": "Reima Stavanger 일체형 방한복, 어린이",
       "zh-CN": "Reima Stavanger 儿童连体棉服"
-    }
+    },
+    "ogImage": "/og/product-reima-stavanger-overall.jpg"
   },
   {
     "path": "/product/reima-kumpula-winter-jacket",
@@ -13388,7 +13834,8 @@
       "ja": "Reima Kumpula ウィンタージャケット キッズ",
       "ko": "Reima Kumpula 겨울 재킷, 어린이",
       "zh-CN": "Reima Kumpula 儿童冬季外套"
-    }
+    },
+    "ogImage": "/og/product-reima-kumpula-winter-jacket.jpg"
   },
   {
     "path": "/product/halti-tornio-jr-dx-boots",
@@ -13435,7 +13882,8 @@
       "ja": "Halti Tornio Jr DX スノーブーツ キッズ",
       "ko": "Halti 할티 Tornio Jr DX 겨울 부츠, 어린이",
       "zh-CN": "Halti Tornio Jr DX 儿童冬靴"
-    }
+    },
+    "ogImage": "/og/product-halti-tornio-jr-dx-boots.jpg"
   },
   {
     "path": "/product/atomic-four-jr-ski-helmet",
@@ -13482,7 +13930,8 @@
       "ja": "Atomic Four Jr スキーヘルメット キッズ",
       "ko": "Atomic Four Jr 스키 헬멧, 어린이",
       "zh-CN": "Atomic Four Jr 儿童滑雪头盔"
-    }
+    },
+    "ogImage": "/og/product-atomic-four-jr-ski-helmet.jpg"
   },
   {
     "path": "/product/reima-lapanen-wool-mittens",
@@ -13529,7 +13978,8 @@
       "ja": "Reima Lapanen ウールミトン キッズ",
       "ko": "Reima Lapanen 울 벙어리장갑, 어린이",
       "zh-CN": "Reima Lapanen 儿童羊毛连指手套"
-    }
+    },
+    "ogImage": "/og/product-reima-lapanen-wool-mittens.jpg"
   },
   {
     "path": "/product/reima-starrie-balaclava",
@@ -13576,7 +14026,8 @@
       "ja": "Reima Starrie バラクラバ 幼児用",
       "ko": "Reima Starrie 바라클라바, 유아",
       "zh-CN": "Reima Starrie 幼儿头套"
-    }
+    },
+    "ogImage": "/og/product-reima-starrie-balaclava.jpg"
   },
   {
     "path": "/product/north-outdoor-sensitive-jr-overall",
@@ -13623,7 +14074,8 @@
       "ja": "ノースアウトドア Sensitive 225 メリノ ベースレイヤー オールインワン キッズ",
       "ko": "North Outdoor 노스아웃도어 Sensitive 225 메리노 일체형 내복, 어린이",
       "zh-CN": "North Outdoor Sensitive 225 儿童美利奴连体内衣"
-    }
+    },
+    "ogImage": "/og/product-north-outdoor-sensitive-jr-overall.jpg"
   },
   {
     "path": "/product/north-outdoor-all-day-socks-jr",
@@ -13670,7 +14122,8 @@
       "ja": "North Outdoor ノースアウトドア All Day ボーダー メリノソックス キッズ",
       "ko": "North Outdoor 노스아웃도어 All Day 줄무늬 메리노 양말, 어린이",
       "zh-CN": "North Outdoor All Day 儿童美利奴条纹袜"
-    }
+    },
+    "ogImage": "/og/product-north-outdoor-all-day-socks-jr.jpg"
   },
   {
     "path": "/gift-guides",
@@ -13721,6 +14174,13 @@
       "it": "Lapland gift guides",
       "nl": "Lapland gift guides",
       "sv": "Lapland gift guides"
+    },
+    "ogImage": "/og/gift-guides.jpg",
+    "ogCard": {
+      "hero": "/images/hero-shop.webp",
+      "line": "Lapland gift guides",
+      "lineFi": "Lapin lahjaoppaat",
+      "lines": {}
     }
   },
   {
@@ -13772,6 +14232,15 @@
       "it": "Finnish specialities",
       "nl": "Finnish specialities",
       "sv": "Finnish specialities"
+    },
+    "ogImage": "/og/finnish-specialties.jpg",
+    "ogCard": {
+      "hero": "/images/og-herkut.webp",
+      "line": "Finnish specialities",
+      "lineFi": "Finnish specialities",
+      "lines": {
+        "de": "Finnische Spezialitäten"
+      }
     }
   },
   {
@@ -13823,6 +14292,13 @@
       "it": "Rare Arabia Moomin mugs and their value",
       "nl": "Rare Arabia Moomin mugs and their value",
       "sv": "Rare Arabia Moomin mugs and their value"
+    },
+    "ogImage": "/og/harvinaiset-muumimukit.jpg",
+    "ogCard": {
+      "hero": "/images/og-muumimukit.webp",
+      "line": "Rare Arabia Moomin mugs and their value",
+      "lineFi": "Harvinaiset muumimukit ja niiden arvo",
+      "lines": {}
     }
   },
   {
@@ -13874,6 +14350,13 @@
       "it": "Chaga. What it is and how to use it",
       "nl": "Chaga. What it is and how to use it",
       "sv": "Chaga. What it is and how to use it"
+    },
+    "ogImage": "/og/pakuri.jpg",
+    "ogCard": {
+      "hero": "/images/og-pakuri.webp",
+      "line": "Chaga. What it is and how to use it",
+      "lineFi": "Pakuri. Käyttö, tutkimus ja pohjoinen keruu",
+      "lines": {}
     }
   },
   {
@@ -13972,6 +14455,24 @@
       "ja": "ラップランドのブティック",
       "ko": "라플란드 부티크",
       "zh-CN": "拉普兰精品店"
+    },
+    "ogImage": "/og/boutiques.jpg",
+    "ogCard": {
+      "hero": "/images/guide-craft.webp",
+      "line": "Lapland boutiques",
+      "lineFi": "Lapin putiikit",
+      "lines": {
+        "sv": "Butiker i Lappland",
+        "de": "Boutiquen in Lappland",
+        "es": "Boutiques de Laponia",
+        "fr": "Boutiques de Laponie",
+        "it": "Boutique della Lapponia",
+        "nl": "Boetieks in Lapland",
+        "pt-BR": "Boutiques da Lapônia",
+        "ja": "ラップランドのブティック",
+        "ko": "라플란드 부티크",
+        "zh-CN": "拉普兰精品店"
+      }
     }
   },
   {
@@ -14019,6 +14520,24 @@
       "ja": "イナリ｜ラップランドのブティック",
       "ko": "Inari, 라플란드 부티크",
       "zh-CN": "Inari，拉普兰精品店"
+    },
+    "ogImage": "/og/boutiques-inari.jpg",
+    "ogCard": {
+      "hero": "/images/guide-craft.webp",
+      "line": "Inari. Lapland boutiques",
+      "lineFi": "Inari. Lapin putiikit",
+      "lines": {
+        "sv": "Inari. Butiker i Lappland",
+        "de": "Inari. Boutiquen in Lappland",
+        "es": "Inari. Boutiques de Laponia",
+        "fr": "Inari. Boutiques de Laponie",
+        "it": "Inari. Boutique della Lapponia",
+        "nl": "Inari. Boetieks in Lapland",
+        "pt-BR": "Inari. Boutiques da Lapônia",
+        "ja": "イナリ｜ラップランドのブティック",
+        "ko": "Inari, 라플란드 부티크",
+        "zh-CN": "Inari，拉普兰精品店"
+      }
     }
   },
   {
@@ -14066,6 +14585,24 @@
       "ja": "ロヴァニエミ",
       "ko": "Rovaniemi",
       "zh-CN": "Rovaniemi"
+    },
+    "ogImage": "/og/boutiques-rovaniemi.jpg",
+    "ogCard": {
+      "hero": "/images/exp-culture-aalto.webp",
+      "line": "Rovaniemi. Lapland boutiques",
+      "lineFi": "Rovaniemi. Lapin putiikit",
+      "lines": {
+        "sv": "Rovaniemi. Butiker i Lappland",
+        "de": "Rovaniemi. Boutiquen in Lappland",
+        "es": "Rovaniemi. Boutiques de Laponia",
+        "fr": "Rovaniemi. Boutiques de Laponie",
+        "it": "Rovaniemi. Boutique della Lapponia",
+        "nl": "Rovaniemi. Boetieks in Lapland",
+        "pt-BR": "Rovaniemi. Boutiques da Lapônia",
+        "ja": "ロヴァニエミ. ラップランドのブティック",
+        "ko": "Rovaniemi. 라플란드 부티크",
+        "zh-CN": "Rovaniemi. 拉普兰精品店"
+      }
     }
   },
   {
@@ -14113,7 +14650,8 @@
       "ja": "Lauri Handicrafts（ロヴァニエミ）",
       "ko": "Lauri Handicrafts",
       "zh-CN": "Lauri Handicrafts（Rovaniemi）"
-    }
+    },
+    "ogImage": "/og/boutique-lauri-handicrafts.jpg"
   },
   {
     "path": "/boutique/marttiini",
@@ -14160,7 +14698,8 @@
       "ja": "Marttiini（ロヴァニエミ）",
       "ko": "Marttiini",
       "zh-CN": "Marttiini（Rovaniemi）"
-    }
+    },
+    "ogImage": "/og/boutique-marttiini.jpg"
   },
   {
     "path": "/boutique/pentik",
@@ -14207,12 +14746,13 @@
       "ja": "Pentik（ポシオ）",
       "ko": "Pentik, Posio | 기프트숍",
       "zh-CN": "Pentik（Posio）"
-    }
+    },
+    "ogImage": "/og/boutique-pentik.jpg"
   },
   {
     "path": "/boutique/duodji-shop",
     "fallbackTitle": "Duodji Shop, Inari: gift shop",
-    "fallbackDescription": "Finland's widest selection of authentic Sámi crafts at the Sajos cultural centre. Inari, Sajos.",
+    "fallbackDescription": "Authentic Sámi crafts at the Sajos cultural centre in Inari. Inari, Sajos.",
     "fallbackTitleByLang": {
       "en": "Duodji Shop, Inari. Gift shop",
       "fi": "Duodji Shop, Inari. Lahjakauppa",
@@ -14228,18 +14768,18 @@
       "sv": "Duodji Shop, Inari. Presentbutik"
     },
     "fallbackDescriptionByLang": {
-      "en": "Finland's widest selection of authentic Sámi crafts at the Sajos cultural centre. Inari, Sajos.",
-      "fi": "Suomen laajin valikoima aitoja saamelaiskäsitöitä Sajos-kulttuurikeskuksessa. Inari, Sajos.",
-      "de": "Finnlands größte Auswahl an authentischem Sámi-Handwerk im Kulturzentrum Sajos. Inari, Sajos.",
-      "ja": "Sajos文化センター内、フィンランド最大規模の本格的なサーミ工芸品セレクション。 イナリ, Sajos. ラップランドの工芸品を買える店を、店ごとに。",
-      "es": "La selección más amplia de Finlandia de auténtica artesanía sami, en el centro cultural Sajos. Inari, Sajos.",
-      "pt-BR": "A mais ampla seleção da Finlândia de autêntico artesanato sámi, no centro cultural Sajos. Inari, Sajos.",
-      "zh-CN": "位于 Sajos 文化中心。芬兰种类最齐全的正宗萨米手工艺品。 Inari, Sajos. 在店里买到拉普兰手工艺品。 本页每一家店都是拉普兰本地企业。",
-      "ko": "Sajos 문화 센터에 위치. 핀란드에서 가장 폭넓은 정통 사미 공예품 셀렉션. Inari, Sajos. 라플란드 공예품을 사는 곳, 가게에서 직접.",
-      "fr": "La plus large sélection finlandaise d'artisanat sami authentique, au centre culturel Sajos. Inari, Sajos.",
-      "it": "La più ampia selezione finlandese di autentico artigianato sami, al centro culturale Sajos. Inari, Sajos.",
-      "nl": "De grootste selectie authentieke Sami-ambachten in Finland, in het culturele centrum Sajos. Inari, Sajos.",
-      "sv": "Finlands bredaste urval av äkta samiskt hantverk i kulturcentret Sajos. Inari, Sajos."
+      "en": "Authentic Sámi crafts at the Sajos cultural centre in Inari. Inari, Sajos.",
+      "fi": "Aitoja saamelaiskäsitöitä saamelaiskulttuurikeskus Sajoksessa Inarissa. Inari, Sajos.",
+      "de": "Authentisches samisches Handwerk im Kulturzentrum Sajos in Inari. Inari, Sajos.",
+      "ja": "イナリの文化センターSajosにある、本格的なサーミ工芸品の店。 イナリ, Sajos. ラップランドの工芸品が買えるお店を紹介します。 このページの店はすべてラップランドの企業です。",
+      "es": "Artesanía sami auténtica en el centro cultural Sajos, en Inari. Inari, Sajos.",
+      "pt-BR": "Artesanato sámi autêntico no centro cultural Sajos, em Inari. Inari, Sajos.",
+      "zh-CN": "位于伊纳里 Sajos 文化中心的正宗萨米手工艺品店。 Inari, Sajos. 在这些店里可以买到拉普兰手工艺品。 本页每一家店都是拉普兰本地企业。",
+      "ko": "이나리의 Sajos 문화 센터에 있는 정통 사미 공예품 매장입니다. Inari, Sajos. 라플란드 공예품을 직접 살 수 있는 가게를 소개합니다.",
+      "fr": "Artisanat sami authentique au centre culturel Sajos, à Inari. Inari, Sajos.",
+      "it": "Autentico artigianato sami al centro culturale Sajos di Inari. Inari, Sajos.",
+      "nl": "Authentieke Samische ambachten in het culturele centrum Sajos in Inari. Inari, Sajos.",
+      "sv": "Äkta samiskt hantverk i kulturcentret Sajos i Enare. Inari, Sajos. Här köper du lappländskt hantverk, direkt i butikerna."
     },
     "fallbackH1ByLang": {
       "fi": "Duodji Shop",
@@ -14254,12 +14794,13 @@
       "ja": "Duodji Shop（イナリ）",
       "ko": "Duodji Shop",
       "zh-CN": "Duodji Shop（Inari）"
-    }
+    },
+    "ogImage": "/og/boutique-duodji-shop.jpg"
   },
   {
     "path": "/boutique/samekki",
     "fallbackTitle": "Samekki, Inari: gift shop",
-    "fallbackDescription": "Handcrafted Sámi silver jewellery: rings, brooches and traditional duodji pieces. Inari.",
+    "fallbackDescription": "Handcrafted Sámi silver jewellery such as rings and brooches, along with traditional duodji pieces. Inari.",
     "fallbackTitleByLang": {
       "en": "Samekki, Inari. Gift shop",
       "fi": "Samekki, Inari. Lahjakauppa",
@@ -14275,18 +14816,18 @@
       "sv": "Samekki, Inari. Presentbutik"
     },
     "fallbackDescriptionByLang": {
-      "en": "Handcrafted Sámi silver jewellery. Rings, brooches and traditional duodji pieces. Inari.",
-      "fi": "Käsintehtyä saamelaista hopeakorumuotoilua. Sormukset, soljet ja perinteiset duodji-esineet. Inari.",
-      "de": "Handgefertigter Sámi-Silberschmuck. Ringe, Broschen und traditionelle Duodji-Stücke. Inari.",
-      "ja": "手作りのサーミ銀細工。指輪、ブローチ、伝統的なドゥオッジ作品。 イナリ. ラップランドの工芸品を買える店を、店ごとに。 このページの店はすべてラップランドの企業です。",
-      "es": "Joyería sami en plata hecha a mano. Anillos, broches y piezas duodji tradicionales. Inari.",
-      "pt-BR": "Joias sámi em prata feitas à mão. Anéis, broches e peças duodji tradicionais. Inari.",
-      "zh-CN": "手工制作的萨米银饰。戒指、胸针和传统杜奥吉(duodji)作品。 Inari. 在店里买到拉普兰手工艺品。 本页每一家店都是拉普兰本地企业。",
-      "ko": "손으로 만든 사미 은세공. 반지, 브로치, 전통 두오지 작품. Inari. 라플란드 공예품을 사는 곳, 가게에서 직접. 이 페이지의 모든 가게는 라플란드 기업입니다.",
-      "fr": "Bijoux sami en argent faits main. Bagues, broches et pièces duodji traditionnelles. Inari.",
-      "it": "Gioielli sami in argento fatti a mano. Anelli, spille e pezzi duodji tradizionali. Inari.",
-      "nl": "Met de hand gemaakt Sami-zilverwerk. Ringen, broches en traditionele duodji-stukken. Inari.",
-      "sv": "Handgjorda samiska silversmycken. Ringar, broscher och traditionella duodji-föremål. Inari."
+      "en": "Handcrafted Sámi silver jewellery such as rings and brooches, along with traditional duodji pieces. Inari.",
+      "fi": "Käsintehtyjä saamelaisia hopeakoruja, kuten sormuksia ja solkia, sekä perinteisiä duodji-esineitä. Inari.",
+      "de": "Handgefertigter samischer Silberschmuck wie Ringe und Broschen sowie traditionelle Duodji-Stücke. Inari.",
+      "ja": "指輪やブローチなど、手作りのサーミの銀細工と、伝統的なドゥオッジ作品を扱います。 イナリ. ラップランドの工芸品が買えるお店を紹介します。 このページの店はすべてラップランドの企業です。",
+      "es": "Joyería sami de plata hecha a mano, como anillos y broches, además de piezas duodji tradicionales. Inari.",
+      "pt-BR": "Joias sámi de prata feitas à mão, como anéis e broches, além de peças duodji tradicionais. Inari.",
+      "zh-CN": "手工制作的萨米银饰，如戒指和胸针，以及传统杜奥吉（duodji）作品。 Inari. 在这些店里可以买到拉普兰手工艺品。 本页每一家店都是拉普兰本地企业。",
+      "ko": "반지와 브로치 등 손으로 만든 사미 은 장신구와 전통 두오지 작품을 판매합니다. Inari. 라플란드 공예품을 직접 살 수 있는 가게를 소개합니다.",
+      "fr": "Bijoux sami en argent faits main, comme des bagues et des broches, ainsi que des pièces duodji traditionnelles. Inari.",
+      "it": "Gioielli sami in argento fatti a mano, come anelli e spille, e pezzi duodji tradizionali. Inari.",
+      "nl": "Met de hand gemaakte Samische zilveren sieraden, zoals ringen en broches, en traditionele duodji-stukken. Inari.",
+      "sv": "Handgjorda samiska silversmycken som ringar och broscher samt traditionella duodji-föremål. Inari."
     },
     "fallbackH1ByLang": {
       "fi": "Samekki, Inari. Lahjakauppa",
@@ -14301,7 +14842,8 @@
       "ja": "Samekki（イナリ）",
       "ko": "Samekki, Inari | 기프트숍",
       "zh-CN": "Samekki（Inari）"
-    }
+    },
+    "ogImage": "/og/boutique-samekki.jpg"
   },
   {
     "path": "/boutique/piece-of-lapland",
@@ -14348,7 +14890,8 @@
       "ja": "Piece of Lapland（ロヴァニエミ）",
       "ko": "Piece of Lapland",
       "zh-CN": "Piece of Lapland（Rovaniemi）"
-    }
+    },
+    "ogImage": "/og/boutique-piece-of-lapland.jpg"
   },
   {
     "path": "/boutique/rovaniemi-souvenirs-shop",
@@ -14395,54 +14938,56 @@
       "ja": "Rovaniemi Souvenirs Shop（ロヴァニエミ）",
       "ko": "Rovaniemi Souvenirs Shop",
       "zh-CN": "Rovaniemi Souvenirs Shop（Rovaniemi）"
-    }
+    },
+    "ogImage": "/og/boutique-rovaniemi-souvenirs-shop.jpg"
   },
   {
     "path": "/boutique/christmas-house-shop",
-    "fallbackTitle": "Christmas House Shop, Rovaniemi: gift shop",
-    "fallbackDescription": "Santa's Village's largest souvenir store: Lapland products, jewellery, treats and certificates. Rovaniemi, Joulupukin Pajakylä.",
+    "fallbackTitle": "Christmas House Santa’s Gift Shop, Rovaniemi: gift shop",
+    "fallbackDescription": "A souvenir shop in Santa Claus Village with Lapland products, jewellery, treats and certificates. Rovaniemi, Joulupukin Pajakylä.",
     "fallbackTitleByLang": {
-      "en": "Christmas House Shop, Rovaniemi. Gift shop",
-      "fi": "Christmas House Shop, Rovaniemi. Lahjakauppa",
-      "de": "Christmas House Shop, Rovaniemi. Geschenkeladen",
-      "ja": "Christmas House Shop（ロヴァニエミ）｜ギフトショップ",
-      "es": "Christmas House Shop, Rovaniemi. Tienda de regalos",
-      "pt-BR": "Christmas House Shop, Rovaniemi. Loja de presentes",
-      "zh-CN": "Christmas House Shop（Rovaniemi），礼品店",
-      "ko": "Christmas House Shop, Rovaniemi | 기프트숍",
-      "fr": "Christmas House Shop, Rovaniemi. Boutique de cadeaux",
-      "it": "Christmas House Shop, Rovaniemi. Negozio di regali",
-      "nl": "Christmas House Shop, Rovaniemi. Cadeauwinkel",
-      "sv": "Christmas House Shop, Rovaniemi. Presentbutik"
+      "en": "Christmas House Santa’s Gift Shop, Rovaniemi",
+      "fi": "Christmas House Santa’s Gift Shop, Rovaniemi",
+      "de": "Christmas House Santa’s Gift Shop, Rovaniemi",
+      "ja": "Christmas House Santa’s Gift Shop, Rovaniemi",
+      "es": "Christmas House Santa’s Gift Shop, Rovaniemi",
+      "pt-BR": "Christmas House Santa’s Gift Shop, Rovaniemi",
+      "zh-CN": "Christmas House Santa’s Gift Shop, Rovaniemi",
+      "ko": "Christmas House Santa’s Gift Shop, Rovaniemi",
+      "fr": "Christmas House Santa’s Gift Shop, Rovaniemi",
+      "it": "Christmas House Santa’s Gift Shop, Rovaniemi",
+      "nl": "Christmas House Santa’s Gift Shop, Rovaniemi",
+      "sv": "Christmas House Santa’s Gift Shop, Rovaniemi"
     },
     "fallbackDescriptionByLang": {
-      "en": "Santa's Village's largest souvenir store. Lapland products, jewellery, treats and certificates. Rovaniemi, Joulupukin Pajakylä.",
-      "fi": "Pajakylän suurin matkamuistomyymälä. Lappilaisia tuotteita, koruja, herkkuja ja todistuksia. Rovaniemi, Joulupukin Pajakylä.",
-      "de": "Das größte Souvenirgeschäft im Weihnachtsmanndorf. Lappland-Produkte, Schmuck, Spezialitäten und Zertifikate. Rovaniemi, Joulupukin Pajakylä.",
-      "ja": "サンタクロース村最大のお土産ショップ。ラップランド製品、ジュエリー、お菓子、認定証。 ロヴァニエミ, Joulupukin Pajakylä.",
-      "es": "La mayor tienda de recuerdos del Pueblo de Papá Noel. Productos de Laponia, joyas, golosinas y certificados. Rovaniemi, Joulupukin Pajakylä.",
-      "pt-BR": "A maior loja de lembranças da Vila do Papai Noel. Produtos da Lapônia, joias, guloseimas e certificados. Rovaniemi, Joulupukin Pajakylä.",
-      "zh-CN": "圣诞老人村最大的纪念品商店。拉普兰商品、饰品、美食与证书。 Rovaniemi, Joulupukin Pajakylä. 在店里买到拉普兰手工艺品。",
-      "ko": "산타클로스 마을 최대의 기념품점. 라플란드 상품, 장신구, 별미, 인증서. Rovaniemi, Joulupukin Pajakylä.",
-      "fr": "La plus grande boutique de souvenirs du village du Père Noël. Produits de Laponie, bijoux, gourmandises et certificats. Rovaniemi, Joulupukin Pajakylä.",
-      "it": "Il più grande negozio di souvenir del Villaggio di Babbo Natale. Prodotti della Lapponia, gioielli, dolci e certificati. Rovaniemi, Joulupukin Pajakylä.",
-      "nl": "De grootste souvenirwinkel van het Kerstmandorp. Lapland-producten, sieraden, lekkernijen en certificaten. Rovaniemi, Joulupukin Pajakylä.",
-      "sv": "Jultomtens bys största souvenirbutik. Lappland-produkter, smycken, delikatesser och certifikat. Rovaniemi, Joulupukin Pajakylä."
+      "en": "A souvenir shop in Santa Claus Village with Lapland products, jewellery, treats and certificates. Rovaniemi, Joulupukin Pajakylä.",
+      "fi": "Matkamuistomyymälä Joulupukin Pajakylässä. Myynnissä lappilaisia tuotteita, koruja, herkkuja ja todistuksia. Rovaniemi, Joulupukin Pajakylä.",
+      "de": "Ein Souvenirgeschäft im Weihnachtsmanndorf mit Produkten aus Lappland, Schmuck, Spezialitäten und Zertifikaten. Rovaniemi, Joulupukin Pajakylä.",
+      "ja": "サンタクロース村のお土産ショップ。ラップランド製品、ジュエリー、お菓子、認定証を扱います。 ロヴァニエミ, Joulupukin Pajakylä.",
+      "es": "Una tienda de recuerdos en el Pueblo de Papá Noel con productos de Laponia, joyas, dulces y certificados. Rovaniemi, Joulupukin Pajakylä.",
+      "pt-BR": "Uma loja de lembranças na Vila do Papai Noel com produtos da Lapônia, joias, guloseimas e certificados. Rovaniemi, Joulupukin Pajakylä.",
+      "zh-CN": "圣诞老人村的纪念品商店，出售拉普兰商品、饰品、美食和证书。 Rovaniemi, Joulupukin Pajakylä. 在这些店里可以买到拉普兰手工艺品。",
+      "ko": "산타클로스 마을의 기념품점으로 라플란드 상품, 장신구, 별미, 인증서를 판매합니다. Rovaniemi, Joulupukin Pajakylä.",
+      "fr": "Une boutique de souvenirs au village du Père Noël, avec des produits de Laponie, des bijoux, des gourmandises et des certificats.",
+      "it": "Un negozio di souvenir nel Villaggio di Babbo Natale con prodotti della Lapponia, gioielli, dolci e certificati. Rovaniemi, Joulupukin Pajakylä.",
+      "nl": "Een souvenirwinkel in het Kerstmandorp met producten uit Lapland, sieraden, lekkernijen en certificaten. Rovaniemi, Joulupukin Pajakylä.",
+      "sv": "En souvenirbutik i Jultomtens by med produkter från Lappland, smycken, delikatesser och certifikat. Rovaniemi, Joulupukin Pajakylä."
     },
     "fallbackH1ByLang": {
-      "fi": "Christmas House Shop",
-      "en": "Christmas House Shop",
-      "sv": "Christmas House Shop",
-      "de": "Christmas House Shop",
-      "es": "Christmas House Shop",
-      "fr": "Christmas House Shop",
-      "it": "Christmas House Shop",
-      "nl": "Christmas House Shop",
-      "pt-BR": "Christmas House Shop",
-      "ja": "Christmas House Shop（ロヴァニエミ）",
-      "ko": "Christmas House Shop",
-      "zh-CN": "Christmas House Shop（Rovaniemi）"
-    }
+      "fi": "Christmas House Santa’s Gift Shop",
+      "en": "Christmas House Santa’s Gift Shop",
+      "sv": "Christmas House Santa’s Gift Shop",
+      "de": "Christmas House Santa’s Gift Shop",
+      "es": "Christmas House Santa’s Gift Shop",
+      "fr": "Christmas House Santa’s Gift Shop",
+      "it": "Christmas House Santa’s Gift Shop",
+      "nl": "Christmas House Santa’s Gift Shop",
+      "pt-BR": "Christmas House Santa’s Gift Shop",
+      "ja": "Christmas House Santa’s Gift Shop",
+      "ko": "Christmas House Santa’s Gift Shop",
+      "zh-CN": "Christmas House Santa’s Gift Shop"
+    },
+    "ogImage": "/og/boutique-christmas-house-shop.jpg"
   },
   {
     "path": "/boutique/korundi-shop",
@@ -14489,12 +15034,13 @@
       "ja": "Korundi Shop（ロヴァニエミ）",
       "ko": "Korundi Shop",
       "zh-CN": "Korundi Shop（Rovaniemi）"
-    }
+    },
+    "ogImage": "/og/boutique-korundi-shop.jpg"
   },
   {
     "path": "/boutique/siida-shop",
     "fallbackTitle": "Siida Shop, Inari: gift shop",
-    "fallbackDescription": "The Sámi Museum store: duodji crafts, jewellery and gifts inspired by Lapland nature. Inari, Saamelaismuseo Siida.",
+    "fallbackDescription": "The Sámi Museum store sells duodji crafts, jewellery and gifts inspired by Lapland nature. The online shop delivers within Finland. Inari, Saamelaismuseo Siida.",
     "fallbackTitleByLang": {
       "en": "Siida Shop, Inari. Gift shop",
       "fi": "Siida Shop, Inari. Lahjakauppa",
@@ -14510,18 +15056,18 @@
       "sv": "Siida Shop, Inari. Presentbutik"
     },
     "fallbackDescriptionByLang": {
-      "en": "The Sámi Museum store. Duodji crafts, jewellery and gifts inspired by Lapland nature. Inari, Saamelaismuseo Siida.",
-      "fi": "Saamelaismuseon myymälä. Duodji-käsitöitä, koruja ja Lapin luontoon liittyviä lahjoja. Inari, Saamelaismuseo Siida.",
-      "de": "Der Museumsshop des Sámi-Museums. Duodji-Handwerk, Schmuck und Geschenke mit Lappland-Bezug. Inari, Saamelaismuseo Siida.",
-      "ja": "サーミ博物館のショップ。ドゥオッジの工芸品、ジュエリー、ラップランドの自然をモチーフにしたギフト。 イナリ, Saamelaismuseo Siida.",
-      "es": "La tienda del Museo Sami. Artesanía duodji, joyas y regalos inspirados en la naturaleza de Laponia. Inari, Saamelaismuseo Siida.",
-      "pt-BR": "A loja do Museu Sámi. Artesanato duodji, joias e presentes inspirados na natureza da Lapônia. Inari, Saamelaismuseo Siida.",
-      "zh-CN": "萨米博物馆商店。杜奥吉(duodji)手工艺品、饰品，以及以拉普兰自然为灵感的礼物。 Inari, Saamelaismuseo Siida.",
-      "ko": "사미 박물관 매장. 두오지 공예품, 장신구, 라플란드 자연에서 영감을 받은 선물. Inari, Saamelaismuseo Siida.",
-      "fr": "Boutique du musée sami. Artisanat duodji, bijoux et cadeaux inspirés de la nature de Laponie. Inari, Saamelaismuseo Siida.",
-      "it": "Negozio del Museo Sami. Artigianato duodji, gioielli e regali ispirati alla natura della Lapponia. Inari, Saamelaismuseo Siida.",
-      "nl": "Winkel van het Sami-museum. Duodji-ambacht, sieraden en geschenken geïnspireerd op de Laplandse natuur. Inari, Saamelaismuseo Siida.",
-      "sv": "Samemuseets butik. Duodji-hantverk, smycken och presenter inspirerade av Lapplands natur. Inari, Saamelaismuseo Siida."
+      "en": "The Sámi Museum store sells duodji crafts, jewellery and gifts inspired by Lapland nature. The online shop delivers within Finland. Inari, Saamelaismuseo Siida.",
+      "fi": "Saamelaismuseo Siidan myymälä myy duodji-käsitöitä, koruja ja Lapin luontoon liittyviä lahjoja. Verkkokauppa toimittaa Suomeen. Inari, Saamelaismuseo Siida.",
+      "de": "Der Shop des Sámi-Museums verkauft Duodji-Handwerk, Schmuck und Geschenke mit Bezug zur Natur Lapplands. Der Onlineshop liefert innerhalb Finnlands.",
+      "ja": "サーミ博物館のショップ。ドゥオッジの工芸品、ジュエリー、ラップランドの自然をモチーフにしたギフトを扱います。オンラインショップの発送先はフィンランド国内です。 イナリ, Saamelaismuseo Siida.",
+      "es": "La tienda del Museo Sami vende artesanía duodji, joyas y regalos inspirados en la naturaleza de Laponia. La tienda en línea envía dentro de Finlandia.",
+      "pt-BR": "A loja do Museu Sámi vende artesanato duodji, joias e presentes inspirados na natureza da Lapônia. A loja virtual entrega na Finlândia.",
+      "zh-CN": "萨米博物馆商店出售杜奥吉（duodji）手工艺品、饰品，以及以拉普兰自然为灵感的礼物。网店仅配送芬兰境内。 Inari, Saamelaismuseo Siida.",
+      "ko": "사미 박물관 매장으로 두오지 공예품과 장신구, 라플란드 자연에서 영감을 받은 선물을 판매합니다. 온라인 상점은 핀란드 국내로 배송합니다. Inari, Saamelaismuseo Siida.",
+      "fr": "La boutique du musée sami vend de l’artisanat duodji, des bijoux et des cadeaux inspirés de la nature de Laponie. La boutique en ligne livre en Finlande.",
+      "it": "Il negozio del Museo Sami vende artigianato duodji, gioielli e regali ispirati alla natura della Lapponia. Il negozio online spedisce in Finlandia.",
+      "nl": "De winkel van het Sami-museum verkoopt duodji-ambacht, sieraden en geschenken geïnspireerd op de natuur van Lapland. De webshop levert binnen Finland.",
+      "sv": "Samemuseets butik säljer duodji-hantverk, smycken och presenter med inspiration från Lapplands natur. Nätbutiken levererar inom Finland."
     },
     "fallbackH1ByLang": {
       "fi": "Siida Shop",
@@ -14536,7 +15082,8 @@
       "ja": "Siida Shop（イナリ）",
       "ko": "Siida Shop",
       "zh-CN": "Siida Shop（Inari）"
-    }
+    },
+    "ogImage": "/og/boutique-siida-shop.jpg"
   },
   {
     "path": "/boutique/tankavaaran-kultakyla",
@@ -14583,12 +15130,13 @@
       "ja": "Tankavaaran Kultakylä（ソダンキュラ）",
       "ko": "Tankavaaran Kultakylä",
       "zh-CN": "Tankavaaran Kultakylä（Sodankylä）"
-    }
+    },
+    "ogImage": "/og/boutique-tankavaaran-kultakyla.jpg"
   },
   {
     "path": "/boutique/mailan-putiikki",
     "fallbackTitle": "Mailan Putiikki, Ylläs: gift shop",
-    "fallbackDescription": "A gift and souvenir shop at the Äkäslompolo crossroads, the largest of its kind in Ylläs. Founded in 1970. Ylläs, Äkäslompolo.",
+    "fallbackDescription": "A gift and souvenir shop at the Äkäslompolo crossroads, founded in 1970. Ylläs, Äkäslompolo.",
     "fallbackTitleByLang": {
       "en": "Mailan Putiikki, Ylläs. Gift shop",
       "fi": "Mailan Putiikki, Ylläs. Lahjakauppa",
@@ -14604,18 +15152,18 @@
       "sv": "Mailan Putiikki, Ylläs. Presentbutik"
     },
     "fallbackDescriptionByLang": {
-      "en": "A gift and souvenir shop at the Äkäslompolo crossroads, the largest of its kind in Ylläs. Founded in 1970. Ylläs, Äkäslompolo.",
-      "fi": "Lahjatavaroiden ja tuliaisten erikoisliike Äkäslompolon risteyksessä, lajissaan Ylläksen suurin. Perustettu 1970. Ylläs, Äkäslompolo.",
-      "de": "Fachgeschäft für Geschenke und Mitbringsel an der Kreuzung von Äkäslompolo, das größte seiner Art in Ylläs. 1970 gegründet. Ylläs, Äkäslompolo.",
-      "ja": "アカスロンポロの交差点にあるギフト・土産の専門店。ユッラス最大規模で、1970年創業です。 ユッラス, Äkäslompolo. ラップランドの工芸品を買える店を、店ごとに。",
-      "es": "Tienda de regalos y recuerdos en el cruce de Äkäslompolo, la mayor de su tipo en Ylläs. Fundada en 1970. Ylläs, Äkäslompolo.",
-      "pt-BR": "Loja de presentes e lembranças no cruzamento de Äkäslompolo, a maior do gênero em Ylläs. Fundada em 1970. Ylläs, Äkäslompolo.",
-      "zh-CN": "位于 Äkäslompolo 十字路口的礼品与纪念品专门店，是 Ylläs 同类中最大的一家。1970 年创立。 Ylläs, Äkäslompolo.",
-      "ko": "애캐슬롬폴로 교차로에 있는 선물·기념품 전문점으로 윌래스에서 가장 큽니다. 1970년에 문을 열었습니다. Ylläs, Äkäslompolo.",
-      "fr": "Boutique de cadeaux et de souvenirs au carrefour d’Äkäslompolo, la plus grande du genre à Ylläs. Fondée en 1970. Ylläs, Äkäslompolo.",
-      "it": "Negozio di regali e souvenir all’incrocio di Äkäslompolo, il più grande del suo genere a Ylläs. Fondato nel 1970. Ylläs, Äkäslompolo.",
-      "nl": "Speciaalzaak voor cadeaus en souvenirs op de kruising van Äkäslompolo, de grootste in zijn soort in Ylläs. Opgericht in 1970. Ylläs, Äkäslompolo.",
-      "sv": "Specialbutik för presenter och souvenirer vid korsningen i Äkäslompolo, den största i sitt slag på Ylläs. Grundad 1970. Ylläs, Äkäslompolo."
+      "en": "A gift and souvenir shop at the Äkäslompolo crossroads, founded in 1970. Ylläs, Äkäslompolo.",
+      "fi": "Lahjatavaroiden ja tuliaisten erikoisliike Äkäslompolon risteyksessä. Perustettu vuonna 1970. Ylläs, Äkäslompolo.",
+      "de": "Fachgeschäft für Geschenke und Mitbringsel an der Kreuzung von Äkäslompolo, gegründet 1970. Ylläs, Äkäslompolo.",
+      "ja": "アカスロンポロの交差点にあるギフトと土産の専門店。1970年創業です。 ユッラス, Äkäslompolo. ラップランドの工芸品が買えるお店を紹介します。",
+      "es": "Tienda de regalos y recuerdos en el cruce de Äkäslompolo, fundada en 1970. Ylläs, Äkäslompolo.",
+      "pt-BR": "Loja de presentes e lembranças no cruzamento de Äkäslompolo, fundada em 1970. Ylläs, Äkäslompolo.",
+      "zh-CN": "位于 Äkäslompolo 十字路口的礼品与纪念品专门店，1970 年创立。 Ylläs, Äkäslompolo. 在这些店里可以买到拉普兰手工艺品。",
+      "ko": "애캐슬롬폴로 교차로에 있는 선물·기념품 전문점으로 1970년에 문을 열었습니다. Ylläs, Äkäslompolo. 라플란드 공예품을 직접 살 수 있는 가게를 소개합니다.",
+      "fr": "Boutique de cadeaux et de souvenirs au carrefour d’Äkäslompolo, fondée en 1970. Ylläs, Äkäslompolo.",
+      "it": "Negozio di regali e souvenir all’incrocio di Äkäslompolo, fondato nel 1970. Ylläs, Äkäslompolo.",
+      "nl": "Speciaalzaak voor cadeaus en souvenirs op de kruising van Äkäslompolo, opgericht in 1970. Ylläs, Äkäslompolo.",
+      "sv": "Specialbutik för presenter och souvenirer vid korsningen i Äkäslompolo, grundad 1970. Ylläs, Äkäslompolo."
     },
     "fallbackH1ByLang": {
       "fi": "Mailan Putiikki",
@@ -14630,12 +15178,13 @@
       "ja": "Mailan Putiikki（ユッラス）",
       "ko": "Mailan Putiikki",
       "zh-CN": "Mailan Putiikki（Ylläs）"
-    }
+    },
+    "ogImage": "/og/boutique-mailan-putiikki.jpg"
   },
   {
     "path": "/boutique/kuukkeli-shop",
     "fallbackTitle": "Kuukkeli Shop, Saariselkä: gift shop",
-    "fallbackDescription": "Souvenirs, Lapland delicacies and textiles in the Saariselkä shopping centre. Own berry products: jams, jellies, sauces and juices. Saariselkä.",
+    "fallbackDescription": "Souvenirs, Lapland delicacies and textiles in the Saariselkä shopping centre. The shop makes its own berry jams, jellies.",
     "fallbackTitleByLang": {
       "en": "Kuukkeli Shop, Saariselkä. Gift shop",
       "fi": "Kuukkeli Shop, Saariselkä. Lahjakauppa",
@@ -14651,18 +15200,18 @@
       "sv": "Kuukkeli Shop, Saariselkä. Presentbutik"
     },
     "fallbackDescriptionByLang": {
-      "en": "Souvenirs, Lapland delicacies and textiles in the Saariselkä shopping centre. Own berry products. Jams, jellies, sauces and juices. Saariselkä.",
-      "fi": "Matkamuistoja, Lapin herkkuja ja tekstiilejä Saariselän kauppakeskuksessa. Omat marjajalosteet. Hillot, hyytelöt, kastikkeet ja mehut. Saariselkä.",
-      "de": "Souvenirs, lappländische Delikatessen und Textilien im Einkaufszentrum von Saariselkä. Eigene Beerenprodukte. Marmeladen, Gelees, Saucen und Säfte. Saariselkä.",
-      "ja": "サーリセルカのショッピングセンターにある土産・ラップランドの味覚・テキスタイルの店。自家製ベリー加工品（ジャム、ゼリー、ソース、ジュース）も扱います。 サーリセルカ.",
-      "es": "Recuerdos, delicias de Laponia y textiles en el centro comercial de Saariselkä. Productos propios de bayas. Mermeladas, jaleas, salsas y zumos. Saariselkä.",
-      "pt-BR": "Lembranças, iguarias da Lapônia e têxteis no centro comercial de Saariselkä. Produtos próprios de frutas silvestres. Geleias, molhos e sucos. Saariselkä.",
-      "zh-CN": "位于 Saariselkä 购物中心的纪念品、拉普兰美味与纺织品商店。自制浆果制品。果酱、果冻、酱汁与果汁。 Saariselkä. 在店里买到拉普兰手工艺品。",
-      "ko": "사리셀카 쇼핑센터에 있는 기념품·라플란드 먹거리·직물 매장입니다. 잼, 젤리, 소스, 주스 등 자체 베리 가공품도 있습니다. Saariselkä.",
-      "fr": "Souvenirs, spécialités de Laponie et textiles dans le centre commercial de Saariselkä. Produits maison à base de baies. Confitures, gelées, sauces et jus.",
-      "it": "Souvenir, specialità della Lapponia e tessuti nel centro commerciale di Saariselkä. Prodotti propri ai frutti di bosco. Marmellate, gelatine, salse e succhi.",
-      "nl": "Souvenirs, Laplandse lekkernijen en textiel in het winkelcentrum van Saariselkä. Eigen bessenproducten. Jam, gelei, sauzen en sappen. Saariselkä.",
-      "sv": "Souvenirer, lappländska delikatesser och textilier i Saariselkäs köpcentrum. Egna bärprodukter. Sylt, gelé, såser och safter. Saariselkä."
+      "en": "Souvenirs, Lapland delicacies and textiles in the Saariselkä shopping centre. The shop makes its own berry jams, jellies.",
+      "fi": "Matkamuistoja, Lapin herkkuja ja tekstiilejä Saariselän kauppakeskuksessa. Kauppa valmistaa itse marjahilloja, hyytelöitä, kastikkeita ja mehuja.",
+      "de": "Souvenirs, lappländische Delikatessen und Textilien im Einkaufszentrum von Saariselkä.",
+      "ja": "サーリセルカのショッピングセンターにある、土産とラップランドの味覚とテキスタイルの店。自家製のベリージャム、ゼリー、ソース、ジュースがあり、オンラインでも購入できます。 サーリセルカ.",
+      "es": "Recuerdos, delicias de Laponia y textiles en el centro comercial de Saariselkä. La tienda elabora sus propias mermeladas, jaleas.",
+      "pt-BR": "Lembranças, iguarias da Lapônia e têxteis no centro comercial de Saariselkä. A loja prepara as próprias geleias.",
+      "zh-CN": "位于 Saariselkä 购物中心，出售纪念品、拉普兰美味与纺织品。店家自制浆果果酱、果冻、酱汁与果汁，也可网上购买。 Saariselkä.",
+      "ko": "사리셀카 쇼핑센터에 있는 기념품·라플란드 먹거리·직물 매장입니다. 베리로 잼, 젤리, 소스, 주스를 직접 만들며 온라인으로도 판매합니다. Saariselkä.",
+      "fr": "Souvenirs, spécialités de Laponie et textiles dans le centre commercial de Saariselkä.",
+      "it": "Souvenir, specialità della Lapponia e tessuti nel centro commerciale di Saariselkä.",
+      "nl": "Souvenirs, Laplandse lekkernijen en textiel in het winkelcentrum van Saariselkä. De winkel maakt zelf jam, gelei.",
+      "sv": "Souvenirer, lappländska delikatesser och textilier i Saariselkäs köpcentrum. Butiken gör egen sylt, gelé, såser och saft av bär och säljer också på nätet."
     },
     "fallbackH1ByLang": {
       "fi": "Kuukkeli Shop",
@@ -14677,7 +15226,8 @@
       "ja": "Kuukkeli Shop（サーリセルカ）",
       "ko": "Kuukkeli Shop",
       "zh-CN": "Kuukkeli Shop（Saariselkä）"
-    }
+    },
+    "ogImage": "/og/boutique-kuukkeli-shop.jpg"
   },
   {
     "path": "/boutique/mariellen-vaatehuone",
@@ -14699,7 +15249,7 @@
     },
     "fallbackDescriptionByLang": {
       "en": "A clothing shop in Enontekiö stocking Anar, Nanso, Rukka and Luhta, alongside jewellery and prints. Enontekiö.",
-      "fi": "Vaatekauppa Enontekiöllä. Anar, Nanso, Rukka ja Luhta. Valikoimassa myös koruja ja printtejä. Enontekiö.",
+      "fi": "Vaatekauppa Enontekiöllä. Merkkejä ovat Anar, Nanso, Rukka ja Luhta, ja valikoimassa on myös koruja ja printtejä. Enontekiö.",
       "de": "Bekleidungsgeschäft in Enontekiö mit Anar, Nanso, Rukka und Luhta, dazu Schmuck und Drucke. Enontekiö.",
       "ja": "エノンテキオの衣料品店。Anar、Nanso、Rukka、Luhtaに加え、ジュエリーやプリント作品も扱います。 エノンテキオ. ラップランドの工芸品を買える店を、店ごとに。",
       "es": "Tienda de ropa en Enontekiö con Anar, Nanso, Rukka y Luhta, además de joyas y láminas. Enontekiö.",
@@ -14724,7 +15274,8 @@
       "ja": "Mariellen Vaatehuone（エノンテキオ）",
       "ko": "Mariellen Vaatehuone",
       "zh-CN": "Mariellen Vaatehuone（Enontekiö）"
-    }
+    },
+    "ogImage": "/og/boutique-mariellen-vaatehuone.jpg"
   },
   {
     "path": "/boutique/lahjapuoti-tiinuska",
@@ -14771,7 +15322,8 @@
       "ja": "Lahjapuoti Tiinuska（ロヴァニエミ）",
       "ko": "Lahjapuoti Tiinuska",
       "zh-CN": "Lahjapuoti Tiinuska（Rovaniemi）"
-    }
+    },
+    "ogImage": "/og/boutique-lahjapuoti-tiinuska.jpg"
   },
   {
     "path": "/boutique/lappi-shop-levi",
@@ -14818,7 +15370,8 @@
       "ja": "Lappi Shop Levi（レヴィ）",
       "ko": "Lappi Shop Levi",
       "zh-CN": "Lappi Shop Levi（Levi）"
-    }
+    },
+    "ogImage": "/og/boutique-lappi-shop-levi.jpg"
   },
   {
     "path": "/boutique/utsjoki-handicraft",
@@ -14865,7 +15418,8 @@
       "ja": "Utsjoki Handicraft（ウツヨキ）",
       "ko": "Utsjoki Handicraft",
       "zh-CN": "Utsjoki Handicraft（Utsjoki）"
-    }
+    },
+    "ogImage": "/og/boutique-utsjoki-handicraft.jpg"
   },
   {
     "path": "/privacy",

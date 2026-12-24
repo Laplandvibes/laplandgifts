@@ -90,7 +90,7 @@ const ptBR: ChromeCopy = {
         suggestions: ['Pulseira sámi duodji', 'Faca puukko', 'Cesta de presente "Arctic Taste"', 'Porta-velas de chifre de rena'],
       },
       {
-        name: 'Corporativo',
+        name: 'Presentes corporativos',
         description: 'Impressione clientes e parceiros com presentes árticos de qualidade que se destacam do brinde corporativo comum.',
         suggestions: ['Faca puukko (gravada)', 'Cesta de presente "Lapland Luxury"', 'Kuksa de madeira', 'Pingente com motivo de aurora'],
       },
@@ -193,7 +193,7 @@ const ptBR: ChromeCopy = {
       { name: 'LaplandStays', href: 'https://laplandstays.com' },
       { name: 'LaplandActivities', href: 'https://laplandactivities.fi' },
     ],
-    editorialNote: 'Mantido de forma independente pela LaPeso Oy (registro de empresa 3309136-7) · última revisão em maio de 2026 · trabalhamos diretamente com artesãos e lojas selecionados, com transparência total em cada página de produto.',
+    editorialNote: 'A LaPeso Oy (registro de empresa 3309136-7) mantém este site de forma independente e trabalha com artesãos e lojas selecionados, como indicado em cada página de produto.',
     extraLegalUnsub: 'Cancelar inscrição',
   },
   notFound: {

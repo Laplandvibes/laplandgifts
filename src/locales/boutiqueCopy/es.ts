@@ -14,11 +14,11 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Cerámica', 'Decoración'],
   },
   'duodji-shop': {
-    description: 'La selección más amplia de Finlandia de auténtica artesanía sami, en el centro cultural Sajos.',
+    description: 'Artesanía sami auténtica en el centro cultural Sajos, en Inari.',
     tags: ['Artesanía sami', 'Duodji'],
   },
   'samekki': {
-    description: 'Joyería sami en plata hecha a mano: anillos, broches y piezas duodji tradicionales.',
+    description: 'Joyería sami de plata hecha a mano, como anillos y broches, además de piezas duodji tradicionales.',
     tags: ['Plata', 'Artesanía sami'],
   },
   'piece-of-lapland': {
@@ -30,7 +30,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Asta de reno', 'Artesanía'],
   },
   'christmas-house-shop': {
-    description: 'La mayor tienda de recuerdos del Pueblo de Papá Noel: productos de Laponia, joyas, golosinas y certificados.',
+    description: 'Una tienda de recuerdos en el Pueblo de Papá Noel con productos de Laponia, joyas, dulces y certificados.',
     tags: ['Recuerdos', 'Delicias'],
   },
   'korundi-shop': {
@@ -38,7 +38,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Arte', 'Diseño'],
   },
   'siida-shop': {
-    description: 'La tienda del Museo Sami: artesanía duodji, joyas y regalos inspirados en la naturaleza de Laponia.',
+    description: 'La tienda del Museo Sami vende artesanía duodji, joyas y regalos inspirados en la naturaleza de Laponia. La tienda en línea envía dentro de Finlandia.',
     tags: ['Duodji', 'Regalos'],
   },
   'tankavaaran-kultakyla': {
@@ -46,11 +46,11 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Oro', 'Minerales'],
   },
   'mailan-putiikki': {
-    description: 'Tienda de regalos y recuerdos en el cruce de Äkäslompolo, la mayor de su tipo en Ylläs. Fundada en 1970.',
+    description: 'Tienda de regalos y recuerdos en el cruce de Äkäslompolo, fundada en 1970.',
     tags: ['Regalos', 'Recuerdos'],
   },
   'kuukkeli-shop': {
-    description: 'Recuerdos, delicias de Laponia y textiles en el centro comercial de Saariselkä. Productos propios de bayas: mermeladas, jaleas, salsas y zumos.',
+    description: 'Recuerdos, delicias de Laponia y textiles en el centro comercial de Saariselkä. La tienda elabora sus propias mermeladas, jaleas, salsas y zumos de bayas y también vende en línea.',
     tags: ['Delicias', 'Recuerdos'],
   },
   'mariellen-vaatehuone': {
