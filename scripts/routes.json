@@ -420,7 +420,7 @@
     "ogImage": "/og/merch.jpg",
     "ogCard": {
       "hero": "/images/cat-pod-merch.webp",
-      "line": "Lapland T-shirts and merch",
+      "line": "Lapland T-⁠shirts and merch",
       "lineFi": "Lapland-paidat ja merch",
       "lines": {
         "sv": "Lapplandströjor och merch",
@@ -809,7 +809,7 @@
     },
     "ogImage": "/og/theme-christmas.jpg",
     "ogCard": {
-      "hero": "/images/exp-reindeer.webp",
+      "hero": "/images/og-joulu.webp",
       "line": "Finnish Christmas gifts and treats",
       "lineFi": "Joululahjat ja joulukalenterit",
       "lines": {
