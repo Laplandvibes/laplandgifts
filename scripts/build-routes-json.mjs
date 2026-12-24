@@ -66,7 +66,7 @@ const productText = (p, lang) => {
   }
 }
 import { SHOP_COPY } from '../src/locales/shopCopy.ts'
-import { BOUTIQUES, TOWN_IDS, boutiquesByTown, townsWithPages } from '../src/data/boutiques.ts'
+import { BOUTIQUES, LISTED_BOUTIQUES, TOWN_IDS, boutiquesByTown, townsWithPages } from '../src/data/boutiques.ts'
 import { BOUTIQUE_COPY } from '../src/locales/boutiqueCopy/index.ts'
 import { HOME_META } from '../src/locales/homeMeta.ts'
 // [LV-DUP 2026-09-06] localized title tails for brand/boutique/theme pages — see the module.
@@ -818,7 +818,7 @@ const boutiqueHubRoute = routeByLang(
     const towns = TOWN_IDS.map((x) => t.townNames[x]).join(', ')
     return {
       title: `${t.hubTitle}`,
-      description: `${t.hubLead} ${t.count(BOUTIQUES.length)}: ${towns}.`,
+      description: `${t.hubLead} ${t.count(LISTED_BOUTIQUES.length)}: ${towns}.`,
     }
   }),
 )
@@ -906,6 +906,9 @@ for (const r of routes) {
       r.fallbackH1ByLang = r.fallbackH1ByLang || {}
       r.fallbackH1ByLang[lang] = item.h1
     }
+  }
+  if (r.fallbackH1ByLang?.en) {
+    for (const lang of LANGS) if (!r.fallbackH1ByLang[lang]) r.fallbackH1ByLang[lang] = r.fallbackH1ByLang.en
   }
 }
 

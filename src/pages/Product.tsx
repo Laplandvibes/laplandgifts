@@ -1,4 +1,5 @@
 import { Link, Navigate, useParams } from 'react-router-dom'
+import { SeoH1Text } from '../i18n/useSeoH1'
 import { ArrowLeft } from 'lucide-react'
 import ShopNav from '../components/ShopNav'
 import Footer from '../components/Footer'
@@ -166,7 +167,7 @@ export default function Product() {
               )}
 
               <h1 className="text-[clamp(26px,3vw,40px)] font-bold leading-[1.1] tracking-[-0.025em] text-[#0F172A]">
-                <Tuotenimi nimi={name} lang={lang} />
+                <SeoH1Text fallback={<Tuotenimi nimi={name} lang={lang} />} />
               </h1>
 
               <p className="text-[17px] leading-relaxed text-[#0F172A]">{naytolle(description)}</p>

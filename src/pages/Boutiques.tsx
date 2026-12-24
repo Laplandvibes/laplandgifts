@@ -5,7 +5,7 @@ import Footer from '../components/Footer'
 import AlasivunAlku from '../components/AlasivunAlku'
 import BoutiqueCard from '../components/shop/BoutiqueCard'
 import {
-  BOUTIQUES, boutiquesByTown, townsWithPages, townsWithoutPages,
+  LISTED_BOUTIQUES, boutiquesByTown, townsWithPages, townsWithoutPages,
 } from '../data/boutiques'
 import { SHOP_COPY } from '../locales/shopCopy'
 import { useLang, useLocalePath } from '../i18n/useLang'
@@ -18,7 +18,7 @@ export default function Boutiques() {
   const t = SHOP_COPY[lang].boutique
   const [filter, setFilter] = useState<Filter>('all')
 
-  const visible = BOUTIQUES.filter((b) =>
+  const visible = LISTED_BOUTIQUES.filter((b) =>
     filter === 'all' ? true : filter === 'online' ? b.hasOnlineStore : b.hasPhysicalStore,
   )
 
@@ -36,7 +36,7 @@ export default function Boutiques() {
               <p>{t.hubIntro}</p>
             </>
           }
-          meta={t.count(BOUTIQUES.length)}
+          meta={t.count(LISTED_BOUTIQUES.length)}
         />
 
         <div className="ev-sisus asa-osio space-y-12">

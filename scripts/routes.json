@@ -95,7 +95,20 @@
     "ogImage": "/og/design.jpg",
     "ogCard": {
       "hero": "/images/cat-design.webp",
-      "line": "Finnish design that travels home"
+      "line": "Finnish design gifts",
+      "lineFi": "Suomalainen design",
+      "lines": {
+        "de": "Finnisches Design",
+        "ja": "フィンランドデザイン",
+        "es": "Diseño finlandés",
+        "pt-BR": "Design finlandês",
+        "zh-CN": "芬兰设计",
+        "ko": "핀란드 디자인",
+        "fr": "Design finlandais",
+        "it": "Design finlandese",
+        "nl": "Fins design",
+        "sv": "Finsk design"
+      }
     }
   },
   {
@@ -147,7 +160,20 @@
     "ogImage": "/og/clothing.jpg",
     "ogCard": {
       "hero": "/images/cat-clothing.webp",
-      "line": "Knitwear and outdoor wear from Finland"
+      "line": "Finnish clothing and knitwear",
+      "lineFi": "Suomalaiset vaatteet ja neuleet",
+      "lines": {
+        "de": "Finnische Kleidung und Strickwaren",
+        "ja": "フィンランドブランドの服とニット",
+        "es": "Ropa finlandesa y prendas de punto",
+        "pt-BR": "Roupas finlandesas e tricô",
+        "zh-CN": "芬兰品牌服装与针织品",
+        "ko": "핀란드 브랜드 의류와 니트",
+        "fr": "Vêtements finlandais et tricots",
+        "it": "Abbigliamento finlandese e maglieria",
+        "nl": "Finse kleding en breigoed",
+        "sv": "Finska kläder och stickat"
+      }
     }
   },
   {
@@ -199,7 +225,20 @@
     "ogImage": "/og/handicrafts.jpg",
     "ogCard": {
       "hero": "/images/cat-artisan-crafts.webp",
-      "line": "Finnish crafts that get used"
+      "line": "Finnish handicrafts",
+      "lineFi": "Suomalaiset käsityöt",
+      "lines": {
+        "de": "Finnisches Handwerk",
+        "ja": "フィンランドの手仕事",
+        "es": "Artesanía finlandesa",
+        "pt-BR": "Artesanato finlandês",
+        "zh-CN": "芬兰手工艺",
+        "ko": "핀란드 수공예",
+        "fr": "Artisanat finlandais",
+        "it": "Artigianato finlandese",
+        "nl": "Fins ambacht",
+        "sv": "Finskt hantverk"
+      }
     }
   },
   {
@@ -251,7 +290,20 @@
     "ogImage": "/og/treats.jpg",
     "ogCard": {
       "hero": "/images/cat-treats.webp",
-      "line": "Salmiakki, chocolate, tea and jam"
+      "line": "Finnish sweets and food gifts",
+      "lineFi": "Suomalaiset herkut",
+      "lines": {
+        "de": "Finnische Süßigkeiten und Leckereien",
+        "ja": "フィンランドのお菓子と食の贈り物",
+        "es": "Dulces finlandeses y regalos gourmet",
+        "pt-BR": "Doces finlandeses e presentes gastronômicos",
+        "zh-CN": "芬兰甜食与美食礼品",
+        "ko": "핀란드 과자와 식품 선물",
+        "fr": "Bonbons finlandais et gourmandises",
+        "it": "Dolci finlandesi e regali gastronomici",
+        "nl": "Fins snoep en eetbare cadeaus",
+        "sv": "Finskt godis och matpresenter"
+      }
     }
   },
   {
@@ -444,7 +496,20 @@
     "ogImage": "/og/gear.jpg",
     "ogCard": {
       "hero": "/images/cat-gear.webp",
-      "line": "Clothing and gear for a Lapland trip"
+      "line": "Lapland clothing and gear",
+      "lineFi": "Varusteet Lappiin",
+      "lines": {
+        "de": "Kleidung und Ausrüstung für Lappland",
+        "ja": "フィンランドの冬の服装と装備",
+        "es": "Ropa y equipo para Laponia",
+        "pt-BR": "Roupas e equipamentos para a Lapônia",
+        "zh-CN": "芬兰冬天穿搭与装备",
+        "ko": "핀란드 라플란드 옷차림과 준비물",
+        "fr": "Vêtements et équipement pour la Laponie",
+        "it": "Abbigliamento e attrezzatura per la Lapponia",
+        "nl": "Kleding en uitrusting voor Lapland",
+        "sv": "Kläder och utrustning för finska Lappland"
+      }
     }
   },
   {

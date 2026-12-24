@@ -53,6 +53,12 @@ export interface Boutique {
   samiAuthorized?: boolean
   /** Päivä jona URL ja myyntikanavat tarkistettiin yrityksen omalta sivulta. */
   verifiedAt: string
+  /**
+   * Piilota listauksesta (24.12.2026, Sisältöstrategin tarkistus). Sivu ja reitti
+   * säilyvät, kunnes Hero päättää sivun kohtalosta; piilotettuja ei lasketa eikä
+   * näytetä luettelossa, korteissa eikä määrissä.
+   */
+  hidden?: boolean
 }
 
 /**
@@ -134,10 +140,11 @@ export const BOUTIQUES: Boutique[] = [
   { slug: 'siida-shop', name: 'Siida Shop', town: 'inari', district: 'Saamelaismuseo Siida',
     url: 'https://siida.fi', hasOnlineStore: false, hasPhysicalStore: true,
     giftsCategory: 'handicrafts', samiAuthorized: true, verifiedAt: '2026-08-07' },
+  // Piilotettu listauksesta 24.12.2026: sivulla ei kerrota myymälästä (Sisältöstrategi).
   { slug: 'tankavaaran-kultakyla', name: 'Tankavaaran Kultakylä', town: 'sodankyla',
     district: 'Tankavaara', url: 'https://www.tankavaara.fi',
     hasOnlineStore: false, hasPhysicalStore: true, giftsCategory: 'design',
-    verifiedAt: '2026-08-07' },
+    verifiedAt: '2026-08-07', hidden: true },
 
   // ── 2026-08-07 laajennuserä ────────────────────────────────────────────────
   // Kuusi lisäystä, kaikki portin läpäisseitä. Kartoitus kattoi 20 ehdokasta;
@@ -167,22 +174,26 @@ export const BOUTIQUES: Boutique[] = [
     verifiedAt: '2026-11-15' },
   // Lappituote on tukkuri jonka kuluttajatilaus on kirjautumisen takana;
   // listattu on sen Levin vähittäismyymälä, jolla on oma sivu ja osoite.
+  // Piilotettu listauksesta 24.12.2026: samassa osoitteessa on Levin sivun mukaan toinen liike.
   { slug: 'lappi-shop-levi', name: 'Lappi Shop Levi', town: 'levi',
     district: 'Sirkka', url: 'https://www.lappituote.fi/lappi-shop-levi/',
     hasOnlineStore: false, hasPhysicalStore: true, giftsCategory: 'handicrafts',
-    verifiedAt: '2026-08-07' },
+    verifiedAt: '2026-08-07', hidden: true },
+  // Piilotettu listauksesta 24.12.2026: kaksi eri osoitetta (Sisältöstrategi).
   { slug: 'utsjoki-handicraft', name: 'Utsjoki Handicraft', town: 'utsjoki',
     url: 'https://utsjokihandicraft.fi/',
     hasOnlineStore: true, hasPhysicalStore: true, giftsCategory: 'handicrafts',
-    verifiedAt: '2026-08-07' },
+    verifiedAt: '2026-08-07', hidden: true },
 ]
+
+export const LISTED_BOUTIQUES: Boutique[] = BOUTIQUES.filter((b) => !b.hidden)
 
 export function boutiqueBySlug(slug: string): Boutique | undefined {
   return BOUTIQUES.find((b) => b.slug === slug)
 }
 
 export function boutiquesByTown(town: TownId): Boutique[] {
-  return BOUTIQUES.filter((b) => b.town === town)
+  return LISTED_BOUTIQUES.filter((b) => b.town === town)
 }
 
 /**

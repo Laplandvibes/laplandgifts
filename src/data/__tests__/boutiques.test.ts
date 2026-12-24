@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest'
 import {
-  BOUTIQUES, boutiqueBySlug, boutiquesByTown, boutiqueOutboundUrl, TOWN_IDS,
+  BOUTIQUES, LISTED_BOUTIQUES, boutiqueBySlug, boutiquesByTown, boutiqueOutboundUrl, TOWN_IDS,
   TOWN_PAGE_MIN_BOUTIQUES, townsWithPages, townsWithoutPages, boutiqueTownPaths,
 } from '../boutiques'
 import { CATEGORY_IDS } from '../types'
@@ -91,17 +91,17 @@ describe('putiikkidatan eheys', () => {
     expect(boutiquesByTown('rovaniemi')).toHaveLength(7)
     expect(boutiquesByTown('inari')).toHaveLength(3)
     expect(boutiquesByTown('posio')).toHaveLength(1)
-    expect(boutiquesByTown('levi')).toHaveLength(1)
-    expect(boutiquesByTown('sodankyla')).toHaveLength(1)
+    expect(boutiquesByTown('levi')).toHaveLength(0)
+    expect(boutiquesByTown('sodankyla')).toHaveLength(0)
     expect(boutiquesByTown('yllas')).toHaveLength(1)
     expect(boutiquesByTown('saariselka')).toHaveLength(1)
     expect(boutiquesByTown('enontekio')).toHaveLength(1)
-    expect(boutiquesByTown('utsjoki')).toHaveLength(1)
+    expect(boutiquesByTown('utsjoki')).toHaveLength(0)
   })
 
-  it('jokainen putiikki kuuluu johonkin paikkakuntaan ja summa täsmää', () => {
+  it('jokainen listattu putiikki kuuluu johonkin paikkakuntaan ja summa täsmää', () => {
     const sum = TOWN_IDS.reduce((n, t) => n + boutiquesByTown(t).length, 0)
-    expect(sum).toBe(BOUTIQUES.length)
+    expect(sum).toBe(LISTED_BOUTIQUES.length)
   })
 
   it('uloslinkki noudattaa UTM-standardia', () => {

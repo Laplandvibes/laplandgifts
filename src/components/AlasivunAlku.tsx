@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react'
 import { imgSrcSet } from '../lib/img'
+import { useSeoH1 } from '../i18n/useSeoH1'
 
 interface KuvaProps {
   /** Kuvan nimi ilman polkua ja päätettä, esim. "cat-design". */
@@ -36,13 +37,14 @@ export default function AlasivunAlku({
   children,
 }: Props) {
   const hasMedia = Boolean(image || media)
+  const seoTitle = useSeoH1(title)
   return (
     <header className={`asa${hasMedia ? ' asa--kuva' : ''}`}>
       <div className="asa-sisus">
         <div className="asa-teksti">
           {backLink && <div className="asa-takaisin">{backLink}</div>}
           {eyebrow && <p className="asa-yla">{eyebrow}</p>}
-          <h1>{title}</h1>
+          <h1>{seoTitle}</h1>
           {description && <div className="asa-johdanto">{description}</div>}
           {meta && <div className="asa-meta">{meta}</div>}
           {children && <div className="asa-toiminnot">{children}</div>}
