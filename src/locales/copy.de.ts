@@ -193,7 +193,7 @@ const de: ChromeCopy = {
       { name: 'LaplandStays', href: 'https://laplandstays.com' },
       { name: 'LaplandActivities', href: 'https://laplandactivities.fi' },
     ],
-    editorialNote: 'LaPeso Oy (Handelsregisternummer 3309136-7) betreibt diese Website unabhängig und arbeitet mit ausgewählten Handwerkern und Geschäften zusammen, worauf jede Produktseite hinweist.',
+    editorialNote: 'LaPeso Oy (Unternehmensnummer 3309136-7) betreibt diese Website unabhängig und arbeitet mit ausgewählten Handwerkern und Geschäften zusammen, worauf jede Produktseite hinweist.',
     extraLegalUnsub: 'Newsletter abbestellen',
   },
   notFound: {

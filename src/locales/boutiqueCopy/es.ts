@@ -38,7 +38,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Arte', 'Diseño'],
   },
   'siida-shop': {
-    description: 'La tienda del Museo Sami vende artesanía duodji, joyas y regalos inspirados en la naturaleza de Laponia. La tienda en línea envía dentro de Finlandia.',
+    description: 'La tienda del Museo Sami Siida vende artesanía duodji, joyas y regalos inspirados en la naturaleza de Laponia. La tienda en línea solo envía dentro de Finlandia.',
     tags: ['Duodji', 'Regalos'],
   },
   'tankavaaran-kultakyla': {

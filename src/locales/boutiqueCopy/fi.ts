@@ -38,7 +38,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Taide', 'Design'],
   },
   'siida-shop': {
-    description: 'Saamelaismuseo Siidan myymälä myy duodji-käsitöitä, koruja ja Lapin luontoon liittyviä lahjoja. Verkkokauppa toimittaa Suomeen.',
+    description: 'Saamelaismuseo Siidan myymälässä on duodji-käsitöitä, koruja ja Lapin luontoon liittyviä lahjoja. Verkkokauppa toimittaa vain Suomeen.',
     tags: ['Duodji', 'Lahjat'],
   },
   'tankavaaran-kultakyla': {

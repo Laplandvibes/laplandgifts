@@ -193,7 +193,7 @@ const it: ChromeCopy = {
       { name: 'LaplandStays', href: 'https://laplandstays.com' },
       { name: 'LaplandActivities', href: 'https://laplandactivities.fi' },
     ],
-    editorialNote: 'LaPeso Oy (codice azienda 3309136-7) gestisce questo sito in modo indipendente e collabora con artigiani e negozi selezionati, come indicato in ogni scheda prodotto.',
+    editorialNote: 'LaPeso Oy (numero d’impresa 3309136-7) gestisce questo sito in modo indipendente e collabora con artigiani e negozi selezionati, come indicato in ogni scheda prodotto.',
     extraLegalUnsub: 'Disiscriviti',
   },
   notFound: {

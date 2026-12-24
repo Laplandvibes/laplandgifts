@@ -38,7 +38,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['예술', '디자인'],
   },
   'siida-shop': {
-    description: '사미 박물관 매장으로 두오지 공예품과 장신구, 라플란드 자연에서 영감을 받은 선물을 판매합니다. 온라인 상점은 핀란드 국내로 배송합니다.',
+    description: '사미 박물관 Siida의 매장으로 두오지 공예품과 장신구, 라플란드 자연에서 영감을 받은 선물을 판매합니다. 온라인 상점은 핀란드 국내로만 배송합니다.',
     tags: ['두오지', '선물'],
   },
   'tankavaaran-kultakyla': {
@@ -50,7 +50,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['선물', '기념품'],
   },
   'kuukkeli-shop': {
-    description: '사리셀카 쇼핑센터에 있는 기념품·라플란드 먹거리·직물 매장입니다. 베리로 잼, 젤리, 소스, 주스를 직접 만들며 온라인으로도 판매합니다.',
+    description: '사리셀카 쇼핑센터에 있는 매장으로 기념품, 라플란드 먹거리, 섬유 제품을 판매합니다. 베리로 잼, 젤리, 소스, 주스를 직접 만들며 온라인으로도 판매합니다.',
     tags: ['먹거리', '기념품'],
   },
   'mariellen-vaatehuone': {

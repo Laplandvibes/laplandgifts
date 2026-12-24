@@ -38,7 +38,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Arte', 'Design'],
   },
   'siida-shop': {
-    description: 'Il negozio del Museo Sami vende artigianato duodji, gioielli e regali ispirati alla natura della Lapponia. Il negozio online spedisce in Finlandia.',
+    description: 'Il negozio del Museo Sami Siida vende artigianato duodji, gioielli e regali ispirati alla natura della Lapponia. Il negozio online spedisce solo in Finlandia.',
     tags: ['Duodji', 'Regali'],
   },
   'tankavaaran-kultakyla': {
@@ -50,7 +50,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Regali', 'Souvenir'],
   },
   'kuukkeli-shop': {
-    description: 'Souvenir, specialità della Lapponia e tessuti nel centro commerciale di Saariselkä. Il negozio produce marmellate, gelatine, salse e succhi di frutti di bosco e vende anche online.',
+    description: 'Souvenir, specialità della Lapponia e tessuti nel centro commerciale di Saariselkä. Il negozio prepara le proprie marmellate, gelatine, salse e succhi di frutti di bosco, e vende anche online.',
     tags: ['Specialità', 'Souvenir'],
   },
   'mariellen-vaatehuone': {

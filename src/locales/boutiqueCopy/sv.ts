@@ -18,7 +18,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Samiskt hantverk', 'Duodji'],
   },
   'samekki': {
-    description: 'Handgjorda samiska silversmycken som ringar och broscher samt traditionella duodji-föremål.',
+    description: 'Handgjorda samiska silversmycken som ringar och broscher samt traditionella duodjiföremål.',
     tags: ['Silver', 'Samiskt hantverk'],
   },
   'piece-of-lapland': {
@@ -38,7 +38,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Konst', 'Design'],
   },
   'siida-shop': {
-    description: 'Samemuseets butik säljer duodji-hantverk, smycken och presenter med inspiration från Lapplands natur. Nätbutiken levererar inom Finland.',
+    description: 'Butiken på samemuseet Siida säljer duodjihantverk, smycken och presenter med inspiration från Lapplands natur. Nätbutiken levererar bara inom Finland.',
     tags: ['Duodji', 'Presenter'],
   },
   'tankavaaran-kultakyla': {
@@ -50,7 +50,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['Presenter', 'Souvenirer'],
   },
   'kuukkeli-shop': {
-    description: 'Souvenirer, lappländska delikatesser och textilier i Saariselkäs köpcentrum. Butiken gör egen sylt, gelé, såser och saft av bär och säljer också på nätet.',
+    description: 'Souvenirer, lappländska delikatesser och textilier i Saariselkäs köpcentrum. Butiken tillverkar själv sylt, gelé, såser och saft av bär och säljer också på nätet.',
     tags: ['Delikatesser', 'Souvenirer'],
   },
   'mariellen-vaatehuone': {
