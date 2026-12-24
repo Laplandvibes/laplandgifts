@@ -668,9 +668,9 @@ const de: ShopCopy = over({
   category: {
     names: {
       design: 'Finnisches Design',
-      clothing: 'Kleidung und Strick',
+      clothing: 'Finnische Kleidung und Strickwaren',
       handicrafts: 'Finnisches Handwerk',
-      treats: 'Süßes und kulinarische Geschenke',
+      treats: 'Finnische Süßigkeiten und Leckereien',
       superfoods: 'Arktische Beerenpulver',
       merch: 'Lappland-Shirts und Merch',
       experiences: 'Erlebnisgeschenke aus Lappland',
@@ -833,9 +833,9 @@ const sv: ShopCopy = over({
   category: {
     names: {
       design: 'Finsk design',
-      clothing: 'Kläder och stickat',
+      clothing: 'Finska kläder och stickat',
       handicrafts: 'Finskt hantverk',
-      treats: 'Sötsaker och matpresenter',
+      treats: 'Finskt godis och matpresenter',
       superfoods: 'Arktiska bärpulver',
       merch: 'Lapplandströjor och merch',
       experiences: 'Upplevelsepresenter från Lappland',
@@ -999,9 +999,9 @@ const fr: ShopCopy = over({
   category: {
     names: {
       design: 'Design finlandais',
-      clothing: 'Vêtements et tricots',
+      clothing: 'Vêtements finlandais et tricots',
       handicrafts: 'Artisanat finlandais',
-      treats: 'Douceurs et gourmandises',
+      treats: 'Bonbons finlandais et gourmandises',
       superfoods: 'Poudres de baies arctiques',
       merch: 'T-shirts et souvenirs de Laponie',
       experiences: 'Expériences à offrir en Laponie',
@@ -1164,9 +1164,9 @@ const es: ShopCopy = over({
   category: {
     names: {
       design: 'Diseño finlandés',
-      clothing: 'Ropa y punto',
+      clothing: 'Ropa finlandesa y prendas de punto',
       handicrafts: 'Artesanía finlandesa',
-      treats: 'Dulces y regalos gourmet',
+      treats: 'Dulces finlandeses y regalos gourmet',
       superfoods: 'Polvos de bayas árticas',
       merch: 'Camisetas y souvenirs de Laponia',
       experiences: 'Experiencias de Laponia para regalar',
@@ -1329,9 +1329,9 @@ const it: ShopCopy = over({
   category: {
     names: {
       design: 'Design finlandese',
-      clothing: 'Abbigliamento e maglieria',
+      clothing: 'Abbigliamento finlandese e maglieria',
       handicrafts: 'Artigianato finlandese',
-      treats: 'Dolci e regali gastronomici',
+      treats: 'Dolci finlandesi e regali gastronomici',
       superfoods: 'Polveri di bacche artiche',
       merch: 'T-shirt e souvenir della Lapponia',
       experiences: 'Esperienze in Lapponia da regalare',
@@ -1494,9 +1494,9 @@ const nl: ShopCopy = over({
   category: {
     names: {
       design: 'Fins design',
-      clothing: 'Kleding en breigoed',
+      clothing: 'Finse kleding en breigoed',
       handicrafts: 'Fins ambacht',
-      treats: 'Lekkers en eetbare cadeaus',
+      treats: 'Fins snoep en eetbare cadeaus',
       superfoods: 'Arctische bessenpoeders',
       merch: 'Lapland-shirts en merch',
       experiences: 'Beleveniscadeaus uit Lapland',
@@ -1659,9 +1659,9 @@ const ptBR: ShopCopy = over({
   category: {
     names: {
       design: 'Design finlandês',
-      clothing: 'Roupas e tricô',
+      clothing: 'Roupas finlandesas e tricô',
       handicrafts: 'Artesanato finlandês',
-      treats: 'Doces e presentes gastronômicos',
+      treats: 'Doces finlandeses e presentes gastronômicos',
       superfoods: 'Pós de frutas árticas',
       merch: 'Camisetas e souvenirs da Lapônia',
       experiences: 'Experiências da Lapônia para presentear',
@@ -1824,9 +1824,9 @@ const ja: ShopCopy = over({
   category: {
     names: {
       design: 'フィンランドデザイン',
-      clothing: '衣類とニット',
+      clothing: 'フィンランドブランドの服とニット',
       handicrafts: 'フィンランドの手仕事',
-      treats: 'お菓子と食の贈り物',
+      treats: 'フィンランドのお菓子と食の贈り物',
       superfoods: '北極圏のベリーパウダー',
       merch: 'ラップランドのTシャツとグッズ',
       experiences: 'ラップランドの体験ギフト',
@@ -1989,9 +1989,9 @@ const zhCN: ShopCopy = over({
   category: {
     names: {
       design: '芬兰设计',
-      clothing: '服装与针织',
+      clothing: '芬兰品牌服装与针织品',
       handicrafts: '芬兰手工艺',
-      treats: '甜食与美食礼品',
+      treats: '芬兰甜食与美食礼品',
       superfoods: '北极浆果粉',
       merch: '拉普兰T恤与周边',
       experiences: '拉普兰体验礼物',
@@ -2154,9 +2154,9 @@ const ko: ShopCopy = over({
   category: {
     names: {
       design: '핀란드 디자인',
-      clothing: '의류와 니트',
+      clothing: '핀란드 브랜드 의류와 니트',
       handicrafts: '핀란드 수공예',
-      treats: '과자와 식품 선물',
+      treats: '핀란드 과자와 식품 선물',
       superfoods: '북극 베리 파우더',
       merch: '라플란드 티셔츠와 굿즈',
       experiences: '라플란드 체험 선물',

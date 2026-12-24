@@ -894,6 +894,21 @@ const routes = [
   ...legalRoutes,
 ]
 
+// ── OpenSEO 24.12.2026: kaikkien 317 sivun title, kuvaus ja esirenderöity H1 (sääntö 135) ──
+const seoOtsikot = JSON.parse(readFileSync('src/locales/seoOtsikot.json', 'utf8'))
+for (const r of routes) {
+  const byL = seoOtsikot[r.path]
+  if (!byL) continue
+  for (const [lang, item] of Object.entries(byL)) {
+    if (item.t && r.fallbackTitleByLang?.[lang]) r.fallbackTitleByLang[lang] = item.t
+    if (item.d && r.fallbackDescriptionByLang?.[lang]) r.fallbackDescriptionByLang[lang] = item.d
+    if (item.h1) {
+      r.fallbackH1ByLang = r.fallbackH1ByLang || {}
+      r.fallbackH1ByLang[lang] = item.h1
+    }
+  }
+}
+
 // ── sivukohtaiset jakokortit säilytetään (lv_permanent_rules §34) ──────────
 // `ogImage` + `ogCard` kirjoitetaan routes.jsoniin käsin: kortin kuva ja rivi
 // ovat toimituksellinen valinta (kontaktiarkki silmällä), eivät johdettavissa
