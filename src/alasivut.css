@@ -120,3 +120,7 @@
 .asa-404 h1 + p { max-width: 52ch; margin-inline: auto; font-size: 17px; line-height: 1.55; color: var(--ev-teksti); text-wrap: pretty; }
 .asa-404 p[aria-hidden] { font-family: var(--font-body); font-weight: 760; letter-spacing: -.04em; }
 .asa-404 a { min-height: 50px; font-weight: 700; }
+
+/* Nappien pitkät tekstit rivittyvät kapealla näytöllä eivätkä työnnä sivua leveämmäksi
+   (pakuri, erikoisuudet, putiikkien ristiinmyynti). 24.12.2026. */
+.alasivu .ev-nappi { max-width: 100%; height: auto; white-space: normal; text-align: center; overflow-wrap: break-word; text-wrap: balance; }
