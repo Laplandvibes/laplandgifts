@@ -1,0 +1,156 @@
+/* LaplandGifts, uusi ilme (23.12.2026). Pohjana hubin järjestelmä (shared/uusiIlme/osat.css, luokat ev-*).
+   Tässä vain sivuston omat osat, nimet alkavat lg-. Värit ja mitat ovat samat kuin hubissa (--ev-*). */
+body { background: var(--ev-lumi); color: var(--ev-teksti); }
+
+/* ── Yläosa: valkoinen levy kuvan vieressä (tietokone) tai kuvan alla (puhelin ja tabletti) ── */
+.lg-hero { position: relative; background: var(--ev-jaa); font-family: var(--font-body); color: var(--ev-teksti); }
+.lg-hero-kuva { position: relative; height: clamp(112px, calc(32svh - 120px), 200px); overflow: hidden; background: #B9CCE2; }
+.lg-hero-kuva picture { position: absolute; inset: 0; opacity: 0; transition: opacity .45s ease; }
+.lg-hero-kuva picture.lg-paalla { opacity: 1; }
+.lg-hero-kuva img { width: 100%; height: 100%; object-fit: cover; }
+.lg-hero-sisus { position: relative; padding-bottom: calc(var(--ev-vali) / 2); }
+.lg-levy { display: flex; flex-direction: column; gap: 12px; margin-top: -22px; padding: 16px 16px 20px; border: 1px solid var(--ev-reunaviiva); border-radius: 22px; background: #fff; box-shadow: var(--ev-varjo-iso); }
+.lg-levy h1 { font-family: var(--font-body); font-weight: 760; font-size: clamp(25px, 7.3vw, 32px); line-height: 1.08; letter-spacing: -.034em; color: var(--ev-muste); text-wrap: balance; hyphens: manual; }
+.lg-levy-johdanto { font-size: 16px; line-height: 1.55; text-wrap: pretty; }
+.lg-haku { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.lg-kentta { display: block; min-width: 0; font-size: 15px; font-weight: 700; line-height: 1.3; }
+.lg-kentta--koko { grid-column: 1 / -1; }
+.lg-kentta select { appearance: none; display: block; width: 100%; height: 48px; margin-top: 4px; padding: 0 46px 0 12px; border: 1.5px solid #64809F; border-radius: 14px; font: 600 16px/1.2 var(--font-body); color: var(--ev-muste); text-overflow: ellipsis; background: #F6FAFE url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Crect width='32' height='32' rx='10' fill='%23002F6C'/%3E%3Cpath d='M10 13.5l6 6 6-6' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 9px center / 28px; }
+.lg-kentta select:focus-visible, .lg-osumat a:focus-visible { outline: 3px solid var(--ev-pinkki); outline-offset: 2px; }
+.lg-hakunappi { width: 100%; min-height: 52px; font-size: 17px; white-space: normal; text-align: center; }
+.lg-tyhja { font-size: 16px; line-height: 1.5; }
+.lg-osumat { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.lg-osumat a { display: flex; flex-direction: column; height: 100%; gap: 4px; padding: 8px; border: 1px solid var(--ev-reunaviiva); border-radius: 14px; background: #fff; color: var(--ev-muste); transition: border-color .2s ease, box-shadow .2s ease; }
+.lg-osumat a:hover { border-color: #7F9CBF; box-shadow: var(--ev-varjo); }
+.lg-osumat img { width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; }
+.lg-osuma-nimi { overflow-wrap: break-word; hyphens: auto; font-size: 14px; font-weight: 600; line-height: 1.3; }
+.lg-osuma-hinta { margin-top: auto; font-size: 15px; font-weight: 750; white-space: nowrap; }
+/* Puhelin: valikot koko leveydellä ja kaksi esimerkkiä, jotta valinta ja tuotenimi näkyvät kokonaan 12 kielellä (360 ja 390 px). */
+@media (max-width: 639.98px) {
+  .lg-haku { grid-template-columns: minmax(0, 1fr); }
+  .lg-osumat { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lg-osumat li:nth-child(n + 3) { display: none; }
+}
+@media (min-width: 640px) {
+  .lg-hero-kuva { height: 360px; }
+  .lg-levy { gap: 16px; max-width: 640px; margin: -40px auto 0; padding: 26px 28px 28px; border-radius: 24px; }
+  .lg-levy h1 { font-size: 38px; }
+  .lg-kentta select { height: 52px; }
+  .lg-osuma-nimi { font-size: 15px; }
+}
+@media (min-width: 1024px) {
+  /* Kuva alkaa 60 px levyn reunan alta, joten levy ei peitä kuvan aihetta millään leveydellä. */
+  .lg-hero { --lg-sisus: min(100% - 2 * var(--ev-reuna), var(--ev-max)); }
+  .lg-hero-kuva { position: absolute; inset: 0; height: auto; }
+  .lg-hero-kuva img { object-position: 66% center; }
+  .lg-hero-kuva::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 74%, var(--ev-jaa) 100%); pointer-events: none; }
+  .lg-hero-sisus { display: flex; align-items: center; min-height: min(700px, calc(100svh - 112px)); padding-block: 28px; }
+  .lg-levy { width: min(47%, 600px); max-width: none; margin: 0; padding: 26px 30px; }
+  .lg-levy h1 { font-size: clamp(34px, 3.1vw, 48px); }
+  .lg-osumat img { height: 104px; aspect-ratio: auto; }
+}
+/* Matala ikkuna (1280 x 720): johdanto siirtyy pois ensimmäisestä ruudusta, haku ja nappi mahtuvat. */
+@media (min-width: 1024px) and (max-height: 900px) {
+  .lg-hero-sisus { min-height: 0; padding-block: 16px; }
+  .lg-levy { gap: 10px; padding-block: 18px; padding-inline: 24px; }
+  .lg-osumat img { height: 72px; }
+  .lg-levy h1 { font-size: clamp(30px, 2.8vw, 38px); }
+  .lg-kentta select { height: 46px; }
+  .lg-levy-johdanto { font-size: 15px; line-height: 1.45; }
+}
+
+/* ── Tuotteet ja kategoriat ── */
+.lg-tuotteet > * { min-width: 0; }
+@media (min-width: 640px) and (max-width: 1023.98px) { .lg-kategoriat { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.lg-kategoriat .ev-kortti h3 { text-wrap: balance; hyphens: auto; overflow-wrap: normal; }
+@media (min-width: 640px) and (max-width: 1023.98px) { .lg-kategoriat .ev-kortti h3 { font-size: 16px; } }
+
+/* ── Lahjaopas: tilaisuus vasemmalla, neljä oikeaa tuotetta oikealla ── */
+.lg-tilaisuudet { display: grid; gap: var(--ev-rako); }
+.lg-tilaisuus { display: grid; gap: 14px; padding: 20px 16px; }
+.lg-tilaisuus h3 { font-family: var(--font-body); font-weight: 740; font-size: clamp(22px, 19px + .8vw, 30px); line-height: 1.12; letter-spacing: -.02em; color: var(--ev-muste); }
+.lg-tilaisuus-hinnat { margin-top: 6px; font-size: 16px; font-weight: 600; color: var(--ev-sini); }
+.lg-tilaisuus ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.lg-tilaisuus .lg-osuma-nimi { font-size: 15px; }
+@media (min-width: 768px) { .lg-tilaisuus { padding: 24px; } .lg-tilaisuus ul { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; } }
+@media (min-width: 1024px) { .lg-tilaisuus { grid-template-columns: 240px minmax(0, 1fr); align-items: center; gap: 28px; } }
+
+/* ── Näin ostaminen etenee ── */
+.lg-askeleet { display: grid; gap: 18px; }
+.lg-askeleet li { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 14px; }
+.lg-askeleet li > span { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--ev-sini); color: #fff; font-weight: 750; font-size: 17px; }
+.lg-askeleet h3, .lg-lupaukset h3 { font-family: var(--font-body); font-weight: 740; font-size: 19px; line-height: 1.25; letter-spacing: -.01em; color: var(--ev-muste); }
+.lg-osto .ev-jako-teksti .lg-askeleet p { max-width: none; margin-top: 4px; text-align: left; font-size: 16px; line-height: 1.55; text-wrap: pretty; }
+.lg-osto .ev-jako-teksti { align-items: stretch; text-align: left; }
+.lg-osto .ev-jako-teksti .ev-h2::after { margin-inline: 0; }
+.lg-osto .ev-jako-teksti > p { text-align: left; text-wrap: pretty; }
+.lg-lupausotsikko { margin-top: calc(var(--ev-vali) / 2); }
+.lg-lupaukset { display: grid; gap: var(--ev-rako); }
+.lg-lupaukset li { padding: 20px; border: 1px solid var(--ev-reunaviiva); border-radius: 20px; background: #fff; box-shadow: var(--ev-varjo); }
+.lg-lupaukset p { margin-top: 6px; font-size: 16px; line-height: 1.55; }
+@media (min-width: 640px) { .lg-lupaukset { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* ── Oppaat, kysymykset ja verkosto ── */
+.lg-kaksi { display: grid; gap: var(--ev-rako); }
+@media (min-width: 768px) { .lg-kaksi { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.lg-kaksi .ev-kortti-kuva { aspect-ratio: 8 / 5; }
+.lg-kaksi .ev-kortti h3 { font-size: 21px; }
+.lg-kaksi .ev-kortti .ev-fakta { color: var(--ev-sini); }
+.lg-kaksi .ev-nappi { margin-top: auto; }
+.lg-kysymykset { display: grid; gap: 10px; }
+@media (min-width: 1024px) { .lg-kysymykset { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 14px; } }
+.lg-kysymykset details { border: 1px solid var(--ev-reunaviiva); border-radius: 18px; background: #fff; box-shadow: var(--ev-varjo); }
+.lg-kysymykset summary { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 60px; padding: 14px 18px; list-style: none; cursor: pointer; }
+.lg-kysymykset summary::-webkit-details-marker { display: none; }
+.lg-kysymykset h3 { font-family: var(--font-body); font-weight: 700; font-size: 17.5px; line-height: 1.35; letter-spacing: -.01em; color: var(--ev-muste); }
+.lg-kysymykset summary svg { width: 20px; height: 20px; flex: none; color: var(--ev-sini); transition: transform .2s ease; }
+.lg-kysymykset details[open] summary svg { transform: rotate(45deg); }
+.lg-vastaus { padding: 0 18px 18px; font-size: 16px; line-height: 1.6; }
+.lg-vastaus-linkit { display: flex; flex-wrap: wrap; gap: 0 22px; margin-top: 8px; }
+.lg-vastaus-linkit .ev-linkki { min-height: 44px; }
+.lg-verkosto { display: grid; gap: var(--ev-rako); }
+@media (min-width: 768px) { .lg-verkosto { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); } }
+.lg-verkosto .ev-kortti-teksti { padding: 20px; }
+
+/* ── Uutiskirje ja kuvien tekijät ── */
+.lg-tekijat { font-size: 14px; line-height: 1.5; color: var(--ev-sivu); }
+.lg-tekijat summary { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; color: var(--ev-sini); cursor: pointer; }
+/* Alaosan lumihanki nousee sivun päälle, joten viimeisen osan alla on tilaa. */
+.lg-loppu { padding-bottom: calc(clamp(30px, 4.4vw, 64px) + 24px); background: var(--ev-lumi); }
+.lg-mainokset { display: grid; gap: calc(var(--ev-vali) / 2); }
+.lg-sovellus { overflow-x: clip; }
+.lg-raja { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; }
+/* Kumppanikortit alkavat samasta linjasta kuin muu sisältö (Vesan näyttö 2560 px). */
+.lg-mainokset [class~="max-w-7xl"] { max-width: none; padding-inline: 0; }
+
+/* Puhelimen etusivu lyhyemmäksi (SAANNOT 53): neljä tuotetta ja nappi, yksi juhla auki, verkoston kortit riveinä. */
+.lg-nayta-kaikki, .lg-tilaisuus-nuoli { display: none; }
+@media (max-width: 639.98px) {
+  .lg-lista:not([data-kaikki]) .grid > *:nth-child(n+5) { display: none; }
+  .lg-nayta-kaikki { display: flex; width: 100%; margin-top: 16px; }
+  .lg-tilaisuus { gap: 0; padding: 16px; }
+  .lg-tilaisuus-alku { position: relative; padding-right: 52px; }
+  .lg-tilaisuus-nuoli { position: absolute; inset: 0; display: flex; align-items: center; justify-content: flex-end; min-height: 44px; border: 0; background: none; color: #002F6C; cursor: pointer; }
+  .lg-tilaisuus-nuoli svg { box-sizing: content-box; padding: 8px; border: 1px solid #9DB4D2; border-radius: 999px; background: #fff; transition: rotate .2s ease; }
+  .lg-tilaisuus-nuoli:focus-visible { outline: 3px solid var(--ev-pinkki); outline-offset: 4px; border-radius: 12px; }
+  .lg-tilaisuus[data-auki] .lg-tilaisuus-nuoli svg { rotate: 180deg; }
+  .lg-tilaisuus .lg-osumat { margin-top: 14px; }
+  .lg-tilaisuus:not([data-auki]) .lg-osumat { display: none; }
+  .lg-verkosto .ev-kortti { display: grid; grid-template-columns: 112px minmax(0, 1fr); align-items: stretch; }
+  .lg-verkosto .ev-kortti-kuva { aspect-ratio: auto; height: 100%; min-height: 112px; }
+  .lg-verkosto .ev-kortti-kuva img { width: 100%; height: 100%; object-fit: cover; }
+  .lg-verkosto .ev-kortti-teksti { padding: 14px 16px; }
+  .lg-osto .ev-jako-kuva { display: none; }
+  .lg-kaksi .ev-kortti { display: grid; grid-template-columns: 112px minmax(0, 1fr); align-items: stretch; }
+  .lg-kaksi .ev-kortti-kuva { aspect-ratio: auto; height: 100%; }
+  .lg-kaksi .ev-kortti-kuva :is(picture, img) { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .lg-kaksi .ev-kortti-teksti { padding: 16px; }
+  .lg-kaksi .ev-nappi { width: 100%; padding-inline: 14px; }
+}
+
+/* Tabletti 768–1023 px: yläpalkin vasen ryhmä mahtuu oikeiden ohjainten kanssa samalle riville. */
+@media (min-width: 768px) and (max-width: 1023.98px) {
+  .yp .lv-navrivi .lv-navvasen { padding-right: 24px; }
+  .yp .lv-navrivi .lv-navvasen .lv-wm-paikka { flex: 0 0 180px; }
+  .yp .lv-navrivi .lv-wm-paikka .lv-wm { --lv-wm-max: 28px; }
+}

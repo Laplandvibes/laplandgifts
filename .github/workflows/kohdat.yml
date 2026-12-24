@@ -1,0 +1,37 @@
+name: Kohdennetut kuvat (kohdat)
+on:
+  push:
+    branches: [esikatselu-gifts-kohdat]
+jobs:
+  kohdat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { nimi: kohdat-390, komento: 'node kohdat.mjs https://uusi-ilme.laplandgifts.pages.dev ulos/kohdat 390' }
+          - { nimi: kohdat-1280, komento: 'node kohdat.mjs https://uusi-ilme.laplandgifts.pages.dev ulos/kohdat 1280' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Asenna
+        run: |
+          mkdir -p ../k/ulos && cp .github/kuvat/kohdat.mjs ../k/
+          cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund playwright-core@1.56
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk > /dev/null
+      - name: Aja
+        run: |
+          set -o pipefail
+          cd ../k && RINNAN=4 ${{ matrix.komento }} 2>&1 | tee ulos/tulos-${{ matrix.nimi }}.txt
+      - if: always()
+        run: cp -r ../k/ulos "$GITHUB_WORKSPACE/ulos"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.nimi }}
+          path: ulos
+          retention-days: 3
+          compression-level: 0
