@@ -1,0 +1,83 @@
+name: Uudet käsityö- ja Siida-jakokuvat
+on:
+  push:
+    branches: [esikatselu-gifts-kortit-uusi]
+jobs:
+  sivukortit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Laplandvibes/lv-ops
+          ref: jakokuvat-vaalea-20261223
+          ssh-key: ${{ secrets.LV_OPS_DEPLOY_KEY }}
+          path: _lv-ops
+          sparse-checkout: |
+            scripts/og
+            scripts/lib
+            scripts/sivustot.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Ohjelmat ja fontit
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk > /dev/null
+          mkdir -p ~/.config/fontconfig
+          { echo '<?xml version="1.0"?><!DOCTYPE fontconfig SYSTEM "fonts.dtd"><fontconfig>'
+            for k in JP KR SC; do echo "<match target=\"pattern\"><test name=\"family\"><string>Noto Sans $k</string></test><edit name=\"family\" mode=\"assign\" binding=\"strong\"><string>Noto Sans CJK $k</string></edit></match>"; done
+            echo '</fontconfig>'; } > ~/.config/fontconfig/fonts.conf
+          fc-cache -f
+          mkdir -p /tmp/juuri/lapland-blog-new && cd /tmp/juuri && npm init -y > /dev/null && echo '{}' > lapland-blog-new/package.json
+          npm i --no-audit --no-fund playwright@1.62.1 sharp@0.34.5 > /dev/null && npx playwright install --with-deps chromium > /dev/null
+      - name: Piirrä käsityösivun kortit
+        run: |
+          cd _lv-ops && LV_JUURI=/tmp/juuri LV_OG_RINNAN=4 node scripts/og/gen_page_cards.mjs --site laplandgifts --only handicrafts --kielet kaikki --siteDir "$GITHUB_WORKSPACE"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sivukortit
+          path: |
+            public/og/handicrafts*.jpg
+            public/og-pages-report.json
+          retention-days: 3
+          compression-level: 0
+  siida:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Laplandvibes/lv-ops
+          ref: jakokuvat-vaalea-20261223
+          ssh-key: ${{ secrets.LV_OPS_DEPLOY_KEY }}
+          path: _lv-ops
+          sparse-checkout: |
+            scripts/og
+            scripts/lib
+            scripts/sivustot.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Ohjelmat ja fontit
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk > /dev/null
+          mkdir -p ~/.config/fontconfig
+          { echo '<?xml version="1.0"?><!DOCTYPE fontconfig SYSTEM "fonts.dtd"><fontconfig>'
+            for k in JP KR SC; do echo "<match target=\"pattern\"><test name=\"family\"><string>Noto Sans $k</string></test><edit name=\"family\" mode=\"assign\" binding=\"strong\"><string>Noto Sans CJK $k</string></edit></match>"; done
+            echo '</fontconfig>'; } > ~/.config/fontconfig/fonts.conf
+          fc-cache -f
+          mkdir -p /tmp/juuri/lapland-blog-new && cd /tmp/juuri && npm init -y > /dev/null && echo '{}' > lapland-blog-new/package.json
+          npm i --no-audit --no-fund playwright@1.62.1 sharp@0.34.5 > /dev/null && npx playwright install --with-deps chromium > /dev/null
+      - name: Piirrä Siida Shopin kortti
+        run: |
+          cd "$GITHUB_WORKSPACE" && VAIN=boutique-lauri-handicrafts,boutique-marttiini,boutique-duodji-shop,boutique-samekki,boutique-piece-of-lapland,boutique-rovaniemi-souvenirs-shop,boutique-siida-shop,boutique-mailan-putiikki,boutique-lappi-shop-levi,boutique-utsjoki-handicraft LV_JUURI=/tmp/juuri LV_OG_RINNAN=4 node .github/kortit/tuotekortit.mjs _lv-ops . 0/1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: siida
+          path: ulos-kortit
+          retention-days: 3
+          compression-level: 0
