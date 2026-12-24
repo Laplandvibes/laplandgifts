@@ -44,12 +44,20 @@ body { background: var(--ev-lumi); color: var(--ev-teksti); }
   .lg-osumat img { height: 104px; aspect-ratio: auto; }
 }
 /* Matala ikkuna (1280 x 720): johdanto siirtyy pois ensimmäisestä ruudusta, haku ja nappi mahtuvat. */
-@media (min-width: 1024px) and (max-height: 760px) { .lg-hero-sisus { padding-block: 16px; } .lg-levy { gap: 11px; padding-block: 18px; } .lg-osumat img { height: 76px; } .lg-levy h1 { font-size: 34px; } }
+@media (min-width: 1024px) and (max-height: 900px) {
+  .lg-hero-sisus { min-height: 0; padding-block: 16px; }
+  .lg-levy { gap: 10px; padding-block: 18px; padding-inline: 24px; }
+  .lg-osumat img { height: 72px; }
+  .lg-levy h1 { font-size: clamp(30px, 2.8vw, 38px); }
+  .lg-kentta select { height: 46px; }
+  .lg-levy-johdanto { font-size: 15px; line-height: 1.45; }
+}
 
 /* ── Tuotteet ja kategoriat ── */
 .lg-tuotteet > * { min-width: 0; }
 @media (min-width: 640px) and (max-width: 1023.98px) { .lg-kategoriat { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-.lg-kategoriat .ev-kortti h3 { text-wrap: balance; }
+.lg-kategoriat .ev-kortti h3 { text-wrap: balance; hyphens: auto; overflow-wrap: normal; }
+@media (min-width: 640px) and (max-width: 1023.98px) { .lg-kategoriat .ev-kortti h3 { font-size: 16px; } }
 
 /* ── Lahjaopas: tilaisuus vasemmalla, neljä oikeaa tuotetta oikealla ── */
 .lg-tilaisuudet { display: grid; gap: var(--ev-rako); }
@@ -132,4 +140,11 @@ body { background: var(--ev-lumi); color: var(--ev-teksti); }
   .lg-kaksi .ev-kortti-kuva :is(picture, img) { display: block; width: 100%; height: 100%; object-fit: cover; }
   .lg-kaksi .ev-kortti-teksti { padding: 16px; }
   .lg-kaksi .ev-nappi { width: 100%; padding-inline: 14px; }
+}
+
+/* Tabletti 768–1023 px: yläpalkin vasen ryhmä mahtuu oikeiden ohjainten kanssa samalle riville. */
+@media (min-width: 768px) and (max-width: 1023.98px) {
+  .yp .lv-navrivi .lv-navvasen { padding-right: 24px; }
+  .yp .lv-navrivi .lv-navvasen .lv-wm-paikka { flex: 0 0 180px; }
+  .yp .lv-navrivi .lv-wm-paikka .lv-wm { --lv-wm-max: 28px; }
 }
