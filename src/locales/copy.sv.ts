@@ -129,7 +129,7 @@ const sv: ChromeCopy = {
     successHeading: 'Dina guider är klara!',
     successFootnote: 'Välkommen till den arktiska familjen. Kolla din inkorg också!',
     btnSecret: 'Det hemliga hantverket',
-    btnSeven: '7 dagar av magi',
+    btnSeven: '7 dagar av lappländsk magi',
     errorMsg: 'Något gick fel. Försök igen.',
     spamNote: 'Aldrig någon spam. Avsluta när du vill.',
   },

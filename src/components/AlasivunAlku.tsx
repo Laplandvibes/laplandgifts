@@ -54,11 +54,11 @@ export default function AlasivunAlku({
         ) : image ? (
           <div className="asa-kuva">
             <picture>
-              <source srcSet={imgSrcSet(image.name, 'avif')} sizes="(min-width: 1024px) 700px, 100vw" type="image/avif" />
+              <source srcSet={imgSrcSet(image.name, 'avif')} sizes="100vw" type="image/avif" />
               <img
                 src={`/images/${image.name}.webp`}
                 srcSet={imgSrcSet(image.name, 'webp')}
-                sizes="(min-width: 1024px) 700px, 100vw"
+                sizes="100vw"
                 alt={image.alt ?? ''}
                 width={1600}
                 height={900}

@@ -129,7 +129,7 @@ const ko: ChromeCopy = {
     successHeading: '가이드가 준비되었습니다!',
     successFootnote: '북극 가족이 되신 것을 환영합니다. 받은편지함도 확인해 주세요!',
     btnSecret: '비밀의 공예',
-    btnSeven: '마법의 7일',
+    btnSeven: '라플란드의 마법 같은 7일',
     errorMsg: '문제가 발생했습니다. 다시 시도해 주세요.',
     spamNote: '스팸은 절대 없습니다. 언제든지 구독을 해지하실 수 있습니다.',
   },

@@ -16,7 +16,7 @@ import Tuotenimi from './shop/Tuotenimi'
 import { productName } from '../locales/productCopy'
 import { SHOP_COPY } from '../locales/shopCopy'
 
-const SIZES = '(min-width: 1024px) 50vw, 100vw'
+const SIZES = '100vw'
 const SEARCH_KEY = 'laplandgifts_hero_search'
 
 function readSavedSearch(): { category: CategoryId; max: number } {
