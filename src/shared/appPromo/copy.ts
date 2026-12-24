@@ -13,7 +13,7 @@
  *  - title = aiheen otsikko, lukijan tilanne tällä sivustolla (CLAUDE.md "Mainos rakennetaan sivun aiheesta käsin").
  *  - UNIT_COPY = laplandvisitin revontuli- (8.9.) ja hätänumeroyksiköt (9.9.) sellaisinaan.
  *
- * "Everything Lapland." EI ole tässä: brändiohjeen §1 mukaan se kulkee logon mukana englanniksi kaikilla kielillä
+ * "Everything Lapland." EI ole tässä: brändiohjeen §1 mukaan se kulkee logon mukana englanniksi, suomeksi "Kaikki Lapista."
  * (komponentin Lockup), ja otsikko on kokonaan sivun kielellä (Vesa 1.10.2026).
  *
  * 🔴 CJK-otsikoissa ja -otsakkeissa | = fraasiraja: komponentti tekee siitä <wbr>-katkokohdan ja asettaa keep-all, jotta
@@ -77,7 +77,7 @@ export const COPY: Record<string, Copy> = {
   fi: {
     cta: 'Lataa ilmainen sovellus',
     note: 'Asennus on ilmainen, eikä sovelluskaupan tiliä tarvita.',
-    lead: 'Asennettuna appi toimii myös ilman verkkoa: paikat, reitit ja hätänumerot ovat tallessa puhelimessa.',
+    lead: 'Asennettuna paikat, reitit ja hätänumerot toimivat myös ilman verkkoa.',
     scan: 'Skannaa ja avaa puhelimessa',
     dismiss: 'Sulje',
     more: 'Katso kaikki appin ominaisuudet',
