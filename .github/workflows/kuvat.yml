@@ -13,6 +13,7 @@ jobs:
           - { nimi: nyt-kapea, komento: 'LEVEYDET=390 node kuvaa.mjs https://uusi-ilme.laplandgifts.pages.dev ulos/nyt all' }
           - { nimi: nyt-leveat, komento: 'LEVEYDET=1280,2560 node kuvaa.mjs https://uusi-ilme.laplandgifts.pages.dev ulos/nyt all' }
           - { nimi: nyt-kielet, komento: 'node kuvaa.mjs https://uusi-ilme.laplandgifts.pages.dev ulos/nyt-kielet locales' }
+          - { nimi: nyt-mittaus, komento: 'node kuvaa.mjs https://uusi-ilme.laplandgifts.pages.dev ulos/nyt-kielet sweep' }
           - { nimi: lomakkeet, komento: 'node lomakkeet.mjs https://uusi-ilme.laplandgifts.pages.dev' }
     steps:
       - uses: actions/checkout@v4

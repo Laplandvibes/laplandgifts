@@ -114,7 +114,19 @@ async function captureJob(browser, base, name, route, W, dir, savePng) {
     const brokenImgs = [...document.images]
       .filter((i) => i.complete && i.naturalWidth === 0 && i.getBoundingClientRect().width > 0)
       .map((i) => i.src);
-    return { overflow, h1, brokenImgs, height: document.body.scrollHeight };
+    const leikkaus = [];
+    document.querySelectorAll('.lg-kentta select').forEach((x) => {
+      const c = document.createElement('canvas').getContext('2d'); const st = getComputedStyle(x);
+      c.font = `${st.fontWeight} ${st.fontSize} ${st.fontFamily}`;
+      const t = x.options[x.selectedIndex].text;
+      if (c.measureText(t).width > x.clientWidth - parseFloat(st.paddingLeft) - parseFloat(st.paddingRight) + 0.5) leikkaus.push(`valikko "${t}"`);
+    });
+    document.querySelectorAll('.lg-osuma-nimi').forEach((n) => {
+      if (!n.offsetParent) return;
+      const b = n.getBoundingClientRect(); const g = document.createRange(); g.selectNodeContents(n); const r = g.getBoundingClientRect();
+      if (r.right > b.right + 0.5 || r.bottom > b.bottom + 3) leikkaus.push(`nimi "${n.textContent}"`);
+    });
+    return { overflow, h1, brokenImgs, leikkaus, height: document.body.scrollHeight };
   });
   if (savePng) {
     await p.screenshot({ path: path.join(dir, `${name}-${W}.jpg`), fullPage: true, type: 'jpeg', quality: 90 });
@@ -123,6 +135,7 @@ async function captureJob(browser, base, name, route, W, dir, savePng) {
   const issues = [];
   if (metrics.overflow > 1) issues.push(`${name} ${W}px: overflow ${metrics.overflow}px`);
   if (metrics.brokenImgs.length) issues.push(`${name} ${W}px: broken imgs ${metrics.brokenImgs.join(', ')}`);
+  if (metrics.leikkaus.length) issues.push(`${name} ${W}px: leikkautuu ${metrics.leikkaus.join(', ')}`);
   if (errors.length) issues.push(`${name} ${W}px: errors ${errors.join(' | ')}`);
   console.log(`  ok  ${name.padEnd(20)} ${String(W).padStart(4)}px h=${metrics.height} ov=${metrics.overflow} h1="${metrics.h1}"`);
   return issues;
@@ -138,8 +151,9 @@ if (mode === 'all') {
   for (const [name, route] of KIELET_KUVAT) {
     for (const W of [390, 1280]) jobs.push({ name, route, W, savePng: true });
   }
+} else if (mode === 'sweep') {
   for (const [code, route] of KAIKKI_12) {
-    for (const W of [390, 1280, 2560]) jobs.push({ name: `sweep-${code}`, route, W, savePng: false });
+    for (const W of [360, 390, 768, 1280, 2560]) jobs.push({ name: `sweep-${code}`, route, W, savePng: false });
   }
 }
 
