@@ -90,7 +90,7 @@ const sv: ChromeCopy = {
         suggestions: ['Sámi duodji-armband', 'Puukkokniv', 'Presentkorg "Arctic Taste"', 'Ljushållare av renhorn'],
       },
       {
-        name: 'Företag',
+        name: 'Företagsgåvor',
         description: 'Imponera på kunder och partner med arktiska premiumpresenter som sticker ut från de vanliga företagsgåvorna.',
         suggestions: ['Puukkokniv (graverad)', 'Presentkorg "Lapland Luxury"', 'Kuksakopp i trä', 'Norrskenshänge'],
       },
@@ -193,7 +193,7 @@ const sv: ChromeCopy = {
       { name: 'LaplandStays', href: 'https://laplandstays.com' },
       { name: 'LaplandActivities', href: 'https://laplandactivities.fi' },
     ],
-    editorialNote: 'Oberoende drivet av LaPeso Oy (FO-nummer 3309136-7) · senast granskat i maj 2026 · vi samarbetar direkt med utvalda hantverkare och butiker, med full öppenhet på varje produktsida.',
+    editorialNote: 'LaPeso Oy (FO-nummer 3309136-7) driver webbplatsen oberoende och samarbetar med utvalda hantverkare och butiker, vilket framgår av varje produktsida.',
     extraLegalUnsub: 'Avsluta prenumeration',
   },
   notFound: {

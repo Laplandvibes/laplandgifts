@@ -1455,7 +1455,7 @@ export const PRODUCT_COPY_SV: ProductCopyMap = {
     specLabels: [undefined, undefined, 'Pekskärm', undefined],
   },
   'nb-moomin-classics-beanie': {
-    name: 'Mumin Classics mössa',
+    name: 'Moomin Classics mössa',
     description:
       'Vuxenmössa ur kollektionen Moomin Classics i 100 procent återvunnen polyester, brun, en storlek. En officiell Muminprodukt, och det är just det som skiljer den från versionen på torgstånd.',
     specs: [

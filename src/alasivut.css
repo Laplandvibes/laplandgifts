@@ -53,9 +53,9 @@
 
 .asa-osio { padding-block: 28px; }
 @media (min-width: 1024px) { .asa-osio { padding-block: 38px; } }
-.asa-h2 { margin: 0; font-family: var(--font-body); font-weight: 740; font-size: clamp(24px, 20px + 1.1vw, 36px); line-height: 1.12; letter-spacing: -.028em; color: var(--ev-muste); text-transform: none; text-wrap: balance; hyphens: manual; }
+.asa-h2 { font-family: var(--font-body); font-weight: 740; font-size: clamp(24px, 20px + 1.1vw, 36px); line-height: 1.12; letter-spacing: -.028em; color: var(--ev-muste); text-transform: none; text-wrap: balance; hyphens: manual; }
 .asa-h2::after { content: ""; display: block; width: 44px; height: 4px; margin-top: 10px; border-radius: 4px; background: var(--ev-pinkki); }
-.asa-h3 { margin: 0; font-family: var(--font-body); font-weight: 700; font-size: clamp(19px, 18px + .35vw, 23px); line-height: 1.25; letter-spacing: -.018em; color: var(--ev-muste); text-wrap: balance; }
+.asa-h3 { font-family: var(--font-body); font-weight: 700; font-size: clamp(19px, 18px + .35vw, 23px); line-height: 1.25; letter-spacing: -.018em; color: var(--ev-muste); text-wrap: balance; }
 :is(:lang(ja), :lang(zh), :lang(ko)) :is(.asa-h2, .asa-h3) { letter-spacing: 0; line-height: 1.28; }
 
 .asa-kortti { border: 1px solid #9DB4D2; border-radius: 20px; background: #fff; box-shadow: var(--ev-varjo); }

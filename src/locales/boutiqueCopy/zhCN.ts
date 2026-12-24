@@ -14,11 +14,11 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['陶瓷', '家居装饰'],
   },
   'duodji-shop': {
-    description: '位于 Sajos 文化中心。芬兰种类最齐全的正宗萨米手工艺品。',
+    description: '位于伊纳里 Sajos 文化中心的正宗萨米手工艺品店。',
     tags: ['萨米工艺品', '杜奥德吉'],
   },
   'samekki': {
-    description: '手工制作的萨米银饰：戒指、胸针和传统杜奥吉(duodji)作品。',
+    description: '手工制作的萨米银饰，如戒指和胸针，以及传统杜奥吉（duodji）作品。',
     tags: ['银饰', '萨米工艺品'],
   },
   'piece-of-lapland': {
@@ -30,7 +30,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['驯鹿角', '手工艺品'],
   },
   'christmas-house-shop': {
-    description: '圣诞老人村最大的纪念品商店：拉普兰商品、饰品、美食与证书。',
+    description: '圣诞老人村的纪念品商店，出售拉普兰商品、饰品、美食和证书。',
     tags: ['纪念品', '美食'],
   },
   'korundi-shop': {
@@ -38,7 +38,7 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['艺术', '设计'],
   },
   'siida-shop': {
-    description: '萨米博物馆商店：杜奥吉(duodji)手工艺品、饰品，以及以拉普兰自然为灵感的礼物。',
+    description: '萨米博物馆商店出售杜奥吉（duodji）手工艺品、饰品，以及以拉普兰自然为灵感的礼物。网店仅配送芬兰境内。',
     tags: ['杜奥德吉', '礼物'],
   },
   'tankavaaran-kultakyla': {
@@ -46,11 +46,11 @@ const copy: Record<string, BoutiqueCopy> = {
     tags: ['黄金', '矿物'],
   },
   'mailan-putiikki': {
-    description: '位于 Äkäslompolo 十字路口的礼品与纪念品专门店，是 Ylläs 同类中最大的一家。1970 年创立。',
+    description: '位于 Äkäslompolo 十字路口的礼品与纪念品专门店，1970 年创立。',
     tags: ['礼品', '纪念品'],
   },
   'kuukkeli-shop': {
-    description: '位于 Saariselkä 购物中心的纪念品、拉普兰美味与纺织品商店。自制浆果制品：果酱、果冻、酱汁与果汁。',
+    description: '位于 Saariselkä 购物中心，出售纪念品、拉普兰美味与纺织品。店家自制浆果果酱、果冻、酱汁与果汁，也可网上购买。',
     tags: ['美味', '纪念品'],
   },
   'mariellen-vaatehuone': {

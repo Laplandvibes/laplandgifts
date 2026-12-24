@@ -522,9 +522,9 @@ export const PRODUCT_COPY_PT_BR: ProductCopyMap = {
     specLabels: ['Designer', 'Fabricação'],
   },
   'sk-fiskars-snorkmaiden-kids-scissors': {
-    name: 'Tesoura infantil Fiskars Senhorita Snork 13 cm',
+    name: 'Tesoura infantil Fiskars Snorkmaiden 13 cm',
     description:
-      'Tesoura infantil da linha Moomin da Fiskars, com 13 cm e pontas arredondadas. A Senhorita Snork fica dentro do próprio material do cabo, em vez de impressa na superfície. As lâminas de aço inoxidável são presas por um parafuso que pode ser reapertado, e a tesoura pode ir à lava-louças.',
+      'Tesoura infantil da linha Moomin da Fiskars, com 13 cm e pontas arredondadas. A Snorkmaiden fica dentro do próprio material do cabo, em vez de impressa na superfície. As lâminas de aço inoxidável são presas por um parafuso que pode ser reapertado, e a tesoura pode ir à lava-louças.',
     specs: [
       '13 cm',
       'Aço inoxidável, dureza HRC 57',
@@ -1024,7 +1024,7 @@ export const PRODUCT_COPY_PT_BR: ProductCopyMap = {
   'nb-little-my-beanie': {
     name: 'Gorro de tricô grosso da Pequena My',
     description:
-      'Gorro grosso de tricô com a Little My na dobra, em uma mistura de lã que mantém o formato depois de uma semana sendo colocado e tirado. Um tamanho adulto, e a única personagem Moomin que aprovaria o tempo na Lapônia.',
+      'Gorro grosso de tricô com a Pequena My na dobra, em uma mistura de lã que mantém o formato depois de uma semana sendo colocado e tirado. Um tamanho adulto, e a única personagem Moomin que aprovaria o tempo na Lapônia.',
     specs: [
       'Acrílico, náilon e lã',
       'Adulto, tamanho único',
@@ -1109,7 +1109,7 @@ export const PRODUCT_COPY_PT_BR: ProductCopyMap = {
   'sk-moomin-duvet-set': {
     name: 'Jogo de capa de edredom Moomin 150 x 210 cm, Sydänkäpyset',
     description:
-      'Jogo de cama de algodão com certificação GOTS, com o Moomintroll e a Senhorita Snork. O nome finlandês da estampa, Sydänkäpyset, descreve exatamente a relação que o desenho mostra.',
+      'Jogo de cama de algodão com certificação GOTS, com o Moomintroll e a Snorkmaiden. O nome finlandês da estampa, Sydänkäpyset, descreve exatamente a relação que o desenho mostra.',
     specs: [
       'Capa de edredom 150 x 210 cm',
       'GOTS, o Global Organic Textile Standard',
@@ -1963,7 +1963,7 @@ export const PRODUCT_COPY_PT_BR: ProductCopyMap = {
   'arabia-moomin-love-baubles': {
     name: 'Bolas de Natal Moomin Arabia Love, douradas, 5 cm, 2 peças',
     description:
-      'Duas bolas de Natal Moomin de 5 cm em vitroporcelana da Arabia, com o motivo Love de Tove Jansson, que mostra o Moomintroll e a Senhorita Snork. O motivo passou a representar o amor e as relações próximas. Pendure na árvore ou em um galho decorativo, ou use na decoração da mesa de festa.',
+      'Duas bolas de Natal Moomin de 5 cm em vitroporcelana da Arabia, com o motivo Love de Tove Jansson, que mostra o Moomintroll e a Snorkmaiden. O motivo passou a representar o amor e as relações próximas. Pendure na árvore ou em um galho decorativo, ou use na decoração da mesa de festa.',
     specs: [
       '2 bolas de Natal',
       'Largura 5 cm, altura 5 cm',

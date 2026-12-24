@@ -425,7 +425,7 @@ export const PRODUCT_COPY_DE: ProductCopyMap = {
     specLabels: [undefined, undefined, 'Nährwerte je 100 g'],
   },
   'nordqvist-moomin-forest-berry-tea': {
-    name: 'Nordqvist Moomin Waldbeeren-Hibiskustee, 20 Beutel',
+    name: 'Nordqvist Mumin Waldbeeren-Hibiskustee, 20 Beutel',
     description:
       'Bio-Hibiskus mit Apfel und Waldbeeren, von Natur aus koffeinfrei, gemischt in der Nordqvist-Fabrik in Nurmijärvi. Zwanzig Beutel wiegen 35 Gramm und sind damit das leichteste Geschenk in diesem Shop.',
     specs: [
@@ -642,21 +642,21 @@ export const PRODUCT_COPY_DE: ProductCopyMap = {
   // `products.ts`, weil der Schlüssel der Slug ist und die Reihenfolge im
   // Objekt nichts bestimmt. Nur `specs` ist positionsgebunden.
   'arabia-moomin-mug-snufkin': {
-    name: 'Arabia Moomin-Becher, Snufkin',
+    name: 'Arabia Mumin-Becher, Schnupferich',
     description:
-      'Arabia druckt die Zeichnungen von Tove Jansson seit 1990 auf diese Becher, und Sammler verfolgen die eingestellten Motive nach Jahrgang. Snufkin ist der, der im Herbst geht und im Frühling zurückkommt.',
+      'Arabia druckt die Zeichnungen von Tove Jansson seit 1990 auf diese Becher, und Sammler verfolgen die eingestellten Motive nach Jahrgang. Schnupferich ist der, der im Herbst geht und im Frühling zurückkommt.',
     specs: ['0,3 l', 'Tove Jansson'],
     specLabels: [undefined, 'Illustration'],
   },
   'arabia-moomin-mug-friendship': {
-    name: 'Arabia Moomin-Becher, Friendship',
+    name: 'Arabia Mumin-Becher, Friendship',
     description:
       'Der Becher zeigt Ninny, das unsichtbare Kind, das sich vor der Dunkelheit fürchtet und langsam wieder sichtbar wird, sobald jemand freundlich zu ihr ist. Eine leisere Wahl als die bekannten Figuren.',
     specs: ['0,3 l', 'Tove Jansson'],
     specLabels: [undefined, 'Illustration'],
   },
   'arabia-moomin-figurine-moomintroll': {
-    name: 'Arabia Moomin-Minifigur, Moomintroll',
+    name: 'Arabia Mumin-Minifigur, Mumintroll',
     description:
       'Eine handgefertigte Keramikfigur, in den 1990er Jahren von Tuulikki Pietilä entworfen und in einer eigenen Schachtel verkauft. Klein genug, um in einer Manteltasche nach Hause zu reisen.',
     specs: ['Tuulikki Pietilä, 1990er Jahre', 'Handgefertigte Keramik, in einer eigenen Schachtel verkauft'],
@@ -1059,29 +1059,29 @@ export const PRODUCT_COPY_DE: ProductCopyMap = {
   'nb-little-my-beanie': {
     name: 'Kleine My Grobstrickmütze',
     description:
-      'Dicke Strickmütze mit der Kleinen My am Umschlag, aus einer Wollmischung, die auch nach einer Woche ständigen Auf- und Absetzens ihre Form hält. Eine Erwachsenengröße, und die einzige Moominfigur, die das Wetter in Lappland gutheißen würde.',
+      'Dicke Strickmütze mit der Kleinen My am Umschlag, aus einer Wollmischung, die auch nach einer Woche ständigen Auf- und Absetzens ihre Form hält. Eine Erwachsenengröße, und die einzige Muminfigur, die das Wetter in Lappland gutheißen würde.',
     specs: [
       'Acryl, Nylon und Wolle',
       'Erwachsene, Einheitsgröße',
-      'Offizielles Moomin-Produkt',
+      'Offizielles Mumin-Produkt',
     ],
     specLabels: [undefined, undefined, 'Lizenz'],
   },
   'nb-moomintroll-mittens': {
-    name: 'Moomintroll Fäustlinge',
+    name: 'Mumintroll Fäustlinge',
     description:
       'Gestrickte Fäustlinge mit weichem Fleecefutter, 24 Zentimeter hoch, damit der Schaft über den Jackenärmel reicht. Erwachsenengröße und günstig genug, dass der Verlust eines Handschuhs auf dem Husky-Schlitten zu verkraften ist.',
     specs: [
       '100 % Acryl, Fleecefutter',
       'Erwachsene, Höhe 24 cm, Breite über dem Daumen 9,5 cm',
-      'Offizielles Moomin-Produkt',
+      'Offizielles Mumin-Produkt',
     ],
     specLabels: [undefined, undefined, 'Lizenz'],
   },
   'nb-moomintroll-love-socks': {
-    name: 'Moomintroll Love Retrosocken',
+    name: 'Mumintroll Love Retrosocken',
     description:
-      'Hellblaue Rippsocken mit Moomintroll, in ein rosa Herz am Schienbein gestickt statt aufgedruckt, deshalb übersteht das Motiv die Wäsche. Eine Größe deckt EU 36 bis 42 ab.',
+      'Hellblaue Rippsocken mit Mumintroll, in ein rosa Herz am Schienbein gestickt statt aufgedruckt, deshalb übersteht das Motiv die Wäsche. Eine Größe deckt EU 36 bis 42 ab.',
     specs: [
       '67 % Baumwolle, 25 % Polyester, 4 % Elastodien, 3 % Nylon, 1 % Elasthan',
       'Einheitsgröße, EU 36-42',
@@ -1092,7 +1092,7 @@ export const PRODUCT_COPY_DE: ProductCopyMap = {
   'nb-moomin-classics-tee': {
     name: 'Moomin Classics schweres T-Shirt',
     description:
-      'Ein 260 Gramm schweres Baumwoll-T-Shirt in Lavendel, kastiger Schnitt, mit einem kleinen gestickten Moomintroll auf der Brust statt eines großen Drucks. Schwer genug, um gerade zu fallen statt anzuliegen.',
+      'Ein 260 Gramm schweres Baumwoll-T-Shirt in Lavendel, kastiger Schnitt, mit einem kleinen gestickten Mumintroll auf der Brust statt eines großen Drucks. Schwer genug, um gerade zu fallen statt anzuliegen.',
     specs: [
       '100 % Baumwolle, 260 g/m2',
       'Unisex, kastiger Schnitt, XS bis XXL',
@@ -1103,7 +1103,7 @@ export const PRODUCT_COPY_DE: ProductCopyMap = {
   'nb-pippi-tee': {
     name: 'Pippi Langstrumpf T-Shirt',
     description:
-      'Pippi, in Finnland gedruckt auf ein 240 Gramm schweres Baumwoll-T-Shirt, Unisex mit geradem Schnitt und längerem Saum als üblich. Astrid Lindgren reist in manchen Haushalten weiter als die Moomins.',
+      'Pippi, in Finnland gedruckt auf ein 240 Gramm schweres Baumwoll-T-Shirt, Unisex mit geradem Schnitt und längerem Saum als üblich. Astrid Lindgren reist in manchen Haushalten weiter als die Mumins.',
     specs: [
       '100 % Baumwolle, 240 g/m2',
       'Unisex, gerader Schnitt, M bis XXL',
@@ -1111,7 +1111,7 @@ export const PRODUCT_COPY_DE: ProductCopyMap = {
     ],
   },
   'nb-moomintroll-hoodie': {
-    name: 'Moomintroll Hoodie',
+    name: 'Mumintroll Hoodie',
     description:
       'Ein 300 Gramm schwerer Hoodie aus Baumwolle und Polyester, in Finnland gedruckt, Unisex mit geradem Schnitt. Genau die Schicht, in der man an einem Hüttenabend lebt, sobald die Sauna abgekühlt ist.',
     specs: [
@@ -1142,9 +1142,9 @@ export const PRODUCT_COPY_DE: ProductCopyMap = {
     specLabels: ['Modell', 'Muster'],
   },
   'sk-moomin-duvet-set': {
-    name: 'Moomin Bettwäscheset 150 x 210 cm, Sydänkäpyset',
+    name: 'Mumin Bettwäscheset 150 x 210 cm, Sydänkäpyset',
     description:
-      'GOTS-zertifiziertes Bettwäscheset aus Baumwolle mit Moomintroll und Snorkfräulein. Der finnische Mustername Sydänkäpyset beschreibt das Verhältnis, das das Muster zeigt.',
+      'GOTS-zertifiziertes Bettwäscheset aus Baumwolle mit Mumintroll und Snorkfräulein. Der finnische Mustername Sydänkäpyset beschreibt das Verhältnis, das das Muster zeigt.',
     specs: [
       'Bettbezug 150 x 210 cm',
       'GOTS, der Global Organic Textile Standard',
@@ -1173,7 +1173,7 @@ export const PRODUCT_COPY_DE: ProductCopyMap = {
     specLabels: [undefined, 'Anwendung'],
   },
   'sk-muurla-moomin-bottle': {
-    name: 'Muurla Moomin-Glasflasche 1 l, Äpfel',
+    name: 'Muurla Mumin-Glasflasche 1 l, Äpfel',
     description:
       'Eine Flasche aus Sodaglas mit Bügelverschluss, für Wasser oder Saft auf dem Tisch statt einer Packung. Spülmaschinenfest, ein Liter, und das Apfelmuster ist das sommerliche.',
     specs: [
@@ -1234,18 +1234,18 @@ export const PRODUCT_COPY_DE: ProductCopyMap = {
     specs: [
       'Superweicher Bezug',
       'Petrol und mehrfarbig',
-      'Offizielles Moomin-Produkt',
+      'Offizielles Mumin-Produkt',
     ],
     specLabels: [undefined, undefined, 'Lizenz'],
   },
   'nb-moomintroll-love-cushion': {
-    name: 'Moomintroll Love Kissen',
+    name: 'Mumintroll Love Kissen',
     description:
-      'Ein Kissen in Moomintroll-Form statt eines Quadrats mit Aufdruck, in mehreren Größen von 45 bis 75 Zentimetern Höhe. Die Sorte Ding, die auf dem Sofa der Hütte landet und dort bleibt.',
+      'Ein Kissen in Mumintroll-Form statt eines Quadrats mit Aufdruck, in mehreren Größen von 45 bis 75 Zentimetern Höhe. Die Sorte Ding, die auf dem Sofa der Hütte landet und dort bleibt.',
     specs: [
       'Polyester',
       'Mehrere Größen, Höhe 45–75 cm',
-      'Offizielles Moomin-Produkt',
+      'Offizielles Mumin-Produkt',
     ],
     specLabels: [undefined, undefined, 'Lizenz'],
   },
@@ -1262,9 +1262,9 @@ export const PRODUCT_COPY_DE: ProductCopyMap = {
     specLabels: [undefined, undefined, undefined, 'Rahmen'],
   },
   'nb-moomin-novels-poster': {
-    name: 'Poster der Moomin-Romane',
+    name: 'Poster der Mumin-Romane',
     description:
-      'Die Buchcover von Tove Janssons Moomin-Romanen auf einem Blatt, gleicher Druck aus Helsinki und dieselben zwei Größen wie die Figurenposter. Für die Leserin in der Familie, nicht für den Becher-Sammler.',
+      'Die Buchcover von Tove Janssons Mumin-Romanen auf einem Blatt, gleicher Druck aus Helsinki und dieselben zwei Größen wie die Figurenposter. Für die Leserin in der Familie, nicht für den Becher-Sammler.',
     specs: [
       'Seidenpapier, 200 g',
       '30 × 40 cm oder 50 × 70 cm',
@@ -1488,7 +1488,7 @@ export const PRODUCT_COPY_DE: ProductCopyMap = {
     specLabels: [undefined, undefined, 'Touchscreen', undefined],
   },
   'nb-moomin-classics-beanie': {
-    name: 'Mumin Classics Mütze',
+    name: 'Moomin Classics Mütze',
     description:
       'Erwachsenenmütze aus der Kollektion Moomin Classics aus 100 Prozent recyceltem Polyester, braun, Einheitsgröße. Ein offizielles Mumin-Produkt, und genau das unterscheidet sie von der Version vom Marktstand.',
     specs: [
@@ -1514,7 +1514,7 @@ export const PRODUCT_COPY_DE: ProductCopyMap = {
       'EU 36-42',
       '67 % Baumwolle, 25 % Polyester, 4 % Elastodien, 3 % Nylon, 1 % Elasthan',
       'Kompression für besseren Sitz, atmungsaktives Material, dickere Sohlenschicht, Knöchelschutz',
-      'Offizielles Moomin-Produkt',
+      'Offizielles Mumin-Produkt',
     ],
     specLabels: [undefined, undefined, 'Eigenschaften', 'Lizenz'],
   },
@@ -2401,7 +2401,7 @@ export const PRODUCT_COPY_DE: ProductCopyMap = {
       '60 % Baumwolle, 33 % Polyester, 4 % Nylon, 2 % Elasthan, 1 % Elastodien',
       'Einheitsgröße, EU 36-42',
       '2 Paar Socken in einer Geschenkbox',
-      'Offizielles Moomin-Produkt',
+      'Offizielles Mumin-Produkt',
     ],
     specLabels: [undefined, undefined, undefined, 'Lizenz'],
   },
@@ -2413,7 +2413,7 @@ export const PRODUCT_COPY_DE: ProductCopyMap = {
       '60 % Baumwolle, 33 % Polyester, 4 % Nylon, 2 % Elasthan, 1 % Elastodien',
       'Einheitsgröße, EU 40-45',
       '2 Paar Socken in einer Geschenkbox',
-      'Offizielles Moomin-Produkt',
+      'Offizielles Mumin-Produkt',
     ],
     specLabels: [undefined, undefined, undefined, 'Lizenz'],
   },
@@ -2425,7 +2425,7 @@ export const PRODUCT_COPY_DE: ProductCopyMap = {
       '100 % recyceltes Polyester',
       '100 % Acryl',
       'Einheitsgröße, dehnbar, passt den meisten',
-      'Offizielles Moomin-Produkt',
+      'Offizielles Mumin-Produkt',
     ],
     specLabels: [undefined, 'Futter', undefined, 'Lizenz'],
   },
@@ -2437,7 +2437,7 @@ export const PRODUCT_COPY_DE: ProductCopyMap = {
       'Polyester, Nylon, Acryl, Wolle und Elasthan',
       'Erwachsene, Einheitsgröße',
       'Rosa',
-      'Offizielles Moomin-Produkt',
+      'Offizielles Mumin-Produkt',
     ],
     specLabels: [undefined, undefined, undefined, 'Lizenz'],
   },

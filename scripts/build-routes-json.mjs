@@ -21,7 +21,7 @@
  * TS-lähteet importataan suoraan: Node 22.6+ purkaa tyypit itse, joten
  * datalle ei tarvita erillistä käännösvaihetta eikä regexiä.
  */
-import { readFileSync, writeFileSync } from 'node:fs'
+import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { CATEGORIES } from '../src/data/categories.ts'
 import { THEMES } from '../src/data/themes.ts'
 import { themeIntro } from '../src/data/themeIntro.ts'
@@ -920,7 +920,12 @@ for (const r of routes) {
 // buildissa: og:image palaisi sivustokorttiin, public/og/-tiedostot jäisivät
 // orvoiksi, eikä mikään kaatuisi. Kentät periytyvät polun perusteella.
 const OG_KEYS = ['ogImage', 'ogImageByLang', 'ogCard']
-const ogByPath = new Map(existing.filter((r) => OG_KEYS.some((k) => r[k] !== undefined)).map((r) => [r.path, r]))
+// Tuotteen, brändin ja putiikin kortti on yksi tiedosto (public/og/product-<slug>.jpg) kaikille kielille ja kytkeytyy
+// tiedoston olemassaolosta. Se ei periydy vanhasta routes.jsonista: kaupasta poistunut tuote ei saa kaataa buildia,
+// ja uusi tuote käyttää sivustokorttia, kunnes sen kortti on piirretty.
+const omaKortti = (p) => { const m = /^\/(product|brand|boutique)\/([a-z0-9-]+)$/.exec(p); return m && `/og/${m[1]}-${m[2]}.jpg` }
+const ogByPath = new Map(existing.filter((r) => !omaKortti(r.path) && OG_KEYS.some((k) => r[k] !== undefined)).map((r) => [r.path, r]))
+for (const r of routes) { const k = omaKortti(r.path); if (k && existsSync(`public${k}`)) r.ogImage = k }
 for (const r of routes) {
   const prev = ogByPath.get(r.path)
   if (!prev || r.legal) continue

@@ -1022,9 +1022,9 @@ export const PRODUCT_COPY_NL: ProductCopyMap = {
     specLabels: [undefined, undefined, undefined, 'Additieven', undefined],
   },
   'nb-little-my-beanie': {
-    name: 'Kleine Mij grofgebreide muts',
+    name: 'Kleine My grofgebreide muts',
     description:
-      'Dikke gebreide muts met Kleine Mij op de omslag, in een wolmix die zijn vorm houdt na een week van op- en afzetten. Eén volwassenmaat, en het enige Moomin-figuur dat het weer in Lapland zou goedkeuren.',
+      'Dikke gebreide muts met Kleine My op de omslag, in een wolmix die zijn vorm houdt na een week van op- en afzetten. Eén volwassenmaat, en het enige Moomin-figuur dat het weer in Lapland zou goedkeuren.',
     specs: [
       'Acryl, nylon en wol',
       'Volwassenen, één maat',
@@ -1160,9 +1160,9 @@ export const PRODUCT_COPY_NL: ProductCopyMap = {
     specLabels: [undefined, undefined, 'Illustratie'],
   },
   'nb-little-my-mittens': {
-    name: 'Kleine Mij wanten',
+    name: 'Kleine My wanten',
     description:
-      'Rode gebreide wanten met het gezicht van Kleine Mij op de rug van elke hand, gevoerd met acryl. Ze rekken mee, dus één maat past bij de meeste handen, en ze zijn een officieel Moomin-product.',
+      'Rode gebreide wanten met het gezicht van Kleine My op de rug van elke hand, gevoerd met acryl. Ze rekken mee, dus één maat past bij de meeste handen, en ze zijn een officieel Moomin-product.',
     specs: [
       '49 % viscose, 31 % polyester, 20 % nylon; voering 100 % acryl',
       'Eén maat, rekbaar',
@@ -1182,7 +1182,7 @@ export const PRODUCT_COPY_NL: ProductCopyMap = {
     specLabels: [undefined, undefined, 'Illustratie'],
   },
   'nb-little-my-thermal-bottle': {
-    name: 'Kleine Mij thermosfles 0,55 l',
+    name: 'Kleine My thermosfles 0,55 l',
     description:
       'Dubbelwandig staal, 550 milliliter, en de fabrikant geeft zes uur warmhouden op. Dat is ongeveer één sneeuwscootersafari, precies de praktijktest waarvoor deze fles gekocht wordt.',
     specs: [
@@ -1215,9 +1215,9 @@ export const PRODUCT_COPY_NL: ProductCopyMap = {
     specLabels: [undefined, undefined, 'Licentie'],
   },
   'nb-little-my-party-poster': {
-    name: 'Kleine Mij feestposter',
+    name: 'Kleine My feestposter',
     description:
-      'De poster toont Kleine Mij, die onder een vlaggenlijn feest viert, en is gedrukt op zijdemat papier van 200 g/m². Een officieel Moomin-product van Nordicbuddies, ontworpen en gemaakt in Helsinki en verkrijgbaar in twee formaten, 30 × 40 cm en 50 × 70 cm. De lijst is niet inbegrepen.',
+      'De poster toont Kleine My, die onder een vlaggenlijn feest viert, en is gedrukt op zijdemat papier van 200 g/m². Een officieel Moomin-product van Nordicbuddies, ontworpen en gemaakt in Helsinki en verkrijgbaar in twee formaten, 30 × 40 cm en 50 × 70 cm. De lijst is niet inbegrepen.',
     specs: [
       'Zijdemat papier, 200 g/m²',
       '30 × 40 cm of 50 × 70 cm',
@@ -1258,7 +1258,7 @@ export const PRODUCT_COPY_NL: ProductCopyMap = {
     specLabels: ['Patroon', 'Onderhoud'],
   },
   'sk-little-my-sauna-cushion': {
-    name: 'Emendo saunakussen Kleine Mij',
+    name: 'Emendo saunakussen Kleine My',
     description:
       'Een saunazitkussen naar de originele tekeningen van Tove Jansson, in licentie gemaakt door Emendo. Wat er tussen u en een bank van negentig graden zit.',
     specs: [

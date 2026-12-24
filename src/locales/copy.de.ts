@@ -90,7 +90,7 @@ const de: ChromeCopy = {
         suggestions: ['Sámi-Duodji-Armband', 'Puukko-Messer', 'Geschenkkorb „Arctic Taste“', 'Rentiergeweih-Kerzenhalter'],
       },
       {
-        name: 'Firmenkunden',
+        name: 'Firmengeschenke',
         description: 'Beeindrucken Sie Kunden und Partner mit hochwertigen arktischen Geschenken, die sich vom üblichen Firmenangebot abheben.',
         suggestions: ['Puukko-Messer (graviert)', 'Geschenkkorb „Lapland Luxury“', 'Holz-Kuksa-Becher', 'Polarlicht-Schmuckanhänger'],
       },
@@ -162,7 +162,7 @@ const de: ChromeCopy = {
       },
       {
         q: 'Was sollte man aus Rovaniemi mitbringen?',
-        a: 'Rovaniemi liegt am Polarkreis und ist das Tor zum finnischen Lappland, also ein guter Ort zum Einkaufen. Beliebt sind eine Kuksa, ein Puukko-Messer, Accessoires aus Rentierleder, Wollsocken und -mützen, Moomin- und Weihnachtsmann-Artikel sowie arktische Lebensmittel wie Moltebeerenmarmelade, Salmiakki (Salzlakritz) und Birkensaftsirup. Für etwas mit Herkunft wählen Sie ein vom Hersteller signiertes Stück statt eines generischen „Lappland“-Souvenirs.',
+        a: 'Rovaniemi liegt am Polarkreis und ist das Tor zum finnischen Lappland, also ein guter Ort zum Einkaufen. Beliebt sind eine Kuksa, ein Puukko-Messer, Accessoires aus Rentierleder, Wollsocken und -mützen, Mumin- und Weihnachtsmann-Artikel sowie arktische Lebensmittel wie Moltebeerenmarmelade, Salmiakki (Salzlakritz) und Birkensaftsirup. Für etwas mit Herkunft wählen Sie ein vom Hersteller signiertes Stück statt eines generischen „Lappland“-Souvenirs.',
       },
       {
         q: 'Dürfen Rentier- und Geweihprodukte eingeführt werden?',
@@ -193,7 +193,7 @@ const de: ChromeCopy = {
       { name: 'LaplandStays', href: 'https://laplandstays.com' },
       { name: 'LaplandActivities', href: 'https://laplandactivities.fi' },
     ],
-    editorialNote: 'Unabhängig betreut von LaPeso Oy (Handelsregisternummer 3309136-7) · zuletzt überprüft Mai 2026 · wir kooperieren direkt mit ausgewählten Handwerkern und Geschäften und legen das auf jeder Produktseite offen.',
+    editorialNote: 'LaPeso Oy (Handelsregisternummer 3309136-7) betreibt diese Website unabhängig und arbeitet mit ausgewählten Handwerkern und Geschäften zusammen, worauf jede Produktseite hinweist.',
     extraLegalUnsub: 'Newsletter abbestellen',
   },
   notFound: {

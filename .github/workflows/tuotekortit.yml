@@ -5,11 +5,11 @@ on:
 jobs:
   kortit:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 12
     strategy:
       fail-fast: false
       matrix:
-        osa: [0, 1, 2]
+        osa: [0, 1]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
@@ -36,7 +36,7 @@ jobs:
           mkdir -p /tmp/juuri/lapland-blog-new && cd /tmp/juuri && npm init -y > /dev/null && echo '{}' > lapland-blog-new/package.json
           npm i --no-audit --no-fund playwright@1.62.1 sharp@0.34.5 > /dev/null && npx playwright install --with-deps chromium > /dev/null
       - name: Piirrä
-        run: LV_JUURI=/tmp/juuri LV_OG_RINNAN=4 node .github/kortit/tuotekortit.mjs _lv-ops . ${{ matrix.osa }}/3
+        run: VAIN="product-marimekko-unikko-mug,product-north-outdoor-pyry-scarf,product-marttiini-napapiirin-puukko,product-kupilka-bowl-55,product-pentik-tunturiretki-studio-dish,product-sk-poikain-parhaat-berry-jams,product-nordqvist-cranberry-toffee-tea,product-rj-arctic-warriors-angelica-elixir,product-foodin-six-mushroom-blend,product-rj-puhdistamo-chaga-extract,product-arabia-moomin-figurine-moomintroll,product-rento-birch-sauna-honey,product-rento-linen-wash-mitt,product-pahkataide-kuksa-bear,product-koivumaa-burl-kuksa,product-halva-salmiakkiruutu,product-sk-karl-fazer-hazelnut-crunch-bar,product-fazer-jaffa-orange,product-north-outdoor-sointu-cardigan,product-reindeer-safari-rovaniemi,product-gold-panning-day-inari,product-midnight-sun-canoe-rovaniemi,product-wilderness-cabin-ivalo,product-nb-moomintroll-love-socks,product-nb-moomintroll-hoodie,product-sk-aromageddon-sauna-scent,product-nb-little-my-mittens,product-nb-moomin-adventure-neckpillow,product-nb-moomin-novels-poster,product-sk-rento-birch-whisk,product-fl-elefantti-duvet-set,product-makia-trademark-hoodie,product-makia-martin-beanie,product-nb-snufkin-mens-socks,product-sk-muurla-moomin-lantern-tahtihetki,product-sk-arabia-moomin-pitcher-adventure-move,product-sk-lapin-puukko-gift-box,product-sk-halva-salmiakkikalat,product-sk-fazer-salty-suffeli-puffi,product-sk-fasupala-lakritsi,product-rj-arctic-warriors-blueberry-powder,product-rj-kaino-spruce-sprout-sparkling-075,product-sk-muurla-moomin-80v-tray,product-sk-muurla-moomin-bottle-05l-marjat,product-sk-rento-pino-sauna-seat-cover,product-rj-raitaniemi-crowberry-powder,product-marimekko-siirtolapuutarha-baubles,product-sk-muurla-moomin-led-ball,product-arabia-moomin-plates-winter-fire,product-rj-pesonen-beeswax-candle,product-iittala-kastehelmi-tealight,product-north-outdoor-hirsi-socks,product-makia-stellar-scarf,product-nb-moomin-christmas-sockbox,product-nb-moomintroll-chunky-beanie,product-sk-emendo-gingerbread-glogg-scent,product-makia-maren-parka,product-makia-frost-knit,product-makia-siina-knit,product-sk-suomi-drawstring-bag,product-salomon-sentry-pro-otg-goggles,product-smith-rodeo-mips-ski-helmet,product-stanley-classic-bottle-094,product-kaps-alu-super-insoles,product-icebug-moen-bugrip,product-savotta-kahakka-15,product-julbo-shield-m-sunglasses,product-reima-stavanger-overall,product-atomic-four-jr-ski-helmet,product-north-outdoor-sensitive-jr-overall,brand-kuivalihakundi,brand-marttiini,brand-marimekko,brand-arctic-warriors,brand-arabia,brand-wild-about-lapland,brand-emendo,brand-kaapa-mushrooms,brand-kaavi-porcini,brand-finnish-flavours,brand-golden-crown-levin-iglut,brand-muurla,brand-aromageddon,boutique-pentik,boutique-piece-of-lapland,boutique-korundi-shop,boutique-mailan-putiikki,boutique-lahjapuoti-tiinuska" timeout 480 env LV_JUURI=/tmp/juuri LV_OG_RINNAN=4 node .github/kortit/tuotekortit.mjs _lv-ops . ${{ matrix.osa }}/2
       - uses: actions/upload-artifact@v4
         if: always()
         with:

@@ -17,15 +17,23 @@ const site = SITES.find((s) => s.dir === 'laplandgifts');
 const kuva = (n) => path.join(REPO, 'public/images', `${n}.webp`);
 const W = 2288, H = 804;
 const uri = (b) => `data:image/jpeg;base64,${b.toString('base64')}`;
+/** Tasainen vaalea tausta (esim. Haltin harmaa) jatkuu koko kortin levyisenä, ettei tuote jää laatikkoon. */
+async function pohjavari(n) {
+  const { data, info } = await sharp(kuva(n)).flatten({ background: '#fff' }).raw().toBuffer({ resolveWithObject: true });
+  const p = (x, y) => [0, 1, 2].map((i) => data[(y * info.width + x) * info.channels + i]);
+  const c = [p(3, 3), p(info.width - 4, 3), p(3, info.height - 4), p(info.width - 4, info.height - 4)];
+  const tasainen = [0, 1, 2].every((i) => Math.max(...c.map((v) => v[i])) - Math.min(...c.map((v) => v[i])) < 14);
+  return tasainen && Math.min(...c.flat()) < 250 ? { r: Math.round((c[0][0] + c[1][0]) / 2), g: Math.round((c[0][1] + c[1][1]) / 2), b: Math.round((c[0][2] + c[1][2]) / 2) } : '#fff';
+}
 async function irrota(n, w, h) {
   const valk = await sharp(kuva(n)).flatten({ background: '#fff' }).png().toBuffer();
   const raj = await sharp(valk).trim({ background: '#fff', threshold: 12 }).png().toBuffer().catch(() => valk);
-  return sharp(raj).resize({ width: w, height: h, fit: 'inside', kernel: 'lanczos3' }).png().toBuffer({ resolveWithObject: true });
+  return sharp(raj).resize({ width: w, height: h, fit: 'inside', withoutEnlargement: false, kernel: 'lanczos3' }).png().toBuffer({ resolveWithObject: true });
 }
 async function asetelma(nimet) {
-  const s = Math.floor((W - 240) / nimet.length);
+  const s = Math.floor((W - 240) / nimet.length), pohja = nimet.length === 1 ? await pohjavari(nimet[0]) : '#fff';
   const osat = await Promise.all(nimet.map(async (n, i) => { const { data, info } = await irrota(n, s - 80, H - 90); return { input: data, left: 120 + i * s + Math.round((s - info.width) / 2), top: Math.round((H - info.height) / 2) }; }));
-  return sharp({ create: { width: W, height: H, channels: 3, background: '#fff' } }).composite(osat).jpeg({ quality: 92 }).toBuffer();
+  return sharp({ create: { width: W, height: H, channels: 3, background: pohja } }).composite(osat).jpeg({ quality: 92 }).toBuffer();
 }
 const tyot = [];
 for (const p of PRODUCTS) tyot.push({ nimi: `product-${p.slug}`, rivi: p.brand, tee: () => asetelma([p.image]) });
@@ -39,7 +47,8 @@ for (const b of BOUTIQUES) {
   if (!c) { console.log(`ei ryhmää: ${b.slug}`); continue; }
   tyot.push({ nimi: `boutique-${b.slug}`, rivi: b.name, tee: () => sharp(kuva(c.image)).resize(W, H, { fit: 'cover', position: 'centre' }).jpeg({ quality: 92 }).toBuffer() });
 }
-const [n, m] = OSA.split('/').map(Number); const omat = tyot.filter((_, i) => i % m === n);
+const [n, m] = OSA.split('/').map(Number); const vain = process.env.VAIN ? new Set(process.env.VAIN.split(',')) : null;
+const omat = tyot.filter((t) => !vain || vain.has(t.nimi)).filter((_, i) => i % m === n);
 const ulos = path.join(REPO, 'ulos-kortit'); fs.mkdirSync(ulos, { recursive: true });
 const browser = await chromium.launch(); const viat = []; let tavut = 0;
 await rinnan(omat, async (t) => {

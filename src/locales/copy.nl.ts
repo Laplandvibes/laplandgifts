@@ -90,7 +90,7 @@ const nl: ChromeCopy = {
         suggestions: ['Sami duodji-armband', 'Puukko-mes', 'Cadeaumand "Arctic Taste"', 'Kandelaar van rendiergewei'],
       },
       {
-        name: 'Zakelijk',
+        name: 'Relatiegeschenken',
         description: 'Maak indruk op klanten en partners met arctische premium-cadeaus die opvallen tussen de gebruikelijke zakelijke geschenken.',
         suggestions: ['Puukko-mes (gegraveerd)', 'Cadeaumand "Lapland Luxury"', 'Houten kuksa-beker', 'Noorderlicht-hanger'],
       },
@@ -193,7 +193,7 @@ const nl: ChromeCopy = {
       { name: 'LaplandStays', href: 'https://laplandstays.com' },
       { name: 'LaplandActivities', href: 'https://laplandactivities.fi' },
     ],
-    editorialNote: 'Onafhankelijk beheerd door LaPeso Oy (ondernemingsnummer 3309136-7) · laatst beoordeeld in mei 2026 · wij werken rechtstreeks samen met geselecteerde ambachtslieden en winkels, met volledige openheid op elke productpagina.',
+    editorialNote: 'LaPeso Oy (ondernemingsnummer 3309136-7) beheert deze site onafhankelijk en werkt samen met geselecteerde ambachtslieden en winkels, zoals op elke productpagina staat.',
     extraLegalUnsub: 'Uitschrijven',
   },
   notFound: {

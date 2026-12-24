@@ -1,4 +1,6 @@
+import type { Lang } from '../i18n/useLang'
 import { PARTNERS } from './partners'
+import { mergeExcept, shipsTo } from './shipping'
 import type { Product } from './types'
 
 /**
@@ -71,4 +73,18 @@ interface Ranked {
   p: Product
   i: number
   k: number
+}
+
+const EU_KIELET: ReadonlySet<Lang> = new Set<Lang>(['de', 'sv', 'fr', 'es', 'it', 'nl'])
+
+/**
+ * Etusivun nostot: vain tuotteet, jotka lähetetään kävijän maahan (Hero 24.12.2026: saksan etusivulla oli maljakko
+ * "Nur Finnland"). Valittu maa ratkaisee. Ilman valintaa kieli on paras arvio: suomi näyttää kaiken, EU-kielet jättävät
+ * pois vain Suomeen lähtevät ja muut kielet näyttävät vain koko maailmaan lähtevät. Kategoriassa mitään ei piiloteta.
+ */
+export function kavijalle(products: Product[], lang: Lang, country = ''): Product[] {
+  const alue = (p: Product) => PARTNERS[p.partnerId]?.shipsTo
+  if (country) return products.filter((p) => shipsTo(PARTNERS[p.partnerId].shipsTo, country, mergeExcept(PARTNERS[p.partnerId].shipsExcept, p.shipsExcept)))
+  if (lang === 'fi') return products
+  return products.filter((p) => alue(p) === 'worldwide' || (EU_KIELET.has(lang) && alue(p) === 'eu'))
 }

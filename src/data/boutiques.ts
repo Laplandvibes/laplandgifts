@@ -124,10 +124,10 @@ export const BOUTIQUES: Boutique[] = [
     district: 'Joulupukin Pajakylä', url: 'https://www.rovaniemisouvenirsshop.fi',
     hasOnlineStore: true, hasPhysicalStore: true, giftsCategory: 'handicrafts',
     verifiedAt: '2026-08-07' },
-  { slug: 'christmas-house-shop', name: 'Christmas House Shop', town: 'rovaniemi',
+  { slug: 'christmas-house-shop', name: 'Christmas House Santa’s Gift Shop', town: 'rovaniemi',
     district: 'Joulupukin Pajakylä', url: 'https://christmashousesanta.fi',
     hasOnlineStore: false, hasPhysicalStore: true, giftsCategory: 'treats',
-    verifiedAt: '2026-08-07' },
+    verifiedAt: '2026-12-24' },
   // Kauppa asuu kulttuuritalon sisällä, joten linkki menee sen omalle sivulle
   // eikä talon juureen: juuri kertoo konserteista eikä myymälästä.
   { slug: 'korundi-shop', name: 'Korundi Shop', town: 'rovaniemi',
@@ -138,8 +138,8 @@ export const BOUTIQUES: Boutique[] = [
   // sen palvelusivun, eikä liikettä löydy Levin kauppaluettelosta talvikauden alussa.
   // Vanhat /boutique/shoppi-craft-design/-osoitteet ohjataan 301:llä putiikkilistaukseen.
   { slug: 'siida-shop', name: 'Siida Shop', town: 'inari', district: 'Saamelaismuseo Siida',
-    url: 'https://siida.fi', hasOnlineStore: false, hasPhysicalStore: true,
-    giftsCategory: 'handicrafts', samiAuthorized: true, verifiedAt: '2026-08-07' },
+    url: 'https://siida.fi/museokauppa/', hasOnlineStore: true, hasPhysicalStore: true,
+    giftsCategory: 'handicrafts', samiAuthorized: true, verifiedAt: '2026-12-24' },
   // Piilotettu listauksesta 24.12.2026: sivulla ei kerrota myymälästä (Sisältöstrategi).
   { slug: 'tankavaaran-kultakyla', name: 'Tankavaaran Kultakylä', town: 'sodankyla',
     district: 'Tankavaara', url: 'https://www.tankavaara.fi',
@@ -155,9 +155,9 @@ export const BOUTIQUES: Boutique[] = [
     hasOnlineStore: false, hasPhysicalStore: true, giftsCategory: 'handicrafts',
     verifiedAt: '2026-08-07' },
   { slug: 'kuukkeli-shop', name: 'Kuukkeli Shop', town: 'saariselka',
-    url: 'https://majoituskuukkeli.fi/kuukkeli-shop/',
-    hasOnlineStore: false, hasPhysicalStore: true, giftsCategory: 'treats',
-    verifiedAt: '2026-08-07' },
+    url: 'https://www.kuukkeli.org/',
+    hasOnlineStore: true, hasPhysicalStore: true, giftsCategory: 'treats',
+    verifiedAt: '2026-12-24' },
   { slug: 'mariellen-vaatehuone', name: 'Mariellen Vaatehuone', town: 'enontekio',
     url: 'https://www.mariellenvaatehuone.fi/',
     hasOnlineStore: false, hasPhysicalStore: true, giftsCategory: 'clothing',
