@@ -134,7 +134,7 @@ export default function Hero() {
       <div className="ev-sisus lg-hero-sisus">
         <div className="lg-levy">
           <h1>
-            {s.home.heroTitle} <span>{s.home.heroTitleAccent}</span>
+            {s.home.heroTitle}{lang === 'ja' || lang === 'zh-CN' ? '' : ' '}<span>{s.home.heroTitleAccent}</span>
           </h1>
           <div className="lg-haku">
             <label className="lg-kentta lg-kentta--koko">

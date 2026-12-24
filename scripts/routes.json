@@ -8,14 +8,14 @@
       "fi": "Lapin tuliaiset ja suomalaiset lahjat",
       "de": "Finnisches Design und Geschenke aus Lappland",
       "ja": "フィンランドのお土産・ラップランドのギフト",
-      "es": "Souvenirs de Laponia y regalos finlandeses",
+      "es": "Souvenirs de Laponia, diseño finlandés y artesanía",
       "pt-BR": "Presentes finlandeses e souvenirs da Lapônia",
-      "zh-CN": "芬兰礼物与拉普兰纪念品，直送到家",
+      "zh-CN": "芬兰纪念品与礼物，芬兰设计和拉普兰手工艺",
       "ko": "핀란드 기념품과 라플란드 선물",
       "fr": "Souvenirs de Laponie et artisanat finlandais",
-      "it": "Souvenir dalla Lapponia e regali finlandesi",
+      "it": "Design finlandese e artigianato della Lapponia",
       "nl": "Fins design en Laplands ambacht thuisbezorgd",
-      "sv": "Finsk design och presenter från Lappland"
+      "sv": "Finsk design och lappländskt hantverk"
     },
     "fallbackDescriptionByLang": {
       "en": "Moomin and Arabia design, Marttiini puukko knives, Finnish sweets, Arctic berry powders and Lapland experience gifts, from the shops that ship them home.",
@@ -30,6 +30,20 @@
       "it": "Souvenir dalla Finlandia e regali dalla Lapponia da ordinare online. Design, artigianato, specialità ed esperienze da negozi che spediscono a casa Sua.",
       "nl": "Souvenirs uit Lapland en Finse cadeaus online bestellen. Design, ambacht, lekkernijen, superfoods en belevenissen van partnerwinkels die in uw land bezorgen.",
       "sv": "Finska presenter och souvenirer från Lappland på nätet. Design, hantverk, godis, superfoods och upplevelser från partnerbutiker som levererar till ditt hemland."
+    },
+    "fallbackH1ByLang": {
+      "en": "Finnish gifts and Lapland souvenirs",
+      "fi": "Lapin tuliaiset ja suomalaiset lahjat",
+      "de": "Finnische Geschenke und Souvenirs aus Lappland",
+      "ja": "フィンランドのお土産とラップランドのギフト",
+      "es": "Regalos finlandeses y souvenirs de Laponia",
+      "pt-BR": "Presentes finlandeses e souvenirs da Lapônia",
+      "zh-CN": "芬兰纪念品与拉普兰礼物",
+      "ko": "핀란드 기념품과 라플란드 선물",
+      "fr": "Cadeaux finlandais et souvenirs de Laponie",
+      "it": "Regali finlandesi e souvenir dalla Lapponia",
+      "nl": "Finse cadeaus en souvenirs uit Lapland",
+      "sv": "Finsk design och souvenirer från Lappland"
     }
   },
   {

@@ -863,8 +863,20 @@ const boutiqueRoutes = BOUTIQUES.map((b) =>
   ),
 )
 
+const homeRoute = {
+  ...routeByLang('/', HOME_META),
+  // Sääntö 93 (OpenSEO 24.12.2026): esirenderöity H1 vastaa sivun näkyvää H1:tä kaikilla 12 kielellä.
+  fallbackH1ByLang: Object.fromEntries(
+    LANGS.map((l) => {
+      const sep = l === 'ja' || l === 'zh-CN' ? '' : ' '
+      const raw = `${SHOP_COPY[l].home.heroTitle}${sep}${SHOP_COPY[l].home.heroTitleAccent}`.replace(/\u200B/g, '')
+      return [l, raw]
+    }),
+  ),
+}
+
 const routes = [
-  routeByLang('/', HOME_META),
+  homeRoute,
   ...categoryRoutes,
   ...themeRoutes,
   brandHubRoute,

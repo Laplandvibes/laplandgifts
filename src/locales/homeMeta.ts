@@ -52,7 +52,7 @@ export const HOME_META: Record<Lang, { title: string; description: string }> = {
       'フィンランドのお土産をオンラインで。ムーミンやイッタラのデザイン、ラップランドの手工芸品、フィンランドのお菓子、スーパーフード、体験ギフト。提携ショップからご自宅の国へ届きます。',
   },
   es: {
-    title: 'Souvenirs de Laponia y regalos finlandeses',
+    title: 'Souvenirs de Laponia, diseño finlandés y artesanía',
     description:
       'Souvenirs de Finlandia y regalos de Laponia para comprar en línea. Diseño, artesanía, delicias y experiencias de tiendas asociadas que envían a su país.',
   },
@@ -62,7 +62,7 @@ export const HOME_META: Record<Lang, { title: string; description: string }> = {
       'Souvenirs da Lapônia e presentes finlandeses para comprar online. Moomin, Iittala, facas Marttiini e doces de lojas parceiras que entregam no seu país.',
   },
   'zh-CN': {
-    title: '芬兰礼物与拉普兰纪念品，直送到家',
+    title: '芬兰纪念品与礼物，芬兰设计和拉普兰手工艺',
     description:
       '在线选购芬兰礼物与拉普兰纪念品。芬兰设计、手工艺品、特色食品、超级食物和体验礼物，在合作商店下单，商品直接寄送到您所在的国家。',
   },
@@ -77,7 +77,7 @@ export const HOME_META: Record<Lang, { title: string; description: string }> = {
       'Que ramener de Laponie ? Souvenirs et artisanat finlandais, Moomin, Iittala, Marttiini et gourmandises, dans des boutiques en ligne qui livrent chez vous.',
   },
   it: {
-    title: 'Souvenir dalla Lapponia e regali finlandesi',
+    title: 'Design finlandese e artigianato della Lapponia',
     description:
       'Souvenir dalla Finlandia e regali dalla Lapponia da ordinare online. Design, artigianato, specialità ed esperienze da negozi che spediscono a casa Sua.',
   },
@@ -87,7 +87,7 @@ export const HOME_META: Record<Lang, { title: string; description: string }> = {
       'Souvenirs uit Lapland en Finse cadeaus online bestellen. Design, ambacht, lekkernijen, superfoods en belevenissen van partnerwinkels die in uw land bezorgen.',
   },
   sv: {
-    title: 'Finsk design och presenter från Lappland',
+    title: 'Finsk design och lappländskt hantverk',
     description:
       'Finska presenter och souvenirer från Lappland på nätet. Design, hantverk, godis, superfoods och upplevelser från partnerbutiker som levererar till ditt hemland.',
   },

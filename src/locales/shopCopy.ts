@@ -805,7 +805,7 @@ const de: ShopCopy = over({
 const sv: ShopCopy = over({
   nav: { shop: 'Butik', guides: 'Presenttips', shipping: 'Frakt', allProducts: 'Alla produkter' },
   home: {
-    heroTitle: 'Finska presenter och',
+    heroTitle: 'Finsk design och',
     heroTitleAccent: 'souvenirer från Lappland',
     heroLead: 'Välj land, så ser du bara presenter som levereras dit. Varje produkt säljs och skickas av en finsk eller nordisk butik.',
     categoriesH2: 'Vad man köper i Lappland',
@@ -1632,7 +1632,7 @@ const ptBR: ShopCopy = over({
   nav: { shop: 'Loja', guides: 'Ideias de presente', shipping: 'Entrega', allProducts: 'Todos os produtos' },
   home: {
     heroTitle: 'Presentes finlandeses e',
-    heroTitleAccent: 'souvenires da Lapônia',
+    heroTitleAccent: 'souvenirs da Lapônia',
     heroLead: 'Escolha um país e veja só os presentes que são entregues lá. Cada um é vendido e enviado por uma loja finlandesa ou nórdica.',
     categoriesH2: 'O que comprar na Lapônia',
     categoriesSub: 'Design, roupas, artesanato, doces, pós de frutas silvestres e experiências para presentear.',
@@ -1796,8 +1796,8 @@ const ptBR: ShopCopy = over({
 const ja: ShopCopy = over({
   nav: { shop: 'ショップ', guides: 'ギフトガイド', shipping: '配送', allProducts: 'すべての商品' },
   home: {
-    heroTitle: 'フィンランド\u200Bの\u200B贈り物と',
-    heroTitleAccent: 'ラップランド\u200Bの\u200Bおみやげ',
+    heroTitle: 'フィンランド\u200Bの\u200Bお土産と',
+    heroTitleAccent: 'ラップランド\u200Bの\u200Bギフト',
     heroLead: '国を選ぶと、そこへ届くギフトだけが表示されます。販売と発送は、フィンランドまたは北欧のショップが行います。',
     categoriesH2: 'ラップランドで買うもの',
     categoriesSub: 'デザイン、衣類、手仕事、お菓子、ベリーパウダー、体験ギフト。',
@@ -1961,8 +1961,8 @@ const ja: ShopCopy = over({
 const zhCN: ShopCopy = over({
   nav: { shop: '商店', guides: '礼物指南', shipping: '配送', allProducts: '全部商品' },
   home: {
-    heroTitle: '芬兰礼物与',
-    heroTitleAccent: '拉普兰纪念品',
+    heroTitle: '芬兰纪念品与',
+    heroTitleAccent: '拉普兰礼物',
     heroLead: '选择国家后，只显示可以送达该国的礼物。每件礼物都由芬兰或北欧的商店销售并寄出。',
     categoriesH2: '在拉普兰买什么',
     categoriesSub: '设计、服装、手工艺、甜食、浆果粉和体验礼物。',
@@ -2126,8 +2126,8 @@ const zhCN: ShopCopy = over({
 const ko: ShopCopy = over({
   nav: { shop: '스토어', guides: '선물 가이드', shipping: '배송', allProducts: '전체 상품' },
   home: {
-    heroTitle: '핀란드 선물과',
-    heroTitleAccent: '라플란드 기념품',
+    heroTitle: '핀란드 기념품과',
+    heroTitleAccent: '라플란드 선물',
     heroLead: '국가를 고르면 그곳으로 배송되는 선물만 보입니다. 모든 선물은 핀란드나 북유럽 상점이 판매하고 발송합니다.',
     categoriesH2: '라플란드에서 무엇을 살까',
     categoriesSub: '디자인, 의류, 수공예품, 과자, 베리 파우더, 체험 선물.',

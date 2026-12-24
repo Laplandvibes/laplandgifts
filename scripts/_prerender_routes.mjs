@@ -1722,7 +1722,7 @@ function crumbPageName(lang, logicalPath) {
   return CRUMB_PAGES.get(`${lang} ${logicalPath}`) || null;
 }
 
-function injectShell({ shell, bcp47, og, canonical, title, description, hreflangs, ogImage, faq, article, lang, internalLinks, paragraphs }) {
+function injectShell({ shell, bcp47, og, canonical, title, h1, description, hreflangs, ogImage, faq, article, lang, internalLinks, paragraphs }) {
   description = clampDescription(description);
   let html = shell;
   title = shortenTitle(title);
@@ -1930,6 +1930,7 @@ function injectShell({ shell, bcp47, og, canonical, title, description, hreflang
     html,
     buildCrawlableBody(NETWORK, {
       title,
+      h1,
       description,
       lang,
       siteOrigin: SITE,
@@ -2113,6 +2114,7 @@ for (const route of routes) {
       og: loc.og,
       canonical,
       title: meta.title,
+      h1: route.fallbackH1ByLang?.[loc.lang] || null,
       description: meta.description,
       hreflangs,
       ogImage,
