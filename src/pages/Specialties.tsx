@@ -7,6 +7,7 @@ import ShopNav from '../components/ShopNav'
 // tämä sivu täyttää disclosure-vaatimuksen renderöimällä sen (sama tapa kuin
 // Category.tsx ja GiftGuides.tsx).
 import Footer from '../components/Footer'
+import AlasivunAlku from '../components/AlasivunAlku'
 import { PARTNERS, partnerHref, AFFILIATE_REL } from '../data/partners'
 import { useLang, useLocalePath } from '../i18n/useLang'
 import { trackAffiliateClick } from '../lib/analytics'
@@ -374,133 +375,122 @@ export default function Specialties() {
   return (
     <>
       <ShopNav />
-      <main className="bg-sand pb-14 md:pb-20" id="main-content" tabIndex={-1}>
-        <header className="border-b border-line bg-card">
-          <div className="mx-auto max-w-4xl px-4 py-10 md:py-14 max-lg:text-center">
-            <h1 className="font-heading text-5xl tracking-wide text-gray md:text-7xl">{t.h1}</h1>
-            <p className="mt-4 max-w-2xl text-lg text-muted max-lg:mx-auto max-lg:w-fit max-lg:text-left">{t.lead}</p>
-          </div>
-        </header>
+      <main className="alasivu" id="main-content" tabIndex={-1}>
+        <AlasivunAlku
+          title={t.h1}
+          description={<p>{t.lead}</p>}
+        />
 
-        <div className="mx-auto max-w-4xl px-4">
-          <section className="mt-8 md:mt-10">
+        <div className="ev-sisus asa-osio space-y-12">
+          <section className="max-w-[78ch] space-y-4 text-[17px] leading-relaxed text-[#0F172A]">
             {t.intro.map((p) => (
-              <p key={p.slice(0, 24)} className="mt-4 leading-relaxed text-gray/90">
-                {p}
-              </p>
+              <p key={p.slice(0, 24)}>{p}</p>
             ))}
           </section>
 
-          <h2 className="mt-12 font-heading text-4xl tracking-wide text-gray text-center lg:text-left">{t.itemsH2}</h2>
-
-          {ITEMS.map((item) => {
-            const c = t.items[item.id]
-            const buyHref = item.buy ? partnerHref(SK, item.buy.dest, item.buy.sid) : null
-            return (
-              <section
-                key={item.id}
-                className="mt-8 overflow-hidden rounded-3xl border border-line bg-card"
-              >
-                <div className="p-5 md:p-8">
-                  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-amber">
-                    {c.kicker}
-                  </p>
-                  <h3 className="mt-1 font-heading text-3xl tracking-wide text-gray md:text-4xl">
-                    {c.name}
-                  </h3>
-                  {c.body.map((p) => (
-                    <p key={p.slice(0, 24)} className="mt-3 leading-relaxed text-gray/85">
-                      {p}
-                    </p>
-                  ))}
-                  <p className="mt-4 rounded-xl bg-sand-deep px-4 py-3 text-sm text-gray/80">
-                    {c.travel}
-                  </p>
-                  {(buyHref || item.productSlug) && (
-                    <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
-                      {buyHref && item.buy && c.buyLabel && (
-                        <a
-                          href={buyHref}
-                          target="_blank"
-                          rel={AFFILIATE_REL}
-                          onClick={() =>
-                            trackAffiliateClick('suomikauppa', `guide:${item.buy!.sid}`, buyHref)
-                          }
-                          className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-[#063092] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#04205f]"
-                        >
-                          {c.buyLabel}
-                          <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-                        </a>
-                      )}
-                      {item.productSlug && productBySlug(item.productSlug) && c.productLabel && (
-                        <Link
-                          to={to(`/product/${item.productSlug}`)}
-                          className="inline-flex min-h-11 items-center justify-center gap-1.5 rounded-full border border-line bg-white px-5 py-2.5 text-sm font-semibold text-gray transition-colors hover:bg-sand-deep"
-                        >
-                          {c.productLabel}
-                          <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                        </Link>
-                      )}
+          <section>
+            <h2 className="asa-h2 mb-6">{t.itemsH2}</h2>
+            <div className="grid gap-6 lg:grid-cols-2">
+              {ITEMS.map((item) => {
+                const c = t.items[item.id]
+                const buyHref = item.buy ? partnerHref(SK, item.buy.dest, item.buy.sid) : null
+                return (
+                  <article key={item.id} className="asa-kortti flex flex-col p-6 md:p-7">
+                    <p className="text-[14.5px] font-bold text-[#BE185D]">{c.kicker}</p>
+                    <h3 className="asa-h3 mt-1">{c.name}</h3>
+                    <div className="mt-3 space-y-3 text-[16px] leading-relaxed text-[#0F172A]">
+                      {c.body.map((p) => (
+                        <p key={p.slice(0, 24)}>{p}</p>
+                      ))}
                     </div>
-                  )}
-                </div>
-              </section>
-            )
-          })}
-
-          <section className="mt-14">
-            <h2 className="font-heading text-4xl tracking-wide text-gray text-center lg:text-left">{t.touristH2}</h2>
-            {t.tourist.map((p) => (
-              <p key={p.slice(0, 24)} className="mt-4 leading-relaxed text-gray/90">
-                {p}
-              </p>
-            ))}
+                    <p className="mt-4 rounded-xl border border-[#DCE7F5] bg-[#F4F8FD] px-4 py-3 text-[15px] text-[#334155]">
+                      {c.travel}
+                    </p>
+                    {(buyHref || item.productSlug) && (
+                      <div className="mt-auto flex flex-wrap items-center gap-3 pt-5">
+                        {buyHref && item.buy && c.buyLabel && (
+                          <a
+                            href={buyHref}
+                            target="_blank"
+                            rel={AFFILIATE_REL}
+                            onClick={() =>
+                              trackAffiliateClick('suomikauppa', `guide:${item.buy!.sid}`, buyHref)
+                            }
+                            className="ev-nappi ev-nappi--teko"
+                          >
+                            {c.buyLabel}
+                            <ArrowUpRight className="h-4 w-4 shrink-0" aria-hidden="true" />
+                          </a>
+                        )}
+                        {item.productSlug && productBySlug(item.productSlug) && c.productLabel && (
+                          <Link
+                            to={to(`/product/${item.productSlug}`)}
+                            className="ev-nappi ev-nappi--toinen"
+                          >
+                            {c.productLabel}
+                            <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
+                          </Link>
+                        )}
+                      </div>
+                    )}
+                  </article>
+                )
+              })}
+            </div>
           </section>
 
-          <section className="mt-12">
-            <h2 className="font-heading text-4xl tracking-wide text-gray text-center lg:text-left">{t.shippingH2}</h2>
-            {t.shipping.map((p) => (
-              <p key={p.slice(0, 24)} className="mt-4 leading-relaxed text-gray/90">
-                {p}
-              </p>
-            ))}
-            <Link
-              to={to('/shipping')}
-              className="lv-tap mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-amber hover:underline"
-            >
-              {t.shippingLink}
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
+          <section className="max-w-[78ch]">
+            <h2 className="asa-h2 mb-4">{t.touristH2}</h2>
+            <div className="space-y-4 text-[16.5px] leading-relaxed text-[#0F172A]">
+              {t.tourist.map((p) => (
+                <p key={p.slice(0, 24)}>{p}</p>
+              ))}
+            </div>
           </section>
 
-          <section className="mt-12 rounded-3xl border border-line bg-card p-5 md:p-8">
-            <h2 className="font-heading text-3xl tracking-wide text-gray">{t.moreH2}</h2>
-            <ul className="mt-4 space-y-2">
+          <section className="max-w-[78ch]">
+            <h2 className="asa-h2 mb-4">{t.shippingH2}</h2>
+            <div className="space-y-4 text-[16.5px] leading-relaxed text-[#0F172A]">
+              {t.shipping.map((p) => (
+                <p key={p.slice(0, 24)}>{p}</p>
+              ))}
+            </div>
+            <div className="mt-5">
+              <Link to={to('/shipping')} className="ev-nappi ev-nappi--toinen">
+                {t.shippingLink}
+                <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
+              </Link>
+            </div>
+          </section>
+
+          <section className="asa-kortti p-6 md:p-8">
+            <h2 className="asa-h3 mb-4">{t.moreH2}</h2>
+            <ul className="asa-pallo-lista">
               <li>
                 <Link
                   to={to('/treats')}
-                  className="lv-tap inline-flex items-center gap-1.5 font-semibold text-amber hover:underline"
+                  className="inline-flex min-h-11 items-center gap-1.5 font-bold text-[#002F6C] underline decoration-[#9DB4D2] underline-offset-4 hover:text-[#DB2777] hover:decoration-[#DB2777]"
                 >
                   {t.moreTreats}
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
                 </Link>
               </li>
               <li>
                 <Link
                   to={to('/gift-guides')}
-                  className="lv-tap inline-flex items-center gap-1.5 font-semibold text-amber hover:underline"
+                  className="inline-flex min-h-11 items-center gap-1.5 font-bold text-[#002F6C] underline decoration-[#9DB4D2] underline-offset-4 hover:text-[#DB2777] hover:decoration-[#DB2777]"
                 >
                   {t.moreGuides}
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
                 </Link>
               </li>
               <li>
                 <Link
                   to={to('/superfoods')}
-                  className="lv-tap inline-flex items-center gap-1.5 font-semibold text-amber hover:underline"
+                  className="inline-flex min-h-11 items-center gap-1.5 font-bold text-[#002F6C] underline decoration-[#9DB4D2] underline-offset-4 hover:text-[#DB2777] hover:decoration-[#DB2777]"
                 >
                   {t.moreSuperfoods}
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
                 </Link>
               </li>
             </ul>

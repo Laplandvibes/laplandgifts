@@ -17,7 +17,7 @@ export interface ShopCopy {
    * hakukenttään kirjoitetaan: "finnish gifts", "lapland souvenirs",
    * "lapin tuliaiset", "suomalaiset lahjat".
    *
-   * 🔴 `heroTitle` + `heroTitleAccent` renderöityvät Bebas Neuella eli
+   * 🔴 `heroTitle` + `heroTitleAccent` renderöityvät otsikkofonttilla eli
    * versaalina. Yhteispituus on mitoitettu niin, että rivi katkeaa
    * `heroTitle`n ja `heroTitleAccent`in väliin: kaksi tasapituista riviä,
    * joista alempi on amber. Pidempi teksti katkeaa kolmelle riville ja täyttää

@@ -1,7 +1,8 @@
 import { Link, useParams } from 'react-router-dom'
-import { ArrowUpRight, ArrowRight } from 'lucide-react'
+import { ArrowLeft, ArrowUpRight, ArrowRight } from 'lucide-react'
 import ShopNav from '../components/ShopNav'
 import Footer from '../components/Footer'
+import AlasivunAlku from '../components/AlasivunAlku'
 import { boutiqueBySlug, boutiqueOutboundUrl } from '../data/boutiques'
 import { categoryById } from '../data/categories'
 import { BOUTIQUE_COPY } from '../locales/boutiqueCopy'
@@ -25,84 +26,78 @@ export default function Boutique() {
   return (
     <>
       <ShopNav />
-      <main className="bg-sand" id="main-content" tabIndex={-1}>
-        <div className="mx-auto max-w-3xl px-4 pt-8 pb-4 max-lg:text-center">
-          <Link
-            to={localePath('/boutiques')}
-            className="inline-flex min-h-11 items-center text-sm text-muted hover:text-amber hover:underline"
-          >
-            {t.hubTitle}
-          </Link>
-        </div>
-
-        <header className="mx-auto max-w-3xl px-4 pb-6 max-lg:text-center">
-          <span className="text-[11px] font-semibold uppercase tracking-widest text-muted">
-            {t.townNames[boutique.town]}
-            {boutique.district ? `, ${boutique.district}` : ''}
-          </span>
-          {/* Nimi on font-bodylla, ei Bebasilla: versaali tekisi pitkistä
-              nimistä lukukelvottomia. Sama päätös kuin tuotesivulla. */}
-          <h1 className="mt-1 font-body text-3xl font-semibold text-gray sm:text-4xl">
-            {boutique.name}
-          </h1>
-          <div className="mt-3 flex flex-wrap gap-1.5 max-lg:justify-center">
+      <main className="alasivu" id="main-content" tabIndex={-1}>
+        <AlasivunAlku
+          backLink={
+            <Link
+              to={localePath('/boutiques')}
+              className="inline-flex min-h-11 items-center gap-2 text-[15.5px] font-bold text-[#002F6C] underline decoration-[#9DB4D2] underline-offset-4 hover:text-[#DB2777] hover:decoration-[#DB2777]"
+            >
+              <ArrowLeft className="h-4 w-4 shrink-0" aria-hidden="true" />
+              {t.hubTitle}
+            </Link>
+          }
+          eyebrow={
+            <>
+              {t.townNames[boutique.town]}
+              {boutique.district ? `, ${boutique.district}` : ''}
+            </>
+          }
+          title={<span translate="no">{boutique.name}</span>}
+          description={<p>{c.description}</p>}
+        >
+          <div className="flex flex-wrap gap-2">
             {boutique.hasOnlineStore && (
-              <span className="rounded bg-finland/10 px-2 py-0.5 text-[11px] font-semibold uppercase tracking-widest text-finland">
+              <span className="rounded-full bg-[#E4EDF8] px-3.5 py-1 text-[14.5px] font-semibold text-[#002F6C]">
                 {t.onlineBadge}
               </span>
             )}
             {boutique.hasPhysicalStore && (
-              <span className="rounded bg-night/10 px-2 py-0.5 text-[11px] font-semibold uppercase tracking-widest text-night">
+              <span className="rounded-full bg-white border border-[#9DB4D2] px-3.5 py-1 text-[14.5px] font-semibold text-[#0F172A]">
                 {t.physicalBadge}
               </span>
             )}
             {boutique.samiAuthorized && (
-              <span className="rounded bg-amber/10 px-2 py-0.5 text-[11px] font-semibold uppercase tracking-widest text-amber">
+              <span className="rounded-full bg-[#FCE7F3] px-3.5 py-1 text-[14.5px] font-semibold text-[#9D174D]">
                 {t.duodjiAuthorized}
               </span>
             )}
           </div>
-        </header>
+        </AlasivunAlku>
 
-        <section className="mx-auto max-w-3xl px-4 pb-8 max-lg:text-center">
-          <p className="text-lg leading-relaxed text-gray max-lg:mx-auto max-lg:w-fit max-lg:text-left">{c.description}</p>
-          <div className="mt-4 flex flex-wrap gap-1.5 max-lg:justify-center">
-            {c.tags.map((tag) => (
-              <span key={tag} className="rounded-full border border-line bg-card px-3 py-1 text-sm text-gray">
-                {tag}
-              </span>
-            ))}
+        <div className="ev-sisus asa-osio space-y-10">
+          <div className="asa-kortti p-6 md:p-8">
+            <div className="flex flex-wrap gap-2">
+              {c.tags.map((tag) => (
+                <span key={tag} className="rounded-full border border-[#DCE7F5] bg-[#F4F8FD] px-3.5 py-1 text-[14.5px] font-medium text-[#0F172A]">
+                  {tag}
+                </span>
+              ))}
+            </div>
+            <div className="mt-6">
+              <a
+                href={boutiqueOutboundUrl(boutique)}
+                target="_blank"
+                rel="noopener"
+                className="ev-nappi ev-nappi--teko"
+              >
+                {t.outboundCta}
+                <ArrowUpRight className="h-5 w-5 shrink-0" aria-hidden="true" />
+              </a>
+            </div>
           </div>
 
-          {/* 🔴 Tämä ei ole affiliate-linkki vaan viittaus lappilaiseen
-              yritykseen, joten rel="sponsored" olisi väärä signaali Googlelle:
-              se kertoisi maksetusta suhteesta jota ei ole. UTM riittää. */}
-          <a
-            href={boutiqueOutboundUrl(boutique)}
-            target="_blank"
-            rel="noopener"
-            className="mt-6 inline-flex min-h-11 items-center gap-2 rounded-full bg-amber px-5 font-medium text-white transition-colors hover:bg-amber/90"
-          >
-            {t.outboundCta}
-            <ArrowUpRight className="h-5 w-5" aria-hidden="true" />
-          </a>
-        </section>
-
-        {/* Ristiinlinkki kauppaan. Tämä on se mekanismi jolla hakemisto
-            ansaitsee paikkansa giftsin sisällä eikä jää irralliseksi osioksi. */}
-        <section className="mx-auto max-w-3xl px-4 pb-16">
-          <div className="rounded-2xl border border-line bg-card p-6">
-            <h2 className="font-heading text-2xl tracking-wide text-night">{t.crossSellH2}</h2>
-            <p className="mt-2 text-muted">{tc.intro[category.id]}</p>
-            <Link
-              to={localePath(category.slug)}
-              className="mt-4 inline-flex min-h-11 items-center gap-1.5 font-semibold text-amber hover:underline"
-            >
-              {tc.names[category.id]}: {t.crossSellCta}
-              <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
-            </Link>
-          </div>
-        </section>
+          <section className="asa-kortti p-6 md:p-8">
+            <h2 className="asa-h3 mb-2">{t.crossSellH2}</h2>
+            <p className="max-w-3xl text-[16px] leading-relaxed text-[#334155]">{tc.intro[category.id]}</p>
+            <div className="mt-5">
+              <Link to={localePath(category.slug)} className="ev-nappi ev-nappi--toinen">
+                {tc.names[category.id]}, {t.crossSellCta}
+                <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
+              </Link>
+            </div>
+          </section>
+        </div>
       </main>
       <Footer />
     </>

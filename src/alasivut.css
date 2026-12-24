@@ -1,0 +1,122 @@
+/* LaplandGifts, alasivujen uusi ilme (24.12.2026). Sama järjestelmä kuin etusivulla
+   (shared/uusiIlme/osat.css, muuttujat --ev-*) ja mallisivustolla laplandwork.com. */
+
+/* ── 1. Murupolku yläpalkin alla: sama 1472 px säiliö ja jäänsininen pohja kuin .asa ── */
+.lg-muru-nauha { background: #DCE9F7; border-bottom: 1px solid #C6D8EC; }
+.lg-muru-nauha nav { width: min(100% - 2 * var(--ev-reuna), var(--ev-max)); max-width: none; margin-inline: auto; padding-inline: 0; }
+.lg-muru-nauha ol { font-size: 14.5px; line-height: 1.4; color: var(--ev-sivu); }
+.lg-muru-nauha a { color: var(--ev-sini); font-weight: 600; opacity: 1; text-decoration: underline; text-decoration-color: #9DB4D2; text-underline-offset: 4px; }
+.lg-muru-nauha a:hover { color: var(--ev-pinkki); text-decoration-color: var(--ev-pinkki); }
+
+/* ── 2. Alasivun yläosa (.asa) ── */
+.asa { position: relative; background: linear-gradient(180deg, #DCE9F7 0, #E8F1FA 58%, var(--ev-lumi) 100%); font-family: var(--font-body); font-weight: 450; color: var(--ev-teksti); }
+.asa-sisus { width: min(100% - 2 * var(--ev-reuna), var(--ev-max)); margin-inline: auto; display: grid; gap: 18px; padding-block: 22px 26px; }
+.asa-teksti { min-width: 0; }
+.asa-takaisin { margin-bottom: 8px; }
+.asa-yla { margin: 0 0 6px; font-size: 15px; font-weight: 700; line-height: 1.35; color: #BE185D; }
+.asa h1 { margin: 0; font-family: var(--font-body); font-weight: 740; font-size: clamp(28px, 7.2vw, 36px); line-height: 1.08; letter-spacing: -.03em; color: var(--ev-muste); text-transform: none; text-wrap: balance; hyphens: manual; overflow-wrap: break-word; }
+.asa-johdanto { margin-top: 10px; font-size: 17px; line-height: 1.55; color: var(--ev-teksti); text-wrap: pretty; }
+.asa-johdanto p + p { margin-top: 10px; }
+.asa-meta { margin-top: 12px; font-size: 15px; line-height: 1.45; color: var(--ev-sivu); }
+.asa-toiminnot { margin-top: 16px; }
+.asa-kuva { overflow: hidden; height: clamp(210px, 34svh, 280px); border: 1px solid #9DB4D2; border-radius: 20px; background: #C9D8E8; box-shadow: var(--ev-varjo); }
+.asa-kuva picture { display: block; width: 100%; height: 100%; }
+.asa-kuva img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.asa-media { min-width: 0; }
+.asa a:focus-visible, .asa button:focus-visible { outline: 3px solid var(--ev-pinkki); outline-offset: 3px; }
+
+/* Puhelin (sääntö 113): kuva ensin, vähintään kolmannes ruudusta, otsikko ja teksti sen alla. */
+@media (max-width: 1023.98px) {
+  .asa-kuva, .asa-media { order: -1; }
+}
+@media (min-width: 640px) and (max-width: 1023.98px) {
+  .asa h1 { font-size: 38px; }
+  .asa-kuva { height: 280px; }
+}
+@media (min-width: 1024px) {
+  .asa-sisus { padding-block: 30px 36px; }
+  .asa--kuva .asa-sisus { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); column-gap: 44px; align-items: center; }
+  .asa h1 { font-size: clamp(36px, 3.1vw, 48px); line-height: 1.06; }
+  .asa-johdanto { margin-top: 12px; font-size: 18px; line-height: 1.55; }
+  .asa:not(.asa--kuva) .asa-johdanto { max-width: 74ch; }
+  .asa-kuva { height: 310px; border-radius: 22px; }
+}
+:is(:lang(ja), :lang(zh), :lang(ko)) .asa h1 { letter-spacing: 0; line-height: 1.24; font-weight: 700; }
+
+/* ── 3. Alasivun runko ja osiot (.alasivu) ── */
+.alasivu { background: var(--ev-lumi); color: var(--ev-teksti); font-family: var(--font-body); font-weight: 450; font-size: 16px; line-height: 1.6; }
+/* Alaosan lumihanki nousee sivun päälle: viimeisen osion alle jää tilaa, kun uutiskirjettä ei ole välissä. */
+.alasivu:not(:has(+ .lvuk)) { padding-bottom: calc(clamp(30px, 4.4vw, 64px) + 36px); }
+.alasivu :is(a, button, summary, input, select):focus-visible { outline: 3px solid var(--ev-pinkki); outline-offset: 3px; }
+/* Sisäisten mainosrivien container täyttää saman 1472 px säiliön (sääntö 119). */
+.alasivu [class~="max-w-7xl"], .alasivu [class~="max-w-6xl"] { max-width: none; padding-inline: 0; }
+
+.asa-osio { padding-block: 28px; }
+@media (min-width: 1024px) { .asa-osio { padding-block: 38px; } }
+.asa-h2 { margin: 0; font-family: var(--font-body); font-weight: 740; font-size: clamp(24px, 20px + 1.1vw, 36px); line-height: 1.12; letter-spacing: -.028em; color: var(--ev-muste); text-transform: none; text-wrap: balance; hyphens: manual; }
+.asa-h2::after { content: ""; display: block; width: 44px; height: 4px; margin-top: 10px; border-radius: 4px; background: var(--ev-pinkki); }
+.asa-h3 { margin: 0; font-family: var(--font-body); font-weight: 700; font-size: clamp(19px, 18px + .35vw, 23px); line-height: 1.25; letter-spacing: -.018em; color: var(--ev-muste); text-wrap: balance; }
+:is(:lang(ja), :lang(zh), :lang(ko)) :is(.asa-h2, .asa-h3) { letter-spacing: 0; line-height: 1.28; }
+
+.asa-kortti { border: 1px solid #9DB4D2; border-radius: 20px; background: #fff; box-shadow: var(--ev-varjo); }
+.asa-vinkki { border: 1px solid #E9C46A; border-radius: 16px; background: #FFF1CC; color: #33260A; }
+.asa-numero { display: inline-grid; place-items: center; flex: none; width: 34px; height: 34px; border-radius: 50%; background: var(--ev-sini); font-size: 16px; font-weight: 700; line-height: 1; color: #fff; }
+.asa-pallo-lista { display: grid; gap: 10px; font-size: 16px; line-height: 1.55; color: var(--ev-teksti); }
+.asa-pallo-lista > li { position: relative; padding-left: 20px; }
+.asa-pallo-lista > li::before { content: ""; position: absolute; left: 0; top: .56em; width: 8px; height: 8px; border-radius: 50%; background: var(--ev-pinkki); }
+
+/* Suodatinvälilehdet (Boutiques ym.) */
+.asa-valilehdet { display: inline-flex; flex-wrap: wrap; gap: 6px; padding: 5px; border: 1px solid #9DB4D2; border-radius: 999px; background: #fff; box-shadow: var(--ev-varjo); }
+.asa-valilehdet button { min-height: 44px; padding: 8px 20px; border-radius: 999px; font-size: 15.5px; font-weight: 700; line-height: 1.2; color: var(--ev-sini); cursor: pointer; transition: background-color .15s ease, color .15s ease; }
+.asa-valilehdet button:hover { background: #EAF2FB; }
+.asa-valilehdet button[aria-pressed="true"] { background: var(--ev-sini); color: #fff; }
+
+/* Taulukot (Shipping) */
+.asa-taulukko-kehys { overflow-x: auto; border: 1px solid #9DB4D2; border-radius: 20px; background: #fff; box-shadow: var(--ev-varjo); }
+.asa-taulukko { width: 100%; border-collapse: collapse; text-align: left; font-size: 16px; }
+.asa-taulukko thead th { padding: 14px 16px; border-bottom: 1px solid #B4C7DD; background: #E4EEF9; font-size: 15px; font-weight: 700; color: var(--ev-sini); }
+.asa-taulukko tbody :is(th, td) { padding: 15px 16px; border-bottom: 1px solid #DCE7F5; vertical-align: top; color: var(--ev-teksti); }
+.asa-taulukko tbody tr:last-child :is(th, td) { border-bottom: 0; }
+.asa-taulukko tbody th { font-weight: 700; color: var(--ev-muste); }
+@media (max-width: 639.98px) {
+  .asa-taulukko thead th, .asa-taulukko tbody :is(th, td) { padding: 12px 11px; font-size: 14.5px; }
+}
+
+/* Luxus-sivun kehystetty 3 kohtauksen kuva (ei tekstiä kuvan päällä, sääntö 121) */
+.lux-kehys { overflow: hidden; border: 1px solid #9DB4D2; border-radius: 22px; background: #0F172A; box-shadow: var(--ev-varjo-iso); }
+.lux-lava { position: relative; height: clamp(220px, 34svh, 290px); overflow: hidden; }
+@media (min-width: 1024px) { .lux-lava { height: 340px; } }
+.lux-kuvateksti-rivi { position: relative; min-height: 46px; padding: 11px 18px; border-top: 1px solid #D5E2F0; background: #fff; font-size: 15px; font-weight: 650; color: var(--ev-sini); }
+.lux-kuvateksti-rivi .lux-caption { position: absolute; inset: 11px 18px; display: flex; align-items: center; gap: 10px; }
+.lux-kuvateksti-rivi .lux-caption::before { content: ""; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--ev-pinkki); }
+
+/* ── 4. Etusivun lopun liuku yhteiseen uutiskirjekorttiin (#DCE9F7) ── */
+.lg-loppu:has(+ .lvuk) { padding-bottom: 12px; background: linear-gradient(180deg, var(--ev-lumi) 0, #DCE9F7 100%); }
+
+/* ── 5. Tietosuoja, evästeet ja käyttöehdot (shared/Legal) sekä 404 — samat mitat kuin laplandwork.comissa ── */
+.asa-laki { padding: 28px 0 calc(clamp(30px, 4.4vw, 64px) + 44px); background: linear-gradient(180deg, #DCE9F7 0, #E8F1FA 160px, var(--ev-lumi) 340px); color: var(--ev-teksti); font-family: var(--font-body); font-weight: 450; }
+.asa-laki .bg-deep-night { min-height: 0; margin: 0; padding: 0; border: 0; background: transparent; color: var(--ev-teksti); }
+.asa-laki section.bg-deep-night { margin-top: 40px; scroll-margin-top: 80px; }
+.asa-laki .bg-deep-night > .max-w-3xl, .asa-laki > .ev-sisus { width: min(100% - 2 * var(--ev-reuna), var(--ev-max)); max-width: none; margin-inline: auto; padding: 0; }
+.asa-laki :is(h1, h2, h3) { font-family: var(--font-body); font-weight: 740; letter-spacing: -.026em; text-transform: none; color: var(--ev-muste); }
+.asa-laki h1 { margin: 4px 0 10px; font-size: clamp(28px, 24px + 1.2vw, 44px); line-height: 1.1; hyphens: manual; }
+.asa-laki h2 { margin-bottom: 8px; font-size: clamp(20px, 18.5px + .4vw, 25px); line-height: 1.22; }
+.asa-laki header h2 { font-size: clamp(24px, 21px + .8vw, 34px); line-height: 1.14; }
+.asa-laki h3 { margin-bottom: 6px; font-size: 18.5px; line-height: 1.3; }
+.asa-laki :is(p, li, div, span, td, th, strong) { color: var(--ev-teksti); }
+.asa-laki :is(p, ul, ol) { max-width: 82ch; font-size: 16px; line-height: 1.62; }
+.asa-laki .uppercase { margin-bottom: 4px; font-size: 15px; letter-spacing: normal; text-transform: none; color: #BE185D; }
+.asa-laki :is(a, button) { font-weight: 650; color: var(--ev-sini); text-decoration: underline; text-underline-offset: 3px; }
+.asa-laki .rounded-xl { border: 1px solid #9DB4D2 !important; background: #fff !important; box-shadow: var(--ev-varjo); }
+.asa-laki .rounded-lg { border-color: #9DB4D2; }
+.asa-laki span.rounded-full { border: 1px solid #9DB4D2; background: #E4EDF8; font-size: 14px; line-height: 1.4; letter-spacing: normal; text-transform: none; color: var(--ev-sini); }
+.asa-laki :is(a, button).rounded-full { min-height: 48px; padding-inline: 24px; border: 1.5px solid var(--ev-sini); background: #fff; font-size: 16px; font-weight: 700; color: var(--ev-sini); text-decoration: none; }
+.asa-laki :is(.text-xs, code) { font-size: 14px; color: var(--ev-sivu); }
+.asa-laki [class*="border-snow"], .asa-laki [class*="border-white"], .asa-laki :is(tr, td, th) { border-color: #D5E2F0 !important; }
+@media (max-width: 767.98px) { .asa-laki .flex > a { display: inline-flex; align-items: center; min-height: 44px; } }
+
+.asa-404 { padding-bottom: calc(clamp(30px, 4.4vw, 64px) + 40px); background: linear-gradient(180deg, #DCE9F7 0, #E8F1FA 45%, var(--ev-lumi) 100%); color: var(--ev-teksti); }
+.asa-404 h1 { font-family: var(--font-body); font-weight: 740; font-size: clamp(28px, 24px + 1.6vw, 44px); line-height: 1.1; letter-spacing: -.028em; color: var(--ev-muste); text-wrap: balance; }
+.asa-404 h1 + p { max-width: 52ch; margin-inline: auto; font-size: 17px; line-height: 1.55; color: var(--ev-teksti); text-wrap: pretty; }
+.asa-404 p[aria-hidden] { font-family: var(--font-body); font-weight: 760; letter-spacing: -.04em; }
+.asa-404 a { min-height: 50px; font-weight: 700; }

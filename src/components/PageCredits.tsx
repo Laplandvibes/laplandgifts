@@ -3,10 +3,8 @@ import { useLang } from '../i18n/useLang'
 import { LAHJAHAKU_COPY } from '../locales/lahjahakuCopy'
 
 /**
- * One credit line per page for every open-licence / stock photograph shown on it. The marks on the pictures are text
- * only, so the links CC BY / BY-SA require live here: each title links to the file page at the source, each licence
- * to its deed. The list opens from one line at the end of the page (Vesa 18.12.2026). Titles are the source's own, so the line needs no translation beyond the prefix. Grouped by author +
- * licence + cropped. A cropped file says so (CC BY §3(a)(1)(B)). Receipts: data/photoCredits.ts.
+ * Sivun avoimen lisenssin valokuvien tekijätiedot ja lisenssilinkit yhdessä
+ * avattavassa rivissä sivun lopussa (sääntö 121, CC BY / BY-SA §3(a) / §4(b)).
  */
 export default function PageCredits({ images, className = '' }: { images: string[]; className?: string }) {
   const lang = useLang()
@@ -25,29 +23,29 @@ export default function PageCredits({ images, className = '' }: { images: string
   if (!groups.length) return null
   const link = 'underline decoration-[#9DB4D2] underline-offset-2 hover:text-[#002F6C]'
   return (
-    <div className={`mx-auto max-w-7xl px-4 py-6 ${className}`} data-photo-credits>
+    <div className={`ev-sisus py-6 ${className}`} data-photo-credits>
       <details className="lg-tekijat">
-      <summary>{LAHJAHAKU_COPY[lang].credits}</summary>
-      <p>
-        {groups.map((g, i) => (
-          <span key={g.author + g.license + g.cropped}>
-            {i > 0 && '; '}
-            {g.rows.map((r, k) => (
-              <span key={r.key}>
-                {k > 0 && ', '}
-                <a href={r.url} target="_blank" rel="noopener" translate="no" className={link}>
-                  {r.title}
-                </a>
-              </span>
-            ))}
-            : <span translate="no">{g.author}</span>,{' '}
-            <a href={g.licenseUrl} target="_blank" rel="license noopener" className={`${link} whitespace-nowrap`}>
-              {g.license}
-            </a>
-            {g.cropped && ` (${w.cropped})`}
-          </span>
-        ))}
-      </p>
+        <summary>{LAHJAHAKU_COPY[lang].credits}</summary>
+        <p className="mt-2">
+          {groups.map((g, i) => (
+            <span key={g.author + g.license + g.cropped}>
+              {i > 0 && '; '}
+              {g.rows.map((r, k) => (
+                <span key={r.key}>
+                  {k > 0 && ', '}
+                  <a href={r.url} target="_blank" rel="noopener" translate="no" className={link}>
+                    {r.title}
+                  </a>
+                </span>
+              ))}
+              : <span translate="no">{g.author}</span>,{' '}
+              <a href={g.licenseUrl} target="_blank" rel="license noopener" className={`${link} whitespace-nowrap`}>
+                {g.license}
+              </a>
+              {g.cropped && ` (${w.cropped})`}
+            </span>
+          ))}
+        </p>
       </details>
     </div>
   )

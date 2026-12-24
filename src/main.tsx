@@ -5,6 +5,7 @@ import './index.css'
 import './shared/uusiIlme/fontti.css'
 import './shared/uusiIlme/osat.css'
 import './lg.css'
+import './alasivut.css'
 import App from './App.tsx'
 import { adoptPrerenderedHead } from './shared/seo/adoptPrerenderedHead'
 

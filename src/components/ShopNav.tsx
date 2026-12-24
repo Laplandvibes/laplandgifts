@@ -420,15 +420,14 @@ export default function ShopNav() {
           etusivulle ja tuote-/lakisivuille jäisi tyhjä kaistale, jolla on
           alareunan viiva mutta ei sisältöä. */}
       {crumbLabels[here] && (
-        <div className="border-b border-[#D5E2F0] bg-sand">
+        <div className="lg-muru-nauha">
           <Breadcrumbs
             lang={lang}
             to={to}
             labelMap={crumbLabels}
-            className="text-gray"
-            accentClassName="hover:text-amber hover:opacity-100"
-            // Alle 1024 px murupolku keskelle samalle akselille kuin keskitetty otsikko (Vesa 17.10.2026); tietokoneella vasen reuna ennallaan.
-            containerClassName="max-w-7xl mx-auto px-4 sm:px-6 max-lg:justify-center"
+            className="text-[#334155]"
+            accentClassName="hover:text-[#DB2777] hover:opacity-100"
+            containerClassName="ev-sisus"
           />
         </div>
       )}

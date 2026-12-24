@@ -114,8 +114,8 @@ export default function GygTopRated({ tourIds, lang }: { tourIds: string[]; lang
     <section className={shown ? 'mb-12' : 'h-0 overflow-hidden'} aria-hidden={!shown}>
       {shown && (
         <>
-          <h2 className="mb-2 font-heading text-3xl tracking-wide text-gray">{c.h2}</h2>
-          <p className="mb-5 max-w-2xl text-sm text-muted">{c.note}</p>
+          <h2 className="asa-h2 mb-3">{c.h2}</h2>
+          <p className="mb-6 max-w-3xl text-[16px] text-[#334155]">{c.note}</p>
         </>
       )}
       <div className="-mx-4 overflow-x-auto overscroll-x-contain px-4 [scrollbar-width:none] sm:-mx-6 sm:px-6 xl:mx-0 xl:overflow-visible xl:px-0 [&::-webkit-scrollbar]:hidden">

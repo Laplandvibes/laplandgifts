@@ -4,6 +4,7 @@ import ShopNav from '../components/ShopNav'
 // components/Footer on tämän sivuston kääre, joka syöttää sille COPY:n ja
 // footerDictin, joten sivut käyttävät sitä (sama kuin Home.tsx).
 import Footer from '../components/Footer'
+import AlasivunAlku from '../components/AlasivunAlku'
 import ProductGridSection from '../components/shop/ProductGridSection'
 import ExperienceCard from '../components/shop/ExperienceCard'
 import { categoryBySlug } from '../data/categories'
@@ -22,9 +23,7 @@ import ThemePicks from '../components/shop/ThemePicks'
 import { useShippingCountry } from '../context/ShippingCountry'
 import { countryName } from '../data/countryNames'
 import { useLang, useLocalePath, stripLocale, type Lang } from '../i18n/useLang'
-import { imgSrcSet } from '../lib/img'
 import { useHashScroll } from '../lib/useHashScroll'
-import PhotoMark from '../components/PhotoMark'
 import PageCredits from '../components/PageCredits'
 import { SHOP_COPY } from '../locales/shopCopy'
 import { LAHJAHAKU_COPY } from '../locales/lahjahakuCopy'
@@ -183,109 +182,54 @@ export default function Category() {
     return [...sorted.filter((p) => !lifted.has(p.slug)), ...sorted.filter((p) => lifted.has(p.slug))]
   }
 
+  const countMeta = raja > 0 ? (
+    <span className="lg-raja">
+      {t.productCount(visible.length)}, {LAHJAHAKU_COPY[lang].upTo(new Intl.NumberFormat(lang, { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 }).format(raja))}
+      <Link to={to(category.slug)} className="font-bold text-[#DB2777] underline underline-offset-4 hover:text-[#BE185D]">{t.showAll}</Link>
+    </span>
+  ) : country && !isExperiences && visible.length < all.length ? (
+    <span className="inline-flex flex-wrap items-center gap-3">
+      <span>{t.filteredCount(visible.length, all.length, countryName(country, lang))}</span>
+      <button type="button" onClick={() => setCountry('')} className="font-bold text-[#DB2777] underline underline-offset-4 hover:text-[#BE185D]">
+        {t.showAll}
+      </button>
+    </span>
+  ) : (
+    t.productCount(isExperiences ? GIFT_EXPERIENCES.length + visible.length : visible.length)
+  )
+
+  const rail = CATEGORY_RAIL[category.id]
+  const railSnapshot = rail ? saatavillaOlevat(rail.snapshot) : null
+
   return (
     <>
       <ShopNav />
-      <main className="bg-sand" id="main-content" tabIndex={-1}>
-        <header className="relative overflow-hidden">
-          <picture>
-            <source srcSet={imgSrcSet(category.image, 'avif')} sizes="100vw" type="image/avif" />
-            {/* Kategoriasivun kuva on sivun LCP-elementti aivan kuten etusivun
-                hero: se on ruudun yläreunassa ennen mitään muuta sisältöä.
-                loading="lazy" viivästyttäisi juuri sen kuvan, jota lukija
-                odottaa, joten se ladataan korkealla prioriteetilla. srcSet
-                antaa selaimen valita ruudun kokoiselle kaistalle sopivan
-                version 1200 pikselin sijaan. */}
-            <img
-              src={`/images/${category.image}.webp`}
-              srcSet={imgSrcSet(category.image, 'webp')}
-              sizes="100vw"
-              alt=""
-              width={1600}
-              height={640}
-              loading="eager"
-              fetchPriority="high"
-              decoding="async"
-              className="h-[46svh] min-h-72 max-h-[560px] w-full object-cover"
-              style={{ objectPosition: category.focal ?? "center" }}
-            />
-          </picture>
-          <PhotoMark image={category.image} />
-          {/* 🔴 Yksi tummennus, alhaalta (Vesa 7.11.2026: "onhan nämä hero osiot lähes
-              kaikkialla ihan poor?"). Ennen kuvan päällä oli KAKSI kerrosta: koko
-              kuvan peittävä night/55 ja sen päällä alhaalta night/80-liukuväri.
-              Yhdessä ne himmensivät kuvan yläreunaakin yli puolella, vaikka teksti
-              on vain alaosassa, ja jokainen kategoriakuva näytti likaiselta. Nyt
-              tummennus on vain tekstin kohdalla. Puhelimessa teksti vie suuremman
-              osan kaistasta, joten liukuväri nousee siellä korkeammalle. */}
-          <div
-            className="absolute inset-0 bg-gradient-to-t from-night/90 via-night/65 via-50% to-night/15 md:via-night/50 md:via-40% md:to-transparent"
-            aria-hidden="true"
-          />
-          <div className="absolute inset-0 flex items-end">
-            <div className="mx-auto w-full max-w-7xl px-4 pb-8">
-              <h1 className="font-heading text-5xl tracking-wide text-white text-center lg:text-left md:text-7xl">
-                {t.names[category.id]}
-              </h1>
-              <p className="mx-auto w-fit lg:mx-0 lg:w-auto mt-3 max-w-2xl text-white/85">{t.intro[category.id]}</p>
-            </div>
-          </div>
-        </header>
+      <main className="alasivu" id="main-content" tabIndex={-1}>
+        <AlasivunAlku
+          title={t.names[category.id]}
+          description={<p>{t.intro[category.id]}</p>}
+          meta={countMeta}
+          image={{ name: category.image, focal: category.focal }}
+        />
 
-        <div className="mx-auto max-w-7xl px-4 py-10 md:py-14">
-          {/* Suodatin näkyviin (Vesa 5.9.: "superfoodeja on 3?" — selaimessa oli
-              US valittuna, 17 muuta olivat piilossa eikä sivu sanonut sitä). */}
-          <p className="mb-6 text-sm text-muted text-center lg:text-left">
-            {raja > 0 ? (
-              <span className="lg-raja">
-                {t.productCount(visible.length)}, {LAHJAHAKU_COPY[lang].upTo(new Intl.NumberFormat(lang, { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 }).format(raja))}
-                <Link to={to(category.slug)} className="font-semibold text-amber underline underline-offset-2">{t.showAll}</Link>
-              </span>
-            ) : country && !isExperiences && visible.length < all.length ? (
-              <>
-                {t.filteredCount(visible.length, all.length, countryName(country, lang))}
-                {' · '}
-                <button type="button" onClick={() => setCountry('')} className="font-medium text-amber underline-offset-2 hover:underline">
-                  {t.showAll}
-                </button>
-              </>
-            ) : (
-              t.productCount(isExperiences ? GIFT_EXPERIENCES.length + visible.length : visible.length)
-            )}
-          </p>
+        <div className="ev-sisus asa-osio">
           {isExperiences ? (
             <>
-              {/* Elämyslahjat.fi:n lahjakortit ensin: ne ovat ostettavia
-                  tuotteita komissiolla, GYG-retket alla varataan päivälle.
-                  Toimitusmaasuodatin koskee näitäkin, mutta sähköpostitse
-                  toimitettava lahjakortti on worldwide eikä siksi katoa. */}
               {visible.length > 0 && (
                 <section className="mb-12">
-                  <h2 className="mb-2 font-heading text-3xl tracking-wide text-gray text-center lg:text-left">
-                    {tx.voucherH2}
-                  </h2>
-                  <p className="mx-auto w-fit lg:mx-0 lg:w-auto mb-5 max-w-2xl text-sm text-muted">{tx.voucherNote}</p>
+                  <h2 className="asa-h2 mb-3">{tx.voucherH2}</h2>
+                  <p className="mb-6 max-w-3xl text-[16px] text-[#334155]">{tx.voucherNote}</p>
                   <ProductGridSection products={visible} lang={lang} emptyMessage={emptyMessage} />
                 </section>
               )}
-              {/* GetYourGuiden suosikit (6.11.2026): GYG:n oma upotus näyttää
-                  järjestäjien kuvat, arvosanat ja päivän hinnat. Piilossa kunnes
-                  upotus on piirtynyt (evästesuostumus), ks. GygTopRated. */}
-              {/* Hintarajan kanssa vain lahjakortit: retkien hinnat tulevat GetYourGuidesta, joten ne eivät kuulu rajattuun määrään. */}
               {!raja && <GygTopRated tourIds={TOP_RATED_TOUR_IDS} lang={lang} />}
-              {/* 🔴 Ryhmitelty, ei yhtenä listana (Vesa 2.8.: "kyllä pitää olla
-                  ihan useita kymmeniä täällä ja kategorioittain"). 24 korttia
-                  peräkkäin on luettelo; kahdeksan otsikoitua ryhmää on
-                  valikoima, josta lahjan etsijä löytää haluamansa. */}
               {!raja && EXPERIENCE_GROUPS.map((g) => {
                 const rows = experiencesByGroup(g)
                 if (!rows.length) return null
                 return (
                   <section key={g} className="mb-12 last:mb-0">
-                    <h2 className="mb-5 font-heading text-3xl tracking-wide text-gray text-center lg:text-left">
-                      {tx.groups[g]}
-                    </h2>
-                    <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 sm:max-lg:[&>*:last-child:nth-child(odd)]:col-span-2 sm:max-lg:[&>*:last-child:nth-child(odd)]:justify-self-center sm:max-lg:[&>*:last-child:nth-child(odd)]:w-[calc(50%_-_0.625rem)]">
+                    <h2 className="asa-h2 mb-6">{tx.groups[g]}</h2>
+                    <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
                       {rows.map((p) => (
                         <ExperienceCard key={p.path} pick={p} lang={lang} />
                       ))}
@@ -293,45 +237,21 @@ export default function Category() {
                   </section>
                 )
               })}
-              {/* Hinnan lukupäivä kerran sivun lopussa, ei jokaisessa kortissa.
-                  Kortissa se luki muodossa "Alkaen 198 € GetYourGuidessa,
-                  hinta luettu 2026-07-29", mikä on asiakkaalle kohinaa. */}
-              {/* Vain kun jokin kortti näyttää hinnan: yli 7 vrk vanha hinta ei näy
-                  (Vesa 4.10.2026), eikä lukupäivää kerrota hinnoille joita ei ole. */}
               {!raja && GIFT_EXPERIENCES.some((p) => gygFreshPrice(p)) && (
-                <p className="mt-10 border-t border-line pt-5 text-xs text-muted">
+                <p className="mt-10 border-t border-[#DCE7F5] pt-5 text-[14.5px] text-[#334155]">
                   {tx.priceAsOf(lukupaiva(GYG_PRICE_AS_OF, lang))}
                 </p>
               )}
             </>
           ) : (
             <>
-              {/* 🔴 Ryhmitelty kategorian sisällä (Vesa 2.8.: "kaikkia
-                  tuotteita on liian vähän ja ilman kategorisointia").
-                  Kahdellakymmenellä herkulla yksi ruudukko on luettelo, jossa
-                  salmiakki, suklaa, tee ja kuivaliha ovat sekaisin.
-                  Ryhmittely ei piilota mitään: kartasta puuttuva tuote päätyy
-                  nimettömään ryhmään listan loppuun, ja jos ryhmiä on vain
-                  yksi, otsikkoa ei näytetä lainkaan. */}
-              {/* 🔴 Teemapoiminnat ennen alaryhmiä. Käsityösivu avautui
-                  ensimmäiseen alaryhmään eli saippuaan (Vesa 12.8.: "miksi
-                  käsityöt-osiossa ekana tulee saippuaa? pitäisi olla
-                  kategorisoitu että heti tästä alusta voi valita mitä haluaa
-                  katsoa"). Nosto näyttää heti mistä sivulla on kyse ja vie
-                  yhdellä klikillä koko teemaan kategorian yli.
-
-                  Vain kaksi vahvinta: kolmas nosto työntäisi varsinaisen
-                  valikoiman kahden ruudun päähän. Suodatettua listaa ei
-                  nosteta, koska maavalinnan tehnyt lukija näkee jo pelkkää
-                  itselleen toimitettavaa. */}
               {!country && !raja &&
                 lifts.map(({ theme, items }) => (
-                    <ThemePicks key={theme.id} themeId={theme.id} items={items} lang={lang} />
-                  ))}
+                  <ThemePicks key={theme.id} themeId={theme.id} items={items} lang={lang} />
+                ))}
               {(() => {
                 const groups = groupProducts(category.id, visible).map((g) => {
                   const items = shelfOrder(g.items)
-                  // Ilman maavalintaa vajaa rivi täydentyy saman aiheen tuotteilla (data/hyllynTaydennys.ts).
                   return { ...g, items: country ? items : taytaHylly(g.id, items, visible) }
                 })
                 if (!visible.length || groups.length <= 1) {
@@ -345,65 +265,57 @@ export default function Category() {
                 }
                 return groups.map((g) => {
                   const label = subgroupLabel(g.id, lang)
-                  // Hyllyn otsake herkuilla ja varusteissa: mikä hylly on ja miksi (varusteissa: mitä ei saa lainaksi).
                   const note = category.id === 'treats' || category.id === 'gear' ? subgroupNote(g.id, lang) : undefined
-                  // Teeman oma hylly (Joulukoristeet, Joulun herkut) vie teemasivulle,
-                  // koska sivun kärjen teemanosto jätetään silloin pois (themesForCategory).
                   const shelfTheme = SUBGROUP_THEME[g.id]
                   return (
                     <section key={g.id} id={g.id} className="mb-12 scroll-mt-36 last:mb-0">
                       {label && (
-                        <h2 className={`${note ? 'mb-2' : 'mb-5'} font-heading text-3xl tracking-wide text-gray text-center lg:text-left`}>
+                        <h2 className={`asa-h2 ${note ? 'mb-3' : 'mb-6'}`}>
                           {label}
                         </h2>
                       )}
-                      {note && <p className="mx-auto w-fit lg:mx-0 lg:w-auto mb-5 max-w-2xl text-sm text-muted">{naytolle(note)}</p>}
+                      {note && <p className="mb-6 max-w-3xl text-[16px] text-[#334155]">{naytolle(note)}</p>}
                       <ProductGridSection
                         products={g.items}
                         lang={lang}
                         emptyMessage={emptyMessage}
                       />
                       {shelfTheme && (
-                        <Link
-                          to={to(`/theme/${shelfTheme}`)}
-                          className="mx-auto mt-5 flex w-fit items-center gap-2 rounded-full border border-line bg-card px-5 py-2.5 font-body text-sm text-gray transition-colors hover:border-pink hover:text-pink lg:mx-0"
-                        >
-                          {naytolle(THEME_COPY[lang].seeAll[shelfTheme])}
-                          <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                        </Link>
+                        <div className="mt-6">
+                          <Link to={to(`/theme/${shelfTheme}`)} className="ev-nappi ev-nappi--toinen">
+                            {naytolle(THEME_COPY[lang].seeAll[shelfTheme])}
+                            <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
+                          </Link>
+                        </div>
                       )}
                     </section>
                   )
                 })
               })()}
 
-              {/* Opassivun nosto: superfoodien tunnetuin hakusana on pakuri,
-                  ja opas vastaa siihen tietointenttiin, jota kategoriasivu ei
-                  palvele. Opas on fi+en (Pakuri.tsx); nosto on lukijan
-                  kielellä, ks. PAKURI_TEASER. */}
               {category.id === 'superfoods' && (
-                <p className="mt-10 text-sm text-muted">
-                  {PAKURI_TEASER[lang].lead}
-                  <Link
-                    to={to('/pakuri')}
-                    className="font-medium text-amber underline-offset-2 hover:underline"
-                  >
-                    {PAKURI_TEASER[lang].link}
-                  </Link>
-                  {PAKURI_TEASER[lang].tail}
-                </p>
+                <div className="asa-kortti mt-12 p-5 sm:p-6">
+                  <p className="text-[16px] leading-relaxed text-[#0F172A]">
+                    {PAKURI_TEASER[lang].lead}
+                    <Link
+                      to={to('/pakuri')}
+                      className="font-bold text-[#002F6C] underline decoration-[#9DB4D2] underline-offset-4 hover:text-[#DB2777] hover:decoration-[#DB2777]"
+                    >
+                      {PAKURI_TEASER[lang].link}
+                    </Link>
+                    {PAKURI_TEASER[lang].tail}
+                  </p>
+                </div>
               )}
             </>
           )}
         </div>
 
-        {/* Sama leveys kuin tuoteruudukolla: kapeampi kelluva kehys tuoteruudukon
-            alla luki eri kohtaan asetettuna (Vesa 5.9.: "eriparia ja eri kohdassa"). */}
-        {CATEGORY_RAIL[category.id] && (
-          <div className="mx-auto max-w-7xl px-4 pb-12">
+        {rail && railSnapshot && (
+          <div className="ev-sisus pb-10">
             <ProductRail
-              partner={CATEGORY_RAIL[category.id].partner}
-              snapshot={saatavillaOlevat(CATEGORY_RAIL[category.id].snapshot) ?? CATEGORY_RAIL[category.id].snapshot}
+              partner={rail.partner}
+              snapshot={railSnapshot}
               lang={lang}
               sid={`category_${category.id}_rail`}
               variant="light"

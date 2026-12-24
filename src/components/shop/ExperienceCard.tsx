@@ -5,30 +5,14 @@ import { AFFILIATE_REL } from '../../data/partners'
 import type { Lang } from '../../i18n/useLang'
 import { SHOP_COPY } from '../../locales/shopCopy'
 import { experienceDuration, experienceName, experiencePlace } from '../../locales/experienceNames'
-import PhotoMark from '../PhotoMark'
 
-/**
- * Elämyskortti. Linkki rakennetaan aina gygHref():llä, joka reitittää
- * go.laplandvibes.com-Workerin kautta: raakaa partner-URL:ia ei kirjoiteta
- * lähdekoodiin. rel jättää tarkoituksella noreferrerin pois, koska Worker
- * lukee Refererin attribuutioon.
- */
 export default function ExperienceCard({ pick, lang }: { pick: GiftExperience; lang: Lang }) {
   const t = SHOP_COPY[lang].experience
-  // Nimi, paikka ja kesto lukijan kielellä (28.9.2026 asti fi tai en kaikille).
   const duration = experienceDuration(pick, lang)
-  // Yli 7 vrk vanha GYG-hinta ei näy (Vesa 4.10.2026, shared/gyg/picks.ts).
   const price = gygFreshPrice(pick)
   return (
-    <article className="flex flex-col overflow-hidden rounded-2xl border border-line bg-card">
-      {/* Kortissa on aina kuva. Ilman sitä kortti oli pelkkä tekstilaatikko
-          eikä erottunut mistään (Vesa 1.8.). 9.10.2026 alkaen kuva on aito
-          valokuva avoimella lisenssillä (oli tekoälykuva, Vesa 4.10.), ja
-          lähdemerkintä on kuvan päällä (PhotoMark) ja sivun krediittirivillä
-          (PageCredits). Verkoston linjaus on yhä, ettei GetYourGuiden omia
-          kuvia oteta, koska ne kuuluvat retkien järjestäjille. Kuva näyttää
-          saman toiminnan Lapissa, ei kyseisen järjestäjän omaa kuvaa. */}
-      <div className="category-media relative overflow-hidden bg-sand-deep">
+    <article className="asa-kortti flex flex-col overflow-hidden">
+      <div className="category-media relative overflow-hidden bg-[#DCE9F7]">
         <picture>
           <source
             type="image/avif"
@@ -47,38 +31,27 @@ export default function ExperienceCard({ pick, lang }: { pick: GiftExperience; l
             className="h-full w-full object-cover"
           />
         </picture>
-        <PhotoMark image={pick.image} />
       </div>
-      <div className="flex flex-1 flex-col gap-3 p-5">
-        <span className="inline-flex items-center gap-1.5 text-[13px] font-semibold uppercase tracking-widest text-muted">
-          <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
+      <div className="flex flex-1 flex-col gap-2.5 p-5">
+        <span className="inline-flex items-center gap-1.5 text-[14px] font-semibold text-[#334155]">
+          <MapPin className="h-4 w-4 shrink-0 text-[#002F6C]" aria-hidden="true" />
           {experiencePlace(pick, lang)}
         </span>
-        {/* Sama kuin ProductCardissa: retken nimi on sekakirjaiminen lause
-            ("Rovaniemi: Husky Sledge Ride"), ei osion otsikko, joten se ladotaan
-            leipätekstifontilla eikä versaalilla Bebas Neuella. */}
-        <h3 className="font-body text-lg font-semibold leading-snug tracking-normal text-gray">
+        <h3 className="text-[19px] font-bold leading-snug text-[#0F172A]">
           {experienceName(pick, lang)}
         </h3>
-        {/* Hinta on GetYourGuiden oma "alkaen"-hinta lukupäivänä, ei meidän.
-            Rivi ilman hintaa renderöityy ilman hintaa, ei arvauksella. */}
         {price && (
-          <p className="text-sm font-semibold text-gray">{t.priceNote(price)}</p>
+          <p className="text-[16px] font-bold text-[#0F172A]">{t.priceNote(price)}</p>
         )}
-        {duration && <p className="text-sm text-muted">{t.duration(duration)}</p>}
-        {/* Oma sid: pickin oma sid on kuratoivan sivuston mukaan nimetty
-            (hub_home_pick_*, kids_home_pick_*), joten giftsin GYG-tuotto
-            raportoitui muiden sivustojen placement-nimille eikä sitä voinut
-            kohdentaa (mitattu 14.8.2026). Ryhmä + GYG:n t-tunnus polusta =
-            uniikki ja raportissa luettava. */}
+        {duration && <p className="text-[15px] text-[#334155]">{t.duration(duration)}</p>}
         <a
           href={gygHref(pick, lang, `gifts_${pick.group}_${(pick.path.match(/t\d+$/) || ['exp'])[0]}`)}
           target="_blank"
           rel={AFFILIATE_REL}
-          className="mt-auto inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-amber px-5 py-3 font-medium text-white transition-colors hover:bg-amber/90"
+          className="mt-auto inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#DB2777] px-5 py-3 text-[15.5px] font-bold text-white shadow-[0_14px_26px_-16px_rgba(190,24,93,0.85)] transition-[transform,background-color] duration-150 hover:-translate-y-[1px] hover:bg-[#BE185D]"
         >
           {t.viewOnGyg}
-          <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+          <ArrowUpRight className="h-4 w-4 shrink-0" aria-hidden="true" />
         </a>
       </div>
     </article>

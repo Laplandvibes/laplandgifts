@@ -19,16 +19,14 @@ export default function BuyButton({
   const partner = PARTNERS[product.partnerId]
   const t = SHOP_COPY[lang].product
   const props = buyLinkProps(product, sid)
-  // min-h-11 = 44 px: sm-koon pystypadding jäisi muuten 40 pikseliin, mikä
-  // alittaa kosketuskohteen vähimmäiskoon.
-  const pad = size === 'lg' ? 'px-7 py-4 text-lg' : 'px-4 py-2.5 text-sm'
+  const pad = size === 'lg' ? 'min-h-[52px] px-7 py-3.5 text-[16.5px]' : 'min-h-11 px-5 py-2.5 text-[15px]'
   return (
     <a
       {...props}
-      className={`inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-amber font-medium text-white transition-colors hover:bg-amber/90 ${pad}`}
+      className={`inline-flex items-center justify-center gap-2 rounded-full bg-[#DB2777] font-bold text-white shadow-[0_14px_26px_-16px_rgba(190,24,93,0.85)] transition-[transform,background-color] duration-150 hover:-translate-y-[1px] hover:bg-[#BE185D] ${pad}`}
     >
       {t.buyAt(partner.name)}
-      <ArrowUpRight className="h-5 w-5" aria-hidden="true" />
+      <ArrowUpRight className="h-5 w-5 shrink-0" aria-hidden="true" />
     </a>
   )
 }

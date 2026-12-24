@@ -7,6 +7,7 @@ import ShopNav from '../components/ShopNav'
 // sivustolla, sama kuin Home.tsx), joten CTA-sivu ei tarvitse erillistä
 // disclosure-komponenttia.
 import Footer from '../components/Footer'
+import AlasivunAlku from '../components/AlasivunAlku'
 import { AFFILIATE_REL, PARTNERS, partnerHref } from '../data/partners'
 import { trackAffiliateClick } from '../lib/analytics'
 import { useLang, useLocalePath } from '../i18n/useLang'
@@ -242,83 +243,72 @@ export default function MoominMugs() {
   return (
     <>
       <ShopNav />
-      <main className="bg-sand pb-14 md:pb-20" id="main-content" tabIndex={-1}>
-        <header className="border-b border-line bg-card">
-          <div className="mx-auto max-w-4xl px-4 py-10 md:py-14 max-lg:text-center">
-            <h1 className="font-heading text-5xl tracking-wide text-gray md:text-7xl">{t.h1}</h1>
-            <p className="mt-4 max-w-3xl leading-relaxed text-muted max-lg:mx-auto max-lg:w-fit max-lg:text-left">{t.lead}</p>
-          </div>
-        </header>
+      <main className="alasivu" id="main-content" tabIndex={-1}>
+        <AlasivunAlku
+          title={t.h1}
+          description={<p>{t.lead}</p>}
+        />
 
-        <div className="mx-auto max-w-4xl px-4">
-          {/* ── Miksi arvokas ─────────────────────────────────────────── */}
-          <section className="mt-10 md:mt-14">
-            <h2 className="font-heading text-3xl tracking-wide text-gray md:text-4xl text-center lg:text-left">{t.whyTitle}</h2>
-            <div className="mt-5 grid gap-4 sm:grid-cols-2">
+        <div className="ev-sisus asa-osio space-y-12">
+          <section>
+            <h2 className="asa-h2 mb-6">{t.whyTitle}</h2>
+            <div className="grid gap-5 sm:grid-cols-2">
               {t.why.map((w) => (
-                <div key={w.title} className="rounded-2xl border border-line bg-card p-5">
-                  <h3 className="font-heading text-2xl tracking-wide text-gray">{w.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted">{w.body}</p>
+                <div key={w.title} className="asa-kortti p-6">
+                  <h3 className="asa-h3">{w.title}</h3>
+                  <p className="mt-2.5 text-[16px] leading-relaxed text-[#0F172A]">{w.body}</p>
                 </div>
               ))}
             </div>
           </section>
 
-          {/* ── Tunnistaminen ─────────────────────────────────────────── */}
-          <section className="mt-12">
-            <h2 className="font-heading text-3xl tracking-wide text-gray md:text-4xl text-center lg:text-left">{t.idTitle}</h2>
-            <p className="mt-2 max-w-3xl text-muted">{t.idIntro}</p>
-            <ol className="mt-6 space-y-4">
+          <section>
+            <h2 className="asa-h2 mb-3">{t.idTitle}</h2>
+            <p className="mb-6 max-w-3xl text-[16.5px] text-[#334155]">{t.idIntro}</p>
+            <ol className="grid gap-4 lg:grid-cols-2">
               {t.idSteps.map((s, i) => (
-                <li key={s.title} className="flex gap-4 rounded-2xl border border-line bg-card p-5">
-                  <span
-                    className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-amber font-heading text-xl text-white"
-                    aria-hidden="true"
-                  >
-                    {i + 1}
-                  </span>
+                <li key={s.title} className="asa-kortti flex gap-4 p-5 sm:p-6">
+                  <span className="asa-numero" aria-hidden="true">{i + 1}</span>
                   <div className="min-w-0">
-                    <h3 className="font-medium text-gray">{s.title}</h3>
-                    <p className="mt-1 text-sm leading-relaxed text-muted">{s.body}</p>
+                    <h3 className="text-[18px] font-bold text-[#0F172A]">{s.title}</h3>
+                    <p className="mt-1.5 text-[16px] leading-relaxed text-[#0F172A]">{s.body}</p>
                   </div>
                 </li>
               ))}
             </ol>
           </section>
 
-          {/* ── Arvot: suuruusluokat, ei keksittyjä täsmähintoja ──────── */}
-          <section className="mt-12">
-            <h2 className="font-heading text-3xl tracking-wide text-gray md:text-4xl text-center lg:text-left">{t.valueTitle}</h2>
-            {t.valueBody.map((p) => (
-              <p key={p.slice(0, 24)} className="mt-4 max-w-3xl leading-relaxed text-muted">
-                {p}
-              </p>
-            ))}
+          <section className="max-w-[78ch]">
+            <h2 className="asa-h2 mb-4">{t.valueTitle}</h2>
+            <div className="space-y-4 text-[16.5px] leading-relaxed text-[#0F172A]">
+              {t.valueBody.map((p) => (
+                <p key={p.slice(0, 24)}>{p}</p>
+              ))}
+            </div>
           </section>
 
-          {/* ── Osto-CTA: Nordic Nest ensisijaisena ───────────────────── */}
-          <section className="mt-12 rounded-3xl border border-line bg-card p-6 md:p-9">
-            <h2 className="font-heading text-3xl tracking-wide text-gray md:text-4xl text-center lg:text-left">{t.buyTitle}</h2>
-            <p className="mt-3 max-w-3xl leading-relaxed text-muted">{t.buyIntro}</p>
+          <section className="asa-kortti p-6 md:p-9">
+            <h2 className="asa-h2 mb-4">{t.buyTitle}</h2>
+            <p className="max-w-3xl text-[16.5px] leading-relaxed text-[#0F172A]">{t.buyIntro}</p>
             <div className="mt-6">
               <PartnerLink
                 partnerId="nordicnest"
                 dest={NN_CATEGORY}
                 sid="fi_muumimukit_osta_cta"
-                className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-amber px-7 py-4 text-lg font-medium text-white transition-colors hover:bg-amber/90"
+                className="ev-nappi ev-nappi--teko"
               >
                 {t.buyCta}
-                <ArrowUpRight className="h-5 w-5" aria-hidden="true" />
+                <ArrowUpRight className="h-5 w-5 shrink-0" aria-hidden="true" />
               </PartnerLink>
             </div>
-            <ul className="mt-5 space-y-2 text-sm text-muted">
+            <ul className="asa-pallo-lista mt-6">
               <li>
                 {t.buySeasonLabel}{' '}
                 <PartnerLink
                   partnerId="nordicnest"
                   dest={NN_SEASON_MUG}
                   sid="fi_muumimukit_kausimuki"
-                  className="font-medium text-amber underline-offset-2 hover:underline"
+                  className="font-bold text-[#002F6C] underline decoration-[#9DB4D2] underline-offset-4 hover:text-[#DB2777]"
                 >
                   {t.buySeason}
                 </PartnerLink>
@@ -329,7 +319,7 @@ export default function MoominMugs() {
                   partnerId="nordicnest"
                   dest={NN_BRAND}
                   sid="fi_muumimukit_brandisivu"
-                  className="font-medium text-amber underline-offset-2 hover:underline"
+                  className="font-bold text-[#002F6C] underline decoration-[#9DB4D2] underline-offset-4 hover:text-[#DB2777]"
                 >
                   {t.buyBrand}
                 </PartnerLink>
@@ -341,7 +331,7 @@ export default function MoominMugs() {
                     {i > 0 && ', '}
                     <Link
                       to={to(`/product/${l.slug}`)}
-                      className="font-medium text-amber underline-offset-2 hover:underline"
+                      className="font-bold text-[#002F6C] underline decoration-[#9DB4D2] underline-offset-4 hover:text-[#DB2777]"
                     >
                       {l.label}
                     </Link>
@@ -350,16 +340,17 @@ export default function MoominMugs() {
                 .
               </li>
             </ul>
-            <p className="mt-6 border-t border-line pt-5 text-sm text-muted">
+            <p className="mt-6 border-t border-[#DCE7F5] pt-5 text-[15.5px] text-[#334155]">
               {t.nbNote}{' '}
               <PartnerLink
                 partnerId="nordicbuddies"
                 dest={NB_MOOMIN}
                 sid="fi_muumimukit_nordicbuddies"
-                className="font-medium text-amber underline-offset-2 hover:underline"
+                className="font-bold text-[#002F6C] underline decoration-[#9DB4D2] underline-offset-4 hover:text-[#DB2777]"
               >
                 {t.nbCta}
               </PartnerLink>
+              .
             </p>
           </section>
         </div>

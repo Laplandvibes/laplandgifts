@@ -79,7 +79,7 @@ export default function ProductCard({ product, lang }: { product: Product; lang:
         <span className="text-[14px] font-semibold text-muted">
           {product.brand}
         </span>
-        {/* 🔴 Tuotenimi EI ole otsikkofontilla. Otsikkofontti on Bebas Neue eli
+        {/* 🔴 Tuotenimi EI ole otsikkofontilla. Otsikkofontti on otsikkofontti eli
             pelkkiä versaaleja, ja tuotenimet ovat sekakirjaimisia erisnimiä
             numeroineen: "Marttiini Lapinleuku 255" muuttuisi muotoon
             "MARTTIINI LAPINLEUKU 255", josta ei enää erota mikä on brändi ja
