@@ -90,7 +90,7 @@ const nl: ChromeCopy = {
         suggestions: ['Sami duodji-armband', 'Puukko-mes', 'Cadeaumand "Arctic Taste"', 'Kandelaar van rendiergewei'],
       },
       {
-        name: 'Relatiegeschenken',
+        name: 'Relatie\u00adgeschenken',
         description: 'Maak indruk op klanten en partners met arctische premium-cadeaus die opvallen tussen de gebruikelijke zakelijke geschenken.',
         suggestions: ['Puukko-mes (gegraveerd)', 'Cadeaumand "Lapland Luxury"', 'Houten kuksa-beker', 'Noorderlicht-hanger'],
       },
