@@ -38,9 +38,8 @@ body { font-weight: 450; }
 .tabular-nums { font-variant-numeric: lining-nums; }
 ::marker { font-variant-numeric: normal; }
 /* Alaosa (shared/uusiIlme/Footer.tsx): leveys ja reuna samoilla mitoilla kuin sivun sisältö. Sivusto voi ylikirjoittaa --lvf-max ja --lvf-reuna. */
-.lvf { --lvf-reuna: 16px; --lvf-max: 1472px; font-family: var(--font-body); }
+.lvf { --lvf-reuna: 16px; --lvf-max: var(--ev-max, 1472px); font-family: var(--font-body); }
 @media (min-width: 640px) { .lvf { --lvf-reuna: 32px; } }
-@media (min-width: 1720px) and (max-width: 2079.98px) { .lvf { --lvf-max: 1280px; } }
 /* Alaosan lumihanki (clamp(30px, 4.4vw, 64px), Footer.tsx) nousee sivun päälle: viimeisen kortin alle jää aina 28 px tyhjää. Uutiskirjeosiolla (.ev-kirje) on oma tilansa. */
 /* Uusi #-merkki kaikkiin sanamerkkeihin (Vesa 18.12.2026: "eikö tuo logo ole vanhalla # merkillä vielä?"). Hubin omat merkit piirtää
    components/Sanamerkki.tsx. Tämä sääntö vaihtaa Bebasin ohuen #:n viralliseen muotoon niissä jaetuissa osissa, joiden tiedostoja
