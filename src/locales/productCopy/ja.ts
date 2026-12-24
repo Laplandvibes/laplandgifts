@@ -1486,7 +1486,7 @@ export const PRODUCT_COPY_JA: ProductCopyMap = {
     specLabels: [undefined, undefined, '仕様', 'ライセンス'],
   },
   'sk-suomi-propeller-cap': {
-    name: 'Suomi 応援プロペラキャップ',
+    name: 'Suomi 応援\u200bプロペラキャップ',
     description:
       'スタンド、ファンゾーン、パブでのアイスホッケー決勝のための青と白のプロペラキャップ。真面目な帽子ではありませんが、フィンランドが試合をする夜にはまさにそれが肝心です。',
     specs: [

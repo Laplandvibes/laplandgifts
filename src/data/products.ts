@@ -5623,6 +5623,7 @@ export const KAIKKI_TUOTTEET: Product[] = [
   },
   {
     slug: 'sk-arabia-moomintroll-mini-figurine',
+    canonicalSlug: 'arabia-moomin-figurine-moomintroll',
     category: 'handicrafts',
     brand: 'Arabia',
     name: {
@@ -9817,7 +9818,13 @@ export const KAIKKI_TUOTTEET: Product[] = [
  * Sivuston tuotteet: vain ne, joita kaupassa on. Loppunut tuote katoaa kaikkialta (hyllyt, etusivu, oppaat, haku,
  * teemat, brändit, sivukartta) tällä yhdellä rivillä ja palaa itsestään, kun hintalukija poistaa merkinnän.
  */
-export const PRODUCTS: Product[] = KAIKKI_TUOTTEET.filter((p) => !p.outOfStockSince)
+export const KAIKKI_SAATAVILLA: Product[] = KAIKKI_TUOTTEET.filter((p) => !p.outOfStockSince)
+
+/** Listatuista tuotteista erotetut canonical-aliakset: sivu vastaa 200 ja canonical osoittaa päätuotteeseen. */
+export const KANONISOIDUT: Product[] = KAIKKI_SAATAVILLA.filter((p) => Boolean(p.canonicalSlug))
+
+/** Sivuston listatut tuotteet: saatavilla eikä canonical-alias. Loppunut tai alias ei näy hyllyillä, etusivulla, oppaissa, haussa, teemoissa, brändeissä eikä sivukartassa. */
+export const PRODUCTS: Product[] = KAIKKI_SAATAVILLA.filter((p) => !p.canonicalSlug)
 
 /** Kaupasta loppuneet. Tuotesivu ohjaa oman hyllynsä sivulle (scripts/loppuneet-ohjaukset.mjs, pages/Product.tsx). */
 export const LOPPUNEET: Product[] = KAIKKI_TUOTTEET.filter((p) => p.outOfStockSince)
@@ -9827,7 +9834,7 @@ export function productsByCategory(id: Product['category']): Product[] {
 }
 
 export function productBySlug(slug: string): Product | undefined {
-  return PRODUCTS.find((p) => p.slug === slug)
+  return KAIKKI_SAATAVILLA.find((p) => p.slug === slug)
 }
 
 export function featuredProducts(limit = 8): Product[] {

@@ -2054,7 +2054,8 @@ for (const route of routes) {
     const canonicalLoc = consolidateTo
       ? (LOCALE_LIST.find((l) => l.lang === consolidateTo) || loc)
       : loc
-    const canonical = `${SITE}${canonicalLoc.prefix}${cleanPath}`.replace(SLASH_END, '/')
+    const canonicalPath = route.canonicalTo || cleanPath
+    const canonical = `${SITE}${canonicalLoc.prefix}${canonicalPath}`.replace(SLASH_END, '/')
 
     const hreflangLocales = nativeSet
       ? routeLocales.filter((l) => nativeSet.has(l.lang))
@@ -2083,7 +2084,7 @@ for (const route of routes) {
         : hreflangLocales.flatMap((l) =>
           hreflangCodes(l).map((code) => ({
             hreflang: code,
-            url: `${SITE}${l.prefix}${cleanPath}`.replace(SLASH_END, '/'),
+            url: `${SITE}${l.prefix}${canonicalPath}`.replace(SLASH_END, '/'),
           })),
         )
 

@@ -119,12 +119,12 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     changes: "resized 3750×2500 → 2560×1707, AVIF + WebP; no crop", checks: "name and pixel check against all repos with claim.mjs 29.11.2026; no people, plates or lettering",
   },
   "cat-artisan-crafts": {
-    source: "Flickr", title: "Duodji", author: "Anne Marie Hætta",
-    license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
-    sourceUrl: "https://www.flickr.com/photos/128320370@N02/16269201581/", sourceId: "16269201581",
-    taken: "2014-12-29", retrieved: WHEN,
-    shows: "A Sámi duodji leather pouch with a woven border and beads on a wooden table",
-    changes: "resized 4786×3191 → 2560×1707, AVIF + WebP; no crop", checks: CHECKS,
+    source: "Wikimedia Commons", title: "Puukko 1939-1940.jpg", author: "5snake5",
+    license: "CC0 1.0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Puukko_1939-1940.jpg", sourceId: "Puukko 1939-1940.jpg",
+    taken: "2019-03-15", retrieved: WHEN,
+    shows: "A Finnish puukko knife and its leather sheath on a wooden table",
+    changes: "resized 3840×1848 → 2560×1232, AVIF + WebP; no crop", checks: CHECKS,
   },
   "guide-craft": {
     source: "Wikimedia Commons", title: "Puukko 1939-1940.jpg", author: "5snake5",
