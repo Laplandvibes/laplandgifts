@@ -12,6 +12,7 @@ import { AFFILIATE_REL, PARTNERS, partnerHref } from '../data/partners'
 import { trackAffiliateClick } from '../lib/analytics'
 import KampanjaNauha from '../shared/ads/KampanjaNauha'
 import { useLang, useLocalePath } from '../i18n/useLang'
+import { PAKURI_OTHER } from './pakuriCopy'
 
 /**
  * Opassivu: pakuri eli pakurikääpä. Kohdetermi on suomenkielinen ("pakuri"),
@@ -45,7 +46,7 @@ const RJ_COLLECTION = 'https://www.ruohonjuuri.fi/collections/pakuri-ja-muut-sie
 const RJ_CHUNKS = 'https://www.ruohonjuuri.fi/products/kaavi-porcini-pakurikaaparouhe-100-g'
 const RJ_INSTANT = 'https://www.ruohonjuuri.fi/products/kaapa-mushrooms-pakuriuutejauhe-30-g-kaapa-mushrooms'
 
-interface Copy {
+export interface Copy {
   h1: string
   lead: string
   whatTitle: string
@@ -127,11 +128,11 @@ const fi: Copy = {
   buyIntro:
     'Kumppanimme Ruohonjuuri pitää pakuria ja muita funktionaalisia sieniä omana osastonaan: valikoimassa on suomalaisia valmistajia rouheesta uutejauheeseen ja tinktuuraan. Kauppa toimittaa EU:n tulli- ja veroalueelle.',
   buyCta: 'Pakuri ja muut funktionaaliset sienet Ruohonjuuressa',
-  buyChunksLabel: 'Haudutettavaksi:',
+  buyChunksLabel: 'Haudutettavaksi sopii',
   buyChunks: 'Kaavi Porcini pakurikääpärouhe 100 g',
-  buyInstantLabel: 'Kuumaan veteen:',
+  buyInstantLabel: 'Kuumaan veteen sopii',
   buyInstant: 'Kääpä Mushrooms pakuriuutejauhe 30 g',
-  ownCatalog: 'Neljä pakurituotetta on myös omassa katalogissamme:',
+  ownCatalog: 'Omassa katalogissamme on myös neljä pakurituotetta',
   ownCatalogLinks: [
     { slug: 'kaapa-mushrooms-pakuri-powder', label: 'Kääpä Mushrooms uutejauhe' },
     { slug: 'kaavi-chaga-chunks', label: 'Kaavi Porcini rouhe' },
@@ -171,7 +172,7 @@ const en: Copy = {
     {
       title: 'Chunks: a slow simmer',
       body:
-        'The most traditional form. Coarse chunks are simmered on low heat ( not a rolling boil ) for half an hour at least, and many let the pot steep for hours. The same batch of chunks survives several brews before the flavour fades.',
+        'The most traditional form. Coarse chunks are simmered on low heat (not a rolling boil) for half an hour at least, and many let the pot steep for hours. The same batch of chunks survives several brews before the flavour fades.',
     },
     {
       title: 'Extract powder: a spoonful in hot water',
@@ -199,18 +200,18 @@ const en: Copy = {
   buyIntro:
     'Our partner Ruohonjuuri keeps chaga and other functional mushrooms as a section of their own, with Finnish producers from chunks to extract powder and tincture. The shop delivers within the EU customs and tax area.',
   buyCta: 'Chaga and functional mushrooms at Ruohonjuuri',
-  buyChunksLabel: 'For simmering:',
+  buyChunksLabel: 'For simmering, use',
   buyChunks: 'Kaavi Porcini chaga chunks 100 g',
-  buyInstantLabel: 'For hot water:',
+  buyInstantLabel: 'For hot water, use',
   buyInstant: 'Kääpä Mushrooms chaga extract powder 30 g',
-  ownCatalog: 'Four chaga products are also in our own catalogue:',
+  ownCatalog: 'Our own catalogue also has four chaga products',
   ownCatalogLinks: [
     { slug: 'kaapa-mushrooms-pakuri-powder', label: 'Kääpä Mushrooms extract powder' },
     { slug: 'kaavi-chaga-chunks', label: 'Kaavi Porcini chunks' },
     { slug: 'rj-puhdistamo-chaga-extract', label: 'Puhdistamo extract' },
     { slug: 'foodin-chaga-tincture', label: 'Foodin tincture' },
   ],
-  categoryNote: 'The rest of our northern wild foods ( berry powders, spruce sprouts and herbs ) live in the category',
+  categoryNote: 'The rest of our northern wild foods (berry powders, spruce sprouts and herbs) live in the category',
   categoryCta: 'Arctic berry powders and superfoods',
 }
 
@@ -243,7 +244,9 @@ function RuohonjuuriLink({
 export default function Pakuri() {
   const lang = useLang()
   const to = useLocalePath()
-  const t = lang === 'fi' ? fi : en
+  const t = lang === 'fi' ? fi : lang === 'en' ? en : PAKURI_OTHER[lang]
+  const listSep = lang === 'ja' || lang === 'zh-CN' ? '、' : ', '
+  const stop = lang === 'ja' || lang === 'zh-CN' ? '。' : '.'
   return (
     <>
       <ShopNav />
@@ -339,7 +342,7 @@ export default function Pakuri() {
                 {t.ownCatalog}{' '}
                 {t.ownCatalogLinks.filter((l) => productBySlug(l.slug)).map((l, i) => (
                   <span key={l.slug}>
-                    {i > 0 && ', '}
+                    {i > 0 && listSep}
                     <Link
                       to={to(`/product/${l.slug}`)}
                       className="font-bold text-[#002F6C] underline decoration-[#9DB4D2] underline-offset-4 hover:text-[#DB2777]"
@@ -348,7 +351,7 @@ export default function Pakuri() {
                     </Link>
                   </span>
                 ))}
-                .
+                {stop}
               </li>
             </ul>
             <p className="mt-6 border-t border-[#DCE7F5] pt-5 text-[15.5px] text-[#334155]">
@@ -359,7 +362,7 @@ export default function Pakuri() {
               >
                 {t.categoryCta}
               </Link>
-              .
+              {stop}
             </p>
           </section>
         </div>

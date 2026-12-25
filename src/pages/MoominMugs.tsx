@@ -11,6 +11,7 @@ import AlasivunAlku from '../components/AlasivunAlku'
 import { AFFILIATE_REL, PARTNERS, partnerHref } from '../data/partners'
 import { trackAffiliateClick } from '../lib/analytics'
 import { useLang, useLocalePath } from '../i18n/useLang'
+import { MOOMIN_MUGS_OTHER } from './moominMugsCopy'
 
 /**
  * Keräilijäsivu: harvinaiset Arabian muumimukit ja vuosimallin tunnistaminen.
@@ -44,7 +45,7 @@ const NN_SEASON_MUG = 'https://www.nordicnest.fi/tuotemerkit/moomin-arabia/muumi
 const NN_BRAND = 'https://www.nordicnest.fi/tuotemerkit/moomin-arabia/'
 const NB_MOOMIN = 'https://nordicbuddies.com/collections/moomin-by-nordicbuddies'
 
-interface Copy {
+export interface Copy {
   h1: string
   lead: string
   whyTitle: string
@@ -121,13 +122,13 @@ const fi: Copy = {
   ],
   buyTitle: 'Mistä nykymallit ostetaan',
   buyIntro:
-    'Keräilykuviot löytyvät huutokaupoista ja kirpputoreilta, mutta valikoimassa olevat kuviot ja kuluvan kauden kausimuki ostetaan tavallisesta kaupasta, ja moni tämän päivän hyllymuki on huomisen lopetettu kuvio. Kumppanimme Nordic Nest pitää muumimukeja omana osastonaan.',
+    'Keräilykuviot löytyvät huutokaupoista ja kirpputoreilta, mutta valikoimassa olevat kuviot ja kausimukit ostetaan tavallisesta kaupasta, ja moni tämän päivän hyllymuki on huomisen lopetettu kuvio. Kumppanimme Nordic Nest pitää muumimukeja omana osastonaan.',
   buyCta: 'Muumimukit Nordic Nestissä',
-  buySeasonLabel: 'Kausimuki:',
+  buySeasonLabel: 'Yksi kausimuki on',
   buySeason: 'Muumimuki kesä 2025',
-  buyBrandLabel: 'Koko valikoima:',
+  buyBrandLabel: 'Koko valikoiman löydät',
   buyBrand: 'Moomin Arabia Nordic Nestissä',
-  ownCatalog: 'Kaksi mukia on myös omassa katalogissamme:',
+  ownCatalog: 'Omassa katalogissamme ovat myös mukit',
   ownCatalogLinks: [
     { slug: 'arabia-moomin-mug-snufkin', label: 'Nuuskamuikkunen' },
     { slug: 'arabia-moomin-mug-friendship', label: 'Ystävyys' },
@@ -186,18 +187,18 @@ const en: Copy = {
   ],
   valueTitle: 'What rarities actually sell for',
   valueBody: [
-    'There is no official price list for Moomin mugs, and the same mug can leave two auctions at very different prices. The orders of magnitude are settled, though: the most valuable rarities ( special editions and early, short-lived designs ) have changed hands for thousands of euros, while more common retired designs move in the tens to hundreds. A design still in production costs roughly the shop price even second-hand.',
+    'There is no official price list for Moomin mugs, and the same mug can leave two auctions at very different prices. The orders of magnitude are settled, though: the most valuable rarities (special editions and early, short-lived designs) have changed hands for thousands of euros, while more common retired designs move in the tens to hundreds. A design still in production costs roughly the shop price even second-hand.',
     'Condition matters more than most people think: a chip, a crack or a dishwasher-worn print takes most of the value away, and the original box adds to it. If you plan to sell, wash the mug by hand and never price it on a single realised auction, follow several.',
   ],
   buyTitle: 'Where to buy current designs',
   buyIntro:
-    'Collectible designs are found at auctions and flea markets, but designs still in the range and the current seasonal mug are bought new, and many of today’s shelf mugs are tomorrow’s retired designs. Our partner Nordic Nest keeps Moomin mugs as a section of their own.',
+    'Collectible designs are found at auctions and flea markets, but designs still in the range and seasonal mugs are bought new, and many of today’s shelf mugs are tomorrow’s retired designs. Our partner Nordic Nest keeps Moomin mugs as a section of their own.',
   buyCta: 'Moomin mugs at Nordic Nest',
-  buySeasonLabel: 'Seasonal mug:',
+  buySeasonLabel: 'An example of a seasonal mug is',
   buySeason: 'Moomin mug summer 2025',
-  buyBrandLabel: 'Full range:',
+  buyBrandLabel: 'The full range is',
   buyBrand: 'Moomin Arabia at Nordic Nest',
-  ownCatalog: 'Two of the mugs are also in our own catalogue:',
+  ownCatalog: 'Our own catalogue also includes the mugs',
   ownCatalogLinks: [
     { slug: 'arabia-moomin-mug-snufkin', label: 'Snufkin' },
     { slug: 'arabia-moomin-mug-friendship', label: 'Friendship' },
@@ -239,7 +240,9 @@ function PartnerLink({
 export default function MoominMugs() {
   const lang = useLang()
   const to = useLocalePath()
-  const t = lang === 'fi' ? fi : en
+  const t = lang === 'fi' ? fi : lang === 'en' ? en : MOOMIN_MUGS_OTHER[lang]
+  const listSep = lang === 'ja' || lang === 'zh-CN' ? '、' : ', '
+  const stop = lang === 'ja' || lang === 'zh-CN' ? '。' : '.'
   return (
     <>
       <ShopNav />
@@ -328,7 +331,7 @@ export default function MoominMugs() {
                 {t.ownCatalog}{' '}
                 {t.ownCatalogLinks.filter((l) => productBySlug(l.slug)).map((l, i) => (
                   <span key={l.slug}>
-                    {i > 0 && ', '}
+                    {i > 0 && listSep}
                     <Link
                       to={to(`/product/${l.slug}`)}
                       className="font-bold text-[#002F6C] underline decoration-[#9DB4D2] underline-offset-4 hover:text-[#DB2777]"
@@ -337,7 +340,7 @@ export default function MoominMugs() {
                     </Link>
                   </span>
                 ))}
-                .
+                {stop}
               </li>
             </ul>
             <p className="mt-6 border-t border-[#DCE7F5] pt-5 text-[15.5px] text-[#334155]">
@@ -350,7 +353,7 @@ export default function MoominMugs() {
               >
                 {t.nbCta}
               </PartnerLink>
-              .
+              {stop}
             </p>
           </section>
         </div>

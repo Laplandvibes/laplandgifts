@@ -11,6 +11,7 @@ import AlasivunAlku from '../components/AlasivunAlku'
 import { PARTNERS, partnerHref, AFFILIATE_REL } from '../data/partners'
 import { useLang, useLocalePath } from '../i18n/useLang'
 import { trackAffiliateClick } from '../lib/analytics'
+import { SPECIALTIES_OTHER } from './specialtiesCopy'
 
 /**
  * Opassivu: "Finnische Spezialitäten — was lohnt sich wirklich?"
@@ -109,7 +110,7 @@ interface ItemCopy {
   productLabel?: string
 }
 
-interface PageCopy {
+export interface PageCopy {
   h1: string
   lead: string
   intro: string[]
@@ -125,125 +126,6 @@ interface PageCopy {
   moreGuides: string
   moreSuperfoods: string
   adLabel: string
-}
-
-const de: PageCopy = {
-  h1: 'Finnische Spezialitäten: was lohnt sich wirklich?',
-  lead:
-    'Neun Klassiker, ehrlich bewertet: was Finnen selbst essen, was nur im Souvenirregal existiert, und was den Postweg nach Deutschland übersteht.',
-  intro: [
-    'Wer aus Finnland etwas mitbringen oder nach Hause bestellen will, steht vor einem Regal, in dem Alltagslebensmittel und Touristenware direkt nebeneinander liegen. Dieser Ratgeber sortiert die bekanntesten finnischen Spezialitäten danach, ob Finnen sie tatsächlich kaufen, und ob sie eine Reise oder den Versand überstehen.',
-    'Jede Bewertung ist eine Meinung aus dem Alltag, keine Werbung: Salmiakki polarisiert auch hier, und das steht dann auch so da. Bestell-Links führen zu Suomikauppa, einem finnischen Versandhändler, der Lebensmittel auch nach Deutschland schickt.',
-  ],
-  itemsH2: 'Die Klassiker im Einzelnen',
-  items: {
-    salmiakki: {
-      name: 'Salmiakki',
-      kicker: 'Die ehrliche Warnung zuerst',
-      body: [
-        'Lakritz mit Salmiak (Ammoniumchlorid) ist die finnische Süßigkeit schlechthin, und sie spaltet jede Runde in zwei Lager, meist beim ersten Stück. Salzig, scharf, für Ungeübte erst einmal ein Schreck. Finnen essen sie trotzdem tütenweise, vom Kiosk bis zum Kino.',
-        'Als Mitbringsel ist genau das der Reiz: Salmiakki ist billig, leicht, praktisch unbegrenzt haltbar und garantiert ein Gesprächsthema. Weiche Palalaku-Stücke sind der mildeste Einstieg; wer es ernst meint, greift zu Fazer Super Salmiakki.',
-      ],
-      travel: 'Übersteht alles: leicht, unzerbrechlich, lange haltbar.',
-      buyLabel: 'Palalaku-Salmiakki bei Suomikauppa',
-      productLabel: 'Produktdetails im Shop ansehen',
-    },
-    fazer: {
-      name: 'Fazer: die blaue Tafel',
-      kicker: 'Echter Alltag, kein Souvenir',
-      body: [
-        'Die Milchschokolade im blauen Papier (Karl Fazer Maitosuklaa) liegt in jedem finnischen Supermarkt an der Kasse und in den meisten Haushalten in der Schublade. Sie ist das Gegenteil von Touristenware: Finnen verschenken sie untereinander, zum Namenstag, als Dankeschön, als Mitbringsel beim Krankenbesuch.',
-        'Geschmacklich ist sie cremiger und milder als die meisten deutschen Tafeln. Wer nur ein einziges finnisches Lebensmittel mitbringt, macht mit der blauen Tafel nichts falsch.',
-      ],
-      travel: 'Reist gut, nur im Hochsommer schmilzt sie im Paket wie überall.',
-      buyLabel: 'Karl Fazer Maitosuklaa bei Suomikauppa',
-    },
-    ruisleipa: {
-      name: 'Ruisleipä: Roggenbrot',
-      kicker: 'Das Heimweh-Lebensmittel Nummer eins',
-      body: [
-        'Finnisches Roggenbrot ist dunkler, saurer und dichter als deutsches, auch für deutsche Roggenbrot-Esser ein eigenes Erlebnis. Es ist das Lebensmittel, das im Ausland lebende Finnen am meisten vermissen und sich in Paketen schicken lassen.',
-        'Frische Laibe halten die Reise nicht durch. Die versandfähige Form ist Jälkiuunileipä: in der Restwärme des Ofens hart getrocknetes Roggenbrot, das wochenlang hält. Oululainen Jälkiuuni ist davon der Klassiker.',
-      ],
-      travel: 'Frisch: nein. Jälkiuunileipä und Knäcke: problemlos.',
-      buyLabel: 'Oululainen Jälkiuuni bei Suomikauppa',
-    },
-    leipajuusto: {
-      name: 'Leipäjuusto + Moltebeeren-Marmelade',
-      kicker: 'In Finnland essen, nicht verschicken',
-      body: [
-        'Leipäjuusto ist ein flacher, gebackener Frischkäse, der beim Kauen quietscht, daher der Spitzname „Quietschkäse“. Serviert wird er lauwarm mit Moltebeeren-Marmelade (lakkahillo), und diese Kombination ist der beste einzelne Grund, in Lappland ein Café zu betreten.',
-        'Der Käse ist ein Frischprodukt und lässt sich nicht verschicken, die Moltebeeren-Marmelade dagegen schon. Allerdings ist sie selbst beim finnischen Versandhändler zeitweise ausverkauft, denn die Beere wächst wild im Moor und wird praktisch nur von Hand gepflückt.',
-      ],
-      travel: 'Käse: nur vor Ort. Moltebeeren-Marmelade: per Post, zeitweise ausverkauft.',
-      buyLabel: 'Finnish Flavours Moltebeeren-Marmelade bei Suomikauppa',
-      productLabel: 'Produktdetails im Shop ansehen',
-    },
-    korvapuusti: {
-      name: 'Korvapuusti: Zimtschnecke',
-      kicker: 'Frisch oder gar nicht',
-      body: [
-        'Die finnische Zimtschnecke unterscheidet sich von der deutschen durch Kardamom im Teig und Hagelzucker obendrauf. Sie gehört zum Nachmittagskaffee wie in Deutschland das Stück Kuchen.',
-        'Ein Gebäck vom Vortag ist schon nicht mehr dasselbe, ein verschicktes erst recht nicht. Korvapuusti ist ein Grund, in Finnland ein Café zu suchen, oder zu Hause selbst zu backen. Kardamom gibt es in jedem deutschen Gewürzregal.',
-      ],
-      travel: 'Übersteht keinen Versand. Vor Ort essen oder selbst backen.',
-    },
-    kuivaliha: {
-      name: 'Poron kuivaliha: Rentier-Trockenfleisch',
-      kicker: 'Das lappländischste Lebensmittel auf dieser Liste',
-      body: [
-        'Luftgetrocknetes Rentierfleisch ist in Lappland Proviant, kein Gag: leicht, haltbar, intensiv im Geschmack. Es kostet deutlich mehr als Rind-Jerky, Rentierfleisch wird in Finnland selbst als Delikatesse gehandelt.',
-        'Innerhalb der EU darf es problemlos verschickt werden; die kleinen Tüten sind ein gutes Mitbringsel für Leute, die schon alles haben.',
-      ],
-      travel: 'Versand innerhalb der EU problemlos; außerhalb der EU tabu (tierisches Erzeugnis).',
-      buyLabel: 'Poron kuivaliha bei Suomikauppa',
-      productLabel: 'Rentier-Jerky im Shop ansehen',
-    },
-    lonkero: {
-      name: 'Lonkero: Long Drink',
-      kicker: 'Gin und Grapefruit, seit 1952',
-      body: [
-        'Der fertig gemischte Long Drink aus Gin und Grapefruitlimonade wurde zu den Olympischen Spielen 1952 in Helsinki erfunden, damit die Bars dem Ansturm nachkamen, und blieb. Im Supermarktregal steht er heute selbstverständlicher als Bier-Mischgetränke in Deutschland.',
-        'Bestellen lässt er sich nicht: finnische Händler dürfen Alkohol nicht per Post ins Ausland verkaufen. Im Urlaub eine Dose aus dem Supermarkt probieren, das Original stammt von Hartwall und heißt schlicht Original Long Drink.',
-      ],
-      travel: 'Kein Versand (Alkohol). Vor Ort im Supermarkt, oder Dosen im Koffer.',
-    },
-    salmiakkikossu: {
-      name: 'Salmiakkikossu',
-      kicker: 'Der Partyklassiker',
-      body: [
-        'Salmiakki-Likör auf Wodka-Basis, meist aus Koskenkorva, daher der Name. Schmeckt wie aufgelöstes Salzlakritz, ist deutlich süffiger als es klingt, und hat in Finnland einen festen Platz auf jeder Feier.',
-        'Auch hier gilt: kein Postversand für Alkohol. Die Flasche gibt es im Alko (dem staatlichen Alkoholgeschäft) und am Flughafen im Duty-free.',
-      ],
-      travel: 'Kein Versand (Alkohol). Alko oder Duty-free am Flughafen.',
-    },
-    terva: {
-      name: 'Terva: Teer',
-      kicker: 'Klingt falsch, ist echt',
-      body: [
-        'Holzteer aus Kiefern ist ein alter finnischer Werkstoff, und ein Aroma: rauchig, harzig, irgendwo zwischen Lagerfeuer und Sauna. Es steckt in Bonbons, Sirup, Eis und Seife, und wie Salmiakki trennt es Besucher zuverlässig in zwei Lager.',
-        'Tervaleijona-Pastillen sind der klassische Einstieg im Taschenformat. Teerseife wiederum riecht nach finnischer Sauna und ist das seltene Souvenir, das täglich benutzt wird statt zu verstauben.',
-      ],
-      travel: 'Pastillen und Seife lassen sich problemlos mitnehmen und verschicken.',
-      buyLabel: 'Rento Teerseife bei Suomikauppa',
-      productLabel: 'Teerseife im Shop ansehen',
-    },
-  },
-  touristH2: 'Und was ist Touristenkram?',
-  tourist: [
-    'Die einfachste Faustregel: was es nur in Souvenirläden gibt, essen Finnen nicht. Plüsch-Rentiere, „Lapland“-Tassen und Beerenliköre in Schneemann-Flaschen sind für Besucher gemacht, was nicht schlimm ist, solange man es weiß und nicht für die Landesküche hält.',
-    'Bei Lebensmitteln lohnt der Blick aufs Etikett: steht dort ein finnischer Hersteller und eine finnische Adresse, ist es meist dieselbe Ware, die auch im Supermarkt liegt, nur im Souvenirladen teurer. Alles auf dieser Seite gibt es in jedem normalen finnischen Lebensmittelgeschäft.',
-  ],
-  shippingH2: 'Was den Versand nach Deutschland übersteht',
-  shipping: [
-    'Kurzfassung: Trockenes und Verpacktes reist gut (Salmiakki, Schokolade, Jälkiuunileipä, Trockenfleisch, Teer-Pastillen), Frisches gar nicht (Leipäjuusto, Korvapuusti), und Alkohol darf nicht verschickt werden (Lonkero, Salmiakkikossu). Fleischerzeugnisse wie Rentier-Jerky dürfen innerhalb der EU verschickt werden, in Nicht-EU-Länder nicht.',
-  ],
-  shippingLink: 'Alle Liefergebiete unserer Partnershops im Detail',
-  moreH2: 'Weiterstöbern',
-  moreTreats: 'Alle finnischen Leckereien im Shop',
-  moreGuides: 'Geschenke-Ratgeber nach Anlass',
-  moreSuperfoods: 'Arktische Superfoods aus Lappland',
-  adLabel: 'Anzeige',
 }
 
 const en: PageCopy = {
@@ -368,9 +250,7 @@ const en: PageCopy = {
 export default function Specialties() {
   const lang = useLang()
   const to = useLocalePath()
-  // Sisältö on saksaksi ja englanniksi. Muut kielet saavat englannin — sama
-  // ratkaisu kuin /gift-guides- ja /shipping-sivuilla ennen käännöstään.
-  const t = lang === 'de' ? de : en
+  const t = lang === 'en' ? en : SPECIALTIES_OTHER[lang]
 
   return (
     <>

@@ -11,6 +11,7 @@ import EcosystemMenu from '../shared/EcosystemMenu'
 import '../shared/uusiIlme/ylapalkki.css'
 import { CATEGORIES } from '../data/categories'
 import { countryName } from '../data/countryNames'
+import { CRUMBS } from '../locales/kieliLinkit'
 import { VALITTAVAT_MAAT } from '../data/shipping'
 import { useShippingCountry } from '../context/ShippingCountry'
 import { stripLocale, useLang, useLocalePath } from '../i18n/useLang'
@@ -169,11 +170,7 @@ export default function ShopNav() {
   const crumbLabels: Record<string, string> = {
     ...Object.fromEntries(categories.map((c) => [c.slug, c.full])),
     '/gift-guides': t.nav.guides,
-    // Keräilijäsivu on fi+en-sisältöinen (MoominMugs.tsx), joten sen label
-    // tulee sivun omasta kieliparista eikä 12-kielisestä copysta.
-    '/harvinaiset-muumimukit': lang === 'fi' ? 'Harvinaiset muumimukit' : 'Rare Moomin mugs',
-    // Sama fi+en-malli: opassivun label tulee sivun omasta kieliparista.
-    '/pakuri': lang === 'fi' ? 'Pakuri' : 'Chaga',
+    ...CRUMBS[lang],
     '/shipping': t.nav.shipping,
     '/boutiques': t.boutique.hubTitle,
     '/brands': BRAND_COPY[lang].indexH1,

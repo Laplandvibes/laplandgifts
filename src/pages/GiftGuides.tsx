@@ -12,6 +12,7 @@ import ProductRail, { type RailLang } from '../shared/ads/ProductRail'
 import sukkamestaritRail from '../shared/ads/rails/sukkamestarit'
 import sukkamestaritPicks from '../shared/ads/data/sukkamestaritPicks'
 import { saatavillaOlevat } from '../data/mainosrivit'
+import { GIFT_GUIDES_COLLECTOR } from '../locales/kieliLinkit'
 
 export default function GiftGuides() {
   const lang = useLang()
@@ -48,16 +49,14 @@ export default function GiftGuides() {
 
           <div className="asa-kortti p-5 sm:p-6">
             <p className="text-[16px] leading-relaxed text-[#0F172A]">
-              {lang === 'fi'
-                ? 'Keräilijälle, miksi jotkut Arabian muumimukit ovat arvokkaita ja mistä vuosimallin tunnistaa. Lue '
-                : 'For collectors, why some Arabia Moomin mugs are valuable and how to identify the year, '}
+              {GIFT_GUIDES_COLLECTOR[lang].lead}
               <Link
                 to={to('/harvinaiset-muumimukit')}
                 className="font-bold text-[#002F6C] underline decoration-[#9DB4D2] underline-offset-4 hover:text-[#DB2777] hover:decoration-[#DB2777]"
               >
-                {lang === 'fi' ? 'Harvinaiset muumimukit' : 'Rare Moomin mugs'}
+                {GIFT_GUIDES_COLLECTOR[lang].link}
               </Link>
-              .
+              {GIFT_GUIDES_COLLECTOR[lang].tail}
             </p>
           </div>
 

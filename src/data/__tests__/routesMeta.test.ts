@@ -15,13 +15,6 @@ const ROUTES: Route[] = JSON.parse(
 )
 const LANGS = Object.keys(LANG_PREFIX) as Lang[]
 
-/**
- * Sivut, joiden oma sisältö on käännetty vain englanniksi ja suomeksi. Näille
- * englanninkielinen meta on OIKEIN: saksankielinen otsikko lupaisi
- * saksankielisen sivun jota ei ole. Kun sivu käännetään, poista se täältä.
- */
-const EN_FI_ONLY = new Set(['/gift-guides', '/harvinaiset-muumimukit', '/pakuri', '/shipping'])
-
 describe('reittien metat', () => {
   it('jokaisella reitillä on otsikko ja kuvaus kaikilla kielillä', () => {
     for (const r of ROUTES) {
@@ -42,7 +35,7 @@ describe('reittien metat', () => {
     // kopioi englannin hiljaa. Portti on siksi datassa eikä koodissa.
     const failed: string[] = []
     for (const r of ROUTES) {
-      if (r.legal || EN_FI_ONLY.has(r.path)) continue
+      if (r.legal) continue
       const d = r.fallbackDescriptionByLang
       const others = LANGS.filter((l) => l !== 'en' && l !== 'fi')
       if (others.every((l) => d[l] === d.en)) failed.push(r.path)
@@ -57,7 +50,7 @@ describe('reittien metat', () => {
     // että käännös on unohtunut.
     const failed: string[] = []
     for (const r of ROUTES) {
-      if (r.legal || EN_FI_ONLY.has(r.path)) continue
+      if (r.legal) continue
       if (r.path.startsWith('/brand/') || r.path.startsWith('/boutique/')) continue
       const t = r.fallbackTitleByLang
       const others = LANGS.filter((l) => l !== 'en' && l !== 'fi')

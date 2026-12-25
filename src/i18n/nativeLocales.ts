@@ -11,11 +11,4 @@
  * Kun sivu käännetään kaikille kielille, poista sen rivi täältä.
  * Ei arvoimportteja: build-skripti lataa tämän suoraan Nodella.
  */
-export const NATIVE_LOCALES: Readonly<Record<string, readonly string[]>> = {
-  '/gift-guides': ['en', 'fi'],
-  '/shipping': ['en', 'fi'],
-  '/harvinaiset-muumimukit': ['en', 'fi'],
-  '/pakuri': ['en', 'fi'],
-  // Saksalaiselle ostajalle kirjoitettu opas ("finnische spezialitäten"), sisältö de + en.
-  '/finnish-specialties': ['en', 'de'],
-}
+export const NATIVE_LOCALES: Readonly<Record<string, readonly string[]>> = {}

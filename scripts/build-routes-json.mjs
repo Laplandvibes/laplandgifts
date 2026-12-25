@@ -31,7 +31,6 @@ import { LUXURY_COPY } from '../src/locales/luxuryCopy.ts'
 import { luxuryProducts } from '../src/data/luxury.ts'
 import { THEME_COPY } from '../src/locales/themeCopy.ts'
 import { KAIKKI_SAATAVILLA } from '../src/data/products.ts'
-import { NATIVE_LOCALES } from '../src/i18n/nativeLocales.ts'
 // 🔴 Kieltenväliset tuotetekstit ladataan SUORAAN kielitiedostoista eikä
 // productCopy/index.ts:n kautta: index tuo ne laajennuksettomilla poluilla
 // ('./de'), joita Node ei ratkaise. Kielitiedostot itse ovat puhdasta dataa,
@@ -69,6 +68,7 @@ import { SHOP_COPY } from '../src/locales/shopCopy.ts'
 import { BOUTIQUES, LISTED_BOUTIQUES, TOWN_IDS, boutiquesByTown, townsWithPages } from '../src/data/boutiques.ts'
 import { BOUTIQUE_COPY } from '../src/locales/boutiqueCopy/index.ts'
 import { HOME_META } from '../src/locales/homeMeta.ts'
+import { SIVUSTON_META } from '../src/locales/sivustonMetat.ts'
 // [LV-DUP 2026-09-06] localized title tails for brand/boutique/theme pages — see the module.
 import {
   brandTitleBase, brandTitleShort, boutiqueTitleBase, themeTitleBase,
@@ -660,127 +660,19 @@ const productRoutes = KAIKKI_SAATAVILLA.map((product) => {
 })
 
 // ── muut sisältösivut ──────────────────────────────────────────────────────
-// 🔴 Nämä kaksi sivua saavat yhä englannin muille kielille, ja se on
-// TIETOINEN valinta eikä unohdus: gift-guides- ja shipping-sivujen oma
-// sisältö on käännetty vain englanniksi ja suomeksi, joten saksankielinen
-// meta lupaisi saksankielisen sivun jota ei ole. Kun sivut käännetään,
-// vaihda nämä samaan `route(path, build)`-muotoon kuin muut.
-// [LV-NATIVE-LOCALES 2026-11-29] Lista luetaan src/i18n/nativeLocales.ts:stä, jota myös selaimen Hreflang
-// lukee. Kaatuu, jos reittiä ei ole siellä tai kielet eroavat: kaksi listaa ajautui erilleen ennen tätä.
-const nativeLocalesOf = (path, expected) => {
-  const list = NATIVE_LOCALES[path]
-  if (!list || list.join() !== expected.join()) {
-    throw new Error(`nativeLocales: ${path} puuttuu src/i18n/nativeLocales.ts:stä tai kielet eroavat (${expected.join(', ')})`)
-  }
-  return [...list]
-}
+// Kielilokalisoija 25.12.2026: nämä viisi sivua on käännetty kaikille 12 kielelle.
+// Titel, kuvaus ja H1 tulevat samasta taulukosta kuin seoOtsikot.json päivitys.
+const metaRoute = (path) =>
+  route(path, (lang) => {
+    const m = SIVUSTON_META[path][lang]
+    return { title: m.t, description: m.d }
+  })
 
-const enFiOnly = (path, en, fi) => ({
-  path,
-  // [LV-DUP 2026-09-06] the other ten locales serve this English page: canonical → /en,
-  // no hreflang cluster for them (prerender `nativeLocales`). Titles stay as they were.
-  nativeLocales: nativeLocalesOf(path, ['en', 'fi']),
-  fallbackTitle: en.title,
-  fallbackDescription: en.description,
-  fallbackTitleByLang: Object.fromEntries(LANGS.map((l) => [l, l === 'fi' ? fi.title : en.title])),
-  fallbackDescriptionByLang: Object.fromEntries(
-    LANGS.map((l) => [l, l === 'fi' ? fi.description : en.description]),
-  ),
-})
-
-const giftGuides = enFiOnly(
-  '/gift-guides',
-  {
-    title: `Lapland gift guides`,
-    description:
-      'What to bring home from Lapland, sorted by who you are buying for and by budget. Every pick links to the shop that stocks it and states where it ships.',
-  },
-  {
-    title: `Lapin lahjaoppaat`,
-    description:
-      'Mitä Lapista kannattaa tuoda kotiin, jaoteltuna saajan ja budjetin mukaan. Jokainen poiminta vie kauppaan, joka tuotteen myy, ja kertoo toimitusalueen.',
-  },
-)
-
-const shipping = enFiOnly(
-  '/shipping',
-  {
-    title: `Delivery areas and food rules`,
-    description:
-      'Which partner shop ships where, checked from their own delivery terms, plus the import rules that decide whether dried reindeer may be posted to your country.',
-  },
-  {
-    title: `Toimitusalueet ja elintarvikesäännöt`,
-    description:
-      'Mikä kumppanikauppa toimittaa minne, tarkistettuna niiden omista toimitusehdoista, ja tuontisäännöt jotka ratkaisevat saako poron kuivalihaa postittaa maahasi.',
-  },
-)
-
-// Keräilijäsivu: kohdetermi on suomenkielinen ("harvinaiset muumimukit"),
-// sisältö kirjoitettu suomeksi ja englanniksi (MoominMugs.tsx). Sama
-// enFiOnly-malli kuin lahjaoppaalla ja toimitussivulla.
-const moominMugs = enFiOnly(
-  '/harvinaiset-muumimukit',
-  {
-    title: 'Rare Arabia Moomin mugs and their value',
-    description:
-      'Why retired designs, seasonal mugs and special editions raise the value of Arabia Moomin mugs, how the base stamp dates a mug, and where to buy current designs.',
-  },
-  {
-    title: 'Harvinaiset muumimukit ja niiden arvo',
-    description:
-      'Miksi lopetetut kuviot, kausimukit ja erikoiserät nostavat Arabian muumimukien arvoa, miten pohjaleima ajoittaa mukin ja mistä nykymalleja voi yhä ostaa.',
-  },
-)
-
-// Opassivu: kohdetermi on suomenkielinen ("pakuri"), sisältö kirjoitettu
-// suomeksi ja englanniksi (Pakuri.tsx). Sama enFiOnly-malli kuin
-// keräilijäsivulla. 🔴 Ei terveysväitteitä metassakaan: kuvaus lupaa
-// rehellisen katsauksen, ei vaikutuksia.
-const pakuri = enFiOnly(
-  '/pakuri',
-  {
-    title: 'Chaga: what it is and how to use it',
-    description:
-      'What chaga (pakuri) is, how chunks, extract powder and tincture are used, what research says and does not, and why harvesting needs the landowner’s permission.',
-  },
-  {
-    title: 'Pakuri: käyttö, tutkimus ja pohjoinen keruu',
-    description:
-      'Mitä pakuri eli pakurikääpä on, miten rouhetta, uutejauhetta ja tinktuuraa käytetään, mitä tutkimus sanoo ja mitä ei, ja miksi keruu vaatii maanomistajan luvan.',
-  },
-)
-
-// Sama tietoinen valinta kuin enFiOnly, mutta natiivit kielet ovat saksa ja
-// englanti: /finnish-specialties on saksalaiselle ostajalle kirjoitettu opas
-// (kohdetermi "finnische spezialitäten"), jonka sisältö on de+en. Muut
-// kymmenen kieltä saavat englannin metan, koska sivukin on niillä englantia.
-const deEnOnly = (path, en, deMeta) => ({
-  path,
-  nativeLocales: nativeLocalesOf(path, ['en', 'de']),
-  fallbackTitle: en.title,
-  fallbackDescription: en.description,
-  fallbackTitleByLang: Object.fromEntries(
-    LANGS.map((l) => [l, l === 'de' ? deMeta.title : en.title]),
-  ),
-  fallbackDescriptionByLang: Object.fromEntries(
-    LANGS.map((l) => [l, l === 'de' ? deMeta.description : en.description]),
-  ),
-})
-
-const specialties = deEnOnly(
-  '/finnish-specialties',
-  {
-    title: `Finnish specialities: what to buy`,
-    description:
-      'Salmiakki, Fazer chocolate, rye bread, squeaky cheese and tar: which Finnish specialities are the real thing, which are tourist bait, and what ships abroad.',
-  },
-  {
-    title: `Finnische Spezialitäten: Was lohnt sich?`,
-    description:
-      'Salmiakki, Fazer-Schokolade, Roggenbrot, Leipäjuusto und Terva: Was davon ist echt finnisch, was Touristenkram und was übersteht den Versand nach Hause?',
-  },
-)
+const giftGuides = metaRoute('/gift-guides')
+const shipping = metaRoute('/shipping')
+const moominMugs = metaRoute('/harvinaiset-muumimukit')
+const pakuri = metaRoute('/pakuri')
+const specialties = metaRoute('/finnish-specialties')
 
 // ── legal säilytetään sellaisenaan ─────────────────────────────────────────
 const existing = JSON.parse(readFileSync('scripts/routes.json', 'utf8'))

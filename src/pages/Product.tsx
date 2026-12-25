@@ -17,6 +17,7 @@ import { TAX_NOTE } from '../locales/complianceCopy'
 import { countryNames } from '../data/countryNames'
 import { categoryById } from '../data/categories'
 import { useLang, useLocalePath } from '../i18n/useLang'
+import { PRODUCT_CHAGA } from '../locales/kieliLinkit'
 import { imgSrcSet } from '../lib/img'
 import { lukupaiva } from '../lib/lukupaiva'
 import { SHOP_COPY } from '../locales/shopCopy'
@@ -203,16 +204,14 @@ export default function Product() {
 
               {PAKURI_GUIDE_SLUGS.has(product.slug) && (
                 <p className="rounded-2xl border border-[#9DB4D2] bg-white p-4 text-[15.5px] text-[#0F172A]">
-                  {lang === 'fi'
-                    ? 'Onko pakuri sinulle uusi tuttavuus? Lue mitä pakuri on, miten muodot eroavat ja mitä tutkimus sanoo: '
-                    : 'New to chaga? Read what pakuri is, how the forms differ and what research says in our '}
+                  {PRODUCT_CHAGA[lang].lead}
                   <Link
                     to={to('/pakuri')}
                     className="font-bold text-[#002F6C] underline decoration-[#9DB4D2] underline-offset-3 hover:text-[#DB2777]"
                   >
-                    {lang === 'fi' ? 'Pakuri-opas' : 'Chaga guide'}
+                    {PRODUCT_CHAGA[lang].link}
                   </Link>
-                  .
+                  {PRODUCT_CHAGA[lang].tail}
                 </p>
               )}
 
