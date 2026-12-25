@@ -60,3 +60,9 @@ ul.ruudut li::before { content: ''; position: absolute; left: 0; top: 0.35mm; wi
 /* Viimeisen sivun loppukuva reunasta reunaan, samaan tapaan kuin kannessa */
 .back .tk-photo { position: absolute; left: 0; bottom: 0; width: 210mm; display: block; object-fit: cover; }
 .ark.iso .side .sh-intro { font-size: var(--jk); line-height: 1.4; }
+/* Esite ilman kantta ja takasivua: iso logo ylhäällä, kuvien tekijät ja julkaisija viimeisen arkin lopussa */
+.iso-yla { position: absolute; left: var(--side); right: var(--side); top: 10mm; display: flex; justify-content: space-between; align-items: center; color: var(--ink2); font-weight: 600; }
+.iso-yla svg { display: block; width: 74mm; height: auto; margin-left: -0.7mm; }
+.iso-yla + .inner { top: 30mm; }
+.loppu { margin-top: calc(4mm + var(--gap)); padding-top: 2.4mm; border-top: 0.3mm solid var(--line); }
+.loppu .imprint { margin-top: 1.4mm; font-size: 7.6pt; line-height: 1.36; }

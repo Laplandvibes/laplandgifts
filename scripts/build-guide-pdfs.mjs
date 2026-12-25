@@ -41,7 +41,11 @@ const days = {
   nimi: '7 Days of Lapland Magic', ulos: path.join(OUT, '7-Days-of-Lapland-Magic-2026a.pdf'),
   alarivi: '7 Days of Lapland Magic. Prices change, so check before you book.',
   kuvat: {
-    ...Object.fromEntries(['guide-itinerary', 'exp-culture-arktikum', 'exp-aurora', 'exp-reindeer-farm', 'exp-nature-snowshoe', 'exp-husky-selfdrive', 'exp-reindeer-forest', 'exp-icebreaker', 'exp-sauna-icehole', 'exp-santavillage', 'exp-nature-park', 'exp-snowmobile-tundra', 'cat-artisan-crafts', 'exp-korouoma'].map((k) => [k, kuva(k)])),
+    ...Object.fromEntries(['guide-itinerary', 'exp-nature-snowshoe', 'exp-husky-selfdrive', 'exp-reindeer', 'exp-icebreaker', 'exp-sauna-icehole', 'exp-santavillage', 'exp-nature-park', 'exp-snowmobile-tundra', 'cat-artisan-crafts', 'exp-korouoma'].map((k) => [k, kuva(k)])),
+    // CC BY-SA: kuvaa ei rajata.
+    arktikum: { tiedosto: path.join(ROOT, 'scripts/oppaat/kuvat/arktikum-lasikaytava.webp'), tekija: 'Zouavman Le Zouave', lisenssi: 'CC BY-SA 3.0', lisenssiUrl: 'https://creativecommons.org/licenses/by-sa/3.0/', url: 'https://commons.wikimedia.org/wiki/File:Arktikum_museum.JPG', lahde: 'Wikimedia Commons', alt: 'The glass-roofed corridor of Arktikum', eiRajata: true },
+    siida: { tiedosto: path.join(ROOT, 'scripts/oppaat/kuvat/siida-talvi.webp'), tekija: 'Kimberli Mäkäräinen', lisenssi: 'CC BY-SA 4.0', lisenssiUrl: 'https://creativecommons.org/licenses/by-sa/4.0/', url: 'https://commons.wikimedia.org/wiki/File:SAM_2466_Siida_29JAN2012.jpg', lahde: 'Wikimedia Commons', alt: 'The Siida museum on a blue January evening', eiRajata: true },
+    levi: { tiedosto: path.join(ROOT, 'scripts/oppaat/kuvat/levi-talvi.webp'), tekija: 'Jann Kuusisaari', lisenssi: 'CC BY 2.0', lisenssiUrl: 'https://creativecommons.org/licenses/by/2.0/', url: 'https://www.flickr.com/photos/33653865@N07/5619969461', lahde: 'Flickr', alt: 'Snow-laden spruces on Levi fell above the village' },
     'hero-teno': oma('hero-teno', 'Frosted ground, two pines and the Teno river valley in October sun'),
   },
   kansi: { otsikko: ['7 Days of', 'Lapland Magic'], johdanto: 'A day-by-day route from Rovaniemi to Inari and back. Northern lights, huskies, Sámi culture and the icebreaker, with real prices for all of it.', kuva: 'guide-itinerary' },
@@ -79,7 +83,7 @@ const days = {
       ],
     },
     {
-      id: 'day-1', luku: 'Day 1', otsikko: 'Arrival in Rovaniemi', kuva: 'exp-culture-arktikum', kuvateksti: 'Kayaks in the Arktikum exhibition',
+      id: 'day-1', luku: 'Day 1', otsikko: 'Arrival in Rovaniemi', kuva: 'arktikum', kuvateksti: 'The glass-roofed corridor of Arktikum',
       johdanto: 'Fly in from Helsinki in about 1 h 20 min, or take the night train and wake up in Lapland. Keep the first day slow. You are here for a week.',
       osat: [
         osa('Afternoon at Arktikum', p('Arktikum is a science centre and museum by the river, and the best introduction to the nature, history and peoples of the north. Allow two to three hours. An adult ticket is €22.')),
@@ -88,8 +92,8 @@ const days = {
       ],
     },
     {
-      id: 'day-2', luku: 'Day 2', otsikko: 'Levi and the northern lights', kuva: 'exp-aurora', kuvateksti: 'Northern lights over frosted spruces, Ruka',
-      johdanto: 'Levi is one of the biggest ski resorts in Finland, 170 km north of Rovaniemi. The drive or bus takes a little over two hours.',
+      id: 'day-2', luku: 'Day 2', otsikko: 'Levi and the northern lights', kuva: 'levi', kuvateksti: 'The village seen from Levi fell in February',
+      johdanto: 'Levi is a lively ski resort 170 km north of Rovaniemi. The drive or bus takes a little over two hours.',
       osat: [
         osa('Daytime', p('Pick one thing and enjoy it. A two-hour snowmobile safari costs from €120 when two people share a machine, and warm overalls are included. Skiing, cross-country tracks and ice fishing are all close to the village too.')),
         osa('Evening under the sky', p('A guide knows where the clouds break. In Levi a northern lights walk on snowshoes takes 2.5 hours and costs from €101. By snowmobile it is three hours and from €182. Nobody can promise the lights, but you still have five nights left.')),
@@ -97,7 +101,7 @@ const days = {
       ],
     },
     {
-      id: 'day-3', luku: 'Day 3', otsikko: 'Inari and Sámi culture', kuva: 'exp-reindeer-farm', kuvateksti: 'Reindeer herd in winter, Ruka',
+      id: 'day-3', luku: 'Day 3', otsikko: 'Inari and Sámi culture', kuva: 'siida', kuvateksti: 'Siida on a January evening, Inari',
       johdanto: 'Inari is the centre of Sámi culture in Finland and the home of the Sámi Parliament. You are a guest in a living culture today, so come with time and questions.',
       osat: [
         osa('Morning on the road', p('The road from Levi is 175 km and takes about three hours. There are few services on the way, so fill the tank and take something to drink.')),
@@ -114,7 +118,7 @@ const days = {
         osa('', vaiheet([
           ['An easy start', 'A guided two-hour snowshoe walk costs from €89, snowshoes included. You need no experience, only warm clothes.'],
           ['A full day outside', 'Follow a marked trail to a day hut, make a fire and eat your own lunch. Tell your hotel where you are going and when you will be back.'],
-          ['A night under glass', 'Northern Lights Village has cabins with a glass roof over the bed. We found one for two with half board at €597 for 26 February 2027.'],
+          ['A night under glass', 'Northern Lights Village has cabins with a glass roof over the bed. We found one for two with half board at €609 for 26 February 2027.'],
         ])),
         osa('What to expect', p('Nights of −20 °C are normal here in midwinter. In December the sun stays below the horizon and you get a few hours of soft blue light. In March the day is long and the snow is at its deepest.')),
         osa('Before you go to bed', p('Look out once more. In Saariselkä you are away from the street lights after a few minutes’ walk, and a dark trail is a good place to wait for the northern lights. Ask the reception if the hotel has an alert that wakes you up.')),
@@ -122,7 +126,7 @@ const days = {
       ],
     },
     {
-      id: 'day-5', luku: 'Day 5', otsikko: 'Huskies and reindeer', kuvat: ['exp-husky-selfdrive', 'exp-reindeer-forest'], kuvatekstit: ['The view from the sled', 'A sled reindeer among snowy spruces, Ruka'],
+      id: 'day-5', luku: 'Day 5', otsikko: 'Huskies and reindeer', kuvat: ['exp-husky-selfdrive', 'exp-reindeer'], kuvatekstit: ['The view from the sled', 'A reindeer ride at Santa Claus Village, Rovaniemi'],
       johdanto: 'Two animals, two very different speeds. Do one before you leave Saariselkä, then drive back south to Rovaniemi. The road is 260 km and takes about three and a half hours.',
       osat: [
         osa('Compare the two', taulukko({ otsikot: ['', 'Husky safari', 'Reindeer safari'], leveydet: ['34mm', 'auto', 'auto'], rivit: [
@@ -180,14 +184,14 @@ const days = {
     },
     {
       id: 'budget', luku: 'Plan the trip', otsikko: 'Budget planner', meta: 'Prices per adult unless noted',
-      johdanto: 'These are real prices, read from the sellers’ own pages on 24 December 2026. The nights are for the last weekend of February 2027.',
+      johdanto: 'These are real prices, read from the sellers’ own pages on 24 and 25 December 2026. The nights are for Friday 26 February 2027.',
       osat: [
         osa('Six nights for two people', taulukko({ otsikot: ['Night', 'Where', 'Two adults'], leveydet: ['26mm', 'auto', '34mm'], oikealle: [2], summa: true, rivit: [
-          ['1, 5 and 6', 'Santa’s Hotel Aurora, Rovaniemi, room with sauna and breakfast, €292 a night', '€876'],
-          ['2', 'Lapland Hotels Sirkantähti, Levi, room with sauna and breakfast', '€351'],
-          ['3', 'Wilderness Hotel Inari, cabin with breakfast', '€638'],
-          ['4', 'Northern Lights Village, cabin with half board', '€597'],
-          ['Total', 'About €1,230 each', '€2,462'],
+          ['1, 5 and 6', 'Santa’s Hotel Santa Claus, Rovaniemi, double room with breakfast, €346 a night', '€1,038'],
+          ['2', 'Lapland Hotels Sirkantähti, Levi, room with sauna and breakfast', '€334'],
+          ['3', 'Wilderness Hotel Inari, Aurora Cabin with half board', '€728'],
+          ['4', 'Northern Lights Village Saariselkä, Aurora Cabin with half board', '€609'],
+          ['Total', 'About €1,355 each', '€2,709'],
         ] })),
         osa('Activities on this route', taulukko({ otsikot: ['Day', 'What', 'One adult'], leveydet: ['26mm', 'auto', '34mm'], oikealle: [2], summa: true, rivit: [
           ['1 and 3', 'Arktikum €22 and Siida €18', '€40'],
@@ -197,7 +201,7 @@ const days = {
           ['6', 'Icebreaker Sampo from Kemi', '€392'],
           ['Total', 'With Ranua Wildlife Park instead of Sampo, €492.50', '€858'],
         ] })),
-        osa('', p('Beds and activities come to about €2,090 each. Add your flights or train, a hire car with fuel, and food. A private cabin on the night train from Helsinki starts at €59 for two.')),
+        osa('', p('Beds and activities come to about €2,210 each. Add your flights or train, a hire car with fuel, and food. A private cabin on the night train from Helsinki starts at €59 for two.')),
         osa('Easy ways to spend less', lista(['Share a cabin with a kitchen between four people.', 'Avoid Christmas and the winter school holidays.', 'Choose two big activities and spend the other days on free trails.', 'Eat your main meal at lunch, when the buffet is cheapest.'])),
       ],
     },
@@ -205,7 +209,7 @@ const days = {
   taka: {
     kuva: 'exp-korouoma', otsikko: 'Plan the next step',
     linkit: [['Gifts and souvenirs', 'https://laplandgifts.com/'], ['Cabins and hotels', 'https://laplandstays.com/'], ['Safaris and activities', 'https://laplandactivities.fi/'], ['Restaurants', 'https://laplanddining.com/'], ['Trains, buses and taxis', 'https://laplandtransport.com/'], ['Travel stories', 'https://lapland.blog/']].map(([n, u]) => [n, utm(u, D)]),
-    huomautus: 'Prices were checked on 24 December 2026 from the sellers’ own pages. Safaris are by Lapland Safaris in winter 2027, the icebreaker by Visit Finland, icebreaking.com and icebreaker.fi, and hotels by Sembo. They change, so check the price before you book.',
+    huomautus: 'Prices were checked on 24 and 25 December 2026 from the sellers’ own pages. Safaris are by Lapland Safaris in winter 2027, the icebreaker by Visit Finland, icebreaking.com and icebreaker.fi, and hotels from their own booking pages. They change, so check the price before you book.',
   },
 }
 

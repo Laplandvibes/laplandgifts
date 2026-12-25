@@ -9,7 +9,10 @@
 | Polar Explorer 325 €, Arctic Explorer 250 €, kuljetus lisämaksusta | icebreaker.fi |
 | Ranua 26,50 €, lapsi 4–14 v 22 €, verkosta 2 € halvempi, auki joka päivä klo 10 alkaen, Suomen ainoat jääkarhut | ranuaresort.com |
 | Arktikum 22 €, Siida 18 € | arktikum.fi, siida.fi |
-| Hotelliyöt 26.2.2027 kahdelle: 292, 351, 638 ja 597 € | Sembo, luettu 24.12.2026 (laplandhoteldeals src/data/deals.json) |
+| Santa's Hotel Santa Claus 346 € (standard double, aamiainen), Korkalonkatu 29, Rovaniemi | bookings.santashotels.fi, yö 26.–27.2.2027 kahdelle, luettu 25.12.2026 |
+| Lapland Hotels Sirkantähti 334 € (alin hinta, sauna joka huoneessa, aamiainen), Levintie 1630, Kittilä | laplandhotels.com, hintakalenteri 26.2.2027 kahdelle, luettu 25.12.2026 |
+| Wilderness Hotel Inari 728 € (Aurora Cabin, puolihoito), Inarintie 2, Inari | booking.profitroom.com/en/wildernesshotelinari, yö 26.–27.2.2027 kahdelle, luettu 25.12.2026 |
+| Northern Lights Village Saariselkä 609 € (Aurora Cabin, puolihoito), Rovaniementie 3222E, Saariselkä | booking.profitroom.com/en/northernlightsvillagesaariselka, yö 26.–27.2.2027 kahdelle, luettu 25.12.2026 |
 | Yöjunan hytti alkaen 59 € | vr.fi/en/night-trains |
 | Ajomatkat | OSRM 24.12.2026: Rovaniemi–Levi 169 km, Levi–Inari 174 km, Inari–Saariselkä 70 km, Saariselkä–Rovaniemi 258 km, Rovaniemi–Kemi 119 km, Rovaniemi–Ranua 79 km |
 | Joulupukin Pajakylä auki joka päivä, vapaa pääsy | santaclausvillage.info |

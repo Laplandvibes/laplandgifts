@@ -6,7 +6,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { pathToFileURL } from 'node:url';
-import { esc, kansi, sisallys, takakansi, ylarivi, alarivi, viittaus, vinkit, fonttiCss, opasCss, POHJA } from './pohja.mjs';
+import { esc, logo, kansi, sisallys, takakansi, ylarivi, alarivi, viittaus, vinkit, fonttiCss, opasCss, POHJA } from './pohja.mjs';
 
 const require = createRequire(import.meta.url);
 const lataa = (nimi, muuttuja) => { try { return require(process.env[muuttuja] || nimi); } catch (e) { throw new Error(`${nimi} puuttuu. Anna kansio muuttujassa ${muuttuja}. (${e.message.split('\n')[0]})`); } };
@@ -51,7 +51,8 @@ export const yleiset = (lang) => YLEISET[lang];
 let selain;
 export const sulje = async () => { await selain?.close(); selain = null; };
 
-/** Tekee yhden oppaan. Palauttaa { sivuja, mt }. Heittää virheen, jos sisältö ei mahdu, kuva tai tekijä puuttuu tai sivumäärä ei täsmää. */
+/** Tekee yhden oppaan. Lyhyessä esitteessä kansi, sisallys ja taka voivat puuttua: kuvien tekijät ja julkaisija tulevat silloin viimeisen arkin loppuun.
+    Arkin `ylaLogo: 'teksti'` vaihtaa ylärivin isoon logoon ja tekstiin. Palauttaa { sivuja, mt }. Heittää virheen, jos sisältö ei mahdu, kuva tai tekijä puuttuu tai sivumäärä ei täsmää. */
 export async function teeOpas(o) {
   const sharp = lataa('sharp', 'LV_SHARP');
   const { chromium } = lataa('playwright', 'LV_PLAYWRIGHT');
@@ -68,7 +69,7 @@ export async function teeOpas(o) {
     return { src: pathToFileURL(ulos).href, width: i.width, height: i.height };
   };
   const pariAvaimet = (s) => [...s.matchAll(/\{\{PARI:([^}]+)\}\}/g)].flatMap((m) => m[1].split('|'));
-  const tarvitaan = new Set([o.kansi.kuva, o.taka.kuva, ...o.arkit.flatMap((a) => [a.kuva, ...(a.kuvat || []), ...pariAvaimet((a.osat || []).join(''))]), ...pariAvaimet(o.sisallys?.alle || '')].filter(Boolean));
+  const tarvitaan = new Set([o.kansi?.kuva, o.taka?.kuva, ...o.arkit.flatMap((a) => [a.kuva, ...(a.kuvat || []), ...pariAvaimet((a.osat || []).join(''))]), ...pariAvaimet(o.sisallys?.alle || '')].filter(Boolean));
   for (const a of tarvitaan) valmiit[a] = await kuvaKoko(a, 1100, 'koe');
 
   const img = (a, lisa = '') => `<img src="${valmiit[a].src}" width="${valmiit[a].width}" height="${valmiit[a].height}" alt="${esc(o.kuvat[a].alt || '')}" data-credit="${esc(a)}" data-rajaa="${/SA/.test(o.kuvat[a].lisenssi || '') || o.kuvat[a].eiRajata ? 0 : 1}"${lisa}>`;
@@ -85,31 +86,31 @@ export async function teeOpas(o) {
     const n = a.rinnalla || 0;
     const osat = (a.osat || []).map(parit);
     const johdanto = (Array.isArray(a.johdanto) ? a.johdanto : [a.johdanto]).filter(Boolean).map((t) => `<p class="sh-intro">${nb(t)}</p>`).join('');
-    return `<section class="page" id="${esc(a.id)}">${ylarivi(yla, a.luku)}<div class="inner"><article class="ark"${a.pakko ? ` data-pakko="${a.pakko}"` : ''}${a.levein ? ` data-levein="${a.levein}"` : ''}${a.leipa ? ` style="--leipa:${a.leipa}pt;font-size:${a.leipa}pt"` : ''}>
+    return `<section class="page" id="${esc(a.id)}">${a.ylaLogo ? `<div class="iso-yla">${logo('laplandvibes-iso-vaalealle', a.id)}<span>${nb(a.ylaLogo)}</span></div>` : ylarivi(yla, a.luku)}<div class="inner"><article class="ark"${a.pakko ? ` data-pakko="${a.pakko}"` : ''}${a.levein ? ` data-levein="${a.levein}"` : ''}${a.leipa ? ` style="--leipa:${a.leipa}pt;font-size:${a.leipa}pt"` : ''}>
       <div class="sh-head"><h2 class="sh-title">${nb(a.otsikko)}</h2>${a.meta ? `<span class="sh-meta">${nb(a.meta)}</span>` : ''}</div>${a.ala ? `<div class="ala"><span>${nb(a.ala)}</span>${a.alaTieto ? `<span class="t">${nb(a.alaTieto)}</span>` : ''}</div>` : ''}
       ${a.kuvat ? pari(a.kuvat, a.kuvatekstit) : ''}
       <div class="lede">${a.kuva ? kuvio(a.kuva, a.kuvateksti) : ''}<div class="side">${johdanto}${osat.slice(0, n).join('')}</div></div>
-      ${osat.slice(n).join('')}</article></div>${alarivi()}</section>`;
+      ${osat.slice(n).join('')}${!o.taka && a === o.arkit.at(-1) ? '{{LOPPU}}' : ''}</article></div>${alarivi()}</section>`;
   };
 
-  valmiit[o.kansi.kuva] = await kuvaKoko(o.kansi.kuva, 1760, 'kansi');
-  const kansiHtml = kansi({ otsikko: o.kansi.otsikko, johdanto: o.kansi.johdanto, painos: o.painos, tarkistettu: y.tarkistettu(paiva), kuva: { ...valmiit[o.kansi.kuva], avain: o.kansi.kuva } });
+  if (o.kansi) valmiit[o.kansi.kuva] = await kuvaKoko(o.kansi.kuva, 1760, 'kansi');
+  const kansiHtml = !o.kansi ? '' : kansi({ otsikko: o.kansi.otsikko, johdanto: o.kansi.johdanto, painos: o.painos, tarkistettu: y.tarkistettu(paiva), kuva: { ...valmiit[o.kansi.kuva], avain: o.kansi.kuva } });
   const rivi = (r) => ({ nimi: r.nimi, avain: r.id, linkki: r.id });
-  const palstat = (o.sisallys.palstat || [[{ nimi: o.sisallys.ryhma, id: o.arkit[0].id, rivit: o.arkit.map((a) => ({ nimi: a.otsikko, id: a.id })) }]])
+  const palstat = !o.sisallys ? [] : (o.sisallys.palstat || [[{ nimi: o.sisallys.ryhma, id: o.arkit[0].id, rivit: o.arkit.map((a) => ({ nimi: a.otsikko, id: a.id })) }]])
     .map((ps) => ps.map((g) => ({ ...rivi(g), rivit: (g.rivit || []).map(rivi) })));
-  const toc = sisallys(yla, { otsikko: o.sisallys.otsikko || y.sisallys, palstat, alle: parit(o.sisallys.alle || '') }).replace('<section class="page"', '<section class="page" id="sisallys"').replace('<div class="toc">', `${o.sisallys.johdanto ? `<p class="sh-intro" style="margin:-1mm 0 5mm">${nb(o.sisallys.johdanto)}</p>` : ''}<div class="toc">`);
+  const toc = !o.sisallys ? '' : sisallys(yla, { otsikko: o.sisallys.otsikko || y.sisallys, palstat, alle: parit(o.sisallys.alle || '') }).replace('<section class="page"', '<section class="page" id="sisallys"').replace('<div class="toc">', `${o.sisallys.johdanto ? `<p class="sh-intro" style="margin:-1mm 0 5mm">${nb(o.sisallys.johdanto)}</p>` : ''}<div class="toc">`);
   const tekijat = [...tarvitaan].map((a) => {
     const k = o.kuvat[a];
     if (k.oma) return `<div class="c" data-img="${esc(a)}"><span class="pg"></span><span>${esc(k.tekija || y.oma)}<span class="raj"></span></span></div>`;
     const lis = k.lisenssi ? `, ${k.lisenssiUrl ? `<a href="${esc(k.lisenssiUrl)}">${esc(k.lisenssi)}</a>` : esc(k.lisenssi)}` : '';
     return `<div class="c" data-img="${esc(a)}"><span class="pg"></span><span>${k.nimi ? `${esc(k.nimi)}, ` : ''}${esc(k.tekija)}${lis}${k.url ? `, <a href="${esc(k.url)}">${esc(k.lahde || new URL(k.url).hostname.replace(/^www\./, ''))}</a>` : ''}<span class="raj">${k.rajattu ? `, ${esc(y.rajattu)}` : ''}</span></span></div>`;
   }).join('');
-  const taka = takakansi({ sovellus: y.sovellus, linkitOtsikko: o.taka.otsikko || y.lueLisaa(o.domain), linkit: o.taka.linkit, tekijatOtsikko: y.tekijat, tekijat, julkaisija: [...(o.taka.huomautus ? [o.taka.huomautus] : []), ...y.julkaisija(o.paiva.getFullYear())] });
+  const taka = !o.taka ? '' : takakansi({ sovellus: y.sovellus, linkitOtsikko: o.taka.otsikko || y.lueLisaa(o.domain), linkit: o.taka.linkit, tekijatOtsikko: y.tekijat, tekijat, julkaisija: [...(o.taka.huomautus ? [o.taka.huomautus] : []), ...y.julkaisija(o.paiva.getFullYear())] });
 
-  const takaKuva = o.taka.kuva ? taka.replace(/<\/section>\s*$/, `${img(o.taka.kuva).replace('<img ', '<img class="tk-photo" ')}</section>`) : taka;
+  const takaKuva = o.taka?.kuva ? taka.replace(/<\/section>\s*$/, `${img(o.taka.kuva).replace('<img ', '<img class="tk-photo" ')}</section>`) : taka;
   const html = `<!doctype html><html lang="${o.lang}"><head><meta charset="utf-8"><title>${esc(o.nimi)}</title>
 <style>${fonttiCss()}\n${opasCss()}\n${fs.readFileSync(path.join(POHJA, 'koonti.css'), 'utf8')}\n:root{--leipa:${o.leipa || 10.5}pt}\n${o.css || ''}</style></head>
-<body><main id="book">${kansiHtml}${toc}${o.arkit.map(arkki).join('')}${takaKuva}</main>
+<body><main id="book">${kansiHtml}${toc}${o.arkit.map(arkki).join('').replace('{{LOPPU}}', () => `<div class="loppu"><div class="credits">${tekijat}</div><div class="imprint">${y.julkaisija(o.paiva.getFullYear()).map((l) => `<p>${l}</p>`).join('')}</div></div>`)}${takaKuva}</main>
 <script>window.__OPAS__=${JSON.stringify({ alarivi: o.alarivi || `${o.domain}. ${y.tarkistettu(paiva)}.`, rajattu: y.rajattu, vali: o.vali }).replace(/</g, '\\u003c')}</script></body></html>`;
   // Kieliasu ennen taittoa: ei kaksoispistettä virkkeessä, puolipistettä, ajatusviivaa eikä välipistettä.
   const teksti = html.replace(/<style>[\s\S]*?<\/style>|<script>[\s\S]*?<\/script>|<svg[\s\S]*?<\/svg>|<title>[\s\S]*?<\/title>/g, ' ').replace(/<div class="credits">[\s\S]*?<div class="imprint">/, ' ').replace(/<\/(p|li|td|th|div|h\d|dt|dd|span|a)>/g, '\n').replace(/<[^>]+>/g, '').replace(/&(quot|lt|gt|amp|#39);/g, '');
