@@ -4,7 +4,7 @@ import type { PageCopy } from './Specialties'
 export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
   "fi": {
     "h1": "Suomalaiset erikoisuudet, mitä kannattaa ostaa?",
-    "lead": "Yhdeksän klassikkoa rehellisesti arvioituna. Mitä suomalaiset oikeasti syövät, mitä löytyy vain matkamuistohyllystä ja mikä kestää postin.",
+    "lead": "Kahdeksan klassikkoa rehellisesti arvioituna. Mitä suomalaiset oikeasti syövät, mitä löytyy vain matkamuistohyllystä ja mikä kestää postin.",
     "intro": [
       "Kun haluat viedä Suomesta jotain tai tilata sitä myöhemmin, seisot hyllyn edessä, jossa arkiruoka ja turistitavara ovat vierekkäin. Tämä opas lajittelee tunnetuimmat suomalaiset erikoisuudet sen mukaan, ostavatko suomalaiset niitä itse ja kestävätkö ne matkan tai paketin.",
       "Jokainen arvio on mielipide arjesta, ei mainos. Salmiakki jakaa mielipiteet täälläkin, ja se sanotaan suoraan. Tilauslinkit vievät Suomikauppaan, suomalaiseen verkkokauppaan, joka lähettää ruokaa myös ulkomaille."
@@ -82,15 +82,6 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
         ],
         "travel": "Ei postitusta (alkoholi). Ruokakaupasta paikan päällä tai tölkkeinä matkalaukussa."
       },
-      "salmiakkikossu": {
-        "name": "Salmiakkikossu",
-        "kicker": "Juhlien klassikko",
-        "body": [
-          "Salmiakkilikööri vodkapohjalla, yleensä Koskenkorvasta, mistä nimikin tulee. Se maistuu liuenneelta salmiakilta, menee alas paljon helpommin kuin luulisi ja kuuluu suomalaisiin juhliin.",
-          "Sama sääntö pätee tähänkin. Alkoholia ei postiteta. Pullo myydään Alkossa ja lentokentän tax free -myymälässä."
-        ],
-        "travel": "Ei postitusta (alkoholi). Alkosta tai lentokentän tax free -myymälästä."
-      },
       "terva": {
         "name": "Terva",
         "kicker": "Kuulostaa oudolta, on aitoa",
@@ -105,12 +96,12 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
     },
     "touristH2": "Mikä sitten on turistitavaraa?",
     "tourist": [
-      "Helpoin nyrkkisääntö on, että suomalaiset eivät syö sellaista, mitä myydään vain matkamuistomyymälöissä. Pehmoporot, Lapland-mukit ja lumiukkopulloihin pakatut marjaliköörit on tehty matkailijoille. Siinä ei ole mitään pahaa, kunhan sen tietää eikä luule niitä maan ruokakulttuuriksi.",
+      "Helpoin nyrkkisääntö on, että suomalaiset eivät syö sellaista, mitä myydään vain matkamuistomyymälöissä. Pehmoporot ja Lapland-mukit on tehty matkailijoille. Siinä ei ole mitään pahaa, kunhan sen tietää eikä luule niitä maan ruokakulttuuriksi.",
       "Ruoissa kannattaa lukea etiketti. Jos siinä on suomalainen valmistaja ja suomalainen osoite, tuote on yleensä sama kuin ruokakaupassa, vain kalliimpi matkamuistomyymälässä. Kaikkea tällä sivulla myydään tavallisissa suomalaisissa ruokakaupoissa."
     ],
     "shippingH2": "Mikä kestää postin",
     "shipping": [
-      "Lyhyesti sanottuna kuivat ja pakatut kulkevat hyvin (salmiakki, suklaa, jälkiuunileipä, kuivaliha, tervapastillit), tuoreet eivät (leipäjuusto, korvapuusti), eikä alkoholia saa postittaa lainkaan (lonkero, salmiakkikossu). Lihatuotteita, kuten poron kuivalihaa, saa lähettää EU:n sisällä mutta ei sen ulkopuolelle."
+      "Lyhyesti sanottuna kuivat ja pakatut kulkevat hyvin (salmiakki, suklaa, jälkiuunileipä, kuivaliha, tervapastillit), tuoreet eivät (leipäjuusto, korvapuusti), eikä alkoholia saa postittaa lainkaan (lonkero). Lihatuotteita, kuten poron kuivalihaa, saa lähettää EU:n sisällä mutta ei sen ulkopuolelle."
     ],
     "shippingLink": "Kumppanikauppojen toimitusalueet",
     "moreH2": "Jatka selailua",
@@ -121,7 +112,7 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
   },
   "de": {
     "h1": "Finnische Spezialitäten, was lohnt sich wirklich?",
-    "lead": "Neun Klassiker, ehrlich bewertet. Was Finnen selbst essen, was nur im Souvenirregal existiert und was den Postweg nach Deutschland übersteht.",
+    "lead": "Acht Klassiker, ehrlich bewertet. Was Finnen selbst essen, was nur im Souvenirregal existiert und was den Postweg nach Deutschland übersteht.",
     "intro": [
       "Wer aus Finnland etwas mitbringen oder nach Hause bestellen will, steht vor einem Regal, in dem Alltagslebensmittel und Touristenware direkt nebeneinander liegen. Dieser Ratgeber sortiert die bekanntesten finnischen Spezialitäten danach, ob Finnen sie tatsächlich kaufen und ob sie eine Reise oder den Versand überstehen.",
       "Jede Bewertung ist eine Meinung aus dem Alltag und keine Werbung. Salmiakki spaltet die Gemüter auch hier, und das steht dann auch so da. Die Bestelllinks führen zu Suomikauppa, einem finnischen Versandhändler, der Lebensmittel auch nach Deutschland schickt."
@@ -199,15 +190,6 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
         ],
         "travel": "Kein Versand (Alkohol). Vor Ort im Supermarkt oder als Dosen im Koffer."
       },
-      "salmiakkikossu": {
-        "name": "Salmiakkikossu",
-        "kicker": "Der Partyklassiker",
-        "body": [
-          "Salmiakki-Likör auf Wodkabasis, meist mit Koskenkorva, daher der Name. Er schmeckt wie aufgelöstes Salzlakritz, trinkt sich deutlich leichter, als es klingt, und hat in Finnland einen festen Platz auf jeder Feier.",
-          "Auch hier gilt, dass Alkohol nicht per Post verschickt wird. Die Flasche gibt es bei Alko, dem staatlichen Alkoholgeschäft, und am Flughafen im Duty-free."
-        ],
-        "travel": "Kein Versand (Alkohol). Bei Alko oder im Duty-free am Flughafen."
-      },
       "terva": {
         "name": "Terva, Holzteer",
         "kicker": "Klingt falsch, ist echt",
@@ -222,12 +204,12 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
     },
     "touristH2": "Und was ist Touristenkram?",
     "tourist": [
-      "Die einfachste Faustregel lautet, dass Finnen nicht essen, was es nur in Souvenirläden gibt. Plüsch-Rentiere, Tassen mit der Aufschrift Lapland und Beerenliköre in Schneemann-Flaschen sind für Besucher gemacht. Das ist nicht schlimm, solange man es weiß und sie nicht für die Landesküche hält.",
+      "Die einfachste Faustregel lautet, dass Finnen nicht essen, was es nur in Souvenirläden gibt. Plüsch-Rentiere und Tassen mit der Aufschrift Lapland sind für Besucher gemacht. Das ist nicht schlimm, solange man es weiß und sie nicht für die Landesküche hält.",
       "Bei Lebensmitteln lohnt der Blick aufs Etikett. Steht dort ein finnischer Hersteller mit finnischer Adresse, ist es meist dieselbe Ware wie im Supermarkt, nur im Souvenirladen teurer. Alles auf dieser Seite gibt es in jedem normalen finnischen Lebensmittelgeschäft."
     ],
     "shippingH2": "Was den Versand nach Deutschland übersteht",
     "shipping": [
-      "Kurz gesagt reist Trockenes und Verpacktes gut (Salmiakki, Schokolade, Jälkiuunileipä, Trockenfleisch, Teerpastillen), Frisches gar nicht (Leipäjuusto, Korvapuusti), und Alkohol darf nicht verschickt werden (Lonkero, Salmiakkikossu). Fleischerzeugnisse wie getrocknetes Rentierfleisch dürfen innerhalb der EU verschickt werden, in andere Länder nicht."
+      "Kurz gesagt reist Trockenes und Verpacktes gut (Salmiakki, Schokolade, Jälkiuunileipä, Trockenfleisch, Teerpastillen), Frisches gar nicht (Leipäjuusto, Korvapuusti), und Alkohol darf nicht verschickt werden (Lonkero). Fleischerzeugnisse wie getrocknetes Rentierfleisch dürfen innerhalb der EU verschickt werden, in andere Länder nicht."
     ],
     "shippingLink": "Alle Liefergebiete unserer Partnershops im Detail",
     "moreH2": "Weiterstöbern",
@@ -238,7 +220,7 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
   },
   "ja": {
     "h1": "フィンランドの名物、本当に買う価値があるのは？",
-    "lead": "定番の九つを正直に評価しました。フィンランド人が本当に食べるもの、土産物の棚にしかないもの、郵送に耐えるものがわかります。",
+    "lead": "定番の八つを正直に評価しました。フィンランド人が本当に食べるもの、土産物の棚にしかないもの、郵送に耐えるものがわかります。",
     "intro": [
       "フィンランドから何か持ち帰りたいとき、あるいは後で取り寄せたいとき、目の前の棚には日常の食品と観光客向けの品が並んでいます。このガイドでは、よく知られたフィンランドの名物を、地元の人が実際に買うか、旅や郵送に耐えるかで分けました。",
       "どの評価も日々の暮らしからの意見で、広告ではありません。サルミアッキは地元でも好みが分かれるので、そのとおりに書きました。注文のリンク先は、海外にも発送するフィンランドの食品通販店 Suomikauppa です。"
@@ -316,15 +298,6 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
         ],
         "travel": "郵送できません（酒類）。現地のスーパーで買うか、缶をスーツケースに入れます。"
       },
-      "salmiakkikossu": {
-        "name": "サルミアッキコッス",
-        "kicker": "パーティーの定番",
-        "body": [
-          "ウォッカをもとにしたサルミアッキのリキュールです。多くは Koskenkorva を使い、名前もそこから来ています。溶かした塩味のリコリスのような味で、想像よりずっと飲みやすく、フィンランドのパーティーには欠かせません。",
-          "こちらも同じで、酒類は郵送できません。国営の酒類販売店 Alko と、空港の免税店で買えます。"
-        ],
-        "travel": "郵送できません（酒類）。Alko か空港の免税店で。"
-      },
       "terva": {
         "name": "テルヴァ（松のタール）",
         "kicker": "変に聞こえるけれど、本物",
@@ -339,12 +312,12 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
     },
     "touristH2": "では、観光客向けの品とは？",
     "tourist": [
-      "いちばん簡単な目安は、土産物店にしかない食べ物はフィンランド人も食べないということです。トナカイのぬいぐるみ、Lapland と書かれたマグ、雪だるまの瓶に入ったベリーのリキュールは、旅行者のために作られています。それを承知で、この国の料理だと思わなければ、何も問題はありません。",
+      "いちばん簡単な目安は、土産物店にしかない食べ物はフィンランド人も食べないということです。トナカイのぬいぐるみや Lapland と書かれたマグは、旅行者のために作られています。それを承知で、この国の料理だと思わなければ、何も問題はありません。",
       "食品はラベルを見てください。フィンランドのメーカー名と住所があれば、たいていスーパーと同じ品で、土産物店のほうが高いだけです。このページの品は、どれもフィンランドの普通の食料品店で買えます。"
     ],
     "shippingH2": "郵送に耐えるもの",
     "shipping": [
-      "まとめると、乾いた包装品は旅に向き（サルミアッキ、チョコレート、jälkiuunileipä、干し肉、タールのトローチ）、生鮮品は向かず（レイパユースト、コルヴァプースティ）、酒類は送れません（ロンケロ、サルミアッキコッス）。トナカイの干し肉のような肉製品は EU の中なら送れますが、外へは送れません。"
+      "まとめると、乾いた包装品は旅に向き（サルミアッキ、チョコレート、jälkiuunileipä、干し肉、タールのトローチ）、生鮮品は向かず（レイパユースト、コルヴァプースティ）、酒類は送れません（ロンケロ）。トナカイの干し肉のような肉製品は EU の中なら送れますが、外へは送れません。"
     ],
     "shippingLink": "提携ショップの配送地域をすべて見る",
     "moreH2": "ほかも見る",
@@ -355,7 +328,7 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
   },
   "es": {
     "h1": "Productos típicos de Finlandia, ¿cuáles merecen la pena?",
-    "lead": "Nueve clásicos valorados con franqueza. Qué comen de verdad los finlandeses, qué existe solo en el estante de recuerdos y qué aguanta el correo.",
+    "lead": "Ocho clásicos valorados con franqueza. Qué comen de verdad los finlandeses, qué existe solo en el estante de recuerdos y qué aguanta el correo.",
     "intro": [
       "Quien quiere llevarse algo de Finlandia, o pedirlo después, se encuentra ante una estantería donde la comida de diario y los artículos para turistas están uno al lado del otro. Esta guía ordena los productos finlandeses más conocidos según si los finlandeses los compran de verdad y si aguantan un viaje o un paquete.",
       "Cada valoración es una opinión de la vida diaria, no publicidad. El salmiakki también divide a la gente aquí, y así lo decimos. Los enlaces de compra llevan a Suomikauppa, una tienda finlandesa de alimentación por correo que envía al extranjero."
@@ -433,15 +406,6 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
         ],
         "travel": "No se envía (alcohol). En el supermercado de allí, o en latas en la maleta."
       },
-      "salmiakkikossu": {
-        "name": "Salmiakkikossu",
-        "kicker": "El clásico de las fiestas",
-        "body": [
-          "Licor de salmiakki con base de vodka, normalmente Koskenkorva, de ahí el nombre. Sabe a regaliz salado disuelto, entra mucho mejor de lo que parece y tiene sitio fijo en las fiestas finlandesas.",
-          "Vale la misma regla. El alcohol no se envía por correo. La botella se vende en Alko, la tienda estatal de bebidas alcohólicas, y en la tienda libre de impuestos del aeropuerto."
-        ],
-        "travel": "No se envía (alcohol). En Alko o en la tienda libre de impuestos del aeropuerto."
-      },
       "terva": {
         "name": "Terva, alquitrán de pino",
         "kicker": "Suena raro, pero es auténtico",
@@ -456,12 +420,12 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
     },
     "touristH2": "¿Y qué es para turistas?",
     "tourist": [
-      "La regla más sencilla es que los finlandeses no comen lo que solo se vende en tiendas de recuerdos. Los renos de peluche, las tazas con la palabra Lapland y los licores de bayas en botellas de muñeco de nieve están hechos para los visitantes. No pasa nada, siempre que uno lo sepa y no los tome por la cocina del país.",
+      "La regla más sencilla es que los finlandeses no comen lo que solo se vende en tiendas de recuerdos. Los renos de peluche y las tazas con la palabra Lapland están hechos para los visitantes. No pasa nada, siempre que uno lo sepa y no los tome por la cocina del país.",
       "En los alimentos, mire la etiqueta. Si figura un fabricante finlandés con dirección en Finlandia, casi siempre es el mismo producto que en el supermercado, solo que más caro en la tienda de recuerdos. Todo lo de esta página se vende en cualquier supermercado finlandés."
     ],
     "shippingH2": "Qué aguanta el correo",
     "shipping": [
-      "En resumen, lo seco y envasado viaja bien (salmiakki, chocolate, jälkiuunileipä, carne seca, pastillas de alquitrán), lo fresco no (leipäjuusto, korvapuusti), y el alcohol no se puede enviar (lonkero, salmiakkikossu). Los productos cárnicos como la carne seca de reno pueden enviarse dentro de la Unión Europea, pero no fuera."
+      "En resumen, lo seco y envasado viaja bien (salmiakki, chocolate, jälkiuunileipä, carne seca, pastillas de alquitrán), lo fresco no (leipäjuusto, korvapuusti), y el alcohol no se puede enviar (lonkero). Los productos cárnicos como la carne seca de reno pueden enviarse dentro de la Unión Europea, pero no fuera."
     ],
     "shippingLink": "Todas las zonas de entrega de nuestras tiendas asociadas",
     "moreH2": "Siga mirando",
@@ -472,7 +436,7 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
   },
   "pt-BR": {
     "h1": "Produtos típicos da Finlândia, quais valem a pena?",
-    "lead": "Nove clássicos avaliados com franqueza. O que os finlandeses comem de verdade, o que só existe na prateleira de lembranças e o que aguenta o correio.",
+    "lead": "Oito clássicos avaliados com franqueza. O que os finlandeses comem de verdade, o que só existe na prateleira de lembranças e o que aguenta o correio.",
     "intro": [
       "Quem quer levar algo da Finlândia, ou encomendar depois, fica diante de uma prateleira em que comida do dia a dia e artigos para turistas aparecem lado a lado. Este guia separa os produtos finlandeses mais conhecidos por dois critérios. Os finlandeses compram mesmo? E o produto aguenta uma viagem ou um pacote?",
       "Cada avaliação é uma opinião do dia a dia, não propaganda. O salmiakki também divide as pessoas por aqui, e nós dizemos isso. Os links de compra levam à Suomikauppa, uma loja finlandesa de alimentos por correspondência que envia para o exterior."
@@ -550,15 +514,6 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
         ],
         "travel": "Não é enviado (álcool). No supermercado de lá, ou em latas na mala."
       },
-      "salmiakkikossu": {
-        "name": "Salmiakkikossu",
-        "kicker": "O clássico das festas",
-        "body": [
-          "Licor de salmiakki à base de vodca, em geral Koskenkorva, daí o nome. Tem gosto de alcaçuz salgado dissolvido, desce muito mais fácil do que parece e tem lugar garantido nas festas finlandesas.",
-          "Vale a mesma regra. Álcool não vai pelo correio. A garrafa é vendida na Alko, a loja estatal de bebidas alcoólicas, e no duty free do aeroporto."
-        ],
-        "travel": "Não é enviado (álcool). Na Alko ou no duty free do aeroporto."
-      },
       "terva": {
         "name": "Terva, alcatrão de pinheiro",
         "kicker": "Parece estranho, mas é autêntico",
@@ -573,12 +528,12 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
     },
     "touristH2": "E o que é coisa para turista?",
     "tourist": [
-      "A regra mais simples é que os finlandeses não comem o que só existe em loja de lembranças. Renas de pelúcia, canecas escritas Lapland e licores de frutas em garrafas de boneco de neve são feitos para visitantes. Não há nada de errado nisso, desde que você saiba e não os confunda com a cozinha do país.",
+      "A regra mais simples é que os finlandeses não comem o que só existe em loja de lembranças. Renas de pelúcia e canecas escritas Lapland são feitas para visitantes. Não há nada de errado nisso, desde que você saiba e não as confunda com a cozinha do país.",
       "Nos alimentos, leia o rótulo. Se houver um fabricante finlandês com endereço na Finlândia, em geral é o mesmo produto do supermercado, só que mais caro na loja de lembranças. Tudo nesta página é vendido em qualquer supermercado finlandês."
     ],
     "shippingH2": "O que aguenta o correio",
     "shipping": [
-      "Em resumo, o que é seco e embalado viaja bem (salmiakki, chocolate, jälkiuunileipä, carne seca, pastilhas de alcatrão), o que é fresco não (leipäjuusto, korvapuusti), e álcool não pode ser enviado (lonkero, salmiakkikossu). Produtos de carne como a carne seca de rena podem ser enviados dentro da União Europeia, mas não para fora dela."
+      "Em resumo, o que é seco e embalado viaja bem (salmiakki, chocolate, jälkiuunileipä, carne seca, pastilhas de alcatrão), o que é fresco não (leipäjuusto, korvapuusti), e álcool não pode ser enviado (lonkero). Produtos de carne como a carne seca de rena podem ser enviados dentro da União Europeia, mas não para fora dela."
     ],
     "shippingLink": "Todas as áreas de entrega das lojas parceiras",
     "moreH2": "Continue explorando",
@@ -589,7 +544,7 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
   },
   "zh-CN": {
     "h1": "芬兰特产，哪些真的值得买？",
-    "lead": "九种经典，如实评价。哪些是芬兰人真正在吃的，哪些只出现在纪念品货架上，哪些经得起邮寄。",
+    "lead": "八种经典，如实评价。哪些是芬兰人真正在吃的，哪些只出现在纪念品货架上，哪些经得起邮寄。",
     "intro": [
       "想从芬兰带点什么回家，或者以后再订购，您会站在一排货架前，日常食品和游客商品就摆在一起。这份指南把最知名的芬兰特产分了类，看芬兰人自己买不买，也看它们经不经得起旅途或邮寄。",
       "每一条评价都是日常生活里的看法，不是广告。咸甘草糖在本地也是有人爱有人怕，我们照实写。订购链接指向 Suomikauppa，这是一家向国外寄送的芬兰食品邮购店。"
@@ -667,15 +622,6 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
         ],
         "travel": "不能邮寄（含酒精）。在当地超市买，或把罐装的放进行李箱。"
       },
-      "salmiakkikossu": {
-        "name": "Salmiakkikossu 咸甘草酒",
-        "kicker": "聚会经典",
-        "body": [
-          "以伏特加为基酒的咸甘草利口酒，通常用 Koskenkorva，名字也由此而来。味道像化开的咸甘草糖，比听上去好入口得多，在芬兰的聚会上总有它的位置。",
-          "规则也一样，酒不能邮寄。国营酒类专卖店 Alko 和机场免税店有售。"
-        ],
-        "travel": "不能邮寄（含酒精）。在 Alko 或机场免税店购买。"
-      },
       "terva": {
         "name": "松焦油（terva）",
         "kicker": "听着奇怪，却是真的",
@@ -690,12 +636,12 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
     },
     "touristH2": "那么哪些是卖给游客的？",
     "tourist": [
-      "最简单的判断方法是，只有纪念品店才卖的食品，芬兰人自己不吃。毛绒驯鹿、印着 Lapland 的杯子、装在雪人瓶里的浆果利口酒，都是为游客做的。这没什么不好，只要您心里有数，不把它们当成这个国家的饮食就行。",
+      "最简单的判断方法是，只有纪念品店才卖的食品，芬兰人自己不吃。毛绒驯鹿和印着 Lapland 的杯子，都是为游客做的。这没什么不好，只要您心里有数，不把它们当成这个国家的饮食就行。",
       "买食品要看标签。如果上面有芬兰厂家和芬兰地址，通常就是超市里的同一种商品，只是在纪念品店更贵。这个页面上的所有东西，在芬兰任何一家普通食品店都能买到。"
     ],
     "shippingH2": "哪些经得起邮寄",
     "shipping": [
-      "简单说，干的、有包装的适合邮寄（咸甘草糖、巧克力、jälkiuunileipä、肉干、焦油含片），新鲜的不行（面包奶酪、肉桂卷），酒完全不能寄（Lonkero、Salmiakkikossu）。驯鹿肉干这类肉制品可以在欧盟境内寄送，但不能寄到欧盟以外。"
+      "简单说，干的、有包装的适合邮寄（咸甘草糖、巧克力、jälkiuunileipä、肉干、焦油含片），新鲜的不行（面包奶酪、肉桂卷），酒完全不能寄（Lonkero）。驯鹿肉干这类肉制品可以在欧盟境内寄送，但不能寄到欧盟以外。"
     ],
     "shippingLink": "查看所有合作店铺的配送地区",
     "moreH2": "继续看看",
@@ -706,7 +652,7 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
   },
   "ko": {
     "h1": "핀란드 특산품, 정말 살 만한 것은?",
-    "lead": "대표 식품 아홉 가지를 솔직하게 평가했습니다. 핀란드 사람이 실제로 먹는 것, 기념품 진열대에만 있는 것, 우편을 견디는 것을 알 수 있습니다.",
+    "lead": "대표 식품 여덟 가지를 솔직하게 평가했습니다. 핀란드 사람이 실제로 먹는 것, 기념품 진열대에만 있는 것, 우편을 견디는 것을 알 수 있습니다.",
     "intro": [
       "핀란드에서 무언가 가져오거나 나중에 주문하려고 하면, 일상 식료품과 관광 상품이 나란히 놓인 진열대 앞에 서게 됩니다. 이 가이드는 잘 알려진 핀란드 특산품을 현지인이 실제로 사는지, 여행이나 배송을 견디는지에 따라 나누었습니다.",
       "모든 평가는 일상에서 나온 의견이며 광고가 아닙니다. 살미아키는 현지에서도 호불호가 갈리고, 그대로 적었습니다. 주문 링크는 해외로도 배송하는 핀란드 식품 통신판매점 Suomikauppa로 연결됩니다."
@@ -784,15 +730,6 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
         ],
         "travel": "배송 불가(주류). 현지 슈퍼마켓에서 사거나 캔을 여행 가방에 넣으세요."
       },
-      "salmiakkikossu": {
-        "name": "살미아키코수",
-        "kicker": "파티의 단골",
-        "body": [
-          "보드카를 바탕으로 한 살미아키 리큐어입니다. 보통 Koskenkorva를 써서 이런 이름이 붙었습니다. 녹인 짠 감초 맛이 나고, 생각보다 훨씬 쉽게 넘어가며, 핀란드 파티에 빠지지 않습니다.",
-          "여기에도 같은 규칙이 적용됩니다. 술은 우편으로 보내지 않습니다. 국영 주류 판매점 Alko와 공항 면세점에서 팝니다."
-        ],
-        "travel": "배송 불가(주류). Alko나 공항 면세점에서."
-      },
       "terva": {
         "name": "테르바(소나무 타르)",
         "kicker": "이상하게 들려도 진짜입니다",
@@ -807,12 +744,12 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
     },
     "touristH2": "그럼 관광객용은 무엇일까요?",
     "tourist": [
-      "가장 쉬운 기준은 기념품점에만 있는 먹을거리는 핀란드 사람도 먹지 않는다는 것입니다. 순록 인형, Lapland라고 적힌 머그, 눈사람 병에 든 베리 리큐어는 여행자를 위해 만든 물건입니다. 그 사실을 알고, 이 나라의 음식으로 착각하지만 않으면 아무 문제 없습니다.",
+      "가장 쉬운 기준은 기념품점에만 있는 먹을거리는 핀란드 사람도 먹지 않는다는 것입니다. 순록 인형과 Lapland라고 적힌 머그는 여행자를 위해 만든 물건입니다. 그 사실을 알고, 이 나라의 음식으로 착각하지만 않으면 아무 문제 없습니다.",
       "식품은 라벨을 보세요. 핀란드 제조사와 핀란드 주소가 있으면 대개 슈퍼마켓과 같은 제품이고 기념품점에서 더 비쌀 뿐입니다. 이 페이지에 나온 식품은 모두 핀란드의 일반 식료품점에서 팝니다."
     ],
     "shippingH2": "우편을 견디는 것",
     "shipping": [
-      "정리하면 마르고 포장된 식품은 잘 견디고(살미아키, 초콜릿, jälkiuunileipä, 육포, 타르 목캔디), 신선 식품은 그렇지 않으며(레이파유스토, 코르바푸스티), 술은 보낼 수 없습니다(론케로, 살미아키코수). 순록 육포 같은 육류 제품은 EU 안에서는 보낼 수 있지만 밖으로는 보낼 수 없습니다."
+      "정리하면 마르고 포장된 식품은 잘 견디고(살미아키, 초콜릿, jälkiuunileipä, 육포, 타르 목캔디), 신선 식품은 그렇지 않으며(레이파유스토, 코르바푸스티), 술은 보낼 수 없습니다(론케로). 순록 육포 같은 육류 제품은 EU 안에서는 보낼 수 있지만 밖으로는 보낼 수 없습니다."
     ],
     "shippingLink": "제휴 상점의 배송 지역 모두 보기",
     "moreH2": "더 둘러보기",
@@ -823,7 +760,7 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
   },
   "fr": {
     "h1": "Spécialités finlandaises, lesquelles valent la peine ?",
-    "lead": "Neuf classiques jugés avec franchise. Ce que les Finlandais mangent vraiment, ce qui n’existe qu’au rayon souvenirs et ce qui supporte la poste.",
+    "lead": "Huit classiques jugés avec franchise. Ce que les Finlandais mangent vraiment, ce qui n’existe qu’au rayon souvenirs et ce qui supporte la poste.",
     "intro": [
       "Quand on veut rapporter quelque chose de Finlande, ou le commander plus tard, on se retrouve devant un rayon où les produits du quotidien côtoient les articles pour touristes. Ce guide classe les spécialités finlandaises les plus connues selon deux critères. Les Finlandais les achètent-ils vraiment, et supportent-elles un voyage ou un colis ?",
       "Chaque avis vient du quotidien, ce n’est pas de la publicité. Le salmiakki divise les gens ici aussi, et nous le disons. Les liens de commande mènent à Suomikauppa, une épicerie finlandaise de vente par correspondance qui expédie à l’étranger."
@@ -901,15 +838,6 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
         ],
         "travel": "Pas d’envoi (alcool). Au supermarché sur place, ou en canettes dans la valise."
       },
-      "salmiakkikossu": {
-        "name": "Le salmiakkikossu",
-        "kicker": "Le classique des fêtes",
-        "body": [
-          "Une liqueur de salmiakki à base de vodka, le plus souvent de la Koskenkorva, d’où son nom. Elle a le goût de la réglisse salée fondue, se boit bien plus facilement qu’on ne l’imagine et a sa place dans toutes les fêtes finlandaises.",
-          "La même règle s’applique. Pas d’envoi postal pour l’alcool. La bouteille se vend chez Alko, le magasin d’alcool de l’État, et à la boutique hors taxes de l’aéroport."
-        ],
-        "travel": "Pas d’envoi (alcool). Chez Alko ou à la boutique hors taxes de l’aéroport."
-      },
       "terva": {
         "name": "Le goudron de pin, terva",
         "kicker": "Surprenant, mais authentique",
@@ -924,12 +852,12 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
     },
     "touristH2": "Et les attrape-touristes ?",
     "tourist": [
-      "La règle la plus simple est que les Finlandais ne mangent pas ce qui ne se vend que dans les boutiques de souvenirs. Les rennes en peluche, les tasses marquées Lapland et les liqueurs de baies en bouteille bonhomme de neige sont faits pour les visiteurs. Rien de mal à cela, tant qu’on le sait et qu’on ne les prend pas pour la cuisine du pays.",
+      "La règle la plus simple est que les Finlandais ne mangent pas ce qui ne se vend que dans les boutiques de souvenirs. Les rennes en peluche et les tasses marquées Lapland sont faits pour les visiteurs. Rien de mal à cela, tant qu’on le sait et qu’on ne les prend pas pour la cuisine du pays.",
       "Pour les aliments, lisez l’étiquette. Un fabricant finlandais avec une adresse en Finlande, c’est en général le même produit qu’au supermarché, en plus cher à la boutique de souvenirs. Tout ce qui figure sur cette page se vend dans n’importe quelle épicerie finlandaise."
     ],
     "shippingH2": "Ce qui supporte la poste",
     "shipping": [
-      "En bref, le sec et l’emballé voyagent bien (salmiakki, chocolat, jälkiuunileipä, viande séchée, pastilles au goudron), le frais non (leipäjuusto, korvapuusti), et l’alcool ne peut pas être expédié du tout (lonkero, salmiakkikossu). Les produits à base de viande comme le renne séché peuvent être envoyés dans l’Union européenne, mais pas en dehors."
+      "En bref, le sec et l’emballé voyagent bien (salmiakki, chocolat, jälkiuunileipä, viande séchée, pastilles au goudron), le frais non (leipäjuusto, korvapuusti), et l’alcool ne peut pas être expédié du tout (lonkero). Les produits à base de viande comme le renne séché peuvent être envoyés dans l’Union européenne, mais pas en dehors."
     ],
     "shippingLink": "Toutes les zones de livraison de nos boutiques partenaires",
     "moreH2": "Poursuivre la visite",
@@ -940,7 +868,7 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
   },
   "it": {
     "h1": "Prodotti tipici finlandesi, che cosa vale la pena comprare?",
-    "lead": "Nove classici giudicati con franchezza. Che cosa mangiano davvero i finlandesi, che cosa esiste solo sullo scaffale dei souvenir e che cosa regge la posta.",
+    "lead": "Otto classici giudicati con franchezza. Che cosa mangiano davvero i finlandesi, che cosa esiste solo sullo scaffale dei souvenir e che cosa regge la posta.",
     "intro": [
       "Chi vuole portare a casa qualcosa dalla Finlandia, o ordinarlo più tardi, si trova davanti a uno scaffale dove i prodotti di tutti i giorni stanno accanto a quelli per turisti. Questa guida ordina le specialità finlandesi più note in base a due domande. I finlandesi le comprano davvero? E reggono un viaggio o un pacco?",
       "Ogni giudizio è un’opinione di vita quotidiana, non pubblicità. Il salmiakki divide anche qui, e lo diciamo. I link per ordinare portano a Suomikauppa, un negozio finlandese di alimentari per corrispondenza che spedisce all’estero."
@@ -1018,15 +946,6 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
         ],
         "travel": "Non si spedisce (alcol). Al supermercato sul posto, o in lattina nella valigia."
       },
-      "salmiakkikossu": {
-        "name": "Salmiakkikossu",
-        "kicker": "Il classico delle feste",
-        "body": [
-          "Un liquore al salmiakki a base di vodka, di solito Koskenkorva, da cui il nome. Sa di liquirizia salata sciolta, va giù molto più facilmente di quanto si creda e ha un posto fisso alle feste finlandesi.",
-          "Vale la stessa regola. Gli alcolici non si spediscono per posta. La bottiglia si vende da Alko, il negozio statale di alcolici, e al duty free dell’aeroporto."
-        ],
-        "travel": "Non si spedisce (alcol). Da Alko o al duty free dell’aeroporto."
-      },
       "terva": {
         "name": "Terva, catrame di pino",
         "kicker": "Suona strano, ma è autentico",
@@ -1041,12 +960,12 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
     },
     "touristH2": "E che cosa è roba da turisti?",
     "tourist": [
-      "La regola più semplice è che i finlandesi non mangiano ciò che si trova solo nei negozi di souvenir. Le renne di peluche, le tazze con la scritta Lapland e i liquori di bacche nelle bottiglie a pupazzo di neve sono fatti per i visitatori. Non c’è niente di male, purché lo si sappia e non li si scambi per la cucina del Paese.",
+      "La regola più semplice è che i finlandesi non mangiano ciò che si trova solo nei negozi di souvenir. Le renne di peluche e le tazze con la scritta Lapland sono fatte per i visitatori. Non c’è niente di male, purché lo si sappia e non le si scambi per la cucina del Paese.",
       "Per gli alimenti legga l’etichetta. Se c’è un produttore finlandese con un indirizzo in Finlandia, di solito è lo stesso prodotto del supermercato, solo più caro nel negozio di souvenir. Tutto ciò che trova in questa pagina si vende in qualsiasi negozio di alimentari finlandese."
     ],
     "shippingH2": "Che cosa regge la posta",
     "shipping": [
-      "In breve, i prodotti secchi e confezionati viaggiano bene (salmiakki, cioccolato, jälkiuunileipä, carne essiccata, pastiglie al catrame), quelli freschi no (leipäjuusto, korvapuusti), e gli alcolici non si possono spedire (lonkero, salmiakkikossu). I prodotti a base di carne, come la renna essiccata, si possono spedire nell’Unione europea ma non fuori."
+      "In breve, i prodotti secchi e confezionati viaggiano bene (salmiakki, cioccolato, jälkiuunileipä, carne essiccata, pastiglie al catrame), quelli freschi no (leipäjuusto, korvapuusti), e gli alcolici non si possono spedire (lonkero). I prodotti a base di carne, come la renna essiccata, si possono spedire nell’Unione europea ma non fuori."
     ],
     "shippingLink": "Tutte le zone di consegna dei negozi partner",
     "moreH2": "Continui a guardare",
@@ -1057,7 +976,7 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
   },
   "nl": {
     "h1": "Finse specialiteiten, wat is het kopen echt waard?",
-    "lead": "Negen klassiekers, eerlijk beoordeeld. Wat Finnen echt eten, wat alleen in het souvenirschap bestaat en wat de post overleeft.",
+    "lead": "Acht klassiekers, eerlijk beoordeeld. Wat Finnen echt eten, wat alleen in het souvenirschap bestaat en wat de post overleeft.",
     "intro": [
       "Wie iets uit Finland wil meenemen of later wil bestellen, staat voor een schap waar gewone boodschappen en toeristenspullen naast elkaar liggen. Deze gids sorteert de bekendste Finse specialiteiten op twee vragen. Kopen Finnen het echt, en overleeft het een reis of een pakket?",
       "Elk oordeel is een mening uit het dagelijks leven, geen reclame. Salmiak verdeelt de mensen hier ook, en dat zeggen we er gewoon bij. De bestellinks gaan naar Suomikauppa, een Finse postorderwinkel voor levensmiddelen die naar het buitenland verstuurt."
@@ -1135,15 +1054,6 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
         ],
         "travel": "Geen verzending (alcohol). Ter plaatse in de supermarkt, of als blikjes in de koffer."
       },
-      "salmiakkikossu": {
-        "name": "Salmiakkikossu",
-        "kicker": "De feestklassieker",
-        "body": [
-          "Salmiaklikeur op basis van wodka, meestal Koskenkorva, vandaar de naam. Hij smaakt naar opgeloste zoute drop, drinkt veel makkelijker weg dan het klinkt en heeft een vaste plek op Finse feesten.",
-          "Ook hier geldt dat alcohol niet per post gaat. De fles is te koop bij Alko, de staatswinkel voor alcohol, en in de taxfreewinkel op de luchthaven."
-        ],
-        "travel": "Geen verzending (alcohol). Bij Alko of taxfree op de luchthaven."
-      },
       "terva": {
         "name": "Terva, dennenteer",
         "kicker": "Klinkt gek, is echt",
@@ -1158,12 +1068,12 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
     },
     "touristH2": "En wat is er dan voor toeristen?",
     "tourist": [
-      "De eenvoudigste vuistregel is dat Finnen niet eten wat alleen in souvenirwinkels ligt. Pluchen rendieren, mokken met Lapland erop en bessenlikeur in sneeuwpopflessen zijn voor bezoekers gemaakt. Daar is niets mis mee, zolang u het weet en ze niet voor de keuken van het land aanziet.",
+      "De eenvoudigste vuistregel is dat Finnen niet eten wat alleen in souvenirwinkels ligt. Pluchen rendieren en mokken met Lapland erop zijn voor bezoekers gemaakt. Daar is niets mis mee, zolang u het weet en ze niet voor de keuken van het land aanziet.",
       "Kijk bij levensmiddelen op het etiket. Staat daar een Finse fabrikant met een Fins adres, dan is het meestal hetzelfde product als in de supermarkt, alleen duurder in de souvenirwinkel. Alles op deze pagina is te koop in elke gewone Finse supermarkt."
     ],
     "shippingH2": "Wat de post overleeft",
     "shipping": [
-      "Kort gezegd reist alles wat droog en verpakt is goed (salmiak, chocolade, jälkiuunileipä, gedroogd vlees, teerpastilles), vers niet (leipäjuusto, korvapuusti), en alcohol mag helemaal niet per post (lonkero, salmiakkikossu). Vleesproducten zoals gedroogd rendiervlees mogen binnen de EU worden verstuurd, maar niet daarbuiten."
+      "Kort gezegd reist alles wat droog en verpakt is goed (salmiak, chocolade, jälkiuunileipä, gedroogd vlees, teerpastilles), vers niet (leipäjuusto, korvapuusti), en alcohol mag helemaal niet per post (lonkero). Vleesproducten zoals gedroogd rendiervlees mogen binnen de EU worden verstuurd, maar niet daarbuiten."
     ],
     "shippingLink": "Alle leveringsgebieden van onze partnerwinkels",
     "moreH2": "Verder kijken",
@@ -1174,7 +1084,7 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
   },
   "sv": {
     "h1": "Finska delikatesser, vad är värt att köpa?",
-    "lead": "Nio klassiker med ärliga omdömen. Vad finländarna själva äter, vad som bara finns på souvenirhyllan och vad som klarar posten.",
+    "lead": "Åtta klassiker med ärliga omdömen. Vad finländarna själva äter, vad som bara finns på souvenirhyllan och vad som klarar posten.",
     "intro": [
       "Den som vill ta med sig något från Finland, eller beställa det senare, står framför en hylla där vardagsmat och turistvaror ligger sida vid sida. Den här guiden sorterar de mest kända finska delikatesserna efter om finländarna faktiskt köper dem och om de klarar en resa eller ett paket.",
       "Varje omdöme är en åsikt ur vardagen, inte reklam. Salmiak delar folk i två läger också här, och det säger vi. Beställningslänkarna går till Suomikauppa, en finländsk postorderbutik för mat som skickar utomlands."
@@ -1252,15 +1162,6 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
         ],
         "travel": "Skickas inte (alkohol). Finns i matbutiken på plats, eller som burkar i resväskan."
       },
-      "salmiakkikossu": {
-        "name": "Salmiakkikossu",
-        "kicker": "Festens klassiker",
-        "body": [
-          "Salmiaklikör på vodka, oftast Koskenkorva, därav namnet. Smakar som upplöst salmiak, är mycket lättare att dricka än det låter och har en given plats på finska fester.",
-          "Samma regel gäller här. Alkohol skickas inte med posten. Flaskan säljs på Alko, den statliga alkoholbutiken, och i taxfreebutiken på flygplatsen."
-        ],
-        "travel": "Skickas inte (alkohol). Alko eller taxfree på flygplatsen."
-      },
       "terva": {
         "name": "Tjära, terva",
         "kicker": "Låter fel, är på riktigt",
@@ -1275,12 +1176,12 @@ export const SPECIALTIES_OTHER: Record<Exclude<Lang, 'en'>, PageCopy> = {
     },
     "touristH2": "Vad är då turistvaror?",
     "tourist": [
-      "Den enklaste tumregeln är att finländare inte äter det som bara finns i souvenirbutiker. Mjukisrenar, muggar med texten Lapland och bärlikörer i snögubbeflaskor är gjorda för besökare. Det är helt i sin ordning, så länge du vet om det och inte tar dem för landets mat.",
+      "Den enklaste tumregeln är att finländare inte äter det som bara finns i souvenirbutiker. Mjukisrenar och muggar med texten Lapland är gjorda för besökare. Det är helt i sin ordning, så länge du vet om det och inte tar dem för landets mat.",
       "Läs etiketten på maten. Står det en finländsk tillverkare med finländsk adress är det oftast samma vara som i matbutiken, bara dyrare i souvenirbutiken. Allt på den här sidan säljs i vilken vanlig finländsk matbutik som helst."
     ],
     "shippingH2": "Vad som klarar posten",
     "shipping": [
-      "Kort sagt reser torra och förpackade varor bra (salmiak, choklad, jälkiuunileipä, torkat kött, tjärpastiller). Färskvaror gör det inte (leipäjuusto, korvapuusti), och alkohol får inte skickas alls (lonkero, salmiakkikossu). Köttvaror som torkat renkött får skickas inom EU men inte utanför."
+      "Kort sagt reser torra och förpackade varor bra (salmiak, choklad, jälkiuunileipä, torkat kött, tjärpastiller). Färskvaror gör det inte (leipäjuusto, korvapuusti), och alkohol får inte skickas alls (lonkero). Köttvaror som torkat renkött får skickas inom EU men inte utanför."
     ],
     "shippingLink": "Alla partnerbutikers leveransområden",
     "moreH2": "Titta vidare",

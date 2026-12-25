@@ -581,7 +581,7 @@ export const PRODUCT_COPY_JA: ProductCopyMap = {
   'aurora-mini-kuksa': {
     name: 'ミニククサ 革ループ付き 4 cm',
     description:
-      'コーヒーではなくショット用に作られた 4 cm のククサ。ベルトに通せる革のループが付きます。この形をいちばん小さく安く手に入れる方法です。',
+      '直径 4 cm の小さなククサです。革のループでベルトやリュックに取り付けられます。',
     specs: ['直径 4 cm'],
   },
   'pahkataide-kuksa-bear': {

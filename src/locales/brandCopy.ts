@@ -110,7 +110,7 @@ export const BRAND_COPY: Record<Lang, BrandCopy> = {
       'mikebon':
         'Mikebon Oy is a family-run textile printing and embroidery company founded in 1994 and based in Petikko, Vantaa. It handles design, graphic execution, production and logistics itself, and states on its own site that production takes place in Finland. Its main customers are souvenir and gift retailers, and it also runs a consumer webshop whose ranges include Lapland, Finland and Moomin themed shirts and hoodies.',
       'aromageddon':
-        'Aromageddon is a sauna scent range from Aromageddon Oy, a company registered in Helsinki, which dates the idea to a sauna session in summer 2024. The line covers six 15 ml scents at 7.90 euros each plus three gift sets, and the themes come from drinks and sweets rather than forest or birch: whisky, beer, ice mint, peppermint candy, cinnamon and mint cocoa. The company publishes a CLP safety data sheet for every scent on its own site, and the drink-themed versions carry the flavour note without alcohol.',
+        'Aromageddon is a sauna scent brand from Finland. The scents include peppermint, cinnamon and mint cocoa.',
     },
   },
   fi: {
@@ -198,7 +198,7 @@ export const BRAND_COPY: Record<Lang, BrandCopy> = {
       'mikebon':
         'Mikebon Oy on vuonna 1994 perustettu vantaalainen perheyritys, joka painaa ja brodeeraa tekstiilejä. Yritys hoitaa suunnittelun, graafisen toteutuksen, tuotannon ja logistiikan itse ja kertoo omilla sivuillaan tuotannon tapahtuvan Suomessa. Pääasiakkaita ovat matkamuisto- ja lahjatavarakauppiaat, minkä lisäksi yritys ylläpitää kuluttajaverkkokauppaa, jonka mallistoihin kuuluu muun muassa Lappi-, Suomi- ja muumiaiheisia paitoja.',
       'aromageddon':
-        'Aromageddon on helsinkiläisen Aromageddon Oy:n saunatuoksusarja, jonka idea syntyi yrityksen oman kertomuksen mukaan kesällä 2024 saunassa. Valikoimaan kuuluu kuusi 15 millilitran tuoksua ja kolme lahjapakkausta, ja aiheet tulevat juomista ja makeisista: viski, olut, jääminttu, piparminttukarkki, kaneli ja minttukaakao. Yritys julkaisee omilla sivuillaan käyttöturvallisuustiedotteen jokaisesta tuoksusta, ja juoma-aiheiset versiot antavat tuoksun ilman alkoholia.',
+        'Aromageddon on suomalainen saunatuoksumerkki. Tuoksuja ovat muun muassa piparminttu, kaneli ja minttukaakao.',
     },
   },
   de: {
@@ -286,7 +286,7 @@ export const BRAND_COPY: Record<Lang, BrandCopy> = {
       'mikebon':
         'Mikebon Oy ist ein familiengeführtes Unternehmen für Textildruck und Stickerei, gegründet 1994 und ansässig in Petikko in Vantaa. Es übernimmt Design, grafische Umsetzung, Produktion und Logistik selbst und gibt auf seiner eigenen Website an, dass die Produktion in Finnland stattfindet. Seine Hauptkunden sind Souvenir- und Geschenkhändler, und es betreibt außerdem einen Webshop für Verbraucher, dessen Sortiment Shirts und Hoodies mit Lappland-, Finnland- und Mumin-Motiven umfasst.',
       'aromageddon':
-        'Aromageddon ist eine Saunaduftserie von Aromageddon Oy, einem in Helsinki registrierten Unternehmen, das die Idee auf einen Saunagang im Sommer 2024 datiert. Die Linie umfasst sechs Düfte zu je 15 ml für 7,90 Euro pro Stück sowie drei Geschenksets, und die Themen stammen aus Getränken und Süßigkeiten statt aus Wald oder Birke: Whisky, Bier, Eisminze, Pfefferminzbonbon, Zimt und Minzkakao. Das Unternehmen veröffentlicht auf seiner eigenen Website für jeden Duft ein CLP-Sicherheitsdatenblatt, und die getränkeinspirierten Varianten tragen die Geschmacksnote ohne Alkohol.',
+        'Aromageddon ist eine finnische Marke für Saunadüfte. Zu den Düften gehören Pfefferminze, Zimt und Minzkakao.',
     },
   },
   sv: {
@@ -374,7 +374,7 @@ export const BRAND_COPY: Record<Lang, BrandCopy> = {
       'mikebon':
         'Mikebon Oy är ett familjedrivet företag inom textiltryck och brodyr som grundades 1994 och har sin bas i Petikko i Vanda. Det sköter formgivning, grafiskt utförande, produktion och logistik själv, och uppger på sin egen webbplats att produktionen sker i Finland. Dess huvudsakliga kunder är souvenir- och presentbutiker, och det driver också en webbutik för konsumenter vars sortiment omfattar tröjor och huvtröjor med Lappland-, Finland- och mumintema.',
       'aromageddon':
-        'Aromageddon är ett sortiment bastudofter från Aromageddon Oy, ett företag registrerat i Helsingfors, som daterar idén till ett bastubad sommaren 2024. Serien omfattar sex dofter på 15 ml för 7,90 euro styck plus tre presentförpackningar, och temana kommer från drycker och godis i stället för skog eller björk: whisky, öl, ismint, pepparmintsgodis, kanel och mintkakao. Företaget publicerar ett CLP-säkerhetsdatablad för varje doft på sin egen webbplats, och de dryckestemade versionerna bär smaknoten utan alkohol.',
+        'Aromageddon är ett finskt märke för bastudofter. Bland dofterna finns pepparmint, kanel och mintkakao.',
     },
   },
   fr: {
@@ -462,7 +462,7 @@ export const BRAND_COPY: Record<Lang, BrandCopy> = {
       'mikebon':
         'Mikebon Oy est une entreprise familiale d\'impression textile et de broderie fondée en 1994 et basée à Petikko, à Vantaa. Elle assure elle-même la conception, l\'exécution graphique, la production et la logistique, et indique sur son propre site que la production a lieu en Finlande. Ses principaux clients sont les détaillants de souvenirs et de cadeaux, et elle exploite aussi une boutique en ligne grand public dont les gammes comprennent des t-shirts et des sweats à capuche sur les thèmes de la Laponie, de la Finlande et des Moomins.',
       'aromageddon':
-        'Aromageddon est une gamme de parfums de sauna d\'Aromageddon Oy, une société immatriculée à Helsinki, qui fait remonter l\'idée à une séance de sauna à l\'été 2024. La ligne comprend six parfums de 15 ml à 7,90 euros pièce plus trois coffrets cadeaux, et les thèmes viennent des boissons et des sucreries plutôt que de la forêt ou du bouleau : whisky, bière, menthe glacée, bonbon à la menthe poivrée, cannelle et cacao à la menthe. L\'entreprise publie une fiche de données de sécurité CLP pour chaque parfum sur son propre site, et les versions sur le thème des boissons portent la note aromatique sans alcool.',
+        'Aromageddon est une marque finlandaise de parfums de sauna. On y trouve notamment la menthe poivrée, la cannelle et le cacao à la menthe.',
     },
   },
   es: {
@@ -550,7 +550,7 @@ export const BRAND_COPY: Record<Lang, BrandCopy> = {
       'mikebon':
         'Mikebon Oy es una empresa familiar de estampación y bordado textil fundada en 1994 y con sede en Petikko, Vantaa. Se encarga ella misma del diseño, la ejecución gráfica, la producción y la logística, e indica en su propio sitio web que la producción tiene lugar en Finlandia. Sus principales clientes son minoristas de souvenirs y regalos, y también gestiona una tienda online para consumidores cuyas gamas incluyen camisetas y sudaderas con temas de Laponia, Finlandia y los Moomin.',
       'aromageddon':
-        'Aromageddon es una gama de aromas para sauna de Aromageddon Oy, una empresa registrada en Helsinki, que sitúa el origen de la idea en una sesión de sauna del verano de 2024. La línea abarca seis aromas de 15 ml a 7,90 euros cada uno más tres sets de regalo, y los temas vienen de bebidas y dulces en lugar del bosque o el abedul: whisky, cerveza, menta helada, caramelo de menta, canela y cacao con menta. La empresa publica en su propio sitio web una ficha de datos de seguridad CLP de cada aroma, y las versiones inspiradas en bebidas llevan la nota de sabor sin alcohol.',
+        'Aromageddon es una marca finlandesa de aromas para sauna. Entre los aromas hay menta piperita, canela y cacao con menta.',
     },
   },
   it: {
@@ -638,7 +638,7 @@ export const BRAND_COPY: Record<Lang, BrandCopy> = {
       'mikebon':
         'Mikebon Oy è un\'azienda familiare di stampa e ricamo su tessuto fondata nel 1994 e con sede a Petikko, a Vantaa. Cura internamente progettazione, esecuzione grafica, produzione e logistica, e dichiara sul proprio sito che la produzione avviene in Finlandia. I suoi clienti principali sono i rivenditori di souvenir e articoli da regalo, e gestisce anche un negozio online per i consumatori le cui gamme comprendono magliette e felpe a tema Lapponia, Finlandia e Moomin.',
       'aromageddon':
-        'Aromageddon è una gamma di profumi per la sauna di Aromageddon Oy, azienda registrata a Helsinki, che fa risalire l\'idea a una sessione di sauna dell\'estate 2024. La linea comprende sei profumi da 15 ml a 7,90 euro ciascuno più tre confezioni regalo, e i temi vengono da bevande e dolci anziché dal bosco o dalla betulla: whisky, birra, menta ghiacciata, caramella alla menta piperita, cannella e cacao alla menta. L\'azienda pubblica sul proprio sito una scheda di sicurezza CLP per ogni profumo, e le versioni a tema bevande portano la nota aromatica senza alcol.',
+        'Aromageddon è un marchio finlandese di profumi per la sauna. Tra i profumi ci sono menta piperita, cannella e cacao alla menta.',
     },
   },
   nl: {
@@ -726,7 +726,7 @@ export const BRAND_COPY: Record<Lang, BrandCopy> = {
       'mikebon':
         'Mikebon Oy is een familiebedrijf in textieldruk en borduurwerk, opgericht in 1994 en gevestigd in Petikko, Vantaa. Het verzorgt het ontwerp, de grafische uitvoering, de productie en de logistiek zelf, en geeft op zijn eigen site aan dat de productie in Finland plaatsvindt. De belangrijkste klanten zijn souvenir- en cadeauwinkels, en het bedrijf heeft ook een consumentenwebshop met onder meer shirts en hoodies met Lapland-, Finland- en Moomin-thema\'s.',
       'aromageddon':
-        'Aromageddon is een reeks saunageuren van Aromageddon Oy, een in Helsinki geregistreerd bedrijf dat het idee terugvoert op een saunasessie in de zomer van 2024. De lijn omvat zes geuren van 15 ml voor 7,90 euro per stuk plus drie cadeausets, en de thema\'s komen uit dranken en snoep in plaats van bos of berk: whisky, bier, ijsmunt, pepermuntsnoep, kaneel en muntcacao. Het bedrijf publiceert voor elke geur een CLP-veiligheidsinformatieblad op zijn eigen site, en de versies met drankthema dragen de smaaknoot zonder alcohol.',
+        'Aromageddon is een Fins merk voor saunageuren. Tot de geuren behoren pepermunt, kaneel en muntcacao.',
     },
   },
   'pt-BR': {
@@ -814,7 +814,7 @@ export const BRAND_COPY: Record<Lang, BrandCopy> = {
       'mikebon':
         'A Mikebon Oy é uma empresa familiar de estamparia e bordado têxtil fundada em 1994 e sediada em Petikko, Vantaa. Ela cuida internamente do design, da execução gráfica, da produção e da logística, e afirma no próprio site que a produção acontece na Finlândia. Seus principais clientes são lojas de souvenires e presentes, e ela também mantém uma loja online para consumidores cujas linhas incluem camisetas e moletons com temas da Lapônia, da Finlândia e dos Moomins.',
       'aromageddon':
-        'Aromageddon é uma linha de aromas para sauna da Aromageddon Oy, empresa registrada em Helsinque, que situa a origem da ideia em uma sessão de sauna no verão de 2024. A linha tem seis aromas de 15 ml a 7,90 euros cada, mais três kits de presente, e os temas vêm de bebidas e doces em vez de floresta ou bétula: uísque, cerveja, menta gelada, bala de hortelã-pimenta, canela e cacau com menta. A empresa publica no próprio site uma ficha de dados de segurança CLP para cada aroma, e as versões com tema de bebida trazem a nota de sabor sem álcool.',
+        'Aromageddon é uma marca finlandesa de aromas para sauna. Entre os aromas estão hortelã-pimenta, canela e cacau com menta.',
     },
   },
   ja: {
@@ -902,7 +902,7 @@ export const BRAND_COPY: Record<Lang, BrandCopy> = {
       'mikebon':
         'Mikebon Oy は1994年に創業した家族経営のテキスタイルプリント・刺繍会社で、ヴァンターのペティッコを拠点としています。デザイン、グラフィックの制作、生産、物流を自社で行っており、自社サイトでは生産はフィンランドで行っているとしています。主な取引先はみやげ物とギフトの小売店で、消費者向けのウェブショップも運営しており、その品ぞろえにはラップランド、フィンランド、ムーミンをテーマにしたシャツやパーカーがあります。',
       'aromageddon':
-        'Aromageddon はヘルシンキで登記された Aromageddon Oy のサウナ用フレグランスのシリーズで、同社は着想を2024年夏のサウナのひとときにさかのぼるとしています。ラインナップは15 mlの香り6種類が各7.90ユーロ、それにギフトセット3種類で、テーマは森や白樺ではなく飲み物と菓子から取られています。ウイスキー、ビール、アイスミント、ペパーミントキャンディ、シナモン、ミントココアです。同社は自社サイトですべての香りについて CLP の安全データシートを公開しており、飲み物をテーマにした種類はアルコールを含まずに風味の印象を持たせています。',
+        'Aromageddon はフィンランドのサウナ用フレグランスのブランドです。香りにはペパーミント、シナモン、ミントココアなどがあります。サウナのロウリュの水に数滴入れて使います。',
     },
   },
   'zh-CN': {
@@ -990,7 +990,7 @@ export const BRAND_COPY: Record<Lang, BrandCopy> = {
       'mikebon':
         'Mikebon Oy 是一家家族经营的纺织印花和刺绣公司，1994 年创立，位于 Vantaa 的 Petikko。公司自行负责设计、图形执行、生产和物流，并在自有网站上表示生产在芬兰进行。其主要客户是纪念品和礼品零售商，同时也经营面向消费者的网店，产品包括拉普兰、芬兰和姆明主题的 T 恤和连帽衫。',
       'aromageddon':
-        'Aromageddon 是 Aromageddon Oy 推出的桑拿香氛系列，该公司在赫尔辛基注册，并把这个想法的起点定在 2024 年夏天的一次桑拿。产品线包括六款 15 毫升香氛，每款 7.90 欧元，另有三款礼盒，主题来自饮品和糖果而非森林或桦树：威士忌、啤酒、冰薄荷、薄荷糖、肉桂和薄荷可可。公司在自有网站上为每款香氛公布 CLP 安全数据表，饮品主题的版本带有该风味但不含酒精。',
+        'Aromageddon 是芬兰的桑拿香氛品牌。香型包括胡椒薄荷、肉桂和薄荷可可等。使用时在桑拿浇石头的水里滴几滴即可，让整个桑拿房慢慢充满香气，也很适合送给喜欢桑拿的朋友。',
     },
   },
   ko: {
@@ -1078,7 +1078,7 @@ export const BRAND_COPY: Record<Lang, BrandCopy> = {
       'mikebon':
         'Mikebon Oy는 1994년에 설립되어 반타(Vantaa) 페티코(Petikko)에 자리한 가족 운영 텍스타일 프린팅·자수 회사입니다. 디자인, 그래픽 작업, 생산, 물류를 직접 처리하며, 자사 사이트에서 생산이 핀란드에서 이루어진다고 밝히고 있습니다. 주요 고객은 기념품과 선물 소매점이고, 라플란드와 핀란드, 무민 테마의 셔츠와 후디를 포함한 제품군을 갖춘 소비자용 온라인 상점도 운영합니다.',
       'aromageddon':
-        'Aromageddon은 헬싱키에 등록된 회사 Aromageddon Oy의 사우나 향 제품군으로, 회사는 그 아이디어가 2024년 여름의 사우나에서 나왔다고 말합니다. 라인은 각 7.90유로인 15 ml 향 여섯 가지와 기프트 세트 세 가지로 이루어지며, 테마는 숲이나 자작나무가 아니라 음료와 과자에서 왔습니다. 위스키, 맥주, 아이스 민트, 페퍼민트 캔디, 시나몬, 민트 코코아입니다. 회사는 모든 향의 CLP 안전보건자료를 자사 사이트에 공개하며, 음료를 테마로 한 제품은 알코올 없이 그 맛의 향만 담고 있습니다.',
+        'Aromageddon은 핀란드의 사우나 향 브랜드입니다. 향으로는 페퍼민트, 시나몬, 민트 코코아 등이 있습니다. 사우나 돌에 끼얹는 물에 몇 방울 넣어 씁니다. 사우나를 좋아하는 분께 드리는 선물로도 잘 어울립니다.',
     },
   },
 }

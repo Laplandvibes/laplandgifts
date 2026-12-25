@@ -720,7 +720,7 @@ export const PRODUCT_COPY_DE: ProductCopyMap = {
   'aurora-mini-kuksa': {
     name: 'Mini-Kuksa mit Lederschlaufe, 4 cm',
     description:
-      'Eine Kuksa von 4 cm, gedacht für einen Schnaps statt für Kaffee, mit einer Lederschlaufe für den Gürtel. Die kleinste und günstigste Art, diese Form zu besitzen.',
+      'Eine kleine Kuksa mit 4 cm Durchmesser. Mit der Lederschlaufe lässt sie sich am Gürtel oder Rucksack befestigen.',
     specs: ['Durchmesser 4 cm'],
   },
   'pahkataide-kuksa-bear': {

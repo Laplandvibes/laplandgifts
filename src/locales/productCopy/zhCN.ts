@@ -581,7 +581,7 @@ export const PRODUCT_COPY_ZH_CN: ProductCopyMap = {
   'aurora-mini-kuksa': {
     name: '迷你库克萨，带皮绳，4 cm',
     description:
-      '4 cm 的库克萨，是给一小杯烈酒准备的而不是咖啡，配一条可挂在腰带上的皮绳。拥有这个造型最小也最便宜的方式。',
+      '直径 4 cm 的小库克萨。用皮绳可以系在腰带或背包上。',
     specs: ['直径 4 cm'],
   },
   'pahkataide-kuksa-bear': {

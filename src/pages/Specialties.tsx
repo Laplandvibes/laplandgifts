@@ -89,7 +89,6 @@ const ITEMS: Item[] = [
     productSlug: 'kuivalihakundi-poro-jerky',
   },
   { id: 'lonkero' },
-  { id: 'salmiakkikossu' },
   {
     id: 'terva',
     buy: {
@@ -131,7 +130,7 @@ export interface PageCopy {
 const en: PageCopy = {
   h1: 'Finnish specialities: what is actually worth buying?',
   lead:
-    'Nine classics, honestly rated: what Finns actually eat, what only exists on the souvenir shelf, and what survives the post.',
+    'Eight classics, honestly rated: what Finns actually eat, what only exists on the souvenir shelf, and what survives the post.',
   intro: [
     'Anyone wanting to bring something home from Finland, or order it later, faces a shelf where everyday groceries and tourist goods sit side by side. This guide sorts the best-known Finnish specialities by whether Finns actually buy them, and whether they survive a journey or a parcel.',
     'Every verdict is an opinion from everyday life, not advertising: salmiakki polarises people here too, and the guide says so. Order links go to Suomikauppa, a Finnish mail-order grocer that ships abroad.',
@@ -209,15 +208,6 @@ const en: PageCopy = {
       ],
       travel: 'No shipping (alcohol). Supermarket on site, or cans in the suitcase.',
     },
-    salmiakkikossu: {
-      name: 'Salmiakkikossu',
-      kicker: 'The party classic',
-      body: [
-        'Salmiakki liqueur on a vodka base, usually Koskenkorva, hence the name. It tastes like dissolved salty liquorice, goes down far more easily than it sounds, and has a fixed place at Finnish parties.',
-        'The same rule applies: no postal shipping for alcohol. The bottle is sold at Alko (the state alcohol shop) and at airport duty-free.',
-      ],
-      travel: 'No shipping (alcohol). Alko or airport duty-free.',
-    },
     terva: {
       name: 'Terva: pine tar',
       kicker: 'Sounds wrong, is genuine',
@@ -232,12 +222,12 @@ const en: PageCopy = {
   },
   touristH2: 'So what is tourist bait?',
   tourist: [
-    'The simplest rule of thumb: if it only exists in souvenir shops, Finns do not eat it. Plush reindeer, "Lapland" mugs and berry liqueurs in snowman bottles are made for visitors, which is fine, as long as you know it and do not mistake them for the national cuisine.',
+    'The simplest rule of thumb: if it only exists in souvenir shops, Finns do not eat it. Plush reindeer and "Lapland" mugs are made for visitors, which is fine, as long as you know it and do not mistake them for the national cuisine.',
     'With food, read the label: a Finnish producer with a Finnish address usually means the same product that sits in the supermarket: just pricier in the souvenir shop. Everything on this page is sold in any ordinary Finnish grocery store.',
   ],
   shippingH2: 'What survives the post',
   shipping: [
-    'In short: dry and packaged goods travel well (salmiakki, chocolate, jälkiuunileipä, dried meat, tar pastilles), fresh things do not (leipäjuusto, korvapuusti), and alcohol may not be posted at all (lonkero, salmiakkikossu). Meat products such as reindeer jerky may be shipped within the EU but not outside it.',
+    'In short: dry and packaged goods travel well (salmiakki, chocolate, jälkiuunileipä, dried meat, tar pastilles), fresh things do not (leipäjuusto, korvapuusti), and alcohol may not be posted at all (lonkero). Meat products such as reindeer jerky may be shipped within the EU but not outside it.',
   ],
   shippingLink: 'All partner shop delivery areas in detail',
   moreH2: 'Keep browsing',

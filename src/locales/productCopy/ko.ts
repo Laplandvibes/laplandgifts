@@ -580,7 +580,7 @@ export const PRODUCT_COPY_KO: ProductCopyMap = {
   'aurora-mini-kuksa': {
     name: '미니 쿡사, 가죽 고리 포함, 4 cm',
     description:
-      '커피가 아니라 한 잔 마시기 위한 4 cm 쿡사로, 벨트에 걸 수 있는 가죽 고리가 달려 있습니다. 이 형태를 가장 작고 싸게 갖는 방법입니다.',
+      '지름 4 cm의 작은 쿡사입니다. 가죽 고리로 벨트나 배낭에 걸 수 있습니다.',
     specs: ['지름 4 cm'],
   },
   'pahkataide-kuksa-bear': {

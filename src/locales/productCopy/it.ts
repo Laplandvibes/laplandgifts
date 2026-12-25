@@ -579,7 +579,7 @@ export const PRODUCT_COPY_IT: ProductCopyMap = {
   'aurora-mini-kuksa': {
     name: 'Mini kuksa con passante in cuoio, 4 cm',
     description:
-      'Un kuksa da 4 cm pensato per un bicchierino e non per il caffè, con un passante in cuoio per la cintura. Il modo più piccolo ed economico di possedere questa forma.',
+      'Un piccolo kuksa di 4 cm di diametro. Con il passante in cuoio si aggancia alla cintura o allo zaino.',
     specs: ['Diametro 4 cm'],
   },
   'pahkataide-kuksa-bear': {

@@ -579,7 +579,7 @@ export const PRODUCT_COPY_PT_BR: ProductCopyMap = {
   'aurora-mini-kuksa': {
     name: 'Mini kuksa com alça de couro, 4 cm',
     description:
-      'Um kuksa de 4 cm pensado para uma dose e não para café, com uma alça de couro para o cinto. O jeito menor e mais barato de ter esse formato.',
+      'Um kuksa pequeno, com 4 cm de diâmetro. Com a alça de couro, dá para prendê-lo no cinto ou na mochila.',
     specs: ['Diâmetro 4 cm'],
   },
   'pahkataide-kuksa-bear': {

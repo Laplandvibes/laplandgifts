@@ -580,7 +580,7 @@ export const PRODUCT_COPY_FR: ProductCopyMap = {
   'aurora-mini-kuksa': {
     name: 'Mini-kuksa avec passant en cuir, 4 cm',
     description:
-      'Un kuksa de 4 cm pensé pour un petit verre plutôt que pour du café, avec un passant en cuir pour la ceinture. La façon la plus petite et la moins chère de posséder cette forme.',
+      'Un petit kuksa de 4 cm de diamètre. Le passant en cuir permet de l’accrocher à la ceinture ou au sac à dos.',
     specs: ['Diamètre 4 cm'],
   },
   'pahkataide-kuksa-bear': {

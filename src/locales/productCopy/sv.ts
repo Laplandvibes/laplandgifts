@@ -581,7 +581,7 @@ export const PRODUCT_COPY_SV: ProductCopyMap = {
   'aurora-mini-kuksa': {
     name: 'Minikåsa med läderögla, 4 cm',
     description:
-      'En kåsa på 4 cm avsedd för en snaps snarare än kaffe, med en läderögla för bältet. Det minsta och billigaste sättet att äga formen.',
+      'En liten kåsa, 4 cm i diameter. Med läderöglan fäster du den i bältet eller ryggsäcken.',
     specs: ['Diameter 4 cm'],
   },
   'pahkataide-kuksa-bear': {

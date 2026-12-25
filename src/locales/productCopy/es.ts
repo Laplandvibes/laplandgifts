@@ -579,7 +579,7 @@ export const PRODUCT_COPY_ES: ProductCopyMap = {
   'aurora-mini-kuksa': {
     name: 'Mini kuksa con lazo de cuero, 4 cm',
     description:
-      'Un kuksa de 4 cm pensado para un chupito y no para el café, con un lazo de cuero para el cinturón. La forma más pequeña y barata de tener esta pieza.',
+      'Un kuksa pequeño, de 4 cm de diámetro. El lazo de cuero permite engancharlo al cinturón o a la mochila.',
     specs: ['Diámetro 4 cm'],
   },
   'pahkataide-kuksa-bear': {

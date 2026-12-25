@@ -579,7 +579,7 @@ export const PRODUCT_COPY_NL: ProductCopyMap = {
   'aurora-mini-kuksa': {
     name: 'Mini-kuksa met leren lus, 4 cm',
     description:
-      'Een kuksa van 4 cm bedoeld voor een borrel in plaats van koffie, met een leren lus voor aan de riem. De kleinste en goedkoopste manier om deze vorm te bezitten.',
+      'Een kleine kuksa met een diameter van 4 cm. Met de leren lus maakt u hem vast aan uw riem of rugzak.',
     specs: ['Diameter 4 cm'],
   },
   'pahkataide-kuksa-bear': {

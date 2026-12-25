@@ -2258,8 +2258,8 @@ export const KAIKKI_TUOTTEET: Product[] = [
     brand: 'Aurora Borealis',
     name: { en: 'Mini kuksa with leather loop, 4 cm', fi: 'Minikuksa nahkalenkillä, 4 cm' },
     description: {
-      en: 'A 4 cm kuksa meant for a shot rather than coffee, with a leather loop for a belt. The smallest and cheapest way to own the shape.',
-      fi: 'Neljän sentin kuksa, tarkoitettu snapsille eikä kahville, nahkalenkki vyötä varten. Pienin ja halvin tapa omistaa se muoto.',
+      en: 'A small kuksa cup, 4 cm across. The leather loop fastens it to a belt or backpack.',
+      fi: 'Pieni kuksa, halkaisija 4 cm. Nahkalenkillä sen saa kiinni vyöhön tai reppuun.',
     },
     priceFrom: 7.12,
     currency: 'EUR',
