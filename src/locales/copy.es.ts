@@ -129,7 +129,7 @@ const es: ChromeCopy = {
     successHeading: '¡Sus guías están listas!',
     successFootnote: 'Bienvenido/a a la familia ártica. ¡Revise también su bandeja de entrada!',
     btnSecret: 'El oficio secreto',
-    btnSeven: '7 días de magia',
+    btnSeven: '7 días de magia en Laponia',
     errorMsg: 'Algo salió mal. Por favor, inténtelo de nuevo.',
     spamNote: 'Sin spam, nunca. Cancele la suscripción cuando quiera.',
   },

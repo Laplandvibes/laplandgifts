@@ -1,5 +1,6 @@
 import { Plus } from 'lucide-react'
 import { useLang, type Lang } from '../i18n/useLang'
+import { sisterHref } from '../lib/sisterHref'
 import { COPY } from '../locales/copy'
 import { SHOP_COPY } from '../locales/shopCopy'
 import { Nuoli, OsionOtsikko, taustat } from './evOsat'
@@ -88,7 +89,7 @@ function FAQ() {
                 {(FAQ_LINKS[index] ?? []).length > 0 && (
                   <div className="lg-vastaus-linkit">
                     {FAQ_LINKS[index].map((l) => (
-                      <a key={l.href} href={l.href} {...(l.external ? { rel: 'noopener' } : {})} className="ev-linkki">{l.label(c)} <Nuoli /></a>
+                      <a key={l.href} href={sisterHref(l.href, lang)} {...(l.external ? { rel: 'noopener' } : {})} className="ev-linkki">{l.label(c)} <Nuoli /></a>
                     ))}
                   </div>
                 )}

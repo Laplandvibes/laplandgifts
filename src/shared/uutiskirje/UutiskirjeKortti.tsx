@@ -160,7 +160,7 @@ export default function UutiskirjeKortti({ siteId, lang, supabaseUrl, supabaseAn
         body: JSON.stringify({ email, source, website, site: siteId, language: kieli, channel: 'inline', consent: true, ageConfirmed: true, consentText: t.consent }),
       });
       const data = await res.json();
-      if (!res.ok) throw new Error(data.error || t.error);
+      if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
       if (data.alreadySubscribed) {
         setTila('already');
         track('nl_success', { ...mittaus, already: true });
@@ -172,7 +172,9 @@ export default function UutiskirjeKortti({ siteId, lang, supabaseUrl, supabaseAn
       setEmail('');
     } catch (err) {
       setTila('error');
-      setVirhe((err instanceof Error && err.message) || t.error);
+      // Lukijalle aina oma teksti hänen kielellään. Palvelimen tai selaimen oma virheteksti menee vain konsoliin.
+      console.warn('[newsletter]', err);
+      setVirhe(t.error);
       track('nl_error', mittaus);
     }
   };

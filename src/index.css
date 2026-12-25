@@ -375,3 +375,12 @@ h1 > span, h2 > span, h3 > span, h4 > span, button > span, summary > span {
 .lv-nimi > [data-ennen-viivaa="vali"] { padding-right: 0.5em; }
 .lv-nimi > [data-ennen-viivaa="kiinni"] { padding-right: 0.22em; }
 .lv-nimi-viiva { position: absolute; right: 100%; margin-right: calc(-1 * var(--lv-vali) + 0.02em); }
+
+/* Poista selaimen oma toinen rasti hakukentästä (ProductSearch piirtää oman saavutettavan X-napin). */
+input[type="search"]::-webkit-search-decoration,
+input[type="search"]::-webkit-search-cancel-button,
+input[type="search"]::-webkit-search-results-button,
+input[type="search"]::-webkit-search-results-decoration {
+  -webkit-appearance: none;
+  appearance: none;
+}
