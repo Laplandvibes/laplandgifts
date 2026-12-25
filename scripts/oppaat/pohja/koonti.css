@@ -2,18 +2,18 @@
 body { font-size: var(--leipa, 10.5pt); }
 .ark .sh-intro { font-size: calc(var(--leipa, 10.5pt) + 0.5pt); }
 .ark .sh-intro + .sh-intro { margin-top: 2mm; }
-.ark figure { margin: 0; }
-.ark figure img { display: block; width: 100%; height: auto; border-radius: 4mm; }
-.ark figcaption { font-size: 8.5pt; }
+.pari figure, .ark figure { margin: 0; }
+.pari figure img, .ark figure img { display: block; width: 100%; height: auto; border-radius: 4mm; }
+.pari figcaption, .ark figcaption { font-size: 8.5pt; }
 .ark .lede > .side > .part:first-child { margin-top: 0; }
 .ark[data-v="L"] .lede > figure { margin-bottom: 4mm; }
 .ark[data-v="C"] .lede > figure { margin-bottom: 4mm; }
 .ark[data-v="C"] .lede > figure img { height: var(--kh); object-fit: cover; }
 .ark[data-v="M"] .lede { display: grid; grid-template-columns: var(--kw) 1fr; column-gap: 6mm; align-items: start; }
-.ark .pari { display: flex; gap: 4mm; margin-bottom: 4mm; }
-.ark .pari figure { min-width: 0; }
-.ark .kuvarivi { margin-top: calc(4.2mm + var(--gap)); }
-.ark .kuvarivi .pari { margin-bottom: 0; }
+.pari { display: flex; gap: 4mm; margin-bottom: 4mm; }
+.pari figure { min-width: 0; }
+.kuvarivi { margin-top: calc(4.2mm + var(--gap)); }
+.kuvarivi .pari { margin-bottom: 0; }
 .ark .part > p + p { margin-top: 2mm; }
 .ark .part > h3 + p { color: var(--ink); }
 /* Numeroidut vaiheet */
@@ -56,3 +56,7 @@ ul.ruudut li::before { content: ''; position: absolute; left: 0; top: 0.35mm; wi
 .ark .sh-head:has(+ .ala) { margin-bottom: 0.8mm; }
 .ark .ala { display: flex; justify-content: space-between; align-items: baseline; gap: 6mm; font-weight: 700; font-size: 13pt; line-height: 1.25; color: var(--pink); margin-bottom: 4mm; }
 .ark .ala .t { color: var(--navy); white-space: nowrap; }
+.kuvarivi.rajattu .pari img { height: var(--ph); object-fit: cover; }
+/* Viimeisen sivun loppukuva reunasta reunaan, samaan tapaan kuin kannessa */
+.back .tk-photo { position: absolute; left: 0; bottom: 0; width: 210mm; display: block; object-fit: cover; }
+.ark.iso .side .sh-intro { font-size: var(--jk); line-height: 1.4; }

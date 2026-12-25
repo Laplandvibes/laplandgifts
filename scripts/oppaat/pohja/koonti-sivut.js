@@ -26,13 +26,41 @@
       }
       if (!ok) {
         a.dataset.v = 'M';
-        for (let w = suhde < 1 ? 82 : Number(a.dataset.levein || 112); w >= 46 && !ok; w -= 2) { a.style.setProperty('--kw', w + 'mm'); ok = mahtuu(p); }
+        for (let w = suhde < 1 ? 82 : Number(a.dataset.levein || 112); w >= (suhde < 1 ? 36 : 46) && !ok; w -= 2) { a.style.setProperty('--kw', w + 'mm'); ok = mahtuu(p); }
       }
     }
   }
+  // Lyhyt johdanto kuvan vieressä saa kasvaa, kunnes se täyttää kuvan korkeuden (enintään 15 pt).
+  for (const a of document.querySelectorAll('.ark[data-v="M"]')) {
+    const p = a.closest('.page'); const side = a.querySelector('.side'); const f = a.querySelector('.lede > figure img'); if (!side || side.querySelector('.part')) continue;
+    for (let koko = 15; koko >= 12; koko -= 0.5) {
+      a.style.setProperty('--jk', koko + 'pt'); a.classList.add('iso');
+      if (mahtuu(p) && side.scrollWidth <= side.clientWidth + 1 && side.getBoundingClientRect().height <= f.getBoundingClientRect().height + 2) break;
+      a.classList.remove('iso');
+    }
+  }
+  // Kuvarivi sivun lopussa: madalletaan, jos lisenssi sallii rajauksen, muuten jätetään pois, kun se ei mahdu.
+  for (const p of sivut) for (const r of p.querySelectorAll('.kuvarivi')) {
+    if (mahtuu(p)) continue;
+    const kk = [...r.querySelectorAll('img')]; let ok = false;
+    if (kk.every((k) => k.dataset.rajaa === '1')) {
+      r.classList.add('rajattu');
+      for (let h = Math.floor(kk[0].getBoundingClientRect().height / MM); h >= 34 && !ok; h -= 2) { r.style.setProperty('--ph', h + 'mm'); ok = mahtuu(p); }
+      if (ok) kk.forEach((k) => { k.dataset.rajattu = '1'; });
+    }
+    if (!ok) { r.closest('.part').remove(); raportti.poistettu = (raportti.poistettu || []).concat(sivut.indexOf(p) + 1); }
+  }
+  // Loppukuva täyttää viimeisen sivun tekstin alta alareunaan.
+  const tk = document.querySelector('.back .tk-photo');
+  if (tk) {
+    const s = tk.closest('.page').getBoundingClientRect(); const e = [...tk.closest('.page').querySelectorAll('.inner > *')].pop().getBoundingClientRect();
+    const h = (s.bottom - e.bottom) / MM - 8; const taysi = 210 * tk.naturalHeight / tk.naturalWidth;
+    if (h < 40) tk.remove();
+    else { tk.style.height = Math.min(h, taysi) + 'mm'; if (taysi > h * 1.02) { tk.dataset.rajattu = '1'; if (tk.dataset.rajaa !== '1') raportti.viat.push('loppukuvaa ei saa rajata: ' + tk.dataset.credit); } }
+  }
   for (const p of sivut) {
     const i = inner(p); if (!i || p.classList.contains('back')) continue;
-    let x = 0; let y = cfg.vali || 7;
+    let x = 0; let y = cfg.vali || (p.id === 'sisallys' ? 12 : 9);
     for (let k = 0; k < 9; k++) { const m = (x + y) / 2; i.style.setProperty('--gap', m.toFixed(3) + 'mm'); if (mahtuu(p) && taytto(p) <= 0.985) x = m; else y = m; }
     i.style.setProperty('--gap', x.toFixed(3) + 'mm');
   }

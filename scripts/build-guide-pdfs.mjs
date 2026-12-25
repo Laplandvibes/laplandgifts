@@ -41,7 +41,7 @@ const days = {
   nimi: '7 Days of Lapland Magic', ulos: path.join(OUT, '7-Days-of-Lapland-Magic-2026a.pdf'),
   alarivi: '7 Days of Lapland Magic. Prices change, so check before you book.',
   kuvat: {
-    ...Object.fromEntries(['guide-itinerary', 'exp-culture-arktikum', 'exp-aurora', 'exp-reindeer-farm', 'exp-nature-snowshoe', 'exp-husky-selfdrive', 'exp-reindeer-forest', 'exp-icebreaker', 'exp-sauna-icehole', 'exp-santavillage', 'exp-nature-park', 'exp-snowmobile-tundra', 'hero-shop', 'cat-artisan-crafts'].map((k) => [k, kuva(k)])),
+    ...Object.fromEntries(['guide-itinerary', 'exp-culture-arktikum', 'exp-aurora', 'exp-reindeer-farm', 'exp-nature-snowshoe', 'exp-husky-selfdrive', 'exp-reindeer-forest', 'exp-icebreaker', 'exp-sauna-icehole', 'exp-santavillage', 'exp-nature-park', 'exp-snowmobile-tundra', 'cat-artisan-crafts', 'exp-korouoma'].map((k) => [k, kuva(k)])),
     'hero-teno': oma('hero-teno', 'Frosted ground, two pines and the Teno river valley in October sun'),
   },
   kansi: { otsikko: ['7 Days of', 'Lapland Magic'], johdanto: 'A day-by-day route from Rovaniemi to Inari and back. Northern lights, huskies, Sámi culture and the icebreaker, with real prices for all of it.', kuva: 'guide-itinerary' },
@@ -117,6 +117,7 @@ const days = {
           ['A night under glass', 'Northern Lights Village has cabins with a glass roof over the bed. We found one for two with half board at €597 for 26 February 2027.'],
         ])),
         osa('What to expect', p('Nights of −20 °C are normal here in midwinter. In December the sun stays below the horizon and you get a few hours of soft blue light. In March the day is long and the snow is at its deepest.')),
+        osa('Before you go to bed', p('Look out once more. In Saariselkä you are away from the street lights after a few minutes’ walk, and a dark trail is a good place to wait for the northern lights. Ask the reception if the hotel has an alert that wakes you up.')),
         vinkki('Local tip', 'Open wilderness huts are free for everyone, but reaching them in winter takes skill, skis and the right kit. Go with a guide unless you have done it before.'),
       ],
     },
@@ -202,7 +203,7 @@ const days = {
     },
   ],
   taka: {
-    otsikko: 'Plan the next step',
+    kuva: 'exp-korouoma', otsikko: 'Plan the next step',
     linkit: [['Gifts and souvenirs', 'https://laplandgifts.com/'], ['Cabins and hotels', 'https://laplandstays.com/'], ['Safaris and activities', 'https://laplandactivities.fi/'], ['Restaurants', 'https://laplanddining.com/'], ['Trains, buses and taxis', 'https://laplandtransport.com/'], ['Travel stories', 'https://lapland.blog/']].map(([n, u]) => [n, utm(u, D)]),
     huomautus: 'Prices were checked on 24 December 2026 from the sellers’ own pages. Safaris are by Lapland Safaris in winter 2027, the icebreaker by Visit Finland, icebreaking.com and icebreaker.fi, and hotels by Sembo. They change, so check the price before you book.',
   },
@@ -212,10 +213,11 @@ const days = {
 const C = 'secret-craft'
 const craft = {
   ...yhteinen, sivuja: 9, leipa: 11,
+  css: '.cover h1 { font-size: 88pt; } .cover .cv-lead { font-size: 16pt; margin-top: 9mm; }',
   nimi: 'The Secret Craft Guide', ulos: path.join(OUT, 'The-Secret-Craft-Guide-2026.pdf'),
   alarivi: 'The Secret Craft Guide, laplandgifts.com',
   kuvat: {
-    ...Object.fromEntries(['guide-craft', 'cat-artisan-crafts', 'cat-superfoods', 'cat-treats', 'exp-santavillage', 'cat-gift-experiences'].map((k) => [k, kuva(k)])),
+    ...Object.fromEntries(['guide-craft', 'cat-artisan-crafts', 'cat-superfoods', 'cat-treats', 'exp-santavillage', 'cat-gift-experiences', 'cat-gear', 'cat-clothing', 'exp-nature-park'].map((k) => [k, kuva(k)])),
     'cat-design': oma('cat-design', 'Pentik ceramics on white shelves at Pentikmäki in Posio'),
     'prod-marttiini-lapinleuku-255': tuote('prod-marttiini-lapinleuku-255', 'Marttiini', 'https://www.marttiini.fi/', 'A traditional Lapland knife with a curly birch handle and a leather sheath'),
     'prod-pahkataide-curly-birch-kuksa': tuote('prod-pahkataide-curly-birch-kuksa', 'Pahkataide', 'https://scandinavianoutdoor.fi/', 'A curly birch kuksa with a leather loop'),
@@ -232,7 +234,7 @@ const craft = {
       { nimi: 'Kuksa', teksti: 'A drinking cup carved from birch. The Northern Sámi word is guksi.' },
       { nimi: 'Duodji', teksti: 'Sámi handicraft, made by Sámi. A tradition with its own rules and meanings.' },
       { nimi: 'Visakoivu', teksti: 'Curly birch. The grain swirls in dark flames, and no two pieces look the same.' },
-    ])) + `<div class="part">${kuvarivi('cat-artisan-crafts', 'cat-superfoods')}</div>`,
+    ])) + `<div class="part">${kuvarivi('cat-clothing', 'exp-nature-park')}</div>`,
   },
   arkit: [
     {
@@ -330,7 +332,7 @@ const craft = {
     },
   ],
   taka: {
-    otsikko: 'Keep exploring',
+    kuva: 'cat-gear', otsikko: 'Keep exploring',
     linkit: [['Gifts and souvenirs', 'https://laplandgifts.com/'], ['Cabins and hotels', 'https://laplandstays.com/'], ['Safaris and activities', 'https://laplandactivities.fi/'], ['Restaurants', 'https://laplanddining.com/'], ['Trains, buses and taxis', 'https://laplandtransport.com/'], ['Travel stories', 'https://lapland.blog/']].map(([n, u]) => [n, utm(u, C)]),
     huomautus: 'Prices are from the sellers’ own pages, read on 24 December 2026. They change, so check the price before you buy.',
   },
