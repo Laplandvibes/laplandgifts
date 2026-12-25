@@ -1,497 +1,347 @@
-/**
- * Rakentaa ladattavat PDF-oppaat uudelleen HTML:stä puppeteerin print-moottorilla.
- *
- * 🔴 Miksi (Vesa 6.8.2026: "ladattavat pdf on kamalia"): vanhat PDF:t olivat
- * pelkkää upottamatonta Helveticaa, sisältösivuilla ei ollut yhtään kuvaa, ja
- * teksti lupasi asioita jotka on poistettu sivustolta epätosina ("ships with a
- * certificate of origin", "every product page names the maker"). Lisäksi
- * craft-opas sanoi "in the next 14 pages" vaikka sivuja on 9, LAURIn kaupungiksi
- * väitettiin Torniota (oma sivu: Rovaniemi, since 1924) ja aktiviteettidomain
- * oli vanha .online (oikea: laplandactivities.fi).
- *
- * Sivumäärät pidetään täsmälleen sivuston lupaamissa (copy.*.ts guides.pages):
- * craft 9, days 13. Skripti KAATUU jos sivumäärä ei täsmää — sama lupaus on
- * kahdessa paikassa, joten muuta molemmat tai älä kumpaakaan.
- *
- * Kuvat ovat sivuston omia (public/images/): avoimen lisenssin valokuvat (9.10.2026 asti
- * tekoälykuvat; lähdemerkinnät loppusivulla, PHOTO_CREDITS) ja kumppanien tuotekuvat. Fontit ladataan Google Fontsista renderöinnin aikana
- * ja upotetaan PDF:ään, joten lopputulos ei riipu lukijan koneen fonteista.
- *
- * Ajo:  node scripts/build-guide-pdfs.mjs
- * Tulos: public/guides/The-Secret-Craft-Guide.pdf (9 s.)
- *        public/guides/7-Days-of-Lapland-Magic.pdf (13 s.)
- */
-import puppeteer from 'puppeteer-core'
+// Ladattavat oppaat (PDF): "7 Days of Lapland Magic" (13 s.) ja "The Secret Craft Guide" (9 s.), englanniksi.
+//
+//   node scripts/build-guide-pdfs.mjs [days craft] [--date 2026-12-24] [--out <kansio>]
+//
+// PDF:t commitoidaan kansioon public/guides. Sivumäärät 13 ja 9 on luvattu sivun teksteissä (src/locales/copy.*.ts guides.pages),
+// ja ajo kaatuu, jos ne eivät täsmää. Ajetaan käsin, kun hinta tai tieto muuttuu. Vaatii Playwrightin ja sharpin:
+//   LV_PLAYWRIGHT=…/node_modules/playwright  LV_CHROMIUM=…/headless_shell.exe  LV_SHARP=…/node_modules/sharp
+// Ilme tulee kansiosta oppaat/pohja (kopio verkoston yhteisestä pohjasta, ei muokata täällä).
+// Hintojen lähteet ovat tiedostossa oppaat/LAHTEET.md. Kun päivität hinnan, päivitä myös lähde ja aja --date-päivällä.
 import fs from 'node:fs'
 import path from 'node:path'
+import { fileURLToPath } from 'node:url'
+import { teeOpas, sulje, osa, p, lista, vaiheet, kortit, taulukko, tieto, vinkki, linkki, kuvarivi } from './oppaat/pohja/koonti.mjs'
 
-const ROOT = process.cwd()
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
+const args = process.argv.slice(2)
+const lippu = (n) => { const i = args.indexOf(n); return i < 0 ? null : args.splice(i, 2)[1] }
+const paiva = new Date(`${lippu('--date') || new Date().toISOString().slice(0, 10)}T12:00:00`)
+const OUT = path.resolve(lippu('--out') || path.join(ROOT, 'public', 'guides'))
+const mitka = args.length ? args : ['days', 'craft']
 
-// Kuvat upotetaan PDF:ään sellaisenaan, joten 1600 px webp-lähteet paisuttivat
-// matkaoppaan 14 megatavuun. Esikäsitellään 1000 px JPEG-kopiot: painojälki on
-// A4:llä sama, mutta molemmat oppaat pysyvät sähköpostikokoisina.
-const TMP = path.join(ROOT, '_pdfimg')
-fs.mkdirSync(TMP, { recursive: true })
-const sharp = (await import('sharp')).default
-const prepared = new Map()
-async function prepare(name) {
-  if (prepared.has(name)) return prepared.get(name)
-  const src = path.join(ROOT, 'public', 'images', `${name}.webp`)
-  if (!fs.existsSync(src)) throw new Error(`kuva puuttuu: ${name}.webp`)
-  const out = path.join(TMP, `${name}.jpg`)
-  await sharp(src).resize(1000, null, { withoutEnlargement: true }).jpeg({ quality: 78 }).toFile(out)
-  const url = 'file:///' + out.replace(/\\/g, '/')
-  prepared.set(name, url)
-  return url
+// ── Kuvat: tekijä, lisenssi ja lähde tiedostosta src/data/photoCredits.ts, samat kuin sivustolla ──
+const lahde = fs.readFileSync(path.join(ROOT, 'src/data/photoCredits.ts'), 'utf8')
+const kuva = (id, lisa = {}) => {
+  const alku = lahde.indexOf(`\n  "${id}": {`)
+  if (alku < 0) throw new Error(`Tekijätieto puuttuu: ${id}`)
+  const lohko = lahde.slice(alku, lahde.indexOf('\n  },', alku))
+  const f = (k) => (lohko.match(new RegExp(`\\b${k}: "((?:[^"\\\\]|\\\\.)*)"`)) || [])[1]?.replace(/\\"/g, '"') || ''
+  return { tiedosto: path.join(ROOT, 'public/images', `${id}.webp`), tekija: f('author'), lisenssi: f('license'), lisenssiUrl: f('licenseUrl'), url: f('sourceUrl'), lahde: f('source'), alt: f('shows'), rajattu: /cropped: true/.test(lohko), ...lisa }
 }
-const NAMES = [
-  'guide-craft', 'guide-itinerary', 'hero-shop', 'exp-aurora', 'exp-husky-selfdrive',
-  'exp-reindeer-farm', 'exp-nature-snowshoe', 'exp-icebreaker', 'exp-santa-reindeer',
-  'prod-marttiini-lapinleuku-255', 'prod-aurora-mini-kuksa',
-  'prod-rj-arctic-warriors-blueberry-powder',
-]
-for (const n of NAMES) await prepare(n)
-const IMG = (name) => {
-  if (!prepared.has(name)) throw new Error(`kuvaa ${name} ei ole esikäsitelty — lisää NAMES-listaan`)
-  return prepared.get(name)
+const tuote = (id, valmistaja, url, alt) => ({ tiedosto: path.join(ROOT, 'public/images', `${id}.webp`), tekija: `${valmistaja}, product photo`, url, alt, eiRajata: true })
+const oma = (id, alt) => ({ tiedosto: path.join(ROOT, 'public/images', `${id}.webp`), oma: true, alt })
+
+const yhteinen = { lang: 'en', paiva, sivusto: '#LaplandGifts', logo: 'laplandgifts', domain: 'laplandgifts.com', painos: 'Winter 2026–27' }
+const utm = (sivu, opas) => `${sivu}${sivu.includes('?') ? '&' : '?'}utm_source=guide-pdf&utm_medium=pdf&utm_campaign=${opas}`
+
+// ───────────────────────── 7 DAYS, 13 sivua ─────────────────────────
+const D = '7-days'
+const days = {
+  ...yhteinen, sivuja: 13, leipa: 11,
+  nimi: '7 Days of Lapland Magic', ulos: path.join(OUT, '7-Days-of-Lapland-Magic-2026a.pdf'),
+  alarivi: '7 Days of Lapland Magic. Prices change, so check before you book.',
+  kuvat: {
+    ...Object.fromEntries(['guide-itinerary', 'exp-nature-snowshoe', 'exp-husky-selfdrive', 'exp-reindeer', 'exp-icebreaker', 'exp-sauna-icehole', 'exp-santavillage', 'exp-nature-park', 'exp-snowmobile-tundra', 'cat-artisan-crafts', 'exp-korouoma'].map((k) => [k, kuva(k)])),
+    // CC BY-SA: kuvaa ei rajata.
+    arktikum: { tiedosto: path.join(ROOT, 'scripts/oppaat/kuvat/arktikum-lasikaytava.webp'), tekija: 'Zouavman Le Zouave', lisenssi: 'CC BY-SA 3.0', lisenssiUrl: 'https://creativecommons.org/licenses/by-sa/3.0/', url: 'https://commons.wikimedia.org/wiki/File:Arktikum_museum.JPG', lahde: 'Wikimedia Commons', alt: 'The glass-roofed corridor of Arktikum', eiRajata: true },
+    siida: { tiedosto: path.join(ROOT, 'scripts/oppaat/kuvat/siida-talvi.webp'), tekija: 'Kimberli Mäkäräinen', lisenssi: 'CC BY-SA 4.0', lisenssiUrl: 'https://creativecommons.org/licenses/by-sa/4.0/', url: 'https://commons.wikimedia.org/wiki/File:SAM_2466_Siida_29JAN2012.jpg', lahde: 'Wikimedia Commons', alt: 'The Siida museum on a blue January evening', eiRajata: true },
+    levi: { tiedosto: path.join(ROOT, 'scripts/oppaat/kuvat/levi-talvi.webp'), tekija: 'Jann Kuusisaari', lisenssi: 'CC BY 2.0', lisenssiUrl: 'https://creativecommons.org/licenses/by/2.0/', url: 'https://www.flickr.com/photos/33653865@N07/5619969461', lahde: 'Flickr', alt: 'Snow-laden spruces on Levi fell above the village' },
+    'hero-teno': oma('hero-teno', 'Frosted ground, two pines and the Teno river valley in October sun'),
+  },
+  kansi: { otsikko: ['7 Days of', 'Lapland Magic'], johdanto: 'A day-by-day route from Rovaniemi to Inari and back. Northern lights, huskies, Sámi culture and the icebreaker, with real prices for all of it.', kuva: 'guide-itinerary' },
+  sisallys: {
+    palstat: [
+      [{ nimi: 'The week, day by day', id: 'day-1', rivit: [['1. Arrival in Rovaniemi', 'day-1'], ['2. Levi and the northern lights', 'day-2'], ['3. Inari and Sámi culture', 'day-3'], ['4. Into the wilderness', 'day-4'], ['5. Huskies and reindeer', 'day-5'], ['6. Icebreaker or polar bears', 'day-6'], ['7. Santa, souvenirs and home', 'day-7']].map(([nimi, id]) => ({ nimi, id })) }],
+      [{ nimi: 'Plan the trip', id: 'when', rivit: [['When to come', 'when'], ['What to pack', 'packing'], ['Budget planner', 'budget'], ['Links and photo credits', 'tail']].map(([nimi, id]) => ({ nimi, id })) }],
+    ],
+    alle: osa('Who are you travelling with?', kortit([
+      { nimi: 'Family with children', teksti: 'Ranua Wildlife Park on Day 6 and Santa Claus Village on Day 7 are the highlights. Choose a cabin with a kitchen and a sauna, and leave the icebreaker for older children.' },
+      { nimi: 'Couple', teksti: 'Put your money into the glass-roofed cabin on Day 4 and a guided northern lights evening on Day 2. Both sell out early in the winter.' },
+      { nimi: 'Adventurer', teksti: 'Drive your own dog team on Day 5, float in the sea ice on Day 6 and add a longer snowshoe or ski day in the national park on Day 4.' },
+      { nimi: 'Photographer', teksti: 'Night skies on Day 2, blue light in the forest on Day 4 and dogs in motion on Day 5. Bring a sturdy tripod and keep spare batteries in an inside pocket.' },
+    ])) + osa('The route in short', taulukko({ otsikot: ['Leg', 'Distance', 'By car'], leveydet: ['auto', '32mm', '38mm'], oikealle: [1, 2], rivit: [
+      ['Rovaniemi to Levi', '170 km', '2 h 20 min'], ['Levi to Inari', '175 km', '2 h 50 min'], ['Inari to Saariselkä', '70 km', '1 h 10 min'], ['Saariselkä to Rovaniemi', '260 km', '3 h 30 min'], ['Rovaniemi to Kemi', '120 km', '1 h 45 min'],
+    ] })),
+  },
+  arkit: [
+    {
+      id: 'when', luku: 'Plan the trip', otsikko: 'When to come', kuvat: ['exp-nature-park', 'hero-teno'], kuvatekstit: ['Snow-laden spruces in the evening light, Riisitunturi', 'October sun in the Teno river valley, Utsjoki'],
+      johdanto: 'This route is written for the snow season. The same towns make a good summer or autumn trip too, but the activities change.',
+      osat: [
+        osa('', kortit([
+          { ylla: 'December to March', nimi: 'Winter', teksti: 'Snow, safaris and Christmas. Rovaniemi averages between −14 and −2 °C, with cold spells below −30 °C. Christmas week costs the most, so book it 6 to 12 months ahead.' },
+          { ylla: 'April and May', nimi: 'Spring', teksti: 'Long bright days and deep snow in April. The big ski resorts stay open into early May, but most safaris end in early April. May is the thaw.' },
+          { ylla: 'June to August', nimi: 'Summer', teksti: 'The sun stays up all night in Rovaniemi from about 7 June to 6 July. Good hiking and berry picking. Mosquitoes peak in July, so pack repellent.' },
+          { ylla: 'September to November', nimi: 'Autumn', teksti: 'The fells turn red and gold in mid-September and the northern lights are back. The first snow usually falls in October.' },
+        ])),
+        osa('Best months for…', taulukko({ otsikot: ['What you want', 'When', 'Good to know'], leveydet: ['44mm', '46mm', 'auto'], rivit: [
+          ['Northern lights', 'Late August to early April', 'You need a dark and clear sky. Best odds in autumn and in March.'],
+          ['Husky and reindeer safaris', 'December to early April', 'The snow is deepest from February to April.'],
+          ['Icebreaker cruise', '18 December to 3 April', 'Sampo sails from Kemi in winter 2026–27.'],
+          ['Daylight for photos', 'February and March', 'About 7 hours in early February, 13 hours in late March.'],
+        ] })),
+      ],
+    },
+    {
+      id: 'day-1', luku: 'Day 1', otsikko: 'Arrival in Rovaniemi', kuva: 'arktikum', kuvateksti: 'The glass-roofed corridor of Arktikum',
+      johdanto: 'Fly in from Helsinki in about 1 h 20 min, or take the night train and wake up in Lapland. Keep the first day slow. You are here for a week.',
+      osat: [
+        osa('Afternoon at Arktikum', p('Arktikum is a science centre and museum by the river, and the best introduction to the nature, history and peoples of the north. Allow two to three hours. An adult ticket is €22.')),
+        osa('Evening by the river', p('Walk along the frozen river as the city lights come on. For dinner, order <b>poronkäristys</b>, thin slices of sautéed reindeer with mashed potato and lingonberries. It is the dish every family in Lapland knows.')),
+        vinkki('Local tip', 'Save Santa Claus Village for your last morning. It is close to the airport and quieter early in the day.'),
+      ],
+    },
+    {
+      id: 'day-2', luku: 'Day 2', otsikko: 'Levi and the northern lights', kuva: 'levi', kuvateksti: 'The village seen from Levi fell in February',
+      johdanto: 'Levi is a lively ski resort 170 km north of Rovaniemi. The drive or bus takes a little over two hours.',
+      osat: [
+        osa('Daytime', p('Pick one thing and enjoy it. A two-hour snowmobile safari costs from €120 when two people share a machine, and warm overalls are included. Skiing, cross-country tracks and ice fishing are all close to the village too.')),
+        osa('Evening under the sky', p('A guide knows where the clouds break. In Levi a northern lights walk on snowshoes takes 2.5 hours and costs from €101. By snowmobile it is three hours and from €182. Nobody can promise the lights, but you still have five nights left.')),
+        vinkki('Local tip', 'This far north, even a low KP number can be enough. A clear, dark sky matters more, so check the cloud forecast first and keep your boots by the door.'),
+      ],
+    },
+    {
+      id: 'day-3', luku: 'Day 3', otsikko: 'Inari and Sámi culture', kuva: 'siida', kuvateksti: 'Siida on a January evening, Inari',
+      johdanto: 'Inari is the centre of Sámi culture in Finland and the home of the Sámi Parliament. You are a guest in a living culture today, so come with time and questions.',
+      osat: [
+        osa('Morning on the road', p('The road from Levi is 175 km and takes about three hours. There are few services on the way, so fill the tank and take something to drink.')),
+        osa('Siida', p('The Sámi museum and nature centre is the one stop you should not skip. Allow two to three hours. An adult ticket is €18, and the hours change by season, so check them before you drive.')),
+        osa('Duodji Shop and the lake', p('In the Sajos cultural centre, Duodji Shop sells Sámi handicrafts, books and music. Walk down to frozen Lake Inari afterwards. For dinner, look for Arctic char or whitefish.')),
+        vinkki('Local tip', 'Ask before you photograph people, homes or reindeer. If a farm visit is on your list, choose one where the herders themselves tell you about their work.'),
+      ],
+    },
+    {
+      id: 'day-4', luku: 'Day 4', otsikko: 'Into the wilderness', kuva: 'exp-nature-snowshoe', kuvateksti: 'Pines in the low sun, Saariselkä',
+      johdanto: ['Saariselkä is 70 km south of Inari. Behind the village begins Urho Kekkonen National Park, one of the largest in Finland at 2,550 km².', 'There is no entrance fee, and marked winter trails start close to the hotels. Choose the level that suits you.'],
+      rinnalla: 1,
+      osat: [
+        osa('', vaiheet([
+          ['An easy start', 'A guided two-hour snowshoe walk costs from €89, snowshoes included. You need no experience, only warm clothes.'],
+          ['A full day outside', 'Follow a marked trail to a day hut, make a fire and eat your own lunch. Tell your hotel where you are going and when you will be back.'],
+          ['A night under glass', 'Northern Lights Village has cabins with a glass roof over the bed. We found one for two with half board at €609 for 26 February 2027.'],
+        ])),
+        osa('What to expect', p('Nights of −20 °C are normal here in midwinter. In December the sun stays below the horizon and you get a few hours of soft blue light. In March the day is long and the snow is at its deepest.')),
+        osa('Before you go to bed', p('Look out once more. In Saariselkä you are away from the street lights after a few minutes’ walk, and a dark trail is a good place to wait for the northern lights. Ask the reception if the hotel has an alert that wakes you up.')),
+        vinkki('Local tip', 'Open wilderness huts are free for everyone, but reaching them in winter takes skill, skis and the right kit. Go with a guide unless you have done it before.'),
+      ],
+    },
+    {
+      id: 'day-5', luku: 'Day 5', otsikko: 'Huskies and reindeer', kuvat: ['exp-husky-selfdrive', 'exp-reindeer'], kuvatekstit: ['The view from the sled', 'A reindeer ride at Santa Claus Village, Rovaniemi'],
+      johdanto: 'Two animals, two very different speeds. Do one before you leave Saariselkä, then drive back south to Rovaniemi. The road is 260 km and takes about three and a half hours.',
+      osat: [
+        osa('Compare the two', taulukko({ otsikot: ['', 'Husky safari', 'Reindeer safari'], leveydet: ['34mm', 'auto', 'auto'], rivit: [
+          ['Price', 'from €236, children 4–14 from €177', 'from €170, children 4–14 from €85'],
+          ['How long', '3 hours, of which about 10 km on the sled', '2 hours'],
+          ['What it is like', 'Loud, fast and all action. The dogs pull hard and you stand on the runners.', 'Quiet and slow. You hear the snow, the hooves and little else.'],
+          ['Best for', 'Those who want to drive themselves', 'Small children, and anyone who wants to rest'],
+        ] })),
+        osa('How a husky ride works', lista(['Two people share a sled. One drives, the other sits, and you swap halfway.', 'You get overalls and boots before you start, and a hot drink afterwards.', 'The dogs bark until the moment they run. Then it goes silent.'])),
+        vinkki('Local tip', 'Every reindeer has an owner, and the owner is marked in the animal’s ears. Ask the herder to show you their own mark.'),
+      ],
+    },
+    {
+      id: 'day-6', luku: 'Day 6', otsikko: 'Icebreaker or polar bears', kuvat: ['exp-icebreaker', 'exp-sauna-icehole'], kuvatekstit: ['On the deck of an icebreaker, Kemi', 'An ice hole waiting for sauna guests'],
+      johdanto: 'Both are day trips from Rovaniemi, so you sleep in the same bed for two nights.',
+      osat: [
+        osa('', kortit([
+          { nimi: 'Icebreaker Sampo, Kemi', tieto: 'from €392', teksti: 'A four-hour cruise through the sea ice with lunch, a guided tour and a float in the sea in a survival suit. You must be 140 cm tall to float. Sampo sails from 18 December 2026 to 3 April 2027. Kemi is 120 km from Rovaniemi.' },
+          { nimi: 'Ranua Wildlife Park', tieto: '€26.50', teksti: 'Home to the only polar bears in Finland and about 50 other northern species. Open every day from 10 am. A child’s ticket is €22, and both are €2 cheaper online. Ranua is 80 km from Rovaniemi. Brown bears sleep through the winter.' },
+        ])),
+        osa('Evening in the sauna', p('Finish the day the Finnish way. Sit in the heat, cool off outside or in the ice hole, then go back in. Two or three rounds is plenty. Many lakeside cabins and some hotels keep an ice hole open all winter.')),
+        osa('First time in the ice hole', lista(['Never go alone, and never after alcohol.', 'Walk in slowly and breathe out. Ten seconds is enough.', 'Skip it if you are pregnant or have a heart condition.'])),
+        vinkki('Local tip', 'Two other icebreakers, Polar Explorer and Arctic Explorer, sail from the Swedish side. Their cruises start from €250 and shuttles run from Rovaniemi for an extra charge.'),
+      ],
+    },
+    {
+      id: 'day-7', luku: 'Day 7', otsikko: 'Santa, souvenirs and home', kuvat: ['exp-santavillage', 'cat-artisan-crafts'], kuvatekstit: ['The path to Santa Claus Village', 'A leather pouch, Sámi duodji'],
+      johdanto: 'Spend the last morning at Santa Claus Village on the Arctic Circle. It is open every day of the year and free to enter. You pay only for activities and photos.',
+      osat: [
+        osa('Gifts that mean something', lista([
+          'A <b>kuksa</b>, a wooden cup, for someone who loves coffee. Curly birch cups start at about €50.',
+          'A <b>puukko</b> for the outdoors person. Marttiini makes knives in Rovaniemi, from €39.',
+          'Cloudberry jam, the golden berry of the northern bogs. A 250 g jar is about €16.',
+          'Duodji with the Sámi Duodji mark, which tells you that a Sámi artisan made it.',
+        ])),
+        osa('No room in the suitcase?', p(`Look at ${linkki(utm('https://laplandgifts.com/', D), 'laplandgifts.com')} when you get home. Every product links straight to the Finnish or Nordic shop that sells and ships it. Our other free guide, The Secret Craft, tells you how to recognise the real thing.`)),
+        osa('Packing for the flight', lista(['Knives go in checked luggage, never in hand luggage.', 'Jam counts as a liquid. Wrap the jar in clothes and check it in.', 'Rovaniemi Airport is small but busy around Christmas, so arrive two hours early.'])),
+        vinkki('Local tip', 'Post a card from Santa’s main post office. You can leave it in the box that is sent just before next Christmas.'),
+      ],
+    },
+    {
+      id: 'packing', luku: 'Plan the trip', otsikko: 'What to pack', kuva: 'exp-snowmobile-tundra', kuvateksti: 'Crossing a frozen lake, Ruka', pakko: 'M',
+      johdanto: ['Three thin layers keep you warmer than one thick coat. Avoid cotton next to the skin, because it stays wet and makes you cold.', 'Do not buy a snowsuit for the trip. Safari companies lend you overalls, boots and gloves.'],
+      osat: [
+        osa('', kortit([
+          { nimi: 'Next to the skin', ruudut: true, lista: ['Merino or synthetic long underwear, two sets', 'Wool socks, four pairs', 'Thin liner gloves'] },
+          { nimi: 'Middle layer', ruudut: true, lista: ['Fleece or wool jumper', 'Light down jacket', 'Fleece-lined or softshell trousers'] },
+          { nimi: 'Outer layer', ruudut: true, lista: ['Windproof and waterproof jacket', 'Waterproof winter trousers', 'Winter boots with room for thick socks'] },
+          { nimi: 'Head and hands', ruudut: true, lista: ['Wool hat that covers the ears', 'Neck gaiter or balaclava', 'Warm mittens, warmer than gloves'] },
+          { nimi: 'Small things that matter', ruudut: true, lista: ['Power bank, as the cold drains batteries', 'Headlamp and a reflector', 'Thermos flask', 'Lip balm and moisturiser'] },
+          { nimi: 'Leave at home', lista: ['Jeans, which are cold and dry slowly', 'Trainers', 'New boots you have not worn in'] },
+        ])),
+        vinkki('Local tip', 'Hand and toe warmers are cheap in any supermarket in Lapland, so there is no need to pack them.'),
+      ],
+    },
+    {
+      id: 'budget', luku: 'Plan the trip', otsikko: 'Budget planner', meta: 'Prices per adult unless noted',
+      johdanto: 'These are real prices, read from the sellers’ own pages on 24 and 25 December 2026. The nights are for Friday 26 February 2027.',
+      osat: [
+        osa('Six nights for two people', taulukko({ otsikot: ['Night', 'Where', 'Two adults'], leveydet: ['26mm', 'auto', '34mm'], oikealle: [2], summa: true, rivit: [
+          ['1, 5 and 6', 'Santa’s Hotel Santa Claus, Rovaniemi, double room with breakfast, €346 a night', '€1,038'],
+          ['2', 'Lapland Hotels Sirkantähti, Levi, room with sauna and breakfast', '€334'],
+          ['3', 'Wilderness Hotel Inari, Aurora Cabin with half board', '€728'],
+          ['4', 'Northern Lights Village Saariselkä, Aurora Cabin with half board', '€609'],
+          ['Total', 'About €1,355 each', '€2,709'],
+        ] })),
+        osa('Activities on this route', taulukko({ otsikot: ['Day', 'What', 'One adult'], leveydet: ['26mm', 'auto', '34mm'], oikealle: [2], summa: true, rivit: [
+          ['1 and 3', 'Arktikum €22 and Siida €18', '€40'],
+          ['2', 'Northern lights walk on snowshoes, Levi', '€101'],
+          ['4', 'Guided snowshoe walk, Saariselkä', '€89'],
+          ['5', 'Husky safari 10 km, Saariselkä', '€236'],
+          ['6', 'Icebreaker Sampo from Kemi', '€392'],
+          ['Total', 'With Ranua Wildlife Park instead of Sampo, €492.50', '€858'],
+        ] })),
+        osa('', p('Beds and activities come to about €2,210 each. Add your flights or train, a hire car with fuel, and food. A private cabin on the night train from Helsinki starts at €59 for two.')),
+        osa('Easy ways to spend less', lista(['Share a cabin with a kitchen between four people.', 'Avoid Christmas and the winter school holidays.', 'Choose two big activities and spend the other days on free trails.', 'Eat your main meal at lunch, when the buffet is cheapest.'])),
+      ],
+    },
+  ],
+  taka: {
+    kuva: 'exp-korouoma', otsikko: 'Plan the next step',
+    linkit: [['Gifts and souvenirs', 'https://laplandgifts.com/'], ['Cabins and hotels', 'https://laplandstays.com/'], ['Safaris and activities', 'https://laplandactivities.fi/'], ['Restaurants', 'https://laplanddining.com/'], ['Trains, buses and taxis', 'https://laplandtransport.com/'], ['Travel stories', 'https://lapland.blog/']].map(([n, u]) => [n, utm(u, D)]),
+    huomautus: 'Prices were checked on 24 and 25 December 2026 from the sellers’ own pages. Safaris are by Lapland Safaris in winter 2027, the icebreaker by Visit Finland, icebreaking.com and icebreaker.fi, and hotels from their own booking pages. They change, so check the price before you book.',
+  },
 }
 
-/* 🔴 Kuvien lähdemerkinnät (9.10.2026, Vesa 4.10.: tekoälykuvat aidoiksi valokuviksi). Oppaiden kuvat ovat nyt
-   avoimen lisenssin valokuvia, joten CC BY / BY-SA vaatii tekijän, lisenssin ja lähteen näkyviin oppaassakin.
-   Sama kuitti kuin laplandgifts/src/data/photoCredits.ts; jos kuva vaihtuu, vaihda rivi molempiin. */
-const PHOTO_CREDITS = {
-  "guide-craft": { title: "Puukko 1939-1940.jpg", author: "5snake5", license: "CC0 1.0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/", url: "https://commons.wikimedia.org/wiki/File:Puukko_1939-1940.jpg" },
-  "guide-itinerary": { title: "Pink Skies", author: "Timo Newton-Syms", license: "CC BY-SA 2.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/", url: "https://www.flickr.com/photos/timo_w2s/6964047409/" },
-  "hero-shop": { title: "High Angle Shot of Gifts", author: "Leeloo The First", license: "Pexels", licenseUrl: "https://www.pexels.com/license/", url: "https://www.pexels.com/photo/high-angle-shot-of-gifts-5802138/" },
-  "exp-santa-reindeer": { title: "Lapland 2019", author: "John Dickinson", license: "Public Domain Mark 1.0", licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/", url: "https://www.flickr.com/photos/chorley-photos/49344429527/" },
-  "exp-aurora": { title: "Northern Lights (24798830390).jpg", author: "Timo Newton-Syms", license: "CC BY-SA 2.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/", url: "https://commons.wikimedia.org/wiki/File:Northern_Lights_(24798830390).jpg" },
-  "exp-reindeer-farm": { title: "reindeer herd Lapland", author: "Heather Sunderland", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", url: "https://www.flickr.com/photos/rukakuusamo/5725028351/" },
-  "exp-nature-snowshoe": { title: "Pinus sylvestris, Saariselkä, Laponie 2019 (46344164795).jpg", author: "Nicolas Buffler", license: "CC BY-SA 2.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/", url: "https://commons.wikimedia.org/wiki/File:Pinus_sylvestris,_Saariselk\u00e4,_Laponie_2019_(46344164795).jpg" },
-  "exp-husky-selfdrive": { title: "Saija 2014-184-0 (15422561003).jpg", author: "Markus Trienke", license: "CC BY-SA 2.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/", url: "https://commons.wikimedia.org/wiki/File:Saija_2014-184-0_(15422561003).jpg" },
-  "exp-icebreaker": { title: "rompighiaccio in lapponia", author: "arcticroute.com", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", url: "https://www.flickr.com/photos/arcticroute/2108613838/" },
+// ───────────────────────── THE SECRET CRAFT, 9 sivua ─────────────────────────
+const C = 'secret-craft'
+const craft = {
+  ...yhteinen, sivuja: 9, leipa: 11,
+  css: '.cover h1 { font-size: 88pt; } .cover .cv-lead { font-size: 16pt; margin-top: 9mm; }',
+  nimi: 'The Secret Craft Guide', ulos: path.join(OUT, 'The-Secret-Craft-Guide-2026.pdf'),
+  alarivi: 'The Secret Craft Guide, laplandgifts.com',
+  kuvat: {
+    ...Object.fromEntries(['guide-craft', 'cat-artisan-crafts', 'cat-superfoods', 'cat-treats', 'exp-santavillage', 'cat-gift-experiences', 'cat-gear', 'cat-clothing', 'exp-nature-park'].map((k) => [k, kuva(k)])),
+    'cat-design': oma('cat-design', 'Pentik ceramics on white shelves at Pentikmäki in Posio'),
+    'prod-marttiini-lapinleuku-255': tuote('prod-marttiini-lapinleuku-255', 'Marttiini', 'https://www.marttiini.fi/', 'A traditional Lapland knife with a curly birch handle and a leather sheath'),
+    'prod-pahkataide-curly-birch-kuksa': tuote('prod-pahkataide-curly-birch-kuksa', 'Pahkataide', 'https://scandinavianoutdoor.fi/', 'A curly birch kuksa with a leather loop'),
+  },
+  kansi: { otsikko: ['The Secret', 'Craft'], johdanto: 'How to recognise a real puukko, a real kuksa and real Sámi duodji, when the wild berries ripen, and five rules that keep you from buying a fake.', kuva: 'guide-craft' },
+  sisallys: {
+    johdanto: 'Handmade things from Lapland are easy to love and easy to copy. This guide shows you what to look at before you pay, whether you are standing in a shop in Rovaniemi or shopping from your sofa.',
+    palstat: [
+      [{ nimi: 'Know the craft', id: 'puukko', rivit: [['Puukko, the everyday knife', 'puukko'], ['Kuksa, the wooden cup', 'kuksa'], ['Duodji, Sámi handicraft', 'duodji'], ['The taste of the north', 'berries']].map(([nimi, id]) => ({ nimi, id })) }],
+      [{ nimi: 'Buy with confidence', id: 'rules', rivit: [['Five golden rules', 'rules'], ['Where to find the real thing', 'where'], ['Links and photo credits', 'tail']].map(([nimi, id]) => ({ nimi, id })) }],
+    ],
+    alle: osa('Four words worth knowing', kortit([
+      { nimi: 'Puukko', teksti: 'A small Finnish belt knife with a straight blade. Used for wood, fish and food.' },
+      { nimi: 'Kuksa', teksti: 'A drinking cup carved from birch. The Northern Sámi word is guksi.' },
+      { nimi: 'Duodji', teksti: 'Sámi handicraft, made by Sámi. A tradition with its own rules and meanings.' },
+      { nimi: 'Visakoivu', teksti: 'Curly birch. The grain swirls in dark flames, and no two pieces look the same.' },
+    ])) + `<div class="part">${kuvarivi('cat-clothing', 'exp-nature-park')}</div>`,
+  },
+  arkit: [
+    {
+      id: 'puukko', luku: 'Know the craft', otsikko: 'Puukko, the everyday knife', kuva: 'prod-marttiini-lapinleuku-255', kuvateksti: 'Lapinleuku, the big Lapland knife, by Marttiini of Rovaniemi',
+      johdanto: ['The puukko is the knife Finns have carried on their belts for centuries. It has built shelters, cleaned fish and carved spoons, and it is still an ordinary tool in many homes.', 'You will meet two kinds of good knife. One is forged by a smith and made in small numbers. The other comes from a respected factory such as Marttiini, which makes its knives in Rovaniemi. Both are honest gifts. The one to avoid is the souvenir knife with no maker at all.'],
+      osat: [
+        osa('Five things to look at', vaiheet([
+          ['The blade', 'A forged blade often shows small marks from the hammer. Carbon steel darkens with use, stainless steel stays bright.'],
+          ['The handle', 'Curly birch has a wavy, flame-like grain and every handle is different. Plastic that looks like wood is easy to spot when you hold it.'],
+          ['The sheath', 'Thick leather, shaped to the knife so that it stays in with a click. Look at the seam. It should be even and tight.'],
+          ['The maker’s mark', 'A smith or a factory puts a name on the blade. No name usually means nobody wanted to sign it.'],
+          ['The price', 'Factory-made Marttiini knives start at €39, and the large lapinleuku in the picture costs €120. A smith’s knife costs more, because it takes days to make.'],
+        ])),
+        vinkki('Good to know', 'A knife always goes in checked luggage. In Finland you also need a good reason to carry one in a public place, so keep it packed until you are home.'),
+      ],
+    },
+    {
+      id: 'kuksa', luku: 'Know the craft', otsikko: 'Kuksa, the wooden cup', kuva: 'prod-pahkataide-curly-birch-kuksa', kuvateksti: 'Curly birch kuksa by Pahkataide, made in Finland', levein: 92,
+      johdanto: ['A kuksa is carved from birch, and the finest ones from burl, the hard knot that grows on the side of the tree. The grain in a burl runs in every direction, which makes the cup strong and slow to crack.', 'People say a kuksa brings luck when you get it as a gift rather than buy it yourself. That makes it a good thing to bring home.'],
+      osat: [
+        osa('Real wood or a quick copy?', taulukko({ otsikot: ['Look at', 'Good kuksa', 'Quick copy'], leveydet: ['30mm', 'auto', 'auto'], rivit: [
+          ['Grain', 'Swirls and dark flames', 'Straight, pale lines'],
+          ['Shape', 'Small differences, thick in places', 'Every cup is identical'],
+          ['Surface', 'Oiled, warm to touch', 'Shiny varnish'],
+          ['Label', 'Names the maker and the wood', 'Only says souvenir or Lapland'],
+          ['Price', 'From about €50 to €90', 'A few euros'],
+        ] })),
+        osa('How to look after it', lista([
+          'Start with black coffee. Its oils help to seal the pores of the wood.',
+          'Rinse with water only. No detergent and never the dishwasher.',
+          'Dry it with a cloth and let it breathe. Do not leave it by the stove or in the sun.',
+          'Rub in a little food-safe oil when the wood looks dry.',
+        ])),
+        vinkki('Good to know', 'Not every camping cup is wood. Some popular ones are moulded from a mix of wood fibre and plastic. They are practical outdoors, but they are not carved, so read the label.'),
+      ],
+    },
+    {
+      id: 'duodji', luku: 'Know the craft', otsikko: 'Duodji, Sámi handicraft', kuva: 'cat-artisan-crafts', kuvateksti: 'A leather pouch, Sámi duodji',
+      johdanto: 'Duodji is the Northern Sámi word for handicraft made by the Sámi, the Indigenous people of the north. It covers clothes, bags, knives, cups and jewellery, and the skills pass from one generation to the next.',
+      osat: [
+        osa('Why the maker matters', p('Colours, patterns and cuts can tell which family or area a person comes from. Copies made without permission take income from Sámi artisans and turn a personal sign into decoration. That is why the question to ask is not only what it is, but who made it.')),
+        osa('Look for these two marks', kortit([
+          { nimi: 'Sámi Duodji', teksti: 'For traditional handicraft. It tells you that a Sámi artisan made the piece.' },
+          { nimi: 'Sámi Made', teksti: 'For other products made by Sámi people, such as design, jewellery or books.' },
+        ])),
+        osa('', p('Both marks belong to the Sámi people and are managed by the Saami Council. A maker applies for the right to use them. Some skilled artisans sell without a mark, so if you do not see one, ask who made the piece and where.')),
+        vinkki('Good to know', 'The bright Sámi dress, the gákti, is not a costume. Admire it, but leave wearing it to those it belongs to. A tin-thread bracelet or a leather pouch from a Sámi maker is a gift anyone can use.'),
+      ],
+    },
+    {
+      id: 'berries', luku: 'Know the craft', otsikko: 'The taste of the north', kuvat: ['cat-superfoods', 'cat-treats'], kuvatekstit: ['Bilberries and lingonberries', 'Jam in a glass jar'],
+      johdanto: 'Everyone may pick wild berries in Finnish forests, and many families fill a freezer every autumn. For a visitor, a jar of jam or a bag of berry powder travels better.',
+      osat: [
+        osa('When the berries ripen', kortit([
+          { ylla: 'Late July to August', nimi: 'Cloudberry, lakka or hilla', teksti: 'Golden and soft, with a honeyed taste. It grows on open bogs and is the most prized berry of the north.' },
+          { ylla: 'Late July to September', nimi: 'Bilberry, mustikka', teksti: 'The wild blueberry. Smaller and darker than the farmed kind, and blue all the way through.' },
+          { ylla: 'September to October', nimi: 'Lingonberry, puolukka', teksti: 'Red, tart and firm. Served with reindeer, porridge and liver.' },
+          { ylla: 'Late September to October', nimi: 'Cranberry, karpalo', teksti: 'Sour and juicy, from the wettest bogs. Best after the first frosts.' },
+        ])),
+        osa('How to read the label', lista([
+          '<b>Marjoja</b> followed by a percentage tells how much of the jar is fruit. Compare two jars and take the higher number.',
+          '<b>Luonnonmarja</b> or <b>metsämarja</b> means the berries are wild.',
+          '<b>Alkuperämaa</b> is the country of origin. A Finnish brand can use imported berries, so look for Suomi.',
+        ])),
+        vinkki('Good to know', 'Dried reindeer meat is a fine snack, but many countries outside the EU do not let you bring meat in. Check the rules at home before you buy.'),
+      ],
+    },
+    {
+      id: 'rules', luku: 'Buy with confidence', otsikko: 'Five golden rules', kuva: 'cat-design', kuvateksti: 'Pentik ceramics at Pentikmäki, Posio',
+      johdanto: 'The earlier pages are about single products. These rules work for all of them.',
+      osat: [
+        osa('', vaiheet([
+          ['Ask who made it', 'A good seller answers at once. If nobody knows, you have your answer.'],
+          ['Look for a mark', 'Sámi Duodji and Sámi Made for Sámi products. The Key Flag, a blue and white flag with a key, for goods made in Finland with at least half of their value from Finland.'],
+          ['Check the material', 'Birch, leather, wool, horn and tin feel and smell like themselves. A label that says nothing about the material is telling you something.'],
+          ['Let the price speak', 'A thing that takes a day to make cannot cost ten euros. If it does, somebody else paid for it.'],
+          ['Buy close to the maker', 'Workshops, village shops and museum shops know their makers. Online, choose a shop that names them.'],
+        ])),
+        vinkki('Good to know', 'The words Lapland, Nordic or Arctic on a label are only a style. Look for the words Made in Finland or Valmistettu Suomessa instead.'),
+      ],
+    },
+    {
+      id: 'where', luku: 'Buy with confidence', otsikko: 'Where to find the real thing', kuvat: ['exp-santavillage', 'cat-gift-experiences'], kuvatekstit: ['Santa Claus Village, Rovaniemi', 'A gift ready to go'],
+      johdanto: 'Start with these. We checked each one on 24 December 2026. Opening hours change with the season, so look them up before you go.',
+      osat: [
+        osa('In Lapland', kortit([
+          { ylla: 'Rovaniemi', nimi: 'LAURI', teksti: `Handicrafts made in Lapland since 1924. The shop is in an old log house at Pohjolankatu 25. ${linkki('https://www.laurihouse.com/', 'laurihouse.com')}` },
+          { ylla: 'Inari', nimi: 'Duodji Shop', teksti: `Sámi handicrafts, craft materials, books and music, in the Sajos cultural centre. ${linkki('https://duodjishop.fi/', 'duodjishop.fi')}` },
+          { ylla: 'Rovaniemi', nimi: 'Marttiini', teksti: `The knife factory’s own brand, known for the puukko and the lapinleuku. ${linkki('https://www.marttiini.fi/', 'marttiini.fi')}` },
+          { ylla: 'Narkaus, near Rovaniemi', nimi: 'Arctic Warriors', teksti: `Powders and drinks from northern berries and herbs such as bilberry, nettle and angelica. ${linkki('https://arcticwarriors.fi/', 'arcticwarriors.fi')}` },
+        ])),
+        osa('From home', p(`${linkki(utm('https://laplandgifts.com/', C), 'laplandgifts.com')} is our own collection of Finnish design, handicrafts, food and winter gear. We do not sell or ship anything ourselves. Every product takes you to the Finnish or Nordic shop behind it, and you see the shop’s name before you click.`)),
+        vinkki('Good to know', 'In a small workshop the maker may be the shopkeeper too. Send a message a day ahead, and you may get to see how the work is done.'),
+      ],
+    },
+  ],
+  taka: {
+    kuva: 'cat-gear', otsikko: 'Keep exploring',
+    linkit: [['Gifts and souvenirs', 'https://laplandgifts.com/'], ['Cabins and hotels', 'https://laplandstays.com/'], ['Safaris and activities', 'https://laplandactivities.fi/'], ['Restaurants', 'https://laplanddining.com/'], ['Trains, buses and taxis', 'https://laplandtransport.com/'], ['Travel stories', 'https://lapland.blog/']].map(([n, u]) => [n, utm(u, C)]),
+    huomautus: 'Prices are from the sellers’ own pages, read on 24 December 2026. They change, so check the price before you buy.',
+  },
 }
-const creditsHtml = (names) => {
-  const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
-  const parts = names.map((n) => {
-    const c = PHOTO_CREDITS[n]
-    if (!c) throw new Error('lähdemerkintä puuttuu: ' + n)
-    return `<a href="${c.url}">${esc(c.title)}</a>: ${esc(c.author)}, <a href="${c.licenseUrl}">${c.license}</a>${c.cropped ? ' (cropped)' : ''}`
-  })
-  return `<p class="credits">Photos: ${parts.join('; ')}.</p>`
-}
 
-const CSS = `
-  @page { size: A4; margin: 0; }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  html { -webkit-print-color-adjust: exact; }
-  body { font-family: 'DM Sans', sans-serif; color: #1F2937; }
-  .page { width: 210mm; height: 297mm; overflow: hidden; page-break-after: always;
-    position: relative; background: #FBF9F5; padding: 18mm 17mm 20mm; }
-  .page:last-child { page-break-after: auto; }
-  h1, h2, h3, .display { font-family: 'Bebas Neue', sans-serif; font-weight: 400;
-    letter-spacing: 0.02em; color: #0F172A; }
-  .kicker { font-size: 8.5pt; font-weight: 700; letter-spacing: 0.22em;
-    text-transform: uppercase; color: #B45309; margin-bottom: 4mm; }
-  h2 { font-size: 30pt; line-height: 1.02; margin-bottom: 5mm; }
-  h3 { font-size: 15pt; margin: 6mm 0 2mm; }
-  p { font-size: 10pt; line-height: 1.55; margin-bottom: 3mm; }
-  .lead { font-size: 11pt; line-height: 1.6; color: #374151; }
-  .rule { height: 2.5pt; width: 22mm; background: #F59E0B; border-radius: 2pt;
-    margin-bottom: 6mm; }
-  .foot { position: absolute; left: 17mm; right: 17mm; bottom: 9mm;
-    display: flex; justify-content: space-between; font-size: 8pt; color: #9CA3AF; }
-  .foot b { color: #6B7280; font-weight: 600; }
-  .photo { width: 100%; object-fit: cover; border-radius: 4mm; display: block; }
-  .caption { font-size: 8pt; color: #9CA3AF; margin-top: 2mm; }
-  .tip { background: #F3EEE6; border-left: 3pt solid #F59E0B; border-radius: 0 3mm 3mm 0;
-    padding: 4mm 5mm; margin-top: 5mm; }
-  .tip .t { font-size: 8pt; font-weight: 700; letter-spacing: 0.18em; color: #B45309;
-    margin-bottom: 1.5mm; }
-  .tip p { font-size: 9.5pt; margin: 0; }
-  .num { display: inline-flex; width: 7mm; height: 7mm; border-radius: 50%;
-    background: #0F172A; color: #FBF9F5; font-family: 'Bebas Neue'; font-size: 12pt;
-    align-items: center; justify-content: center; margin-right: 3mm; flex: none; }
-  .item { display: flex; gap: 0; margin-bottom: 4mm; align-items: flex-start; }
-  .item div { flex: 1; }
-  .item b { display: block; font-size: 10.5pt; color: #0F172A; margin-bottom: 1mm; }
-  .item p { margin: 0; font-size: 9.5pt; }
-  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
-  .card { background: #FFFFFF; border: 1px solid #E7E1D8; border-radius: 3mm; padding: 5mm; }
-  .card b { display: block; font-size: 10.5pt; color: #0F172A; margin-bottom: 1mm; }
-  .card .sub { font-size: 8pt; font-weight: 700; letter-spacing: 0.14em;
-    text-transform: uppercase; color: #B45309; margin-bottom: 1.5mm; }
-  .card p { font-size: 9pt; margin: 0; line-height: 1.5; }
-  /* Kansi */
-  .cover { background: #0F172A; color: #F9FAFB; padding: 0; }
-  .cover .bar { position: absolute; left: 0; top: 0; bottom: 0; width: 5mm; background: #F59E0B; }
-  .cover .inner { padding: 26mm 20mm 20mm 24mm; height: 100%; display: flex;
-    flex-direction: column; }
-  .cover .brand { font-family: 'Bebas Neue'; font-size: 13pt; letter-spacing: 0.28em; }
-  .cover .brand .pink { color: #EC4899; } .cover .brand .amber { color: #F59E0B; }
-  .cover h1 { color: #F9FAFB; font-size: 56pt; line-height: 0.98; margin: 16mm 0 6mm; }
-  .cover h1 .amber { color: #F59E0B; }
-  .cover .sub { font-size: 13pt; color: rgba(249,250,251,0.85); max-width: 120mm;
-    line-height: 1.5; }
-  .cover .img { margin-top: auto; }
-  .cover .img img { width: 100%; height: 96mm; object-fit: cover; border-radius: 4mm; }
-  .cover .credit { margin-top: 6mm; font-size: 9pt; color: rgba(249,250,251,0.6); }
-  /* Loppusivu */
-  .closing { background: #0F172A; color: #F9FAFB; display: flex; flex-direction: column;
-    justify-content: center; padding: 24mm; }
-  .closing h2 { color: #F9FAFB; font-size: 40pt; }
-  .closing p { color: rgba(249,250,251,0.85); font-size: 11pt; max-width: 130mm; }
-  .closing .links { margin: 8mm 0; }
-  .closing .links p { margin-bottom: 2.5mm; font-size: 10.5pt; }
-  .closing .links b { color: #F59E0B; font-weight: 600; }
-  .closing .fine { font-size: 8pt; color: rgba(249,250,251,0.45); margin-top: 14mm; }
-  .closing .credits { font-size: 6.5pt; line-height: 1.45; color: rgba(249,250,251,0.6); margin-top: 8mm; max-width: 170mm; }
-  .closing .credits a { color: inherit; text-decoration: underline; }
-  .season { border-left: 3pt solid #F59E0B; padding-left: 4mm; margin-bottom: 5mm; }
-  .season b { font-size: 11pt; color: #0F172A; }
-  .season .when { font-size: 8pt; font-weight: 700; letter-spacing: 0.14em; color: #B45309;
-    text-transform: uppercase; }
-  .season p { font-size: 9.5pt; margin: 1mm 0 0; }
-  table { width: 100%; border-collapse: collapse; font-size: 9pt; margin: 4mm 0; }
-  th { font-family: 'Bebas Neue'; font-size: 11pt; letter-spacing: 0.05em; color: #0F172A;
-    text-align: left; padding: 2.5mm 2mm; border-bottom: 2pt solid #0F172A; }
-  td { padding: 2.2mm 2mm; border-bottom: 1px solid #E7E1D8; }
-  tr.total td { font-weight: 700; color: #0F172A; border-bottom: none;
-    border-top: 2pt solid #F59E0B; }
-  ul.plain { list-style: none; } ul.plain li { font-size: 9.5pt; line-height: 1.6;
-    padding-left: 5mm; position: relative; margin-bottom: 1.2mm; }
-  ul.plain li::before { content: ''; position: absolute; left: 0; top: 2.6mm; width: 2mm;
-    height: 2mm; border-radius: 50%; background: #F59E0B; }
-`
-
-const head = `<meta charset="utf-8">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=block">
-<style>${CSS}</style>`
-
-const foot = (n, total) =>
-  `<div class="foot"><span><b>laplandgifts.com</b> · #LaplandVibes</span><span>${n} / ${total}</span></div>`
-
-const tip = (text) => `<div class="tip"><div class="t">LOCAL TIP</div><p>${text}</p></div>`
-
-/* ────────────────────────── CRAFT GUIDE, 9 sivua ─────────────────────── */
-const craft = `<!doctype html><html><head>${head}<title>The Secret Craft</title></head><body>
-
-<div class="page cover"><div class="bar"></div><div class="inner">
-  <div class="brand"><span class="pink">#</span>LAPLAND<span class="amber">GIFTS</span></div>
-  <h1>The Secret<br><span class="amber">Craft</span></h1>
-  <p class="sub">An insider's guide to authentic Lapland craftsmanship: puukko knives, kuksa cups, Sami duodji and the five rules that keep you from ever buying a fake.</p>
-  <div class="img"><img src="${IMG('guide-craft')}"></div>
-  <p class="credit">A free guide by LaplandGifts.com · Part of the #LaplandVibes ecosystem</p>
-</div></div>
-
-<div class="page">
-  <div class="kicker">Introduction</div><h2>Why this guide?</h2><div class="rule"></div>
-  <p class="lead">Lapland's craft tradition is alive: handforged puukko knives, kuksa cups carved from birch burl, and Sami duodji made by Sami artisans. Knowing what to look for is what turns a souvenir into something worth bringing home.</p>
-  <p>The makers, the bladesmiths, the kuksa carvers, the Sami duodji makers, work in small workshops scattered across the Arctic, and much of their work is sold through word of mouth and small local shops.</p>
-  <p>This guide shows you what to look for. In these pages you'll learn:</p>
-  <ul class="plain">
-    <li>How to tell a handforged puukko from a factory blade in 10 seconds</li>
-    <li>Why a real kuksa cup costs 10x more than a fake, and why it's worth it</li>
-    <li>The cultural significance of Sami duodji and why imitations cause real harm</li>
-    <li>Where to find genuine artisan products, both in Lapland and online</li>
-    <li>Five golden rules that save you from ever buying a fake souvenir again</li>
-  </ul>
-  <p>By the end, you won't just be a smarter shopper. You'll understand the stories, traditions and people behind every authentic piece.</p>
-  ${foot(2, 9)}
-</div>
-
-<div class="page">
-  <div class="kicker">Chapter 1</div><h2>Puukko, Finland's national tool</h2><div class="rule"></div>
-  <img class="photo" style="height:58mm" src="${IMG('prod-marttiini-lapinleuku-255')}">
-  <p class="caption">A traditional Lapland knife (lapinleuku): stainless blade, curly birch handle, leather sheath.</p>
-  <p style="margin-top:3mm">The puukko is not just a knife. It's a Finnish cultural symbol with over a thousand years of history: a tool for building shelter, preparing food and crafting other tools. A handmade puukko from a master bladesmith is one of the finest gifts you can bring from Lapland, but the market is flooded with factory imitations. Five signs of the real thing:</p>
-  <div class="item"><span class="num">1</span><div><b>The blade has character</b><p>A handforged blade shows subtle hammer marks, slight asymmetry and a carbon steel edge that develops a patina. Factory blades are perfectly uniform.</p></div></div>
-  <div class="item"><span class="num">2</span><div><b>Curly birch handle</b><p>The best puukkos use visakoivu, curly birch with wavy grain. Each piece is unique. Factory handles use dyed straight-grained wood or plastic.</p></div></div>
-  <div class="item"><span class="num">3</span><div><b>The sheath is hand-stitched</b><p>Hand-stitched leather with a wet-molded fit means hours of work. Machine-stitched sheaths with glued seams are mass-produced.</p></div></div>
-  <div class="item"><span class="num">4</span><div><b>The maker signs their work</b><p>Real bladesmiths stamp or engrave their name on the blade. No maker mark usually means factory-made.</p></div></div>
-  <div class="item"><span class="num">5</span><div><b>It costs what skilled labour costs</b><p>A genuine handmade puukko starts around 80 to 150 euros. At 20 euros, it was made in a factory, likely outside Finland.</p></div></div>
-  ${foot(3, 9)}
-</div>
-
-<div class="page">
-  <div class="kicker">Chapter 2</div><h2>Kuksa, the Arctic coffee cup</h2><div class="rule"></div>
-  <img class="photo" style="height:58mm" src="${IMG('prod-aurora-mini-kuksa')}">
-  <p class="caption">Carved birch with a leather loop, the shape that has crossed the Arctic for centuries.</p>
-  <p style="margin-top:3mm">The kuksa (guksi in Sami) is a drinking cup carved from birch burl, the knotted growth that appears on Arctic birch trees. A genuine kuksa is carved from a single piece of burl: its natural oils make it waterproof, and the curved grain gives every cup a shape no machine can repeat.</p>
-  <h3>Real vs. machine-made, the quick test</h3>
-  <ul class="plain">
-    <li><b>Weight:</b> real burl feels solid and dense. Machine-turned cups from regular birch are noticeably lighter.</li>
-    <li><b>Grain:</b> burl has swirling, chaotic patterns. Regular birch has straight parallel lines.</li>
-    <li><b>Shape:</b> hand-carved cups have subtle asymmetry. Machine cups are perfectly round.</li>
-    <li><b>Interior:</b> a real kuksa shows gentle tool marks from the hook knife. Machine cups are sanded smooth.</li>
-    <li><b>Smell:</b> fresh birch burl has a sweet, woody scent. Factory cups often smell of varnish.</li>
-  </ul>
-  <h3>How to care for your kuksa</h3>
-  <p>Never put a kuksa in the dishwasher: hot water and detergent crack the wood and strip its oils. Rinse with lukewarm water, wipe dry, and occasionally rub with food-safe oil such as walnut or flaxseed. A well-kept kuksa lasts a lifetime and develops a golden patina.</p>
-  ${foot(4, 9)}
-</div>
-
-<div class="page">
-  <div class="kicker">Chapter 3</div><h2>Duodji, the Sami handicraft tradition</h2><div class="rule"></div>
-  <p class="lead">Duodji is the Sami word for handicraft, but it means far more than making things by hand. It is a living cultural practice that carries knowledge, identity and meaning: every pattern, every material, every technique tells a story about the Sami relationship with the Arctic landscape.</p>
-  <p>The most recognisable duodji craft is tin-thread embroidery on reindeer leather: bracelets, pouches and belts decorated with braided patterns of thin tin or pewter wire. The technique dates back centuries and takes years to master.</p>
-  <div class="card" style="margin:6mm 0; background:#0F172A; border-color:#0F172A;">
-    <b style="color:#F9FAFB">Why imitations cause real harm</b>
-    <p style="color:rgba(249,250,251,0.85)">Mass-produced copies of Sami designs, sold without permission or context, undermine the livelihood of real Sami artisans and trivialise cultural symbols. Some patterns carry specific family or community significance: wearing a fake Sami bracelet is like wearing someone else's family crest.</p>
-  </div>
-  <h3>The Sami Duodji mark</h3>
-  <p>The official Sami Duodji mark guarantees the product was made by a Sami artisan using traditional techniques and materials. It is your only guarantee of authenticity. If a product claims to be Sami-made but doesn't carry the mark, be skeptical, and buy from authorised sellers such as Duodji Shop in Inari.</p>
-  ${foot(5, 9)}
-</div>
-
-<div class="page">
-  <div class="kicker">Chapter 4</div><h2>The taste of the Arctic</h2><div class="rule"></div>
-  <img class="photo" style="height:50mm;object-fit:contain;background:#fff" src="${IMG('prod-rj-arctic-warriors-blueberry-powder')}">
-  <p class="caption">Arctic Warriors, Narkaus near Rovaniemi: Finnish bilberries dried whole with their juice and ground, nothing added.</p>
-  <p style="margin-top:3mm">Lapland's wild berries, game meats and freshwater fish grow in an extreme climate, midnight sun in summer and polar darkness in winter, which concentrates their flavour. The best food gifts are wild berry preserves, reindeer jerky and smoked Arctic char. But not everything labelled "Lapland" is the real thing.</p>
-  <h3>Berry season calendar</h3>
-  <div class="grid2">
-    <div class="card"><div class="sub">July–August</div><b>Cloudberry (lakka)</b><p>Golden orange, tastes of honey and apricot. The most prized Arctic berry: grows only in wild bogs, impossible to farm.</p></div>
-    <div class="card"><div class="sub">July–September</div><b>Bilberry (mustikka)</b><p>Finland's wild blueberry, darker and more intense than the farmed kind and far richer in antioxidants.</p></div>
-    <div class="card"><div class="sub">August–October</div><b>Lingonberry (puolukka)</b><p>Tart and bright red, the staple berry of Nordic cuisine. The best come from old-growth forests.</p></div>
-    <div class="card"><div class="sub">September–October</div><b>Cranberry (karpalo)</b><p>Grows in Arctic bogs. Smaller and sharper than American cranberries; often made into juice or liqueur.</p></div>
-  </div>
-  ${tip('Check the label. Wild berries are marked <b>luonnonvarainen</b> in Finnish. If it says <b>marmelaadi</b> instead of <b>hillo</b> (jam), it likely holds more sugar than berries. Good producers state the berry percentage prominently.')}
-  ${foot(6, 9)}
-</div>
-
-<div class="page">
-  <div class="kicker">Chapter 5</div><h2>The buyer's five golden rules</h2><div class="rule"></div>
-  <p class="lead">The chapters above cover specific products. These five rules work for any Lapland craft, anywhere.</p>
-  <div class="item"><span class="num">1</span><div><b>Ask for the maker's name</b><p>If the seller can't tell you who made it, it wasn't handmade. Real artisans are proud of their work and known in their community. The best shops show the maker's name beside the product.</p></div></div>
-  <div class="item"><span class="num">2</span><div><b>Look for certification marks</b><p>The Sami Duodji mark for Sami crafts. The Avainlippu (Key Flag) for Finnish-made products. Without them, "Made in Finland" can mean assembled from imported parts.</p></div></div>
-  <div class="item"><span class="num">3</span><div><b>Check the materials</b><p>Authentic Lapland crafts use local materials: birch burl, reindeer leather, carbon steel, tin thread, Arctic berries. Plastic and synthetic leather mean factory-made, whatever the label says.</p></div></div>
-  <div class="item"><span class="num">4</span><div><b>If it's cheap, it's not real</b><p>A handmade puukko takes 8 to 20 hours of skilled work. A hand-carved kuksa takes days. A tin-thread bracelet takes two to three days. These things cannot cost 15 euros.</p></div></div>
-  <div class="item"><span class="num">5</span><div><b>Buy from the seller who knows the maker</b><p>The closer your money gets to the artisan, the better for everyone. When you shop through LaplandGifts.com, every product links straight to the Finnish or Nordic shop that sells and ships it, and each product page shows what we know about who makes it and where.</p></div></div>
-  ${foot(7, 9)}
-</div>
-
-<div class="page">
-  <div class="kicker">Chapter 6</div><h2>Where to find the real thing</h2><div class="rule"></div>
-  <p class="lead">Whether you're in Lapland right now or planning from home, these are real, verified places to start.</p>
-  <h3>In Lapland</h3>
-  <div class="grid2">
-    <div class="card"><div class="sub">Rovaniemi · since 1924</div><b>LAURI Handicrafts</b><p>Historic craft house for puukko knives and kuksa cups. laurihouse.com</p></div>
-    <div class="card"><div class="sub">Inari</div><b>Duodji Shop</b><p>The authorised retailer of certified Sami duodji, run by Sami artisans. duodjishop.fi</p></div>
-    <div class="card"><div class="sub">Sodankylä</div><b>Jäskepuu</b><p>Master kuksa carver; custom orders carved to your wishes. jaskepuu.fi</p></div>
-    <div class="card"><div class="sub">Rovaniemi</div><b>Arctic Delice</b><p>Wild berry products and Lapland delicacies, ships within the EU. arcticdelice.fi</p></div>
-  </div>
-  <h3>Online</h3>
-  <div class="card">
-    <b>LaplandGifts.com</b>
-    <p>Our curated gift shop. We pick Finnish design, handicrafts, foods and winter gear worth giving, and every product links straight to the Finnish or Nordic shop that sells and ships it. Prices, materials and details are read from the seller's own page, and the product card tells you which shop you're buying from before you click.</p>
-  </div>
-  <p style="margin-top:5mm">More Lapland resources from the same family: <b>laplandstays.com</b> for cabins and hotels, <b>laplandactivities.fi</b> for safaris and experiences, <b>laplanddining.com</b> for restaurants and <b>lapland.blog</b> for travel stories.</p>
-  ${foot(8, 9)}
-</div>
-
-<div class="page closing">
-  <h2>Where to shop</h2>
-  <p>Now you know how to spot authentic Lapland craftsmanship. Browse our curated collection at LaplandGifts.com: Finnish design, handicrafts, Arctic foods and winter gear, each one sold and shipped by the Finnish or Nordic shop behind it.</p>
-  <div class="links">
-    <p><b>laplandgifts.com</b> · gifts and souvenirs</p>
-    <p><b>laplandstays.com</b> · cabins and hotels</p>
-    <p><b>laplandactivities.fi</b> · safaris and experiences</p>
-    <p><b>laplanddining.com</b> · restaurants</p>
-    <p><b>lapland.blog</b> · travel stories</p>
-  </div>
-  <p>Sign up for the newsletter at laplandgifts.com to hear when new finds arrive.</p>
-  ${creditsHtml(['guide-craft'])}
-  <p class="fine">© 2026 Lapeso Oy. All rights reserved. · #LaplandVibes</p>
-</div>
-</body></html>`
-
-/* ────────────────────────── DAYS GUIDE, 13 sivua ─────────────────────── */
-const dayPage = (n, total, day, title, img, imgH, bodyHtml) => `
-<div class="page">
-  <div class="kicker">Day ${day}</div><h2>${title}</h2><div class="rule"></div>
-  ${img ? `<img class="photo" style="height:${imgH}mm" src="${IMG(img)}">` : ''}
-  ${bodyHtml}
-  ${foot(n, total)}
-</div>`
-
-const days = `<!doctype html><html><head>${head}<title>7 Days of Lapland Magic</title></head><body>
-
-<div class="page cover"><div class="bar"></div><div class="inner">
-  <div class="brand"><span class="pink">#</span>LAPLAND<span class="amber">GIFTS</span></div>
-  <h1>7 Days of<br><span class="amber">Lapland Magic</span></h1>
-  <p class="sub">A day-by-day route from Rovaniemi to Inari and back: northern lights, huskies, Sami culture, the icebreaker, and a realistic budget for all of it.</p>
-  <div class="img"><img src="${IMG('guide-itinerary')}"></div>
-  <p class="credit">A free guide by LaplandGifts.com and Lapland.blog · #LaplandVibes</p>
-</div></div>
-
-<div class="page">
-  <div class="kicker">Before you go</div><h2>Who are you?</h2><div class="rule"></div>
-  <p class="lead">This route works for everyone, but your priorities differ. Find your traveller type and focus on what matters to you.</p>
-  <div class="grid2" style="margin-top:4mm">
-    <div class="card"><div class="sub">With kids</div><b>The Family</b><p>Focus on the reindeer farm (Day 5), Ranua wildlife park (Day 6) and Santa Claus Village (Day 7). Skip the nightlife; book a family cabin with a sauna.</p></div>
-    <div class="card"><div class="sub">For two</div><b>The Couple</b><p>Prioritise the glass igloo night (Day 4), aurora safaris (Day 2) and a good dinner in Levi. Book a private cabin with a hot tub.</p></div>
-    <div class="card"><div class="sub">Full arctic</div><b>The Adventurer</b><p>Husky safari (Day 5), ice floating (Day 6), backcountry snowshoeing (Day 4). Pack thermal everything.</p></div>
-    <div class="card"><div class="sub">Chasing light</div><b>The Photographer</b><p>Northern lights (Day 2), blue hour landscapes (Day 4), action with huskies (Day 5). Bring a sturdy tripod and spare batteries; cold kills them fast.</p></div>
-  </div>
-  ${foot(2, 13)}
-</div>
-
-<div class="page">
-  <div class="kicker">Before you go</div><h2>When to come</h2><div class="rule"></div>
-  <p class="lead">Lapland has four distinct seasons, each with its own magic. There is no bad time, only different experiences.</p>
-  <div class="season"><span class="when">November – March</span><br><b>Winter: northern lights, snow, Christmas</b><p>The classic Lapland experience, and when most visitors come. Temperatures from -10 to -30 °C. Book 3 to 6 months ahead for December to February. Best aurora odds: clear nights in February and March.</p></div>
-  <div class="season"><span class="when">April – May</span><br><b>Spring: bright snow, skiing, warming sun</b><p>The secret season. Long sunny days, plenty of snow, no crowds. Locals call this the best time of year: all the snow, none of the darkness.</p></div>
-  <div class="season"><span class="when">June – August</span><br><b>Summer: midnight sun, hiking, fishing</b><p>The sun never sets. Endless daylight for hiking and berry picking. Mosquitoes are brutal in July, bring repellent. No northern lights under the midnight sun.</p></div>
-  <div class="season"><span class="when">September – October</span><br><b>Autumn: ruska colours, first auroras</b><p>The fells turn red, orange and gold. Best hiking season, mushrooms and berries everywhere, and the northern lights return in September. Fewer tourists, lower prices.</p></div>
-  ${foot(3, 13)}
-</div>
-
-${dayPage(4, 13, 1, 'Arrival in Rovaniemi', 'exp-santa-reindeer', 50, `
-  <p style="margin-top:3mm">Fly into Rovaniemi, the official hometown of Santa Claus, usually via Helsinki (1 h 15 min). Don't rush anywhere on arrival day. Settle in, walk along the frozen Kemijoki river, and find a good restaurant for your first taste of Lappish cooking.</p>
-  <h3>Morning and afternoon</h3>
-  <p>Check in and stay central for the first night. Then visit <b>Arktikum</b>, the Arctic science centre and museum: the single best introduction to Lapland's nature, history and indigenous cultures. Allow two to three hours.</p>
-  <h3>Evening</h3>
-  <p>Walk the riverfront as the city lights reflect off the ice; in winter the sky may already show faint aurora. For dinner, try <b>poronkäristys</b>, sautéed reindeer with mashed potatoes and lingonberry jam: the quintessential Lapland dish.</p>
-  ${tip('Skip Santa Claus Village on arrival day, it is packed in the afternoon. Go early on your last morning instead: the village is free to enter, you only pay for activities and photos.')}`)}
-
-${dayPage(5, 13, 2, 'Levi, adventure capital', 'exp-aurora', 50, `
-  <p style="margin-top:3mm">Drive or bus north to Levi (170 km, about 2 h), Lapland's largest ski resort and adventure hub. Touristy, yes, but also the gateway to serious wilderness. Pick your daytime adventure: a snowmobile safari through frozen forest (80–150 €), downhill or cross-country skiing, or ice fishing on a frozen lake, which is more meditative than it sounds.</p>
-  <h3>Evening: the northern lights hunt</h3>
-  <p>This is why you came. Book a guided aurora safari: guides read the weather and drive you out of the light pollution to clear skies. Season runs September to March, with the best odds on clear February and March nights after 9 pm. And if the sky stays quiet tonight, you still have five more nights. Patience is part of the Arctic.</p>
-  ${tip("Download an aurora forecast app and set alerts for KP 3+. When it goes off at 2 am, get dressed and go outside: the best aurora often appears while everyone else is asleep.")}`)}
-
-${dayPage(6, 13, 3, 'Inari and Sami culture', 'exp-reindeer-farm', 50, `
-  <p style="margin-top:3mm">Drive north to Inari (260 km from Levi, about 3 h), the cultural heart of Finnish Sami and home of the Sami Parliament. Today asks for respect and openness: you are visiting a living culture, not a theme park.</p>
-  <h3>Morning: Siida</h3>
-  <p>Start at <b>Siida</b>, the Sami museum and nature centre, the most important cultural stop in Lapland. The indoor exhibition spans thousands of years of Sami life; the open-air museum shows traditional buildings and herding culture. Allow two to three hours.</p>
-  <h3>Afternoon and evening</h3>
-  <p>Visit <b>Duodji Shop</b>, the authorised retailer of certified Sami handicrafts, then walk the shore of Lake Inari: in winter the frozen lake stretches to the horizon. For dinner, look for smoked Arctic char, sautéed reindeer and cloudberry dessert. If you are lucky, a venue may host <b>joik</b>, one of Europe's oldest living song traditions.</p>
-  ${tip('Ask at Siida about visiting a herding family. Two hours with a real herder teaches more than any attraction, including the centuries-old ear-mark system that identifies every reindeer.')}`)}
-
-${dayPage(7, 13, 4, 'Into the wilderness', 'exp-nature-snowshoe', 50, `
-  <p style="margin-top:3mm">Today you leave civilisation behind: Urho Kekkonen National Park is one of Finland's largest wilderness areas at 2 550 km². Choose your level:</p>
-  <div class="item"><span class="num">A</span><div><b>Day hike (easy)</b><p>Guided snowshoe hike through old-growth forest, four to six hours, lunch cooked over a fire in a wilderness hut. About 80 €.</p></div></div>
-  <div class="item"><span class="num">B</span><div><b>Overnight in a wilderness hut</b><p>Hike to a remote cabin with no electricity or running water: wood stove, candles, and the most complete darkness and starriest sky you have ever seen. About 150 € guided.</p></div></div>
-  <div class="item"><span class="num">C</span><div><b>Glass igloo or aurora dome</b><p>Wilderness with luxury: sleep under the lights in a heated glass dome. These sell out months ahead. 300–500 € per night.</p></div></div>
-  <p>Expect -15 to -25 °C in winter, and a silence so complete you feel it in your chest. In December and January you get two to three hours of blue twilight; by March, golden hour lasts all day. This is the day you will remember most.</p>`)}
-
-${dayPage(8, 13, 5, 'Huskies and reindeer', 'exp-husky-selfdrive', 50, `
-  <p style="margin-top:3mm">Head back toward civilisation for Lapland's two most iconic animal experiences. Tourist activities, yes, but done right they are genuinely magical.</p>
-  <h3>Morning: husky safari</h3>
-  <p>Visit a husky farm and drive your own sled behind a team of four to six dogs for 10 to 20 km through the forest. The dogs' enthusiasm is infectious; most farms let you meet them before the ride and warm you up with hot drinks after. Two to four hours, 120–200 € per person. Book through <b>laplandactivities.fi</b> for verified operators.</p>
-  <h3>Afternoon: a working reindeer farm</h3>
-  <p>Visit a real herder rather than a tourist pen. You will hear how the annual herding cycle works and take a slow sleigh ride where the only sounds are snow and hooves. Two to three hours, 60–100 € per person.</p>
-  ${tip('Ask the herder about ear marks: every herder cuts a unique pattern into their reindeers\\u2019 ears, an identification system used for hundreds of years.')}`)}
-
-${dayPage(9, 13, 6, 'Icebreaker and last adventures', 'exp-icebreaker', 50, `
-  <p style="margin-top:3mm">Your second-to-last day is for the experiences you haven't done yet.</p>
-  <h3>Option A: Sampo icebreaker cruise, Kemi</h3>
-  <p>The legendary icebreaker crushes through the metre-thick ice of the Gulf of Bothnia while you stand on deck. Then the main event: a survival suit and a float in the icy sea. Yes, you get in the water; yes, the suit keeps you warm; yes, it is the most surreal thing you will do. Runs December to April, about 300 €, full day from Rovaniemi.</p>
-  <h3>Option B: Ranua wildlife park</h3>
-  <p>Best for families: polar bears, Arctic foxes, wolverines, moose and lynx in large natural enclosures, all most active in winter. An hour from Rovaniemi, two to three hours on site.</p>
-  <h3>Evening: sauna and avanto</h3>
-  <p>End the day the Finnish way: a wood-burning sauna followed by a plunge through an ice hole. This is no tourist gimmick, and the heat-cold cycle is genuinely addictive. Many lakeside cabins keep an avanto open all winter.</p>
-  ${tip('The cycle: 15 minutes of sauna, a quick cool shower, ten seconds in the ice hole, then back to the sauna. Repeat three times. You will sleep better than you have in years.')}`)}
-
-${dayPage(10, 13, 7, 'Souvenirs and departure', 'hero-shop', 50, `
-  <p style="margin-top:3mm">Your last morning is for gifts and final memories. Now you know what to look for (see our companion guide, <b>The Secret Craft</b>). Gifts that matter:</p>
-  <ul class="plain">
-    <li>A hand-carved kuksa for someone who loves coffee</li>
-    <li>Wild cloudberry jam, near impossible to find outside the Nordics</li>
-    <li>A certified Sami bracelet from Duodji Shop for someone special</li>
-    <li>A puukko knife for the outdoors person in your life</li>
-  </ul>
-  <p>Out of luggage space? Shop at <b>laplandgifts.com</b>: every product there links straight to a Finnish or Nordic shop that ships internationally, so the gifts can travel home without you carrying them.</p>
-  <h3>Packing for the flight</h3>
-  <p>Puukko knives go in checked luggage, never carry-on. Wrap glass jars in clothing and ask shops for bubble wrap. Rovaniemi Airport is small and efficient: 1.5 hours before the flight is enough.</p>
-  ${tip('Going home is not the end. Follow lapland.blog for stories, share your photos with #LaplandVibes, and when the Arctic calls again, and it will, you know the route.')}`)}
-
-<div class="page">
-  <div class="kicker">Reference</div><h2>The Arctic packing list</h2><div class="rule"></div>
-  <p class="lead">Layering is everything, and cotton is the enemy: it soaks up sweat and freezes. Stick to merino wool and synthetics.</p>
-  <div class="grid2" style="margin-top:4mm">
-    <div class="card"><b>Base layer</b><ul class="plain"><li>Merino long underwear, top and bottom</li><li>Merino socks, three pairs or more</li><li>Moisture-wicking t-shirt</li></ul></div>
-    <div class="card"><b>Mid layer</b><ul class="plain"><li>Fleece jacket or wool jumper</li><li>Down vest or light down jacket</li><li>Fleece-lined or softshell trousers</li></ul></div>
-    <div class="card"><b>Outer layer</b><ul class="plain"><li>Windproof, waterproof parka rated to -30 °C</li><li>Waterproof snow trousers</li><li>Insulated winter boots rated to -30 °C</li></ul></div>
-    <div class="card"><b>Accessories</b><ul class="plain"><li>Balaclava or neck gaiter</li><li>Insulated ski gloves plus thin liners</li><li>Wool beanie that covers the ears</li><li>Ski goggles for snowmobile days</li></ul></div>
-  </div>
-  <div class="card" style="margin-top:5mm"><b>Tech and extras</b><ul class="plain"><li>Spare phone batteries, the cold kills them</li><li>Hand and toe warmers, buy locally</li><li>Headlamp, essential in the polar night</li><li>Thermos for hot drinks on excursions</li></ul></div>
-  ${tip('Leave at home: cotton underwear (freezes when wet), jeans (useless in cold) and regular sneakers. Most activity operators provide Arctic overalls and boots, so a heavy suitcase is unnecessary.')}
-  ${foot(11, 13)}
-</div>
-
-<div class="page">
-  <div class="kicker">Reference</div><h2>Budget planner</h2><div class="rule"></div>
-  <p class="lead">Lapland is not cheap, but it doesn't have to break the bank. Realistic ranges per person for seven days; always check current prices.</p>
-  <table>
-    <tr><th></th><th>Budget</th><th>Comfort</th><th>Luxury</th></tr>
-    <tr><td>Flights, return</td><td>150–300 €</td><td>200–400 €</td><td>400–800 €</td></tr>
-    <tr><td>Accommodation, 7 nights</td><td>350–600 €</td><td>700–1 400 €</td><td>1 500–3 500 €</td></tr>
-    <tr><td>Activities</td><td>200–400 €</td><td>500–900 €</td><td>1 000–2 000 €</td></tr>
-    <tr><td>Food and drink</td><td>200–350 €</td><td>400–700 €</td><td>700–1 200 €</td></tr>
-    <tr><td>Local transport</td><td>100–200 €</td><td>200–400 €</td><td>300–600 €</td></tr>
-    <tr><td>Shopping and gifts</td><td>50–150 €</td><td>150–400 €</td><td>400–1 000 €</td></tr>
-    <tr class="total"><td>Total</td><td>1 050–2 000 €</td><td>2 150–4 200 €</td><td>4 300–9 100 €</td></tr>
-  </table>
-  <h3>How to save</h3>
-  <ul class="plain">
-    <li>Stay in a cabin with a kitchen and cook breakfasts and lunches yourself</li>
-    <li>Book activities as packages rather than one by one</li>
-    <li>Come in March or November: off-peak prices, the same experiences</li>
-    <li>Use the public buses between towns instead of taxis</li>
-    <li>Book flights three months or more ahead; December and February are peak</li>
-  </ul>
-  ${foot(12, 13)}
-</div>
-
-<div class="page closing">
-  <h2>Your Arctic adventure<br>starts here</h2>
-  <p>Seven days, one route, and a lifetime of reasons to come back.</p>
-  <div class="links">
-    <p><b>lapland.blog</b> · stories, tips and inspiration</p>
-    <p><b>laplandstays.com</b> · curated cabins and hotels</p>
-    <p><b>laplandactivities.fi</b> · safaris and experiences</p>
-    <p><b>laplanddining.com</b> · where to eat</p>
-    <p><b>laplandgifts.com</b> · gifts from the shops that ship them home</p>
-  </div>
-  ${creditsHtml(['guide-itinerary', 'exp-santa-reindeer', 'exp-aurora', 'exp-reindeer-farm', 'exp-nature-snowshoe', 'exp-husky-selfdrive', 'exp-icebreaker', 'hero-shop'])}
-  <p class="fine">© 2026 Lapeso Oy. All rights reserved. · #LaplandVibes</p>
-</div>
-</body></html>`
-
-/* ────────────────────────────── renderöinti ──────────────────────────── */
-const JOBS = [
-  ['The-Secret-Craft-Guide-2026', craft, 9],
-  ['7-Days-of-Lapland-Magic-2026a', days, 13],
-]
-
-const browser = await puppeteer.launch({
-  executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe',
-  headless: 'new',
-  args: ['--no-sandbox', '--allow-file-access-from-files'],
-})
-for (const [name, html, expectedPages] of JOBS) {
-  const tmp = path.join(ROOT, `_pdf_${name}.html`)
-  fs.writeFileSync(tmp, html)
-  const page = await browser.newPage()
-  await page.goto('file:///' + tmp.replace(/\\/g, '/'), { waitUntil: 'networkidle0', timeout: 120000 })
-  await page.evaluateHandle('document.fonts.ready')
-  const buf = await page.pdf({ format: 'A4', printBackground: true, margin: { top: 0, bottom: 0, left: 0, right: 0 } })
-  // Sivumäärävahti: sivuston copy lupaa 9 ja 13 sivua. Ylivuotanut sisältö
-  // tuottaisi hiljaa ylimääräisen sivun. Lasketaan pdfjs:llä: Chromium pakkaa
-  // sivupuun objektivirtoihin, joten raakatekstin greppaus näkee 0 sivua.
-  const pdfjs = await import('pdfjs-dist/legacy/build/pdf.mjs')
-  const doc = await pdfjs.getDocument({ data: new Uint8Array(buf) }).promise
-  const pages = doc.numPages
-  if (pages !== expectedPages) {
-    throw new Error(`${name}: ${pages} sivua, piti olla ${expectedPages} — sisältö vuotaa yli`)
-  }
-  fs.writeFileSync(path.join(ROOT, 'public', 'guides', `${name}.pdf`), buf)
-  fs.unlinkSync(tmp)
-  await page.close()
-  console.log(`  ${name}.pdf: ${pages} sivua, ${(buf.length / 1024).toFixed(0)} kt`)
-}
-await browser.close()
-console.log('valmis')
+const OPPAAT = { days, craft }
+for (const m of mitka) { console.log(`[${m}]`); await teeOpas({ ...OPPAAT[m], pakota: process.env.LV_PAKOTA === '1' }) }
+await sulje()
