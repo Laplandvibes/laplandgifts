@@ -92,6 +92,15 @@ const TAYSI = 6
  * sivu ei kaadu, ja testi kertoo siitä erikseen.
  */
 export function productsForOccasion(index: number): Product[] {
+  return occasionCandidates(index).slice(0, TAYSI)
+}
+
+/**
+ * Kaikki tilaisuuden saatavilla olevat poiminnat ja varat, rajaamatta. Etusivun rivi suodattaa ensin kävijän maan mukaan
+ * (`kavijalle`) ja ottaa vasta sitten neljä. 24.12.2026 rajaus tehtiin ennen suodatusta, joten varat eivät täyttäneet
+ * riviä: englanniksi rivillä oli 2–3 tuotetta neljän paikalla ja oikealla tyhjää (yöpartio 25.12.).
+ */
+export function occasionCandidates(index: number): Product[] {
   const slugs = [...(OCCASION_PICKS[index] ?? []), ...(OCCASION_RESERVE[index] ?? [])]
   // 🔴 Jarjestys on TARKOITUKSELLA poimintajarjestys, ja occasions.test.ts
   // vahtii sita. Toimituslaajuuden mukainen jarjestys tehdaan vasta
@@ -100,5 +109,4 @@ export function productsForOccasion(index: number): Product[] {
   return slugs
     .map((slug) => PRODUCTS.find((p) => p.slug === slug))
     .filter((p): p is Product => Boolean(p))
-    .slice(0, TAYSI)
 }

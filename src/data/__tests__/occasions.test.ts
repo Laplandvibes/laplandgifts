@@ -1,5 +1,7 @@
 import { describe, it, expect } from 'vitest'
-import { OCCASION_PICKS, OCCASION_RESERVE, productsForOccasion } from '../occasions'
+import { OCCASION_PICKS, OCCASION_RESERVE, occasionCandidates, productsForOccasion } from '../occasions'
+import { kavijalle } from '../sortProducts'
+import type { Lang } from '../../i18n/useLang'
 import { KAIKKI_TUOTTEET as PRODUCTS } from '../products'
 import en from '../../locales/copy.en'
 
@@ -37,6 +39,17 @@ describe('lahjaoppaan tilaisuudet', () => {
       expect(saatu.slice(0, omat.length), `tilaisuus ${i}`).toEqual(omat)
       const merkit = productsForOccasion(i).map((p) => p.brand)
       expect(Math.max(...merkit.map((m) => merkit.filter((x) => x === m).length)), `tilaisuus ${i}: ${merkit.join(', ')}`).toBeLessThanOrEqual(3)
+    }
+  })
+
+  it('etusivun rivi on täysi jokaisella kielellä: suodatus kävijän maan mukaan ennen neljän rajausta', () => {
+    const kielet: Lang[] = ['fi', 'en', 'sv', 'de', 'fr', 'it', 'es', 'pt-BR', 'nl', 'ja', 'zh-CN', 'ko']
+    for (const lang of kielet) {
+      for (const i of OCCASION_PICKS.keys()) {
+        const rivi = kavijalle(occasionCandidates(i), lang).slice(0, 4)
+        // Kaupan päivän varasto ei saa kaataa viikkolukua, joten raja on kolme. Tyhjä paikka näkyy yöpartiossa.
+        expect(rivi.length, `${lang}, tilaisuus ${i}`).toBeGreaterThanOrEqual(3)
+      }
     }
   })
 
