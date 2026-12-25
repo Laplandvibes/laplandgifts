@@ -1,4 +1,5 @@
 import type { NewsletterPopupLetter } from '../shared/NewsletterPopup';
+import { onJoulukausi } from '../lib/joulukausi';
 
 /**
  * laplandgifts.com: uutiskirjeikkunan oma kirje (Vesa 19.12.2026). Asettelu, otsikko ja aloitusvirke ovat verkoston yhteiset
@@ -10,14 +11,16 @@ import type { NewsletterPopupLetter } from '../shared/NewsletterPopup';
 /**
  * SUOMI: eri aiheet kuin muilla kielillä, koska suomenkielinen lahjaputki (`GIFTS_MESSAGES` päivät 3/7/12) on eri kirje.
  * Portti `scripts/check_finnish_copy.py` (lv-ops) lukee tämän lohkon nimellä `GIFTS_FI_COPY`: älä nimeä vakiota uudelleen.
- * 🔴 Teksti on joulun sesonkiin: vaihda joululahjalause tammikuussa. Jos putken aiheet muuttuvat, muuta myös tämä.
+ * Joululahjan takarajasta kertova lause tulee alkuun vain 1.11.–23.12. (JOULULAUSE). Jos putken aiheet muuttuvat, muuta myös tämä.
  */
 const GIFTS_FI_COPY: NonNullable<NewsletterPopupLetter['fi']> = {
   text:
-    'Joululahjan takaraja vaihtelee kaupoittain, joten katso se kaupan sivulta ennen tilaamista. Uutiskirjeessä kerron, mitkä lahjat on tehty Suomessa, miten valitset muumimukin ja mitä elämyslahjasta kannattaa tarkistaa.',
+    'Uutiskirjeessä kerron, mitkä lahjat on tehty Suomessa, miten valitset muumimukin ja mitä elämyslahjasta kannattaa tarkistaa.',
   topics: ['Tehty Suomessa', 'Muumimukit', 'Elämyslahjat'],
   images: ['/kirje/aihe-1.webp', '/kirje/aihe-2.webp', '/kirje/aihe-4.webp'],
 };
+
+const JOULULAUSE = 'Joululahjan takaraja vaihtelee kaupoittain, joten katso se kaupan sivulta ennen tilaamista.';
 
 /**
  * MUUT 11 KIELTÄ: 🔴 ei takarajalupausta (he saavat verkoston matkailuputken, eivät lahjaputkea), ei väitettä, että LaplandVibes myy
@@ -28,7 +31,7 @@ export const POPUP_LETTER: NewsletterPopupLetter = {
     text: 'Puukko knives, Moomin mugs, woollen socks and salty liquorice from Finnish makers. I tell you what makes a good gift, who makes it and which shop delivers to your country.',
     topics: ['Puukko knives', 'Moomin mugs', 'Wool socks'],
   },
-  fi: GIFTS_FI_COPY,
+  fi: onJoulukausi() ? { ...GIFTS_FI_COPY, text: `${JOULULAUSE} ${GIFTS_FI_COPY.text}` } : GIFTS_FI_COPY,
   de: {
     text: 'Puukko-Messer, Mumin-Becher, Wollsocken und Salzlakritz von finnischen Herstellern. Ich erzähle Ihnen, was sich als Geschenk lohnt, wer es herstellt und welcher Shop es in Ihr Land liefert.',
     topics: ['Puukko-Messer', 'Mumin-Becher', 'Wollsocken'],
