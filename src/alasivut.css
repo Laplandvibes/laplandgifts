@@ -105,6 +105,8 @@
 .asa-laki .bg-deep-night { min-height: 0; margin: 0; padding: 0; border: 0; background: transparent; color: var(--ev-teksti); }
 .asa-laki section.bg-deep-night { margin-top: 40px; scroll-margin-top: 80px; }
 .asa-laki .bg-deep-night > .max-w-3xl, .asa-laki > .ev-sisus { width: min(100% - 2 * var(--ev-reuna), var(--ev-max)); max-width: none; margin-inline: auto; padding: 0; }
+/* Käyttöehdot: säiliö on jo .ev-sisus, joten reuna lasketaan vain kerran (25.12.2026) */
+.asa-laki > .ev-sisus .bg-deep-night > .max-w-3xl { width: 100%; }
 .asa-laki :is(h1, h2, h3) { font-family: var(--font-body); font-weight: 740; letter-spacing: -.026em; text-transform: none; color: var(--ev-muste); }
 .asa-laki h1 { margin: 4px 0 10px; font-size: clamp(28px, 24px + 1.2vw, 44px); line-height: 1.1; hyphens: manual; }
 .asa-laki h2 { margin-bottom: 8px; font-size: clamp(20px, 18.5px + .4vw, 25px); line-height: 1.22; }

@@ -1,5 +1,6 @@
 import { useLang } from '../i18n/useLang'
 import { COPY } from '../locales/copy'
+import { sisterHref } from '../lib/sisterHref'
 import { OsionOtsikko, taustat } from './evOsat'
 
 /**
@@ -19,7 +20,8 @@ const KUVAT: Record<string, string> = {
 }
 
 function RelatedSites() {
-  const t = COPY[useLang()].related
+  const lang = useLang()
+  const t = COPY[lang].related
   return (
     <section id="related" className="ev-osio" style={taustat('lumi', 'lumi')} aria-labelledby="lg-verkosto">
       <div className="ev-sisus">
@@ -27,7 +29,7 @@ function RelatedSites() {
         <ul className="lg-verkosto">
           {t.items.map((item) => (
             <li key={item.href} className="min-w-0">
-              <a href={item.href} target="_blank" rel="noopener" className="ev-kortti">
+              <a href={sisterHref(item.href, lang)} target="_blank" rel="noopener" className="ev-kortti">
                 <span className="ev-kortti-kuva"><img src={`/images/${KUVAT[new URL(item.href).hostname] ?? 'cat-gear'}.webp`} alt="" width={800} height={533} loading="lazy" decoding="async" /></span>
                 <span className="ev-kortti-teksti">
                   <h3>{item.label}</h3>
