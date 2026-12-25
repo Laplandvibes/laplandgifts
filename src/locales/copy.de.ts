@@ -129,7 +129,7 @@ const de: ChromeCopy = {
     successHeading: 'Ihre Ratgeber sind bereit!',
     successFootnote: 'Willkommen in der Arktis-Familie. Schauen Sie auch in Ihr Postfach!',
     btnSecret: 'Das geheime Handwerk',
-    btnSeven: '7 Tage Magie',
+    btnSeven: '7 Tage Lappland-Magie',
     errorMsg: 'Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.',
     spamNote: 'Kein Spam, niemals. Jederzeit abbestellbar.',
   },

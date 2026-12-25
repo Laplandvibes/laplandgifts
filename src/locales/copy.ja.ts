@@ -129,7 +129,7 @@ const ja: ChromeCopy = {
     successHeading: 'ガイドのご用意ができました！',
     successFootnote: '北極ファミリーへようこそ。受信ボックスもご確認ください！',
     btnSecret: '工芸の秘密',
-    btnSeven: '魔法の7日間',
+    btnSeven: 'ラップランドの魔法 7日間',
     errorMsg: '問題が発生しました。もう一度お試しください。',
     spamNote: 'スパムは一切送りません。いつでも配信解除できます。',
   },

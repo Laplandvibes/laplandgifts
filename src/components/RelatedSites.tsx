@@ -14,7 +14,7 @@ import { OsionOtsikko, taustat } from './evOsat'
 /** Kuva sisarsivuston aiheesta. Tekijät ovat sivun lopun luettelossa (Home.tsx HOME_PHOTOS). */
 const KUVAT: Record<string, string> = {
   'laplandchristmas.com': 'exp-santavillage',
-  'laplandstore.fi': 'cat-artisan-crafts',
+  'laplandstore.fi': 'store-kuksa',
   'laplandvisit.com': 'exp-korouoma',
 }
 

@@ -129,7 +129,7 @@ const zhCN: ChromeCopy = {
     successHeading: '指南已准备就绪!',
     successFootnote: '欢迎加入北极家庭。请同时查收您的收件箱!',
     btnSecret: '工艺的秘密',
-    btnSeven: '魔法7日',
+    btnSeven: '拉普兰魔法7日',
     errorMsg: '出现错误，请重试。',
     spamNote: '绝无垃圾邮件。可随时取消订阅。',
   },

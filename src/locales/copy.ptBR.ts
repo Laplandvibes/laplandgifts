@@ -129,7 +129,7 @@ const ptBR: ChromeCopy = {
     successHeading: 'Seus guias estão prontos!',
     successFootnote: 'Bem-vindo(a) à família ártica. Confira também sua caixa de entrada!',
     btnSecret: 'O ofício secreto',
-    btnSeven: '7 dias de magia',
+    btnSeven: '7 dias de magia na Lapônia',
     errorMsg: 'Algo deu errado. Tente novamente.',
     spamNote: 'Sem spam, nunca. Cancele a qualquer momento.',
   },
