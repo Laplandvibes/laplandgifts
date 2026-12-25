@@ -1,5 +1,6 @@
 import { Plus } from 'lucide-react'
 import { useLang, type Lang } from '../i18n/useLang'
+import { onJoulukausi } from '../lib/joulukausi'
 import { sisterHref } from '../lib/sisterHref'
 import { COPY } from '../locales/copy'
 import { SHOP_COPY } from '../locales/shopCopy'
@@ -22,8 +23,12 @@ import { Nuoli, OsionOtsikko, taustat } from './evOsat'
  * latautuessa `Object.keys(COPY)`:sta, ja COPY täyttyy laiskasti kieli
  * kerrallaan. Snapshot näki siis vain sattumalta ladatut kielet.
  */
-export function faqItemsFor(lang: Lang): Array<{ q: string; a: string }> {
-  const base = (COPY[lang] ?? COPY.en).faq.items
+/** Joululahjojen tilausaika (viimeinen kysymys) näkyy vain 1.11.–23.12., myös JSON-LD:ssä. */
+const JOULUKYSYMYS = 5
+
+export function faqItemsFor(lang: Lang, nyt?: Date): Array<{ q: string; a: string }> {
+  const kaikki = (COPY[lang] ?? COPY.en).faq.items
+  const base = onJoulukausi(nyt) ? kaikki : kaikki.filter((_, i) => i !== JOULUKYSYMYS)
   const fixes = SHOP_COPY[lang].faqAnswerFixes
   return base.map((item, i) => {
     const fixed = fixes[i]
