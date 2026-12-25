@@ -34,7 +34,7 @@ import { taustat } from '../components/evOsat'
 const ivalo = saatavillaOlevat(ivaloPicks)
 
 /** Open-licence photographs shown on the home page: hero, the seven category cards, the two guide covers. */
-const HOME_PHOTOS = ['hero-lahjat', ...CATEGORIES.map((c) => c.image), 'hero-shop', 'guide-craft', 'guide-itinerary', 'exp-santavillage', 'exp-korouoma']
+const HOME_PHOTOS = ['hero-lahjat', ...CATEGORIES.map((c) => c.image), 'hero-shop', 'store-kuksa', 'guide-craft', 'guide-itinerary', 'exp-santavillage', 'exp-korouoma']
 
 /**
  * ETUSIVUN JÄRJESTYS (uusi ilme 23.12.2026, pohjana Vesan 5.9.2026 palaute "ei ole yhtään mietitty miksi ja mitä on missäkin").

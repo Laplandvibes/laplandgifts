@@ -129,7 +129,7 @@ const nl: ChromeCopy = {
     successHeading: 'Uw gidsen staan klaar!',
     successFootnote: 'Welkom bij de arctische familie. Controleer ook uw inbox!',
     btnSecret: 'Het geheime ambacht',
-    btnSeven: '7 dagen magie',
+    btnSeven: '7 dagen Lapland-magie',
     errorMsg: 'Er ging iets mis. Probeer het opnieuw.',
     spamNote: 'Nooit spam. Op elk moment uit te schrijven.',
   },

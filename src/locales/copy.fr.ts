@@ -130,7 +130,7 @@ const fr: ChromeCopy = {
     successHeading: 'Vos guides sont prêts !',
     successFootnote: 'Bienvenue dans la famille arctique. Pensez aussi à vérifier votre boîte de réception !',
     btnSecret: "L'artisanat secret",
-    btnSeven: '7 jours de magie',
+    btnSeven: '7 jours de magie en Laponie',
     errorMsg: "Une erreur s'est produite. Veuillez réessayer.",
     spamNote: 'Jamais de spam. Désabonnement possible à tout moment.',
   },

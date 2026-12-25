@@ -294,6 +294,14 @@ export const IMAGE_VARIANTS: Record<string, ImageVariant> = {
       1920
     ]
   },
+  "store-kuksa": {
+    "full": 1920,
+    "w": [
+      480,
+      800,
+      1200
+    ]
+  },
   "hero-teno": {
     "full": 1920,
     "w": [

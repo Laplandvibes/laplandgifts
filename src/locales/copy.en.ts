@@ -129,7 +129,7 @@ const en: ChromeCopy = {
     successHeading: 'Your guides are ready!',
     successFootnote: 'Welcome to the Arctic family. Check your inbox too!',
     btnSecret: 'The Secret Craft',
-    btnSeven: '7 Days of Magic',
+    btnSeven: '7 Days of Lapland Magic',
     errorMsg: 'Something went wrong. Please try again.',
     spamNote: 'No spam, ever. Unsubscribe anytime.',
   },

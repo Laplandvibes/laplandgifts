@@ -129,7 +129,7 @@ const fi: ChromeCopy = {
     successHeading: 'Oppaasi ovat valmiina!',
     successFootnote: 'Tervetuloa arktiseen perheeseen. Tarkista myös sähköpostisi!',
     btnSecret: 'Käsityön salaisuus',
-    btnSeven: '7 päivän taika',
+    btnSeven: '7 päivää Lapin taikaa',
     errorMsg: 'Jotain meni pieleen. Kokeile vielä kerran.',
     spamNote: 'Ei roskapostia, koskaan. Voit peruuttaa milloin vain.',
   },
