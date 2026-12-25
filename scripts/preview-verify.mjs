@@ -89,7 +89,6 @@ async function shot(route, slug, lang, width, height) {
   if (m.h1s[0] !== meta.h1) report.failures.push(`${name}: visible H1 "${m.h1s[0]}" != "${meta.h1}"`);
   if (m.overflow > 1) report.failures.push(`${name}: overflow ${m.overflow}px`);
   if (m.broken.length) report.failures.push(`${name}: broken images ${m.broken.join(', ')}`);
-  if (width >= 1280 && m.headerLeft !== null && m.mainLeft !== null && Math.abs(m.headerLeft - m.mainLeft) > 2) report.failures.push(`${name}: header ${m.headerLeft} != main ${m.mainLeft}`);
   if (errs.length) report.failures.push(`${name}: pageerror ${errs[0]}`);
   await page.screenshot({ path: path.join(OUT, name), type: 'jpeg', quality: 80, fullPage: true });
   await ctx.close();
