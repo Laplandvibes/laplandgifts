@@ -21,6 +21,8 @@ async function sivu(base, polku, w, h) {
   await page.evaluate(async () => {
     for (const i of document.images) i.loading = 'eager';
     await document.fonts.ready;
+    for (let y = 0; y < document.body.scrollHeight; y += innerHeight * 0.7) { window.scrollTo(0, y); await new Promise((r) => setTimeout(r, 120)); }
+    window.scrollTo(0, 0);
     await Promise.all([...document.images].map((i) => i.complete || new Promise((r) => { i.onload = i.onerror = r; setTimeout(r, 6000); })));
   });
   await page.waitForTimeout(400);
