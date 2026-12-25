@@ -7654,6 +7654,7 @@ export const KAIKKI_TUOTTEET: Product[] = [
     priceFrom: 19.9,
     currency: 'EUR',
     priceCheckedAt: '2026-12-24',
+    outOfStockSince: '2026-12-25',
     image: 'prod-nb-moomin-christmas-sockbox',
     imageIsPartner: true,
     partnerId: 'nordicbuddies',
