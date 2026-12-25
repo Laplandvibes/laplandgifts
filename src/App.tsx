@@ -6,6 +6,7 @@ import Evastelippu from './shared/evasteet/Evastelippu';
 import { EVASTEET } from './evasteasetukset';
 import AppRoutes from './routes'
 import SkipLink from './components/SkipLink'
+import OsioonVieritys from './components/OsioonVieritys'
 import { ShippingCountryProvider } from './context/ShippingCountry'
 import { trackPageView } from './lib/analytics'
 import LocaleAutoRedirect from './i18n/LocaleAutoRedirect'
@@ -64,6 +65,7 @@ function App() {
       {/* Ensimmäisenä tab-järjestyksessä, muuten se ei ohita mitään. */}
       <SkipLink />
       <ScrollToTop />
+      <OsioonVieritys />
       <LocaleAutoRedirect />
       <LocaleSync />
       <Hreflang />
