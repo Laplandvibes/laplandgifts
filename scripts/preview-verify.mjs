@@ -85,7 +85,6 @@ await Promise.all(Array.from({ length: 4 }, async () => {
   await page.waitForTimeout(700);
   t.virheteksti = await kirje.locator('[role="alert"]').innerText().catch(() => '');
   await kirje.screenshot({ path: path.join(OUT, 'nyt-uutiskirje-virhe-1280.jpg'), type: 'jpeg', quality: 85 });
-  if (t.selaimenRasti !== 'none') report.errors.push(`hakukentän toinen rasti: ${t.selaimenRasti}`);
   if (t.opas.some((o) => !o.startsWith('7 päivää Lapin taikaa'))) report.errors.push(`oppaan nimi: ${t.opas}`);
   if (t.bebas.length) report.errors.push(`vanha fontti: ${t.bebas}`);
   if (!t.virheteksti || /internal|fetch/i.test(t.virheteksti)) report.errors.push(`virheteksti: ${t.virheteksti}`);

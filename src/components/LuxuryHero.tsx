@@ -23,11 +23,11 @@ export default function LuxuryHero({ eyebrow, title, lead, captions }: Props) {
           <div className="lux-lava">
             {SCENES.map((img, i) => (
               <picture key={img} className="lux-scene absolute inset-0" style={{ animationDelay: `${i * 7}s` }} aria-hidden="true">
-                <source srcSet={imgSrcSet(img, 'avif')} sizes="100vw" type="image/avif" />
+                <source srcSet={imgSrcSet(img, 'avif')} sizes="(min-width: 1024px) 700px, 100vw" type="image/avif" />
                 <img
                   src={`/images/${img}.webp`}
                   srcSet={imgSrcSet(img, 'webp')}
-                  sizes="100vw"
+                  sizes="(min-width: 1024px) 700px, 100vw"
                   alt=""
                   width={1200}
                   height={800}
