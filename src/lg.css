@@ -73,6 +73,11 @@ body { background: var(--ev-lumi); color: var(--ev-teksti); }
 .lg-tilaisuus ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .lg-tilaisuus .lg-osuma-nimi { font-size: 15px; }
 @media (min-width: 768px) { .lg-tilaisuus { padding: 24px; } .lg-tilaisuus ul { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; } }
+/* Kun maan tai saatavuuden takia lahjoja on vain kaksi tai kolme, ne täyttävät rivin eikä oikealle jää tyhjää. */
+@media (min-width: 768px) {
+  .lg-tilaisuus ul:has(> :nth-child(3):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .lg-tilaisuus ul:has(> :nth-child(2):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 @media (min-width: 1024px) { .lg-tilaisuus { grid-template-columns: 240px minmax(0, 1fr); align-items: center; gap: 28px; } }
 
 /* ── Näin ostaminen etenee ── */
