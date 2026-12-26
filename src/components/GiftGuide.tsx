@@ -34,17 +34,17 @@ import { Nuoli, OsionOtsikko, taustat } from './evOsat'
  *  hinnat, jotka lukija ei näe kortteja katsomatta. */
 const PRICES: Record<Lang, (min: string, max: string) => string> = {
   fi: (a, b) => `Hinnat ${a}–${b}`,
-  en: (a, b) => `Prices ${a}–${b}`,
+  en: (a, b) => `Prices €${a}–${b.replace(/^€\s*/, '')}`,
   sv: (a, b) => `Priser ${a}–${b}`,
   de: (a, b) => `Preise ${a}–${b}`,
   fr: (a, b) => `Prix ${a}–${b}`,
   it: (a, b) => `Prezzi ${a}–${b}`,
   es: (a, b) => `Precios ${a}–${b}`,
-  'pt-BR': (a, b) => `Preços ${a}–${b}`,
-  nl: (a, b) => `Prijzen ${a}–${b}`,
-  ja: (a, b) => `価格 ${a}–${b}`,
-  'zh-CN': (a, b) => `价格 ${a}–${b}`,
-  ko: (a, b) => `가격 ${a}–${b}`,
+  'pt-BR': (a, b) => `Preços € ${a}–${b.replace(/^€\s*/, '')}`,
+  nl: (a, b) => `Prijzen € ${a}–${b.replace(/^€\s*/, '')}`,
+  ja: (a, b) => `価格 €${a}–${b.replace(/^€\s*/, '')}`,
+  'zh-CN': (a, b) => `价格 €${a}–${b.replace(/^€\s*/, '')}`,
+  ko: (a, b) => `가격 €${a}–${b.replace(/^€\s*/, '')}`,
 }
 
 /** Sentit näkyvät, kun hinta ei ole tasaluku (sama sääntö kuin shopCopy.ts:n fmt, 15.11.2026). */

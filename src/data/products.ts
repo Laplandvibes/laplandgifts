@@ -845,7 +845,7 @@ export const KAIKKI_TUOTTEET: Product[] = [
     category: 'handicrafts',
     brand: 'Kupilka',
     name: {
-      en: 'Kupilka 55 camp bowl 5,5 dl',
+      en: 'Kupilka 55 camp bowl 5.5 dl',
       fi: 'Kupilka 55 -retkikulho 5,5 dl',
     },
     description: {
