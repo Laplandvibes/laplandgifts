@@ -15405,7 +15405,7 @@
   {
     "path": "/privacy",
     "fallbackTitle": "Privacy Policy",
-    "fallbackDescription": "How LaplandGifts (LaPeso Oy) handles your data: Google Analytics 4 with Consent Mode v2, newsletter via Resend/Supabase, and affiliate tracking.",
+    "fallbackDescription": "How LaplandGifts (LaPeso Oy) handles your data. Google Analytics 4 with Consent Mode v2, newsletter via Resend/Supabase, and affiliate tracking.",
     "fallbackTitleByLang": {
       "en": "Privacy Policy",
       "fi": "Tietosuojaseloste",
@@ -15453,7 +15453,7 @@
   {
     "path": "/terms",
     "fallbackTitle": "Terms of Use",
-    "fallbackDescription": "LaplandGifts terms of service: site usage, affiliate disclosure, and shopping terms.",
+    "fallbackDescription": "LaplandGifts terms of service. Site usage, affiliate disclosure, and shopping terms.",
     "fallbackTitleByLang": {
       "en": "Terms of Use",
       "fi": "Käyttöehdot",
@@ -15501,7 +15501,7 @@
   {
     "path": "/cookie-policy",
     "fallbackTitle": "Cookie Policy",
-    "fallbackDescription": "LaplandGifts cookie policy: analytics consent, affiliate tracking, and how to manage your preferences.",
+    "fallbackDescription": "LaplandGifts cookie policy. Analytics consent, affiliate tracking, and how to manage your preferences.",
     "fallbackTitleByLang": {
       "en": "Cookie Policy",
       "fi": "Evästekäytäntö",
