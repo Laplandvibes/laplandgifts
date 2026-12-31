@@ -4559,54 +4559,6 @@
     "ogImage": "/og/product-arabia-moomin-mug-snufkin.jpg"
   },
   {
-    "path": "/product/arabia-moomin-figurine-moomintroll",
-    "fallbackTitle": "Moomin mini figurine, Moomintroll: Finnish design gifts",
-    "fallbackDescription": "A hand made ceramic figurine drawn up by Tuulikki Pietilä in the 1990s and sold in its own box. Small enough that it travels home in a coat pocket.",
-    "fallbackTitleByLang": {
-      "en": "Moomin mini figurine, Moomintroll. Finnish design gifts",
-      "fi": "Arabia Muumi-minifiguriini, Muumipeikko. Suomalainen design",
-      "de": "Arabia Moomin-Minifigur, Mumintroll. Finnisches Design",
-      "ja": "アラビア ムーミン ミニフィギュア ムーミントロール",
-      "es": "Minifigura Arabia Moomin, Moomin. Diseño finlandés",
-      "pt-BR": "Miniatura Arabia Moomin, Moomin. Design finlandês",
-      "zh-CN": "Arabia 姆明迷你雕像，姆明｜芬兰设计",
-      "ko": "Arabia 아라비아 무민 미니 피규어, 무민 | 핀란드 디자인",
-      "fr": "Mini-figurine Arabia Moomin, Moomintroll. Design finlandais",
-      "it": "Minifigura Arabia Moomin, Moomintroll. Design finlandese",
-      "nl": "Arabia Moomin minifiguur, Moomin. Fins design",
-      "sv": "Arabia Mumin minifigur, Mumintrollet. Finsk design"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "A hand made ceramic figurine drawn up by Tuulikki Pietilä in the 1990s and sold in its own box. Small enough that it travels home in a coat pocket.",
-      "fi": "Käsin valmistettu keraaminen figuriini, jonka Tuulikki Pietilä suunnitteli 1990-luvulla, myydään omassa rasiassaan. Hinta on luettu kumppanin kaupasta.",
-      "de": "Eine handgefertigte Keramikfigur, in den 1990er Jahren von Tuulikki Pietilä entworfen und in einer eigenen Schachtel verkauft. Verkauf durch den Partnershop.",
-      "ja": "1990 年代にトゥーリッキ・ピエティラが図案を起こした手作りの陶製フィギュア、専用の箱入り。コートのポケットに入れて持ち帰れる大きさです。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
-      "es": "Una figura de cerámica hecha a mano, dibujada por Tuulikki Pietilä en los años noventa y vendida en su propia caja. El precio se consulta en la tienda asociada.",
-      "pt-BR": "Uma figura de cerâmica feita à mão, desenhada por Tuulikki Pietilä nos anos 1990 e vendida na própria caixa. O preço vem da loja parceira, onde se compra.",
-      "zh-CN": "手工制作的陶瓷小雕像，图样由图利基·皮耶蒂莱在 1990 年代绘制，附专属包装盒。小到可以装在大衣口袋里带回家。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "1990년대에 툴리키 피에틸래가 도안을 그린 수제 도자 피규어로, 전용 상자에 담겨 판매됩니다. 코트 주머니에 넣어 집까지 가져올 만큼 작습니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역은 이 페이지에 표시되어 있습니다.",
-      "fr": "Une figurine en céramique faite main, dessinée par Tuulikki Pietilä dans les années 1990 et vendue dans sa propre boîte. Achat dans la boutique partenaire.",
-      "it": "Una figura in ceramica fatta a mano, disegnata da Tuulikki Pietilä negli anni novanta e venduta nella sua scatola. Il prezzo è rilevato dal negozio partner.",
-      "nl": "Een handgemaakt keramisch figuurtje, in de jaren negentig getekend door Tuulikki Pietilä en verkocht in een eigen doosje. Het bezorggebied staat op deze pagina.",
-      "sv": "En handgjord keramikfigur ritad av Tuulikki Pietilä på 1990-talet och såld i egen ask. Liten nog att resa hem i en rockficka. Du köper varan i partnerbutiken."
-    },
-    "fallbackH1ByLang": {
-      "fi": "Arabia Muumi-minifiguriini, Muumipeikko",
-      "en": "Moomin mini figurine, Moomintroll",
-      "sv": "Arabia Mumin minifigur, Mumintrollet",
-      "de": "Arabia Mumin-Minifigur, Mumintroll",
-      "es": "Minifigura Arabia Moomin, Moomin",
-      "fr": "Mini-figurine Arabia Moomin, Moomintroll",
-      "it": "Minifigura Arabia Moomin, Moomintroll",
-      "nl": "Arabia Moomin minifiguur, Moomin",
-      "pt-BR": "Miniatura Arabia Moomin, Moomin",
-      "ja": "アラビア ムーミン ミニフィギュア ムーミントロール",
-      "ko": "Arabia 아라비아 무민 미니 피규어, 무민",
-      "zh-CN": "Arabia 姆明迷你雕像，姆明"
-    },
-    "ogImage": "/og/product-arabia-moomin-figurine-moomintroll.jpg"
-  },
-  {
     "path": "/product/sk-fiskars-snorkmaiden-kids-scissors",
     "fallbackTitle": "Snorkmaiden children's scissors 13 cm: Finnish design gifts",
     "fallbackDescription": "Children's scissors from the Fiskars Moomin range, 13 cm long with rounded tips. The price is read from the partner shop and the purchase is made there.",
@@ -5181,54 +5133,6 @@
       "zh-CN": "Kuksa E. Koivumaa 桦木瘤库克萨，单孔"
     },
     "ogImage": "/og/product-koivumaa-burl-kuksa.jpg"
-  },
-  {
-    "path": "/product/fazer-super-salmiakki",
-    "fallbackTitle": "Super Salmiakki pastilles: Finnish sweets and food gifts",
-    "fallbackDescription": "The hardest of the salmiakki classics, sold in the same tin-shaped box since the 1970s. The price is read from the partner shop and the purchase is made there.",
-    "fallbackTitleByLang": {
-      "en": "Super Salmiakki pastilles. Finnish sweets and food gifts",
-      "fi": "Fazer Super Salmiakki -pastillit 80 g. Suomalaiset herkut",
-      "de": "Super Salmiakki Pastillen. Süßes und kulinarische Geschenke",
-      "ja": "Fazer ファッツェル スーパーサルミアッキ 錠菓 80 g",
-      "es": "Pastillas Fazer Super Salmiakki. Dulces y regalos gourmet",
-      "pt-BR": "Pastilhas Fazer Super Salmiakki 80 g",
-      "zh-CN": "Fazer Super Salmiakki 含片 80 g｜甜食与美食礼品",
-      "ko": "Fazer 파제르 슈퍼 살미아키 정과 80 g, 과자와 식품 선물",
-      "fr": "Pastilles Fazer Super Salmiakki. Douceurs et gourmandises",
-      "it": "Pastiglie Fazer Super Salmiakki. Dolci e regali gastronomici",
-      "nl": "Super Salmiakki pastilles 80 g. Lekkers en eetbare cadeaus",
-      "sv": "Super Salmiakki pastiller 80 g. Sötsaker och matpresenter"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "The hardest of the salmiakki classics, sold in the same tin-shaped box since the 1970s. The price is read from the partner shop and the purchase is made there.",
-      "fi": "Kovin salmiakkiklassikoista, samannäköisessä rasiassa 1970-luvulta asti. Anna vieraalle yksi, niin tiedät kymmenessä sekunnissa kumpaan leiriin hän kuuluu.",
-      "de": "Der härteste der Salmiak-Klassiker, seit den 1970er Jahren in derselben dosenförmigen Schachtel verkauft. Preis vom Partnershop, dort erfolgt der Kauf.",
-      "ja": "サルミアッキの定番の中でもっとも硬く、1970 年代から同じ缶形の箱で売られています。旅行者にひとつ渡せば、十秒で好き嫌いのどちらかが分かります。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
-      "es": "El más duro de los clásicos del salmiakki, vendido en la misma caja con forma de lata desde los años setenta. El precio se consulta en la tienda asociada.",
-      "pt-BR": "O mais duro dos clássicos do salmiakki, vendido na mesma caixa em forma de lata desde os anos 1970. O preço vem da loja parceira, onde você também compra.",
-      "zh-CN": "咸甘草经典款里最硬的一种，自 1970 年代起就装在同样的罐形盒子里出售。给来访的人来一片，十秒内你就知道他属于哪一派。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "살미아키 클래식 가운데 가장 단단한 것으로, 1970년대부터 같은 깡통 모양 상자에 담겨 팔립니다. 방문객에게 하나 건네면 십 초 안에 어느 편인지 알 수 있습니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역은 이 페이지에 표시되어 있습니다.",
-      "fr": "La plus dure des classiques du salmiakki, vendue dans la même boîte en forme de bidon depuis les années 1970. La zone de livraison est indiquée sur cette page.",
-      "it": "Il più duro dei classici del salmiakki, venduto nella stessa scatola a forma di latta dagli anni settanta. L'area di consegna è indicata in questa pagina.",
-      "nl": "De hardste van de salmiakklassiekers, sinds de jaren zeventig verkocht in hetzelfde blikvormige doosje. De prijs komt van de partnerwinkel, waar u bestelt.",
-      "sv": "Den hårdaste av salmiakklassikerna, såld i samma burkformade ask sedan 1970-talet. Priset är hämtat från partnerbutiken. Leveransområdet står på den här sidan."
-    },
-    "fallbackH1ByLang": {
-      "fi": "Fazer Super Salmiakki -pastillit 80 g",
-      "en": "Super Salmiakki pastilles",
-      "sv": "Super Salmiakki pastiller 80 g",
-      "de": "Super Salmiakki Pastillen",
-      "es": "Pastillas Fazer Super Salmiakki",
-      "fr": "Pastilles Fazer Super Salmiakki",
-      "it": "Pastiglie Fazer Super Salmiakki",
-      "nl": "Super Salmiakki pastilles 80 g",
-      "pt-BR": "Pastilhas Fazer Super Salmiakki 80 g",
-      "ja": "Fazer ファッツェル スーパーサルミアッキ 錠菓 80 g",
-      "ko": "Fazer 파제르 슈퍼 살미아키 정과 80 g",
-      "zh-CN": "Fazer Super Salmiakki 含片 80 g"
-    },
-    "ogImage": "/og/product-fazer-super-salmiakki.jpg"
   },
   {
     "path": "/product/fazer-pantteri-salmiakki",
@@ -7391,54 +7295,6 @@
     "ogImage": "/og/product-nb-moomintroll-love-cushion.jpg"
   },
   {
-    "path": "/product/nb-little-my-party-poster",
-    "fallbackTitle": "Nordicbuddies Little My party poster: Finnish design gifts",
-    "fallbackDescription": "Little My celebrating under a string of party bunting, printed on 200 gsm silk paper. The price is read from the partner shop and the purchase is made there.",
-    "fallbackTitleByLang": {
-      "en": "Nordicbuddies Little My party poster. Finnish design gifts",
-      "fi": "Nordicbuddies Pikku Myy -juhlajuliste. Suomalainen design",
-      "de": "Nordicbuddies Kleine My Partyposter. Finnisches Design",
-      "ja": "Nordicbuddies リトルミイ パーティー ポスター",
-      "es": "Nordicbuddies Póster Pequeña My de fiesta. Diseño finlandés",
-      "pt-BR": "Nordicbuddies Pôster Pequena My em festa. Design finlandês",
-      "zh-CN": "Nordicbuddies 小不点派对海报｜芬兰设计",
-      "ko": "Nordicbuddies 리틀 미이 파티 포스터, 핀란드 디자인",
-      "fr": "Nordicbuddies Affiche Petite Mu en fête. Design finlandais",
-      "it": "Poster della Piccola My in festa. Design finlandese",
-      "nl": "Nordicbuddies Kleine My feestposter. Fins design",
-      "sv": "Nordicbuddies Festaffisch med Lilla My. Finsk design"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "Little My celebrating under a string of party bunting, printed on 200 gsm silk paper. The price is read from the partner shop and the purchase is made there.",
-      "fi": "Pikku Myy juhlii viirinauhan alla, painettuna puolihimmeälle 200 g/m²:n silk-paperille. Hinta on luettu kumppanin kaupasta. Toimitusalue näkyy tällä sivulla.",
-      "de": "Das Poster zeigt die Kleine My beim Feiern unter einer Wimpelkette und ist auf seidenmattem Papier mit 200 g/m² gedruckt. Der Preis stammt aus dem Partnershop.",
-      "ja": "パーティーのガーランドの下でお祝いするリトルミイを、200 g/m² のシルク紙に印刷したポスターです。Nordicbuddies によるムーミン公式製品で、ヘルシンキでデザイン・製造されています。サイズは 30 × 40 cm と 50 × 70 cm の 2 種類。額縁は付属しません。配送エリアはこのページに記載。",
-      "es": "Un póster de la Pequeña My celebrando bajo una guirnalda de banderines, impreso en papel estucado seda de 200 g/m². El precio se consulta en la tienda asociada.",
-      "pt-BR": "Um pôster da Pequena My comemorando debaixo de um varal de bandeirinhas, impresso em papel couché silk de 200 g/m². O preço é consultado na loja parceira.",
-      "zh-CN": "小不点在一串派对彩旗下庆祝，印在 200 g/m² 的丝面纸上。这是 Nordicbuddies 出品的姆明官方授权产品，在赫尔辛基设计和制作，有 30 × 40 cm 和 50 × 70 cm 两种尺寸。不含画框。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "파티 가랜드 아래에서 축하하는 리틀 미이를 200 g/m² 실크지에 인쇄한 포스터입니다. Nordicbuddies의 무민 공식 제품으로, 헬싱키에서 디자인하고 제작했습니다. 크기는 30 × 40 cm와 50 × 70 cm 두 가지이며, 액자는 포함되지 않습니다. 배송 지역을 표시합니다.",
-      "fr": "Une affiche de la Petite Mu qui fait la fête sous une guirlande de fanions, imprimée sur papier couché satiné de 200 g/m². Achat dans la boutique partenaire.",
-      "it": "Un poster con la Piccola My che festeggia sotto un festone di bandierine, stampato su carta patinata silk da 200 g/m². Il prezzo è rilevato dal negozio partner.",
-      "nl": "De poster toont Kleine My, die onder een vlaggenlijn feest viert, en is gedrukt op zijdemat papier van 200 g/m². De prijs is overgenomen van de partnerwinkel.",
-      "sv": "Affischen visar Lilla My som firar under en vimpelgirlang och är tryckt på silkesmatt papper (200 g/m²). Priset hämtas från partnerbutiken, där köpet sker."
-    },
-    "fallbackH1ByLang": {
-      "fi": "Nordicbuddies Pikku Myy -juhlajuliste",
-      "en": "Nordicbuddies Little My party poster",
-      "sv": "Nordicbuddies Festaffisch med Lilla My",
-      "de": "Nordicbuddies Kleine My Partyposter",
-      "es": "Nordicbuddies Póster Pequeña My de fiesta",
-      "fr": "Nordicbuddies Affiche Petite Mu en fête",
-      "it": "Poster della Piccola My in festa",
-      "nl": "Nordicbuddies Kleine My feestposter",
-      "pt-BR": "Nordicbuddies Pôster Pequena My em festa",
-      "ja": "Nordicbuddies リトルミイ パーティー ポスター",
-      "ko": "Nordicbuddies 리틀 미이 파티 포스터",
-      "zh-CN": "Nordicbuddies 小不点派对海报"
-    },
-    "ogImage": "/og/product-nb-little-my-party-poster.jpg"
-  },
-  {
     "path": "/product/nb-moomin-novels-poster",
     "fallbackTitle": "Nordicbuddies Moomin novels poster: Finnish design gifts",
     "fallbackDescription": "The covers of Tove Jansson’s Moomin novels on one sheet, same Helsinki printing and same two sizes as the character posters. The delivery area is on this page.",
@@ -8013,54 +7869,6 @@
       "zh-CN": "Makia Form 冬季外套"
     },
     "ogImage": "/og/product-makia-form-jacket.jpg"
-  },
-  {
-    "path": "/product/makia-martin-beanie",
-    "fallbackTitle": "Makia Martin merino beanie: Finnish clothing and knitwear",
-    "fallbackDescription": "A 100 per cent merino wool beanie with a small patch, knitted in Finland. The price comes from the partner shop, where you also buy it. Delivery area is listed.",
-    "fallbackTitleByLang": {
-      "en": "Makia Martin merino beanie. Finnish clothing and knitwear",
-      "fi": "Makia Martin -merinopipo. Suomalaiset vaatteet ja neuleet",
-      "de": "Makia Martin Merinomütze. Kleidung und Strick",
-      "ja": "Makia Martin メリノビーニー｜衣類とニット",
-      "es": "Gorro de merino Makia Martin. Ropa y punto",
-      "pt-BR": "Gorro de merino Makia Martin. Roupas e tricô",
-      "zh-CN": "Makia Martin 美利奴毛线帽｜服装与针织",
-      "ko": "Makia Martin 메리노 비니, 의류와 니트",
-      "fr": "Bonnet en mérinos Makia Martin. Vêtements et tricots",
-      "it": "Berretto in merino Makia Martin. Abbigliamento e maglieria",
-      "nl": "Makia Martin merino muts. Kleding en breigoed",
-      "sv": "Makia Martin merinomössa. Kläder och stickat"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "A 100 per cent merino wool beanie with a small patch, knitted in Finland. The price comes from the partner shop, where you also buy it. Delivery area is listed.",
-      "fi": "Sataprosenttisesta merinovillasta neulottu pipo pienellä merkillä, valmistettu Suomessa. Hinta on luettu kumppanin kaupasta. Toimitusalue näkyy tällä sivulla.",
-      "de": "Mütze aus 100 Prozent Merinowolle mit kleinem Aufnäher, in Finnland gestrickt. Der Preis kommt aus dem Partnershop, dort kaufen Sie ein. Liefergebiet angegeben.",
-      "ja": "小さなワッペン付きのメリノウール100パーセントのビーニーで、フィンランドで編まれています。Makiaへの一番手頃な入口であり、10月から4月まで毎日かぶられる可能性が最も高い一点です。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
-      "es": "Gorro de lana merina al 100 por ciento con un pequeño parche, tejido en Finlandia. El precio se consulta en la tienda asociada, donde también se hace la compra.",
-      "pt-BR": "Gorro de lã merino 100 por cento com um pequeno emblema, tricotado na Finlândia. O preço vem da loja parceira, onde se compra. Área de entrega nesta página.",
-      "zh-CN": "100%美利奴羊毛毛线帽，带一枚小布章，在芬兰织造。这是入手Makia最便宜的方式，也是从十月到四月最可能天天戴的一件。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "작은 패치가 달린 100퍼센트 메리노 울 비니로 핀란드에서 짰습니다. Makia로 들어가는 가장 저렴한 입구이자, 10월부터 4월까지 매일 쓰게 될 가능성이 가장 큰 제품입니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역은 이 페이지에 있습니다.",
-      "fr": "Bonnet en laine mérinos à 100 pour cent avec un petit écusson, tricoté en Finlande. Le prix vient de la boutique partenaire, où se fait aussi votre achat.",
-      "it": "Berretto in lana merino al 100 per cento con una piccola etichetta, lavorato a maglia in Finlandia. Il prezzo è rilevato dal negozio partner, dove si acquista.",
-      "nl": "Muts van 100 procent merinowol met een klein embleem, gebreid in Finland. De prijs komt van de partnerwinkel, waar u het ook koopt. Bezorggebied op deze pagina.",
-      "sv": "Mössa i 100 procent merinoull med en liten etikett, stickad i Finland. Priset är hämtat från partnerbutiken och köpet görs i samma butik. Leveransområdet anges."
-    },
-    "fallbackH1ByLang": {
-      "fi": "Makia Martin -merinopipo",
-      "en": "Makia Martin merino beanie",
-      "sv": "Makia Martin merinomössa",
-      "de": "Makia Martin Merinomütze",
-      "es": "Gorro de merino Makia Martin",
-      "fr": "Bonnet en mérinos Makia Martin",
-      "it": "Berretto in merino Makia Martin",
-      "nl": "Makia Martin merino muts",
-      "pt-BR": "Gorro de merino Makia Martin",
-      "ja": "Makia Martin メリノビーニー",
-      "ko": "Makia Martin 메리노 비니",
-      "zh-CN": "Makia Martin 美利奴毛线帽"
-    },
-    "ogImage": "/og/product-makia-martin-beanie.jpg"
   },
   {
     "path": "/product/makia-mari-balaclava",
@@ -8685,55 +8493,6 @@
       "zh-CN": "姆明被套套装 140 x 200 cm，Merellä"
     },
     "ogImage": "/og/product-sk-moomin-duvet-set-merella.jpg"
-  },
-  {
-    "path": "/product/sk-arabia-moomintroll-mini-figurine",
-    "fallbackTitle": "Arabia Moomintroll mini figurine: Finnish handicrafts",
-    "fallbackDescription": "A hand made ceramic Moomintroll about 6 cm tall, designed by Tuulikki Pietilä in the 1990s and sold in its own gift box. The delivery area is on this page.",
-    "fallbackTitleByLang": {
-      "en": "Arabia Moomintroll mini figurine. Finnish handicrafts",
-      "fi": "Arabia Muumipeikko-minifiguriini. Suomalaiset käsityöt",
-      "de": "Arabia Moomin-Figur Mumintroll, 6 cm. Finnisches Handwerk",
-      "ja": "Arabia ムーミントロール ミニフィギュア｜フィンランドの手仕事",
-      "es": "Minifigura Moomintroll Arabia. Artesanía finlandesa",
-      "pt-BR": "Miniatura Moomintroll Arabia. Artesanato finlandês",
-      "zh-CN": "Arabia 姆明迷你摆件｜芬兰手工艺",
-      "ko": "Arabia 무민트롤 미니 피규어, 핀란드 수공예",
-      "fr": "Mini figurine Moomin Arabia. Artisanat finlandais",
-      "it": "Mini statuina Moomintroll Arabia. Artigianato finlandese",
-      "nl": "Arabia Moomintroll minifiguur. Fins ambacht",
-      "sv": "Arabia Mumintrollet minifigur. Finskt hantverk"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "A hand made ceramic Moomintroll about 6 cm tall, designed by Tuulikki Pietilä in the 1990s and sold in its own gift box. The delivery area is on this page.",
-      "fi": "Käsityönä valmistettu keraaminen Muumipeikko, noin 6 cm korkea, Tuulikki Pietilän 1990-luvulla suunnittelema ja omassa lahjapakkauksessaan. Toimitusalue näkyy.",
-      "de": "Handgefertigter Mumintroll aus Keramik, etwa 6 cm hoch, in den 1990er Jahren von Tuulikki Pietilä entworfen und in eigener Geschenkbox. Liefergebiet angegeben.",
-      "ja": "高さ約6 cmの手作りの陶器のムーミントロール。1990年代にトゥーリッキ・ピエティラがデザインし、専用のギフトボックス入りで販売されています。フィギュアはシリーズで集められるため、1つは安心な贈り物、2つは習慣になります。価格は提携ショップのもので、ご購入もそちらで行います。配送エリアはこのページに記載しています。",
-      "es": "Moomintroll de cerámica hecho a mano de unos 6 cm de alto, diseñado por Tuulikki Pietilä en los años 1990 y vendido en su propia caja de regalo.",
-      "pt-BR": "Moomintroll de cerâmica feito à mão com cerca de 6 cm de altura, desenhado por Tuulikki Pietilä nos anos 1990 e vendido em sua própria caixa de presente.",
-      "zh-CN": "手工陶瓷姆明，高约6厘米，由图莉基·皮耶蒂莱在1990年代设计，配有专属礼盒出售。这些摆件按系列收藏，一个是稳妥的礼物，两个就成了习惯。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "높이 약 6 cm의 수제 도자기 무민트롤로, 1990년대에 툴리키 피에틸래가 디자인했고 전용 선물 상자에 담겨 판매됩니다. 피규어는 시리즈로 모으기 때문에 하나는 안전한 선물이고 둘은 습관이 됩니다. 가격은 구매가 이루어지는 제휴 상점에서 확인합니다. 배송 지역은 이 페이지에 있습니다.",
-      "fr": "Moomin en céramique fait main d'environ 6 cm de haut, dessiné par Tuulikki Pietilä dans les années 1990 et vendu dans son propre coffret cadeau.",
-      "it": "Moomintroll in ceramica fatto a mano alto circa 6 cm, disegnato da Tuulikki Pietilä negli anni 1990 e venduto nella sua confezione regalo. Venduto dal partner.",
-      "nl": "Handgemaakte keramische Moomintroll van ongeveer 6 cm hoog, in de jaren 1990 ontworpen door Tuulikki Pietilä en verkocht in een eigen geschenkdoos.",
-      "sv": "Handgjort Mumintroll i keramik, cirka 6 cm högt, formgivet av Tuulikki Pietilä på 1990-talet och sålt i egen presentask. Leveransområdet står på den här sidan."
-    },
-    "canonicalTo": "/product/arabia-moomin-figurine-moomintroll",
-    "fallbackH1ByLang": {
-      "fi": "Arabia Muumipeikko-minifiguriini",
-      "en": "Arabia Moomintroll mini figurine",
-      "sv": "Arabia Mumintrollet minifigur",
-      "de": "Arabia Mumintroll Minifigur",
-      "es": "Minifigura Moomintroll Arabia",
-      "fr": "Mini figurine Moomin Arabia",
-      "it": "Mini statuina Moomintroll Arabia",
-      "nl": "Arabia Moomintroll minifiguur",
-      "pt-BR": "Miniatura Moomintroll Arabia",
-      "ja": "Arabia ムーミントロール ミニフィギュア",
-      "ko": "Arabia 무민트롤 미니 피규어",
-      "zh-CN": "Arabia 姆明迷你摆件"
-    },
-    "ogImage": "/og/product-sk-arabia-moomintroll-mini-figurine.jpg"
   },
   {
     "path": "/product/sk-lapin-puukko-gift-box",
@@ -9694,54 +9453,6 @@
       "zh-CN": "Muurla 姆明玻璃盒 Yhdessä 11.5 cm"
     },
     "ogImage": "/og/product-sk-muurla-moomin-glass-box-yhdessa.jpg"
-  },
-  {
-    "path": "/product/sk-aurora-borealis-reindeer-tealight",
-    "fallbackTitle": "Reindeer tealight holder 10 cm: Finnish design gifts",
-    "fallbackDescription": "A polished metal tealight holder shaped as a reindeer, 10 cm tall. The price is read from the partner shop, where you buy it. The delivery area is on this page.",
-    "fallbackTitleByLang": {
-      "en": "Reindeer tealight holder 10 cm. Finnish design gifts",
-      "fi": "Poro-kynttilänjalka 10 cm. Suomalainen design",
-      "de": "Rentier-Teelichthalter 10 cm. Finnisches Design",
-      "ja": "Aurora Borealis トナカイ ティーライトホルダー 10 cm",
-      "es": "Portavelas reno Aurora Borealis 10 cm. Diseño finlandés",
-      "pt-BR": "Porta-velas rena Aurora Borealis 10 cm. Design finlandês",
-      "zh-CN": "Aurora Borealis 驯鹿茶蜡烛台 10 cm｜芬兰设计",
-      "ko": "Aurora Borealis 순록 티라이트 홀더 10 cm, 핀란드 디자인",
-      "fr": "Photophore renne Aurora Borealis 10 cm. Design finlandais",
-      "it": "Portalumino renna Aurora Borealis 10 cm. Design finlandese",
-      "nl": "Aurora Borealis waxinelichthouder rendier 10 cm. Fins design",
-      "sv": "Aurora Borealis värmeljushållare ren 10 cm. Finsk design"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "A polished metal tealight holder shaped as a reindeer, 10 cm tall. The price is read from the partner shop, where you buy it. The delivery area is on this page.",
-      "fi": "Kiiltävää metallia oleva poronmuotoinen tuikkukynttilänjalka, korkeus 10 cm. Hinta tulee kumppanin kaupasta, josta tuote myös ostetaan. Toimitusalue kerrotaan.",
-      "de": "Polierter Teelichthalter aus Metall in Rentierform, 10 cm hoch. Der Preis wird im Partnershop abgelesen, dort erfolgt auch der Kauf. Liefergebiet angegeben.",
-      "ja": "トナカイの形をした磨き上げた金属製のティーライトホルダー、高さ10 cm。12月の窓辺に置く小さなラップランドの品で、クッション封筒で送れるほど軽いです。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
-      "es": "Portavelas de metal pulido con forma de reno, 10 cm de alto. El precio procede de la tienda asociada, donde también se compra. Zona de entrega en esta página.",
-      "pt-BR": "Porta-velas de metal polido em forma de rena, 10 cm de altura. O preço é consultado na loja parceira, onde também é feita a compra. Área de entrega indicada.",
-      "zh-CN": "驯鹿造型的抛光金属茶蜡烛台，高10厘米。十二月放在窗台上的一件拉普兰小物，轻得可以装进气泡信封寄出。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "순록 모양의 광택 금속 티라이트 홀더로 높이 10 cm입니다. 12월 창턱에 놓을 작은 라플란드 소품이며, 완충 봉투에 넣어 부칠 만큼 가볍습니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역은 이 페이지에 표시되어 있습니다.",
-      "fr": "Photophore en métal poli en forme de renne, 10 cm de haut. Le prix vient de la boutique partenaire, où se fait aussi votre achat. Zone de livraison indiquée.",
-      "it": "Portalumino in metallo lucido a forma di renna, alto 10 cm. Il prezzo proviene dal negozio partner, dove si effettua l'acquisto. Area di consegna indicata.",
-      "nl": "Gepolijste metalen waxinelichthouder in de vorm van een rendier, 10 cm hoog. De prijs komt van de partnerwinkel, waar u het ook koopt. Bezorggebied is vermeld.",
-      "sv": "Polerad värmeljushållare i metall formad som en ren, 10 cm hög. Priset kommer från partnerbutiken, där du också handlar. Leveransområdet står på den här sidan."
-    },
-    "fallbackH1ByLang": {
-      "fi": "Poro-kynttilänjalka 10 cm",
-      "en": "Reindeer tealight holder 10 cm",
-      "sv": "Aurora Borealis värmeljushållare ren 10 cm",
-      "de": "Rentier-Teelichthalter 10 cm",
-      "es": "Portavelas reno Aurora Borealis 10 cm",
-      "fr": "Photophore renne Aurora Borealis 10 cm",
-      "it": "Portalumino renna Aurora Borealis 10 cm",
-      "nl": "Aurora Borealis waxinelichthouder rendier 10 cm",
-      "pt-BR": "Porta-velas rena Aurora Borealis 10 cm",
-      "ja": "Aurora Borealis トナカイ ティーライトホルダー 10 cm",
-      "ko": "Aurora Borealis 순록 티라이트 홀더 10 cm",
-      "zh-CN": "Aurora Borealis 驯鹿茶蜡烛台 10 cm"
-    },
-    "ogImage": "/og/product-sk-aurora-borealis-reindeer-tealight.jpg"
   },
   {
     "path": "/product/sk-muurla-moomin-bottle-05l-marjat",
@@ -11298,54 +11009,6 @@
     "ogImage": "/og/product-makia-stellar-scarf.jpg"
   },
   {
-    "path": "/product/makia-freja-mittens",
-    "fallbackTitle": "Makia Freja quilted mittens: Finnish clothing and knitwear",
-    "fallbackDescription": "Quilted Makia mittens filled with Sorona® faux down, a partly plant-based insulation that breathes and holds warmth. The price is read from the partner shop.",
-    "fallbackTitleByLang": {
-      "en": "Makia Freja quilted mittens. Finnish clothing and knitwear",
-      "fi": "Makia Freja -tikkilapaset. Suomalaiset vaatteet ja neuleet",
-      "de": "Makia Freja gesteppte Fäustlinge. Kleidung und Strick",
-      "ja": "Makia Freja キルティングミトン｜衣類とニット",
-      "es": "Manoplas acolchadas Makia Freja. Ropa y punto",
-      "pt-BR": "Luva mitene acolchoada Makia Freja. Roupas e tricô",
-      "zh-CN": "Makia Freja 绗缝连指手套｜服装与针织",
-      "ko": "Makia 마키아 Freja 퀼팅 벙어리장갑, 의류와 니트",
-      "fr": "Moufles matelassées Makia Freja. Vêtements et tricots",
-      "it": "Muffole trapuntate Makia Freja. Abbigliamento e maglieria",
-      "nl": "Makia Freja gewatteerde wanten. Kleding en breigoed",
-      "sv": "Makia Freja quiltade tumvantar. Kläder och stickat"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "Quilted Makia mittens filled with Sorona® faux down, a partly plant-based insulation that breathes and holds warmth. The price is read from the partner shop.",
-      "fi": "Tikatut Makia-lapaset, joiden täytteenä on Sorona®-untuvajäljitelmä, osittain kasvipohjainen vanu, joka hengittää ja pitää lämmön. Ostetaan kumppanin kaupasta.",
-      "de": "Gesteppte Fäustlinge von Makia, gefüttert mit Sorona® Kunstdaune, einer teilweise pflanzenbasierten Isolierung, die atmet und die Wärme hält.",
-      "ja": "Sorona® のフェイクダウンを詰めた Makia のキルティングミトンで、一部に植物由来の原料を使ったこの中綿は通気性があり、暖かさを保ちます。耐水圧は 3000 mm で、小雨の中でも手が濡れにくくなっています。サイズは S と M です。価格は提携ショップから取得し、ご購入も同じショップで行います。",
-      "es": "Manoplas acolchadas Makia con relleno de plumón sintético Sorona®, un aislamiento en parte de origen vegetal que transpira y conserva el calor.",
-      "pt-BR": "Luvas mitene acolchoadas da Makia com enchimento de pluma sintética Sorona®, um isolamento em parte de origem vegetal que respira e retém o calor.",
-      "zh-CN": "Makia 的绗缝连指手套，填充 Sorona® 仿羽绒，这种部分来自植物的保暖材料透气又保暖。3000 mm 的防水指数有助于在小雨中保持双手干爽。尺码 S 和 M。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "Sorona® 인조 다운을 채운 마키아의 퀼팅 벙어리장갑입니다. 일부를 식물 유래 원료로 만든 이 충전재는 통기가 되면서 온기를 지킵니다. 3000 mm 내수압이 가벼운 비에도 손을 마른 상태로 지켜 줍니다. 사이즈 S와 M입니다. 가격은 구매가 이루어지는 제휴 상점에서 확인합니다.",
-      "fr": "Des moufles Makia matelassées garnies de duvet synthétique Sorona®, une isolation en partie d’origine végétale qui respire et retient la chaleur.",
-      "it": "Muffole trapuntate Makia imbottite di piumino sintetico Sorona®, un'imbottitura in parte di origine vegetale che traspira e trattiene il calore.",
-      "nl": "Gewatteerde wanten van Makia, gevuld met Sorona® imitatiedons, een deels plantaardige isolatie die ademt en de warmte vasthoudt. Verkocht door de partnerwinkel.",
-      "sv": "Quiltade Makia-tumvantar fyllda med Sorona®-syntetdun, en delvis växtbaserad isolering som andas och håller värmen. Leveransområdet står på den här sidan."
-    },
-    "fallbackH1ByLang": {
-      "fi": "Makia Freja -tikkilapaset",
-      "en": "Makia Freja quilted mittens",
-      "sv": "Makia Freja quiltade tumvantar",
-      "de": "Makia Freja gesteppte Fäustlinge",
-      "es": "Manoplas acolchadas Makia Freja",
-      "fr": "Moufles matelassées Makia Freja",
-      "it": "Muffole trapuntate Makia Freja",
-      "nl": "Makia Freja gewatteerde wanten",
-      "pt-BR": "Luva mitene acolchoada Makia Freja",
-      "ja": "Makia Freja キルティングミトン",
-      "ko": "Makia 마키아 Freja 퀼팅 벙어리장갑",
-      "zh-CN": "Makia Freja 绗缝连指手套"
-    },
-    "ogImage": "/og/product-makia-freja-mittens.jpg"
-  },
-  {
     "path": "/product/makia-sibelius-beanie",
     "fallbackTitle": "Makia Sibelius merino beanie: Finnish clothing and knitwear",
     "fallbackDescription": "The Sibelius beanie from Makia, made from 100 per cent merino wool. It comes in one size. The price comes from the partner shop, where you also buy it.",
@@ -11536,54 +11199,6 @@
       "zh-CN": "Nordicbuddies 姆明蓬松粗针织帽，粉色"
     },
     "ogImage": "/og/product-nb-moomintroll-chunky-beanie.jpg"
-  },
-  {
-    "path": "/product/sk-fazer-glogg-balls",
-    "fallbackTitle": "Glögikuulat jelly sweets: Finnish sweets and food gifts",
-    "fallbackDescription": "A 260 g box of Fazer Glögikuulat, soft and sweet jelly balls named after glögi, the Nordic mulled drink. Bought in the partner shop. Delivery area on this page.",
-    "fallbackTitleByLang": {
-      "en": "Glögikuulat jelly sweets. Finnish sweets and food gifts",
-      "fi": "Fazer Glögikuulat -makeisrasia 260 g. Suomalaiset herkut",
-      "de": "Glögikuulat Geleekugeln. Süßes und kulinarische Geschenke",
-      "ja": "Fazer Glögikuulat ゼリー菓子 260 g｜お菓子と食の贈り物",
-      "es": "Gomitas Fazer Glögikuulat 260 g. Dulces y regalos gourmet",
-      "pt-BR": "Balas de goma Fazer Glögikuulat 260 g",
-      "zh-CN": "Fazer Glögikuulat 软糖 260 g｜甜食与美食礼品",
-      "ko": "Fazer 파제르 Glögikuulat 젤리 260 g, 과자와 식품 선물",
-      "fr": "Bonbons gélifiés Fazer Glögikuulat 260 g",
-      "it": "Caramelle gommose Fazer Glögikuulat 260 g",
-      "nl": "Glögikuulat geleesnoepjes 260 g. Lekkers en eetbare cadeaus",
-      "sv": "Fazer Glögikuulat gelégodis 260 g. Sötsaker och matpresenter"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "A 260 g box of Fazer Glögikuulat, soft and sweet jelly balls named after glögi, the Nordic mulled drink. Bought in the partner shop. Delivery area on this page.",
-      "fi": "Fazerin Glögikuulat ovat pehmeitä ja makeita hyytelömakeisia, 260 g rasiassa. Hinta tulee kumppanin kaupasta, josta tuote myös ostetaan. Toimitusalue kerrotaan.",
-      "de": "Eine 260-g-Schachtel Fazer Glögikuulat, weiche, süße Geleekugeln, benannt nach Glögg, dem nordischen Glühgetränk. Preis vom Partnershop, dort erfolgt der Kauf.",
-      "ja": "Fazer Glögikuulat は、北欧のホットドリンクのグロギにちなんだ、柔らかく甘い玉形のゼリー菓子で、260 g の箱入りです。グルテン、ゼラチン、乳糖を含まず、ヴィーガンにも適しています。箱には、これを温かい飲み物にするレシピが付いています。価格は提携ショップから取得し、ご購入も同じショップで行います。",
-      "es": "Una caja de 260 g de Fazer Glögikuulat, bolitas de gomita blandas y dulces que llevan el nombre del glögg, la bebida caliente y especiada nórdica.",
-      "pt-BR": "Caixa de 260 g de Fazer Glögikuulat, bolinhas de goma macias e doces que levam o nome do glögi, a bebida quente e condimentada dos países nórdicos.",
-      "zh-CN": "Fazer Glögikuulat 是一盒 260 g 的软糖球，柔软香甜，名字来自北欧的香料热饮 glögi。不含麸质、明胶和乳糖，也适合纯素食者。盒内附有用它们做热饮的食谱。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "파제르 Glögikuulat 260 g 상자로, 북유럽의 따뜻한 향신료 음료 글뢰그에서 이름을 딴 부드럽고 달콤한 젤리 볼입니다. 글루텐, 젤라틴, 유당이 들어 있지 않고 비건도 먹을 수 있습니다. 상자에는 젤리로 따뜻한 음료를 만드는 레시피가 들어 있습니다. 제휴 상점에서 구매합니다.",
-      "fr": "Une boîte de 260 g de Fazer Glögikuulat, des billes gélifiées tendres et sucrées nommées d’après le glögi, la boisson chaude épicée nordique.",
-      "it": "Una scatola da 260 g di Fazer Glögikuulat, palline gommose morbide e dolci che prendono il nome dal glögg, la bevanda calda speziata nordica.",
-      "nl": "Een doos van 260 g Fazer Glögikuulat, zachte en zoete geleeballetjes, genoemd naar glögg, de Noordse warme kruidendrank. Het bezorggebied staat op deze pagina.",
-      "sv": "En ask på 260 g Fazer Glögikuulat, mjuka och söta gelékulor uppkallade efter glögg. De innehåller varken gluten, gelatin eller laktos och passar veganer."
-    },
-    "fallbackH1ByLang": {
-      "fi": "Fazer Glögikuulat -makeisrasia 260 g",
-      "en": "Glögikuulat jelly sweets",
-      "sv": "Fazer Glögikuulat gelégodis 260 g",
-      "de": "Glögikuulat Geleekugeln",
-      "es": "Gomitas Fazer Glögikuulat 260 g",
-      "fr": "Bonbons gélifiés Fazer Glögikuulat 260 g",
-      "it": "Caramelle gommose Fazer Glögikuulat 260 g",
-      "nl": "Glögikuulat geleesnoepjes 260 g",
-      "pt-BR": "Balas de goma Fazer Glögikuulat 260 g",
-      "ja": "Fazer Glögikuulat ゼリー菓子 260 g",
-      "ko": "Fazer 파제르 Glögikuulat 젤리 260 g",
-      "zh-CN": "Fazer Glögikuulat 软糖 260 g"
-    },
-    "ogImage": "/og/product-sk-fazer-glogg-balls.jpg"
   },
   {
     "path": "/product/sk-halva-christmas-liquorice",
