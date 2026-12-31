@@ -2800,7 +2800,7 @@
   {
     "path": "/brand/aromageddon",
     "fallbackTitle": "Aromageddon: products and gifts from Lapland",
-    "fallbackDescription": "Aromageddon is a sauna scent range from Aromageddon Oy, a company registered in Helsinki, which dates the idea to a sauna session in summer 2024.",
+    "fallbackDescription": "Aromageddon is a sauna scent brand from Finland. The scents include peppermint, cinnamon and mint cocoa. Each price is read from the partner shop and dated.",
     "fallbackTitleByLang": {
       "en": "Aromageddon. Gifts and products from Finland",
       "fi": "Aromageddon. Lahjat ja tuotteet Suomesta",
@@ -2820,12 +2820,12 @@
       "fi": "Aromageddon suomalaisissa kaupoissa. Tuotteet, kumppanikaupan hinta ja toimitusalue näkyvät jokaisessa kortissa.",
       "de": "Aromageddon in finnischen Shops. Jede Karte zeigt das Produkt, den Preis des Partnershops und das Liefergebiet.",
       "ja": "Aromageddonをフィンランドのショップで。各カードに商品、提携ショップの価格、配送先を表示しています。",
-      "es": "Aromageddon es una gama de aromas para sauna de Aromageddon Oy, una empresa registrada en Helsinki. Cada precio procede de la tienda asociada y lleva fecha.",
-      "pt-BR": "Aromageddon é uma linha de aromas para sauna da Aromageddon Oy, empresa registrada em Helsinque. Cada preço é consultado na loja parceira e vem com data.",
+      "es": "Aromageddon es una marca finlandesa de aromas para sauna. Entre los aromas hay menta piperita, canela y cacao con menta. Precios de las tiendas asociadas.",
+      "pt-BR": "Aromageddon é uma marca finlandesa de aromas para sauna. Entre os aromas estão hortelã-pimenta, canela e cacau com menta. Os preços vêm das lojas parceiras.",
       "zh-CN": "芬兰商店里的Aromageddon。每张卡片都标明商品、合作商店价格和配送地区。",
       "ko": "핀란드 상점의 Aromageddon. 카드마다 제품, 제휴 상점 가격, 배송 지역을 표시합니다.",
-      "fr": "Aromageddon est une gamme de parfums de sauna d'Aromageddon Oy, une société immatriculée à Helsinki. La zone de livraison est indiquée sur chaque fiche produit.",
-      "it": "Aromageddon è una gamma di profumi per la sauna di Aromageddon Oy, azienda registrata a Helsinki. Ogni prezzo è rilevato dal negozio partner ed è datato.",
+      "fr": "Aromageddon est une marque finlandaise de parfums de sauna. On y trouve notamment la menthe poivrée, la cannelle et le cacao à la menthe.",
+      "it": "Aromageddon è un marchio finlandese di profumi per la sauna. Tra i profumi ci sono menta piperita, cannella e cacao alla menta. Area di consegna su ogni scheda.",
       "nl": "Aromageddon in Finse winkels. Elke kaart toont het product, de prijs van de partnerwinkel en het bezorggebied.",
       "sv": "Aromageddon i finska butiker. Varje kort visar produkten, priset från partnerbutiken och vart den skickas."
     },
@@ -3519,10 +3519,10 @@
   },
   {
     "path": "/product/kupilka-bowl-55",
-    "fallbackTitle": "Kupilka 55 camp bowl 5,5 dl: Finnish handicrafts",
+    "fallbackTitle": "Kupilka 55 camp bowl 5.5 dl: Finnish handicrafts",
     "fallbackDescription": "A 5.5 dl bowl with a handle solid enough to hold in one hand while the other keeps the mug. The price comes from the partner shop, where you also buy it.",
     "fallbackTitleByLang": {
-      "en": "Kupilka 55 camp bowl 5,5 dl. Finnish handicrafts",
+      "en": "Kupilka 55 camp bowl 5.5 dl. Finnish handicrafts",
       "fi": "Kupilka 55 -retkikulho 5,5 dl. Suomalaiset käsityöt",
       "de": "Kupilka 55 Outdoor-Schale 5,5 dl. Finnisches Handwerk",
       "ja": "Kupilka クピルカ 55 キャンプボウル 5.5 dl",
@@ -3551,7 +3551,7 @@
     },
     "fallbackH1ByLang": {
       "fi": "Kupilka 55 -retkikulho 5,5 dl",
-      "en": "Kupilka 55 camp bowl 5,5 dl",
+      "en": "Kupilka 55 camp bowl 5.5 dl",
       "sv": "Kupilka 55 friluftsskål 5,5 dl",
       "de": "Kupilka 55 Outdoor-Schale 5,5 dl",
       "es": "Cuenco de campamento Kupilka 55, 5,5 dl",
@@ -3948,6 +3948,39 @@
       "zh-CN": "Kuivalihakundi 牛肉干 烟熏 40 g"
     },
     "ogImage": "/og/product-kuivalihakundi-beef-jerky-smoked.jpg"
+  },
+  {
+    "path": "/product/fazer-geisha-chocolate-bar",
+    "fallbackTitle": "Fazer Geisha chocolate bars 37 g, 5-pack",
+    "fallbackDescription": "Five 37 g Geisha bars, with Fazer milk chocolate around a crisp hazelnut nougat filling. Fazer states the chocolate is made without palm oil.",
+    "fallbackTitleByLang": {
+      "en": "Fazer Geisha chocolate bars 37 g, 5-pack",
+      "fi": "Fazer Geisha -suklaapatukat 37 g, 5 kpl: suomalaiset herkut",
+      "de": "Fazer Geisha Schokoriegel 37 g, 5er-Pack",
+      "ja": "Fazer ファッツェル ゲイシャ チョコレートバー 37 g×5本",
+      "es": "Barritas de chocolate Fazer Geisha 37 g, paquete de 5",
+      "pt-BR": "Barras de chocolate Fazer Geisha 37 g, pacote com 5",
+      "zh-CN": "Fazer Geisha 巧克力棒 37 g，5条装｜芬兰甜食与美食礼品",
+      "ko": "Fazer 파제르 게이샤 초콜릿 바 37 g, 5개: 핀란드 과자와 식품 선물",
+      "fr": "Barres chocolatées Fazer Geisha 37 g, lot de 5",
+      "it": "Barrette di cioccolato Fazer Geisha 37 g, 5 pezzi",
+      "nl": "Fazer Geisha chocoladerepen 37 g, 5 stuks",
+      "sv": "Fazer Geisha chokladbitar 37 g, 5-pack"
+    },
+    "fallbackDescriptionByLang": {
+      "en": "Five 37 g Geisha bars, with Fazer milk chocolate around a crisp hazelnut nougat filling. Fazer states the chocolate is made without palm oil.",
+      "fi": "Viisi 37 gramman Geisha-patukkaa, joissa Fazerin maitosuklaa ympäröi rapeaa hasselpähkinänougat-täytettä. Ostat tuotteen kumppanin kaupasta. Toimitusalue näkyy.",
+      "de": "Fünf Geisha-Riegel à 37 g, bei denen Fazer-Milchschokolade eine knusprige Haselnussnougatfüllung umhüllt. Preis vom Partnershop, dort erfolgt der Kauf.",
+      "ja": "37 gのゲイシャバーが五本入ったパックです。ファッツェルのミルクチョコレートが、さくっとしたヘーゼルナッツヌガーのフィリングを包んでいます。ファッツェルはこのチョコレートをパーム油不使用と表示しています。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
+      "es": "Cinco barritas Geisha de 37 g en las que el chocolate con leche de Fazer envuelve un relleno crujiente de turrón de avellana. Se compra en la tienda asociada.",
+      "pt-BR": "Cinco barras Geisha de 37 g, com o chocolate ao leite da Fazer envolvendo um recheio crocante de torrone de avelã. O preço vem da loja parceira, onde se compra.",
+      "zh-CN": "五条装 Geisha 巧克力棒，每条 37 g，Fazer 牛奶巧克力包裹着酥脆的榛子牛轧糖夹心。Fazer 标明这款巧克力不使用棕榈油。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
+      "ko": "37 g짜리 게이샤 바 다섯 개가 한 묶음입니다. 파제르 밀크 초콜릿이 바삭한 헤이즐넛 누가 필링을 감싸고 있습니다. 파제르는 이 초콜릿을 팜유 없이 만든다고 표기합니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역은 이 페이지에 표시되어 있습니다.",
+      "fr": "Cinq barres Geisha de 37 g, où le chocolat au lait Fazer enrobe une garniture croquante au nougat de noisette. La zone de livraison est indiquée sur cette page.",
+      "it": "Cinque barrette Geisha da 37 g, con il cioccolato al latte Fazer che avvolge un ripieno croccante di torrone di nocciole. Area di consegna in questa pagina.",
+      "nl": "Vijf Geisha-repen van 37 g, waarbij Fazer-melkchocolade een knapperige vulling van hazelnootnougat omhult. De prijs komt van de partnerwinkel, waar u bestelt.",
+      "sv": "Fem Geishabitar på 37 g där Fazers mjölkchoklad omsluter en spröd fyllning av hasselnötsnougat. Fazer uppger att chokladen är tillverkad utan palmolja."
+    }
   },
   {
     "path": "/product/nordqvist-cranberry-toffee-tea",
@@ -4912,7 +4945,7 @@
   {
     "path": "/product/aurora-mini-kuksa",
     "fallbackTitle": "Mini kuksa with leather loop, 4 cm: Finnish handicrafts",
-    "fallbackDescription": "A 4 cm kuksa meant for a shot rather than coffee, with a leather loop for a belt. The smallest and cheapest way to own the shape. Bought in the partner shop.",
+    "fallbackDescription": "A small kuksa cup, 4 cm across. The leather loop fastens it to a belt or backpack. The price is read from the partner shop and the purchase is made there.",
     "fallbackTitleByLang": {
       "en": "Mini kuksa with leather loop, 4 cm. Finnish handicrafts",
       "fi": "Minikuksa nahkalenkillä, 4 cm. Suomalaiset käsityöt",
@@ -4928,18 +4961,18 @@
       "sv": "Minikåsa med läderögla, 4 cm. Finskt hantverk"
     },
     "fallbackDescriptionByLang": {
-      "en": "A 4 cm kuksa meant for a shot rather than coffee, with a leather loop for a belt. The smallest and cheapest way to own the shape. Bought in the partner shop.",
-      "fi": "Neljän sentin kuksa, tarkoitettu snapsille eikä kahville, nahkalenkki vyötä varten. Pienin ja halvin tapa omistaa se muoto. Hinta on luettu kumppanin kaupasta.",
-      "de": "Eine Kuksa von 4 cm, gedacht für einen Schnaps statt für Kaffee, mit einer Lederschlaufe für den Gürtel. Preis vom Partnershop, dort erfolgt der Kauf.",
-      "ja": "コーヒーではなくショット用に作られた 4 cm のククサ。ベルトに通せる革のループが付きます。この形をいちばん小さく安く手に入れる方法です。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
-      "es": "Un kuksa de 4 cm pensado para un chupito y no para el café, con un lazo de cuero para el cinturón. La forma más pequeña y barata de tener esta pieza.",
-      "pt-BR": "Um kuksa de 4 cm pensado para uma dose e não para café, com uma alça de couro para o cinto. O jeito menor e mais barato de ter esse formato.",
-      "zh-CN": "4 cm 的库克萨，是给一小杯烈酒准备的而不是咖啡，配一条可挂在腰带上的皮绳。拥有这个造型最小也最便宜的方式。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "커피가 아니라 한 잔 마시기 위한 4 cm 쿡사로, 벨트에 걸 수 있는 가죽 고리가 달려 있습니다. 이 형태를 가장 작고 싸게 갖는 방법입니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역은 이 페이지에 표시되어 있습니다.",
-      "fr": "Un kuksa de 4 cm pensé pour un petit verre plutôt que pour du café, avec un passant en cuir pour la ceinture. La zone de livraison est indiquée sur cette page.",
-      "it": "Un kuksa da 4 cm pensato per un bicchierino e non per il caffè, con un passante in cuoio per la cintura. L'area di consegna è indicata in questa pagina.",
-      "nl": "Een kuksa van 4 cm bedoeld voor een borrel in plaats van koffie, met een leren lus voor aan de riem. De kleinste en goedkoopste manier om deze vorm te bezitten.",
-      "sv": "En kåsa på 4 cm avsedd för en snaps snarare än kaffe, med en läderögla för bältet. Det minsta och billigaste sättet att äga formen. Köpet görs i partnerbutiken."
+      "en": "A small kuksa cup, 4 cm across. The leather loop fastens it to a belt or backpack. The price is read from the partner shop and the purchase is made there.",
+      "fi": "Pieni kuksa, halkaisija 4 cm. Nahkalenkillä sen saa kiinni vyöhön tai reppuun. Hinta on luettu kumppanin kaupasta, ja osto tapahtuu siellä. Toimitusalue näkyy.",
+      "de": "Eine kleine Kuksa mit 4 cm Durchmesser. Mit der Lederschlaufe lässt sie sich am Gürtel oder Rucksack befestigen. Preis vom Partnershop, dort erfolgt der Kauf.",
+      "ja": "直径 4 cm の小さなククサです。革のループでベルトやリュックに取り付けられます。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
+      "es": "Un kuksa pequeño, de 4 cm de diámetro. El lazo de cuero permite engancharlo al cinturón o a la mochila. El precio es el de la tienda asociada, donde se compra.",
+      "pt-BR": "Um kuksa pequeno, com 4 cm de diâmetro. Com a alça de couro, dá para prendê-lo no cinto ou na mochila. O preço vem da loja parceira, onde você também compra.",
+      "zh-CN": "直径 4 cm 的小库克萨。用皮绳可以系在腰带或背包上。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
+      "ko": "지름 4 cm의 작은 쿡사입니다. 가죽 고리로 벨트나 배낭에 걸 수 있습니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역은 이 페이지에 표시되어 있습니다.",
+      "fr": "Un petit kuksa de 4 cm de diamètre. Le passant en cuir permet de l’accrocher à la ceinture ou au sac à dos. Le prix est relevé auprès de la boutique partenaire.",
+      "it": "Un piccolo kuksa di 4 cm di diametro. Con il passante in cuoio si aggancia alla cintura o allo zaino. Acquisto nel negozio partner. Area di consegna indicata.",
+      "nl": "Een kleine kuksa met een diameter van 4 cm. Met de leren lus maakt u hem vast aan uw riem of rugzak. De prijs komt van de partnerwinkel, waar u het ook koopt.",
+      "sv": "En liten kåsa, 4 cm i diameter. Med läderöglan fäster du den i bältet eller ryggsäcken. Priset är hämtat från partnerbutiken och köpet görs i samma butik."
     },
     "fallbackH1ByLang": {
       "fi": "Minikuksa nahkalenkillä, 4 cm",
@@ -9903,6 +9936,72 @@
     "ogImage": "/og/product-sk-rento-pino-sauna-seat-cover.jpg"
   },
   {
+    "path": "/product/sk-karl-fazer-blueberry-truffle-chocolates",
+    "fallbackTitle": "Karl Fazer Blueberry Truffle milk chocolates 250 g",
+    "fallbackDescription": "A 250 gram box of wrapped Karl Fazer milk chocolates with a soft truffle filling that contains pieces of dried blueberry and blueberry flavouring.",
+    "fallbackTitleByLang": {
+      "en": "Karl Fazer Blueberry Truffle milk chocolates 250 g",
+      "fi": "Karl Fazer mustikkatryffelikonvehdit: suomalaiset herkut",
+      "de": "Karl Fazer Blueberry Truffle Milchschokoladen-Pralinen 250 g",
+      "ja": "Karl Fazer Blueberry Truffle ミルクチョコレート 250 g",
+      "es": "Bombones de chocolate con leche Karl Fazer Blueberry.",
+      "pt-BR": "Bombons de chocolate ao leite Karl Fazer Blueberry Truffle.",
+      "zh-CN": "Karl Fazer Blueberry Truffle 牛奶巧克力 250 g｜芬兰甜食与美食礼品",
+      "ko": "칼 파제르 Blueberry Truffle 밀크 초콜릿 250 g: 핀란드 과자와 식품 선물",
+      "fr": "Chocolats au lait Karl Fazer Blueberry Truffle 250 g",
+      "it": "Cioccolatini al latte Karl Fazer Blueberry Truffle 250 g",
+      "nl": "Karl Fazer Blueberry Truffle melkchocoladebonbons 250 g",
+      "sv": "Karl Fazer Blueberry Truffle mjölkchokladpraliner 250 g"
+    },
+    "fallbackDescriptionByLang": {
+      "en": "A 250 gram box of wrapped Karl Fazer milk chocolates with a soft truffle filling that contains pieces of dried blueberry and blueberry flavouring.",
+      "fi": "250 gramman rasia kääreisiin pakattuja Karl Fazer -maitosuklaakonvehteja. Pehmeässä tryffelitäytteessä on kuivattua mustikkaa ja mustikka-aromia.",
+      "de": "Eine 250-Gramm-Schachtel einzeln verpackter Karl Fazer Milchschokoladen-Pralinen mit weicher Trüffelfüllung. Preis vom Partnershop, dort erfolgt der Kauf.",
+      "ja": "個包装の Karl Fazer ミルクチョコレートが 250 グラム入った箱です。やわらかなトリュフのフィリングに、乾燥ブルーベリーのかけらとブルーベリーの香料が入っています。箱のままで贈り物になります。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
+      "es": "Una caja de 250 gramos de bombones de chocolate con leche Karl Fazer envueltos uno a uno. El precio procede de la tienda asociada, donde también se compra.",
+      "pt-BR": "Caixa de 250 gramas de bombons de chocolate ao leite Karl Fazer embrulhados um a um. O preço é consultado na loja parceira, onde também é feita a compra.",
+      "zh-CN": "一盒 250 克的 Karl Fazer 独立包装牛奶巧克力，柔软的松露夹心里有蓝莓干碎块和蓝莓香料。整盒拿来就能直接送人。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
+      "ko": "개별 포장된 칼 파제르 밀크 초콜릿이 250그램 들어 있는 상자입니다. 부드러운 트러플 필링에 말린 블루베리 조각과 블루베리 향료가 들어 있습니다. 상자 그대로 선물하면 됩니다. 가격은 제휴 상점에서 확인하며 구매도 해당 상점에서 이루어집니다. 배송 지역은 이 페이지에 있습니다.",
+      "fr": "Une boîte de 250 grammes de chocolats au lait Karl Fazer emballés individuellement. Le prix vient de la boutique partenaire, où se fait aussi votre achat.",
+      "it": "Una scatola da 250 grammi di cioccolatini al latte Karl Fazer incartati singolarmente. Il prezzo proviene dal negozio partner, dove si effettua l'acquisto.",
+      "nl": "Een doos van 250 gram met los verpakte Karl Fazer-melkchocoladebonbons. De zachte truffelvulling bevat stukjes gedroogde bosbes en bosbessenaroma.",
+      "sv": "En ask på 250 gram med inslagna Karl Fazer-praliner i mjölkchoklad, med en mjuk tryffelfyllning som innehåller bitar av torkade blåbär och blåbärsarom."
+    }
+  },
+  {
+    "path": "/product/sk-paulig-cafe-new-york-beans",
+    "fallbackTitle": "Café New York coffee beans: Finnish sweets and food gifts",
+    "fallbackDescription": "A medium dark bean coffee, 450 grams, Latin American arabica with Brazilian beans for sweetness and a fruity edge. The price is read from the partner shop.",
+    "fallbackTitleByLang": {
+      "en": "Café New York coffee beans: Finnish sweets and food gifts",
+      "fi": "Paulig Café New York kahvipavut 450 g: suomalaiset herkut",
+      "de": "Paulig Café New York Kaffeebohnen 450 g",
+      "ja": "Paulig Café New York コーヒー豆 450 g｜フィンランドのお菓子と食の贈り物",
+      "es": "Café en grano Paulig Café New York 450 g",
+      "pt-BR": "Café em grãos Paulig Café New York 450 g",
+      "zh-CN": "Paulig Café New York 咖啡豆 450 g｜芬兰甜食与美食礼品",
+      "ko": "Paulig Café New York 커피 원두 450 g: 핀란드 과자와 식품 선물",
+      "fr": "Café en grains Paulig Café New York 450 g",
+      "it": "Caffè in grani Paulig Café New York 450 g",
+      "nl": "Café New York koffiebonen: Fins snoep en eetbare cadeaus",
+      "sv": "Café New York kaffebönor: finskt godis och matpresenter"
+    },
+    "fallbackDescriptionByLang": {
+      "en": "A medium dark bean coffee, 450 grams, Latin American arabica with Brazilian beans for sweetness and a fruity edge. The price is read from the partner shop.",
+      "fi": "Keskitumma papukahvi, 450 grammaa, Latinalaisen Amerikan arabicaa ja makeutta antavia brasilialaisia papuja, hedelmäinen vivahde. Ostetaan kumppanin kaupasta.",
+      "de": "Mittel-dunkler Bohnenkaffee, 450 Gramm, lateinamerikanischer Arabica mit brasilianischen Bohnen für Süße und eine fruchtige Note. Verkauf durch den Partnershop.",
+      "ja": "中深煎りの豆コーヒー450グラム。ラテンアメリカのアラビカに甘みを添えるブラジル豆を合わせた、フルーティーな味わい。Pauligは1876年からフィンランドでコーヒーを焙煎しており、フィンランド人の一人当たりの消費量は世界一です。価格は提携ショップから取得し、ご購入もそちらで。配送エリアはこのページに記載しています。",
+      "es": "Café en grano de tueste medio oscuro, 450 gramos, arábica latinoamericano con granos brasileños para el dulzor y un toque afrutado. Venta en la tienda asociada.",
+      "pt-BR": "Café em grãos de torra média-escura, 450 gramas, arábica latino-americano com grãos brasileiros para a doçura e um toque frutado. Área de entrega nesta página.",
+      "zh-CN": "中深烘焙咖啡豆450克，拉丁美洲阿拉比卡配上带来甜感的巴西豆，带果香。Paulig自1876年起在芬兰烘焙咖啡，芬兰人的人均咖啡饮用量世界第一。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
+      "ko": "중강배전 원두 커피 450그램으로, 라틴아메리카 아라비카에 단맛을 더하는 브라질 원두를 섞어 과일 향이 감돕니다. Paulig는 1876년부터 핀란드에서 커피를 볶아 왔고, 핀란드인은 1인당 커피를 세계에서 가장 많이 마십니다. 가격은 제휴 상점 기준이며 구매도 그곳에서 이루어집니다.",
+      "fr": "Café en grains à torréfaction mi-foncée, 450 grammes, arabica d'Amérique latine avec des grains brésiliens pour la douceur et une note fruitée.",
+      "it": "Caffè in grani a tostatura medio-scura, 450 grammi, arabica latinoamericano con chicchi brasiliani per la dolcezza e una nota fruttata. Venduto dal partner.",
+      "nl": "Middeldonkere bonenkoffie, 450 gram, Latijns-Amerikaanse arabica met Braziliaanse bonen voor zoetheid en een fruitig randje. U koopt het bij de partnerwinkel.",
+      "sv": "Mellanmörkt bönkaffe, 450 gram, latinamerikansk arabica med brasilianska bönor för sötma och en fruktig ton. Priset hämtas från partnerbutiken, där köpet sker."
+    }
+  },
+  {
     "path": "/product/rj-korpihilla-spruce-sprout-sparkling-750",
     "fallbackTitle": "Korpihilla sparkling spruce sprout drink 750 ml",
     "fallbackDescription": "A non alcoholic sparkling drink made by hand from spruce sprouts in Finnish Lapland, 750 ml. The price comes from the partner shop, where you also buy it.",
@@ -11293,54 +11392,6 @@
       "zh-CN": "Makia Sibelius 美利奴毛线帽"
     },
     "ogImage": "/og/product-makia-sibelius-beanie.jpg"
-  },
-  {
-    "path": "/product/nb-moomin-christmas-sockbox",
-    "fallbackTitle": "Nordicbuddies Moomin Christmas sock gift box, EU 36-42",
-    "fallbackDescription": "A ready-made Moomin Christmas gift box with two pairs of socks, in one size that fits EU 36 to 42. The price comes from the partner shop, where you also buy it.",
-    "fallbackTitleByLang": {
-      "en": "Nordicbuddies Moomin Christmas sock gift box, EU 36-42",
-      "fi": "Nordicbuddies Muumi-joulusukat lahjarasiassa, EU 36-42",
-      "de": "Mumin-Weihnachtsgeschenkbox mit Socken, EU 36-42",
-      "ja": "ムーミン クリスマスソックス ギフトセット EU 36-42",
-      "es": "Caja regalo navideña de calcetines Moomin, EU 36-42",
-      "pt-BR": "Caixa de Natal Moomin com meias, EU 36-42. Roupas e tricô",
-      "zh-CN": "Nordicbuddies 姆明圣诞袜礼盒，EU 36-42｜服装与针织",
-      "ko": "Nordicbuddies 무민 크리스마스 양말 박스, EU 36-42",
-      "fr": "Chaussettes de Noël Moomin en coffret cadeau, EU 36-42",
-      "it": "Confezione regalo di calze natalizie Moomin, EU 36-42",
-      "nl": "Nordicbuddies Moomin kerstcadeaudoos met sokken, EU 36-42",
-      "sv": "Nordicbuddies Mumin julpresentask med strumpor, EU 36-42"
-    },
-    "fallbackDescriptionByLang": {
-      "en": "A ready-made Moomin Christmas gift box with two pairs of socks, in one size that fits EU 36 to 42. The price comes from the partner shop, where you also buy it.",
-      "fi": "Valmis Muumi-joululahjarasia, jossa on kaksi paria sukkia, koko EU 36-42. Hinta tulee kumppanin kaupasta, josta tuote myös ostetaan. Toimitusalue näkyy sivulla.",
-      "de": "Eine fertig gepackte Mumin-Weihnachtsgeschenkbox mit zwei Paar Socken, in einer Einheitsgröße für EU 36 bis 42. Preis vom Partnershop, dort erfolgt der Kauf.",
-      "ja": "そのまま贈れるムーミンのクリスマスギフトボックスで、ソックスが二足入り、EU 36〜42 に合うワンサイズです。ソックスは主にコットンで、ポリエステル、ナイロン、少量のエラスタンが加わり、ムーミンの公式商品です。価格は提携ショップから取得し、ご購入も同じショップで行います。配送エリアはこのページに記載しています。",
-      "es": "Una caja regalo navideña Moomin ya preparada, con dos pares de calcetines en talla única, apta para las tallas EU 36 a 42. Se compra en la tienda asociada.",
-      "pt-BR": "Caixa de presente de Natal Moomin já montada, com dois pares de meias em tamanho único, do EU 36 ao 42. O preço vem da loja parceira, onde você também compra.",
-      "zh-CN": "现成的姆明圣诞礼盒，内含两双袜子，均码，适合 EU 36 至 42。袜子以棉为主，另含涤纶、尼龙和少量氨纶，为姆明官方产品。价格取自合作商店，购买同样在该商店完成。本页面标注了配送区域。",
-      "ko": "양말 두 켤레가 든 무민 크리스마스 선물 상자로, 원사이즈이며 EU 36부터 42까지 맞습니다. 양말은 주로 면이고 폴리에스터, 나일론, 약간의 엘라스테인이 섞였으며, 무민 공식 제품입니다. 가격은 구매가 이루어지는 제휴 상점에서 확인합니다. 배송 지역은 이 페이지에 표시되어 있습니다.",
-      "fr": "Un coffret cadeau de Noël Moomin prêt à offrir avec deux paires de chaussettes, en taille unique, pour les pointures EU 36 à 42. Zone de livraison indiquée.",
-      "it": "Una confezione regalo natalizia Moomin già pronta con due paia di calze, in taglia unica per le misure EU dalla 36 alla 42. Area di consegna in questa pagina.",
-      "nl": "Een kant-en-klare Moomin-kerstcadeaudoos met twee paar sokken, in één maat voor EU 36 tot 42. De prijs komt van de partnerwinkel, waar u het ook koopt.",
-      "sv": "En färdig julpresentask med Muminstrumpor, två par i en storlek som passar EU 36 till 42. Priset är hämtat från partnerbutiken och köpet görs i samma butik."
-    },
-    "fallbackH1ByLang": {
-      "fi": "Nordicbuddies Muumi-joulusukat lahjarasiassa, EU 36-42",
-      "en": "Nordicbuddies Moomin Christmas sock gift box, EU 36-42",
-      "sv": "Nordicbuddies Mumin julpresentask med strumpor, EU 36-42",
-      "de": "Mumin-Weihnachtsgeschenkbox mit Socken, EU 36-42",
-      "es": "Caja regalo navideña de calcetines Moomin, EU 36-42",
-      "fr": "Chaussettes de Noël Moomin en coffret cadeau, EU 36-42",
-      "it": "Confezione regalo di calze natalizie Moomin, EU 36-42",
-      "nl": "Nordicbuddies Moomin kerstcadeaudoos met sokken, EU 36-42",
-      "pt-BR": "Caixa de Natal Moomin com meias, EU 36-42",
-      "ja": "ムーミン クリスマスソックス ギフトセット EU 36-42",
-      "ko": "Nordicbuddies 무민 크리스마스 양말 박스, EU 36-42",
-      "zh-CN": "Nordicbuddies 姆明圣诞袜礼盒，EU 36-42"
-    },
-    "ogImage": "/og/product-nb-moomin-christmas-sockbox.jpg"
   },
   {
     "path": "/product/nb-moomin-christmas-box-men",
