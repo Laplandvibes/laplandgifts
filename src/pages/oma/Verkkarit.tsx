@@ -9,7 +9,7 @@ import { OMAT_TEKSTIT } from '../../oma/tekstit'
 import { OMAT } from '../../oma/tuotteet'
 
 const OSOITE = `${import.meta.env.VITE_SUPABASE_URL}/functions/v1/merch-waitlist`
-const KUVAT = ['verkkarit-edesta', 'verkkarit-takaa', 'verkkarit-hiha']
+const KUVAT = ['verkkarit-edesta', 'verkkarit-takaa', 'verkkarit-hiha', 'huivi']
 type Tila = 'auki' | 'odota' | 'valmis' | 'virhe' | 'vahvistettu' | 'peruttu' | 'vanha'
 
 const laheta = async (runko: object) => {
@@ -18,6 +18,13 @@ const laheta = async (runko: object) => {
   if (!r.ok || !v.ok) throw new Error(v.code ?? String(r.status))
   return v
 }
+
+const Mallikuva = ({ n, teksti, alt }: { n: number; teksti: string; alt: string }) => (
+  <figure className={`oma-mallikuva oma-mallikuva--${KUVAT[n]}`}>
+    <div><img src={`/omat/${KUVAT[n]}.webp`} alt={alt} loading={n ? 'lazy' : 'eager'} decoding="async" /></div>
+    <figcaption>{teksti}</figcaption>
+  </figure>
+)
 
 /**
  * Ilmoita minulle, kun verkkarit saa tilata. Oma suostumus ja oma lista: osoite ei mene uutiskirjeelle.
@@ -28,7 +35,6 @@ export default function Verkkarit() {
   const kieli = kaupanKieli(useLang())
   const t = OMAT_TEKSTIT[kieli].verkkarit
   const { hash } = useLocation()
-  const [kuva, setKuva] = useState(0)
   const [sahkoposti, setSahkoposti] = useState('')
   const [lupa, setLupa] = useState(false)
   const [ansa, setAnsa] = useState('')
@@ -59,27 +65,23 @@ export default function Verkkarit() {
   return (
     <Kehys otsikko={t.metaOtsikko} kuvaus={t.metaKuvaus} polku={VERKKARIT} takaisin={kauppaNakyy() ? { polku: OMA, nimi: OMAT_TEKSTIT[kieli].tuote.takaisin } : { polku: '/', nimi: OMAT_TEKSTIT[kieli].hylly.muut.nappi }}>
       <div className="oma-tuote oma-verkkarit">
-        <div className="oma-galleria">
-          <div className="oma-isokuva oma-isokuva--verkkarit"><img src={`/omat/${KUVAT[kuva]}.webp`} alt={t.kuvat[kuva]} decoding="async" /></div>
-          <div className="oma-pikkukuvat">
-            {KUVAT.map((k, i) => (
-              <button key={k} type="button" aria-pressed={i === kuva} aria-label={t.kuvat[i]} onClick={() => setKuva(i)}><img src={`/omat/${k}.webp`} alt="" loading="lazy" decoding="async" /></button>
-            ))}
-          </div>
-          <p className="oma-huom">{t.kuvateksti}</p>
-        </div>
+        <Mallikuva n={0} teksti={t.mallikuva} alt={t.alt[0]} />
         <div className="oma-osto">
           <h1>{t.otsikko}</h1>
           <p className="oma-kuvaus">{t.johdanto}</p>
+          <p className="oma-kuvaus">{t.tilauksesta}</p>
           {tila === 'auki' || tila === 'odota' || tila === 'virhe' ? (
             <form className="oma-laatikko oma-pino" onSubmit={ilmoita}>
-              <h2>{t.lomake}</h2>
               <label className="oma-kentta">{t.sahkoposti}<input type="email" required autoComplete="email" value={sahkoposti} onChange={(e) => setSahkoposti(e.target.value)} /></label>
               <input className="oma-ansa" type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" value={ansa} onChange={(e) => setAnsa(e.target.value)} />
               <label className="oma-ruutu"><input type="checkbox" required checked={lupa} onChange={(e) => setLupa(e.target.checked)} /><span>{t.suostumus}</span></label>
               <button type="submit" className="ev-nappi ev-nappi--teko oma-leveanappi" disabled={tila === 'odota'}>{tila === 'odota' ? t.odota : t.nappi}</button>
-              <p className="oma-pieni">{t.eiKirje} <Link to={to('/privacy')}>{t.tietosuoja}</Link></p>
               {tila === 'virhe' && <p className="oma-virhe" role="alert">{t.virhe}</p>}
+              <p className="oma-pieni">{t.vainTahan} <Link to={to('/privacy')}>{t.tietosuoja}</Link></p>
+              <details className="oma-viesti">
+                <summary>{t.mitaTapahtuu}</summary>
+                {t.tiedot.map((x) => <p key={x}>{x}</p>)}
+              </details>
             </form>
           ) : (
             <div className="oma-laatikko oma-pino" role="status">
@@ -87,6 +89,9 @@ export default function Verkkarit() {
             </div>
           )}
         </div>
+      </div>
+      <div className="oma-mallikuvat">
+        {[1, 2, 3].map((n) => <Mallikuva key={n} n={n} teksti={t.mallikuva} alt={t.alt[n]} />)}
       </div>
       {kauppaNakyy() && (
         <>

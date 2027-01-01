@@ -10,6 +10,7 @@ import { allekirjoitusKelpaa, hmac, istunnonTiedot, lomake } from '../palvelin/s
 import { MuistiVarasto } from '../palvelin/varasto'
 import { omatSivut, omatVaiheet } from '../reitit'
 import { luoTilaus, siirra, summa, tilausnumero, type Tilaus } from '../tilaus'
+import { OMAT_TEKSTIT } from '../tekstit'
 import { OMAT } from '../tuotteet'
 import { viesti, type Viesti } from '../viestit'
 
@@ -71,6 +72,14 @@ describe('tuotteet', () => {
     }
   })
   it('tekstiilin kuitu kerrotaan ennen ostoa', () => expect(OMAT.find((t) => t.slug === 'beanie')!.tiedot[0].arvo.fi).toContain('akryyli'))
+})
+
+describe('verkkarien ilmoituslista', () => {
+  it('suostumus on sama lause kuin palvelin hyväksyy (merch-waitlist logic.ts)', () => {
+    expect(OMAT_TEKSTIT.fi.verkkarit.suostumus).toBe('Lähettäkää minulle yksi viesti, kun tunturiverkkarit tulevat myyntiin.')
+    expect(OMAT_TEKSTIT.en.verkkarit.suostumus).toBe('Send me one email when the tracksuit goes on sale.')
+  })
+  it('sivulla ei ole hintaa', () => expect(JSON.stringify([OMAT_TEKSTIT.fi.verkkarit, OMAT_TEKSTIT.en.verkkarit])).not.toMatch(/€|\d+ euro/))
 })
 
 describe('mitkä sivut ovat olemassa', () => {
