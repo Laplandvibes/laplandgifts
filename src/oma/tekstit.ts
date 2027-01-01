@@ -165,9 +165,9 @@ const en: OmatTekstit = {
   nosto: { otsikko: 'Our own Lapland range', johdanto: 'We designed these ourselves and you buy them straight from us. Delivery in Finland is included.', kaikki: 'See the whole range' },
   kortti: 'View and buy',
   hylly: {
-    otsikko: 'Lapland mugs, a hat and posters',
+    otsikko: 'Lapland mugs, hats and posters',
     johdanto: 'These are LaplandVibes products. We designed them ourselves, and you buy them from us, not from a partner shop.',
-    metaOtsikko: 'Lapland mugs, hat and posters by LaplandVibes',
+    metaOtsikko: 'Lapland mugs, hats and posters by LaplandVibes',
     metaKuvaus: 'Enamel mugs, character mugs, a hat and Lapland posters designed by LaplandVibes. Delivery in Finland is included, 6–8 working days, with 14 days to return.',
     faktat: [
       ['Arrives in', `${A}–${B} working days`],
