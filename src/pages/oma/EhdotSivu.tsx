@@ -5,6 +5,7 @@ import { useLang } from '../../i18n/useLang'
 import { ASETUKSET, kaupanKieli } from '../../oma/asetukset'
 import { ehdot } from '../../oma/ehdot'
 import { EHDOT, OMA } from '../../oma/polut'
+import { sido } from '../../oma/sido'
 import { OMAT_TEKSTIT } from '../../oma/tekstit'
 
 const OTSIKOT = {
@@ -30,7 +31,7 @@ export default function EhdotSivu() {
         {ehdot(kieli).map((x) => (
           <section key={x.id} id={x.id}>
             <h2>{x.otsikko}</h2>
-            {x.kappaleet.map((k) => <p key={k}>{k}</p>)}
+            {x.kappaleet.map((k) => <p key={k}>{sido(k)}</p>)}
             {x.lista && <ul className="asa-pallo-lista">{x.lista.map((l) => <li key={l}>{l}</li>)}</ul>}
             {/* EU:n ilmoitus näytetään muokkaamattomana ja värillisenä (asetus 2025/1960, liite I). */}
             {x.id === 'virhe' && <img className="oma-virhevastuu" src={`/omat/virhevastuu-${kieli}.png`} alt={o.alt} loading="lazy" />}
