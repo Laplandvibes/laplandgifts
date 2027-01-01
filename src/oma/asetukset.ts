@@ -1,5 +1,5 @@
 /**
- * Oman kaupan asetukset. Arvot ovat tiedostossa asetukset.json, ja sekä sivu että palvelin lukevat saman tiedoston,
+ * Oman kaupan asetukset. Arvot ovat tiedostossa asetusarvot.ts, ja sekä sivu että palvelin lukevat saman tiedoston,
  * joten näytetty ja veloitettu hinta eivät voi erota toisistaan.
  *
  *   myynti          "esikatselu" = testikassa ilman maksua, "auki" = Stripe, "kiinni" = kauppaa ei näy missään, vain verkkarien ilmoituslista
@@ -7,7 +7,7 @@
  *   valmistajalle   "luonnos" = tilaus odottaa meidän hyväksyntäämme valmistajalla, "heti" = suoraan tuotantoon
  *   ilmoitus        "esikatselu" = lomake ei tallenna mitään, "auki" = lähetys merch-waitlist-funktioon
  */
-import tiedot from './asetukset.json' with { type: 'json' }
+import tiedot from './asetusarvot.ts'
 
 export type Myynti = 'esikatselu' | 'auki' | 'kiinni'
 export type Maksutapa = 'card' | 'mobilepay' | 'applepay' | 'googlepay' | 'klarna'
