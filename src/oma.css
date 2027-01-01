@@ -94,7 +94,9 @@
 .oma-mallikuvat .oma-mallikuva > div { height: clamp(230px, 34vw, 480px); }
 .oma-mallikuvat .oma-mallikuva--huivi { grid-column: 1 / -1; }
 .oma-mallikuvat .oma-mallikuva--huivi > div { height: auto; aspect-ratio: 1400 / 333; }
-.oma-mallikuva--huivi img, .oma-mallikuva--verkkarit-hiha img { padding: 0; object-fit: cover; }
+.oma-mallikuva--huivi img, .oma-mallikuva--verkkarit-hiha img { padding: 0; }
+.oma-mallikuva--verkkarit-hiha img { object-position: right center; }
+.oma-mallikuva--huivi img { object-fit: cover; }
 @media (min-width: 1024px) { .oma-verkkarit .oma-mallikuva > div { height: min(660px, calc(100svh - 250px)); min-height: 480px; } .oma-mallikuvat { margin-top: 40px; } }
 .oma-huom { margin-top: 10px; font-size: 14px; line-height: 1.45; color: var(--ev-sivu); }
 .oma-osto { display: flex; flex-direction: column; gap: 14px; min-width: 0; }

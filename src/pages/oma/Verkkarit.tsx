@@ -63,7 +63,7 @@ export default function Verkkarit() {
   }
 
   return (
-    <Kehys otsikko={t.metaOtsikko} kuvaus={t.metaKuvaus} polku={VERKKARIT} takaisin={kauppaNakyy() ? { polku: OMA, nimi: OMAT_TEKSTIT[kieli].tuote.takaisin } : { polku: '/', nimi: OMAT_TEKSTIT[kieli].hylly.muut.nappi }}>
+    <Kehys otsikko={t.metaOtsikko} kuvaus={t.metaKuvaus} polku={VERKKARIT} takaisin={kauppaNakyy() ? { polku: OMA, nimi: OMAT_TEKSTIT[kieli].tuote.takaisin } : { polku: '/', nimi: kieli === 'fi' ? 'Etusivu' : 'Home' }}>
       <div className="oma-tuote oma-verkkarit">
         <Mallikuva n={0} teksti={t.mallikuva} alt={t.alt[0]} />
         <div className="oma-osto">
