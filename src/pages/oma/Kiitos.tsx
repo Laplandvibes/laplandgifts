@@ -53,7 +53,8 @@ export default function Kiitos() {
             <div><dt>{t.kiitos.tila}</dt><dd>{t.kiitos.tilat[x.tila]}</dd></div>
             {!peruttu && <div><dt>{t.kiitos.perilla}</dt><dd>{arvioituSaapuminen(new Date(x.luotu), kieli)}</dd></div>}
             <div><dt>{t.kiitos.osoite}</dt><dd>{x.osoite?.nimi}<br />{x.osoite?.katu}<br />{x.osoite?.postinumero} {x.osoite?.kaupunki}</dd></div>
-            {!peruttu && <div><dt>{t.tuote.palautus}</dt><dd>{t.tilaus.peruutus} {t.peruutus.minne} {palautusosoite(kieli)}.</dd></div>}
+            {!peruttu && <div><dt>{t.tuote.palautus}</dt><dd>{t.tilaus.peruutus}</dd></div>}
+            <div><dt>{t.peruutus.minne}</dt><dd>{palautusosoite(kieli)}</dd></div>
           </dl>
           <TilausRivit tilaus={x} kieli={kieli} yhteensa={t.kiitos.summa} />
           {!peruttu && <Link to={`${to(PERUUTUS)}?n=${x.numero}`} className="ev-nappi ev-nappi--toinen">{t.kiitos.peru}</Link>}
