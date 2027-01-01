@@ -11,4 +11,7 @@
  * Kun sivu käännetään kaikille kielille, poista sen rivi täältä.
  * Ei arvoimportteja: build-skripti lataa tämän suoraan Nodella.
  */
-export const NATIVE_LOCALES: Readonly<Record<string, readonly string[]>> = {}
+export const NATIVE_LOCALES: Readonly<Record<string, readonly string[]>> = Object.fromEntries(
+  // LaplandVibesin oma kauppa on toistaiseksi suomeksi ja englanniksi (esikatselu 1.1.2027).
+  ['', '/character-mug', '/enamel-mug', '/beanie', '/poster', '/mug', '/tracksuit', '/terms', '/order', '/test-checkout', '/thank-you', '/cancel'].map((p) => [`/laplandvibes${p}`, ['en', 'fi']]),
+)

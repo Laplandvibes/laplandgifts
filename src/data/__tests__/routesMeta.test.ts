@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { LANG_PREFIX, type Lang } from '../../i18n/useLang'
+import { NATIVE_LOCALES } from '../../i18n/nativeLocales'
 
 interface Route {
   path: string
@@ -35,7 +36,8 @@ describe('reittien metat', () => {
     // kopioi englannin hiljaa. Portti on siksi datassa eikä koodissa.
     const failed: string[] = []
     for (const r of ROUTES) {
-      if (r.legal) continue
+      // Vain osalle kielistä kirjoitettu sivu viittaa englantiin (canonical), joten se ei esiinny omana kieliversionaan.
+      if (r.legal || NATIVE_LOCALES[r.path]) continue
       const d = r.fallbackDescriptionByLang
       const others = LANGS.filter((l) => l !== 'en' && l !== 'fi')
       if (others.every((l) => d[l] === d.en)) failed.push(r.path)
@@ -50,7 +52,7 @@ describe('reittien metat', () => {
     // että käännös on unohtunut.
     const failed: string[] = []
     for (const r of ROUTES) {
-      if (r.legal) continue
+      if (r.legal || NATIVE_LOCALES[r.path]) continue
       if (r.path.startsWith('/brand/') || r.path.startsWith('/boutique/')) continue
       const t = r.fallbackTitleByLang
       const others = LANGS.filter((l) => l !== 'en' && l !== 'fi')

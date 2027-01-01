@@ -8,7 +8,7 @@ import { readdirSync, readFileSync, writeFileSync, statSync } from "node:fs";
 import { join } from "node:path";
 
 const DIST = "dist";
-const NOINDEX_ROUTES = ["unsubscribe"];
+const NOINDEX_ROUTES = ["unsubscribe", "laplandvibes/order", "laplandvibes/test-checkout", "laplandvibes/thank-you", "laplandvibes/cancel"];
 
 function walk(dir, out = []) {
   for (const name of readdirSync(dir)) {
@@ -22,8 +22,8 @@ function walk(dir, out = []) {
 let patched = 0;
 let candidates = 0;
 for (const file of walk(DIST)) {
-  const segments = file.split(/[\\/]/);
-  if (!NOINDEX_ROUTES.some((r) => segments.includes(r))) continue;
+  const polku = file.split(/[\\/]/).join("/");
+  if (!NOINDEX_ROUTES.some((r) => polku.endsWith(`/${r}/index.html`))) continue;
   candidates++;
   const html = readFileSync(file, "utf8");
   // Tolerate extra directives in the shell's robots tag (max-image-preview:large, max-snippet:-1).

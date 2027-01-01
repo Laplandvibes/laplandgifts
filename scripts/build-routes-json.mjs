@@ -69,6 +69,11 @@ import { BOUTIQUES, LISTED_BOUTIQUES, TOWN_IDS, boutiquesByTown, townsWithPages 
 import { BOUTIQUE_COPY } from '../src/locales/boutiqueCopy/index.ts'
 import { HOME_META } from '../src/locales/homeMeta.ts'
 import { SIVUSTON_META } from '../src/locales/sivustonMetat.ts'
+import { OMAT, omaPolku } from '../src/oma/tuotteet.ts'
+import { OMAT_TEKSTIT } from '../src/oma/tekstit.ts'
+import { EHDOT, KIITOS, OMA, PERUUTUS, TESTIKASSA, TILAUS, VERKKARIT } from '../src/oma/polut.ts'
+import { omatSivut, omatVaiheet } from '../src/oma/reitit.ts'
+import { NATIVE_LOCALES } from '../src/i18n/nativeLocales.ts'
 // [LV-DUP 2026-09-06] localized title tails for brand/boutique/theme pages — see the module.
 import {
   brandTitleBase, brandTitleShort, boutiqueTitleBase, themeTitleBase,
@@ -769,6 +774,28 @@ const homeRoute = {
   ),
 }
 
+// ── LaplandVibesin omat tuotteet ───────────────────────────────────────────
+// Tekstit ovat suomeksi ja englanniksi. Muut kielet näyttävät englannin ja viittaavat siihen (NATIVE_LOCALES).
+const omaReitti = (path, meta, h1, lisa = {}) => {
+  const r = route(path, (l) => ({ title: meta[l === 'fi' ? 'fi' : 'en'].title, description: meta[l === 'fi' ? 'fi' : 'en'].description }))
+  return { ...r, fallbackH1ByLang: Object.fromEntries(LANGS.map((l) => [l, h1[l === 'fi' ? 'fi' : 'en']])), ...lisa }
+}
+const omaMeta = (f) => ({ fi: f(OMAT_TEKSTIT.fi), en: f(OMAT_TEKSTIT.en) })
+const omaVaihe = (path, valitse) => omaReitti(path, omaMeta((t) => ({ title: valitse(t), description: t.hylly.metaKuvaus })), omaMeta(valitse), { ohjausreitti: true })
+const omatReitit = [
+  omaReitti(OMA, omaMeta((t) => ({ title: t.hylly.metaOtsikko, description: t.hylly.metaKuvaus })), omaMeta((t) => t.hylly.otsikko)),
+  ...OMAT.map((t) => omaReitti(omaPolku(t), { fi: { title: t.meta.otsikko.fi, description: t.meta.kuvaus.fi }, en: { title: t.meta.otsikko.en, description: t.meta.kuvaus.en } }, t.nimi)),
+  omaReitti(VERKKARIT, omaMeta((t) => ({ title: t.verkkarit.metaOtsikko, description: t.verkkarit.metaKuvaus })), omaMeta((t) => t.verkkarit.otsikko)),
+  omaReitti(EHDOT, {
+    fi: { title: 'Omien tuotteiden tilausehdot', description: 'LaplandVibesin omien tuotteiden tilausehdot. Toimitus, 14 päivän peruutusoikeus, palautus, virheen hyvitys ja tietosuoja selkeästi yhdellä sivulla.' },
+    en: { title: 'Terms for our own products', description: 'Terms of sale for LaplandVibes products. Delivery, the 14-day right of withdrawal, returns, faulty items and privacy explained on one page.' },
+  }, { fi: 'Omien tuotteiden tilausehdot', en: 'Terms for our own products' }),
+  omaVaihe(TILAUS, (t) => t.tilaus.otsikko),
+  omaVaihe(TESTIKASSA, (t) => t.testi.otsikko),
+  omaVaihe(KIITOS, (t) => t.kiitos.otsikko),
+  omaVaihe(PERUUTUS, (t) => t.peruutus.otsikko),
+].filter((r) => [...omatSivut(), ...omatVaiheet()].includes(r.path))
+
 const routes = [
   homeRoute,
   ...categoryRoutes,
@@ -785,8 +812,11 @@ const routes = [
   boutiqueHubRoute,
   ...boutiqueTownRoutes,
   ...boutiqueRoutes,
+  ...omatReitit,
   ...legalRoutes,
 ]
+
+for (const r of routes) if (NATIVE_LOCALES[r.path]) r.nativeLocales = [...NATIVE_LOCALES[r.path]]
 
 // ── OpenSEO 24.12.2026: kaikkien 317 sivun title, kuvaus ja esirenderöity H1 (sääntö 135) ──
 const seoOtsikot = JSON.parse(readFileSync('src/locales/seoOtsikot.json', 'utf8'))
@@ -837,7 +867,7 @@ for (const r of routes) {
   // Legal-metat ovat käsin käännettyjä eikä niitä mitata täällä. Etusivun
   // teksti tulee speksistä ja on sama kuin index.html:ssä, joten sitä ei
   // venytetä mittarin vuoksi kahdessa paikassa.
-  if (r.legal || r.path === '/') continue
+  if (r.legal || r.ohjausreitti || r.path === '/') continue
   for (const lang of ['en', 'fi']) {
     const t = r.fallbackTitleByLang[lang]
     const d = r.fallbackDescriptionByLang[lang]

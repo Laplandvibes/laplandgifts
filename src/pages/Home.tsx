@@ -4,6 +4,7 @@ import ProductCategories from '../components/ProductCategories'
 import HowItWorks from '../components/HowItWorks'
 import FinlandFans from '../components/FinlandFans'
 import ProductGrid from '../components/ProductGrid'
+import OmaNosto from '../components/oma/OmaNosto'
 import GiftGuide from '../components/GiftGuide'
 import Guides from '../components/Guides'
 import Newsletter from '../components/Newsletter'
@@ -68,6 +69,7 @@ export default function Home() {
 
         <main id="main-content" tabIndex={-1}>
           <Hero />
+          <OmaNosto />
           <ProductGrid />
           <ProductCategories />
           <FinlandFans />

@@ -17,6 +17,9 @@ import { useShippingCountry } from '../context/ShippingCountry'
 import { stripLocale, useLang, useLocalePath } from '../i18n/useLang'
 import { SHOP_COPY } from '../locales/shopCopy'
 import { NAV_COPY } from '../locales/navCopy'
+import { kaupanKieli, kauppaNakyy } from '../oma/asetukset'
+import { OMA } from '../oma/polut'
+import { OMAT_TEKSTIT } from '../oma/tekstit'
 
 /**
  * Kaupan yläosa. YKSI header, jossa on kaksi riviä samalla vaalealla pinnalla,
@@ -140,13 +143,18 @@ export default function ShopNav() {
     </label>
   )
 
-  const categories = CATEGORIES.map((c) => ({
-    key: c.id,
-    to: to(c.slug),
-    slug: c.slug,
-    short: n.catShort[c.id],
-    full: t.category.names[c.id],
-  }))
+  const omat = OMAT_TEKSTIT[kaupanKieli(lang)]
+  const categories = [
+    // Omat tuotteet ensin niillä kielillä, joille kauppa on kirjoitettu (fi ja en).
+    ...(kauppaNakyy() && (lang === 'fi' || lang === 'en') ? [{ key: 'omat', to: to(OMA), slug: OMA, short: omat.nav, full: omat.nosto.otsikko }] : []),
+    ...CATEGORIES.map((c) => ({
+      key: c.id as string,
+      to: to(c.slug),
+      slug: c.slug,
+      short: n.catShort[c.id],
+      full: t.category.names[c.id],
+    })),
+  ]
 
   // Toimitussivulle ei pääse mistään muualta: kortin toimitusmerkintä kertoo
   // alueen, mutta vientirajoitteet ja kumppanitaulukko asuvat vain siellä.
@@ -261,7 +269,7 @@ export default function ShopNav() {
           <div className="mx-auto flex max-w-screen-2xl items-center justify-center gap-x-6 px-4 lg:justify-start xl:px-8">
             <nav
               aria-label={n.shopNavLabel}
-              className="flex min-w-0 items-center gap-x-4 lg:gap-x-6 xl:gap-x-8"
+              className={`flex min-w-0 items-center gap-x-4 lg:gap-x-6 ${categories.length > CATEGORIES.length ? 'max-lg:gap-x-3 xl:gap-x-[18px] min-[1440px]:gap-x-8' : 'xl:gap-x-8'}`}
             >
             {categories.map((c) => {
               const active = here === c.slug
