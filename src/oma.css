@@ -87,7 +87,7 @@
 .oma-pikkukuvat img { width: 100%; height: 100%; object-fit: contain; }
 /* Verkkarien mallikuvat: jokaisen kuvan alla lukee, ettei se ole valokuva. */
 .oma-mallikuva { min-width: 0; margin: 0; }
-.oma-mallikuva > div { overflow: hidden; height: clamp(360px, 62svh, 520px); border: 1px solid #9DB4D2; border-radius: 22px; background: #DCE9F7; box-shadow: var(--ev-varjo); }
+.oma-mallikuva > div { overflow: hidden; height: clamp(250px, 36svh, 340px); border: 1px solid #9DB4D2; border-radius: 22px; background: #DCE9F7; box-shadow: var(--ev-varjo); }
 .oma-mallikuva img { width: 100%; height: 100%; padding: 14px; object-fit: contain; }
 .oma-mallikuva figcaption { margin-top: 8px; font-size: 14px; line-height: 1.45; color: var(--ev-sivu); }
 .oma-mallikuvat { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px var(--ev-rako); margin-top: 24px; }
