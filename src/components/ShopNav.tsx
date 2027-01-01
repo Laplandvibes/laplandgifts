@@ -228,7 +228,7 @@ export default function ShopNav() {
               Ennen toimitusmaa ja kieli olivat alle 1024 px:n omalla toisella rivillään eri reunoissa, ja palkki
               oli 121 px korkea. Nyt sama rakenne kuin hubissa: [verkosto] [sanamerkki keskellä] [ohjaimet] [Valikko].
               Ryhmällä on oma gap, koska .lv-navrivi nollaa sarakevälin alle 1024 px:n (LV-NAV-SANAMERKKI). */}
-          <div className="flex shrink-0 items-center gap-2 lg:ml-auto lg:gap-3">
+          <div className={`flex shrink-0 items-center gap-2 lg:ml-auto lg:gap-3 ${omaSivu ? 'md:ml-auto' : ''}`}>
             {/* Toimitusmaa on sisältönsä levyinen (Vesa 28.9.2026: "toimitusmaa osio on aika leveä"). Alle 768 px:n
                 se on omalla nauhallaan palkin alla (ks. alla), koska ylärivillä ei ole sille tilaa. */}
             {/* max-w 13rem: 11rem katkaisi tabletilla "Toimitusm…" (7.11.2026); pisin nimi on saksan "Lieferung nach". */}
