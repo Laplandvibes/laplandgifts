@@ -162,15 +162,15 @@ export const OMAT: OmaTuote[] = [
       'A poster of the place you visited or still want to see. Three drawings of our own on matte paper. The frame is not included.',
     ),
     hintaSentit: 2690,
-    kuvat: ['juliste-rovaniemi', 'juliste-rovaniemi-2'],
+    kuvat: ['juliste-rovaniemi'],
     kuvaAlt: k('Juliste, jossa on piirretty maisema Lapista', 'Poster with a drawn Lapland view'),
     valinta: {
       otsikko: k('Valitse paikka', 'Pick a place'),
       laji: 'kuva',
       vaihdot: [
-        { id: 'rovaniemi', nimi: k('Rovaniemi', 'Rovaniemi'), kuvat: ['juliste-rovaniemi', 'juliste-rovaniemi-2'] },
-        { id: 'levi', nimi: k('Levi', 'Levi'), kuvat: ['juliste-levi', 'juliste-levi-2'] },
-        { id: 'saariselka', nimi: k('Saariselkä', 'Saariselkä'), kuvat: ['juliste-saariselka', 'juliste-saariselka-2'] },
+        { id: 'rovaniemi', nimi: k('Rovaniemi', 'Rovaniemi'), kuvat: ['juliste-rovaniemi'] },
+        { id: 'levi', nimi: k('Levi', 'Levi'), kuvat: ['juliste-levi'] },
+        { id: 'saariselka', nimi: k('Saariselkä', 'Saariselkä'), kuvat: ['juliste-saariselka'] },
       ],
     },
     tiedot: [

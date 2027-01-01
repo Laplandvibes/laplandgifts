@@ -59,7 +59,7 @@ export default function Testikassa() {
           <label><input type="radio" name="maksu" checked={onnistuu} onChange={() => setOnnistuu(true)} /><span>{t.testi.onnistuu}</span></label>
           <label><input type="radio" name="maksu" checked={!onnistuu} onChange={() => setOnnistuu(false)} /><span>{t.testi.hylataan}</span></label>
         </fieldset>
-        {e.tilaus.tila === 'maksu_epaonnistui' && <p className="oma-virhe" role="alert">{t.testi.hylatty}</p>}
+        {e.tilaus.tila === 'maksu_epaonnistui' && !onnistuu && <p className="oma-virhe" role="alert">{t.testi.hylatty}</p>}
         <button type="submit" className="ev-nappi ev-nappi--teko oma-leveanappi">{t.testi.maksa(euro(summa(e.tilaus).loppusumma, kieli))}</button>
       </form>
     </Kehys>

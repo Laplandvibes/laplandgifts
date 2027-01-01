@@ -92,6 +92,7 @@ function Sivu({ slug }: { slug: string }) {
             <div><dt>{t.tuote.minne}</dt><dd>{t.tuote.minneArvo}</dd></div>
             <div><dt>{t.tuote.palautus}</dt><dd>{t.tuote.palautusArvo}</dd></div>
             <div><dt>{t.tuote.maksu}</dt><dd>{maksutavat(kieli)}</dd></div>
+            <div><dt>{t.tuote.myyja}</dt><dd>{t.tuote.myyjaArvo}</dd></div>
           </dl>
 
         </div>

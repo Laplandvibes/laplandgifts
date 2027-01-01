@@ -20,7 +20,7 @@ export function ehdot(k: Kieli): Osio[] {
       { id: 'myyja', otsikko: 'Myyjä', kappaleet: [`Ostat tuotteen LaPeso Oy:ltä, joka ylläpitää LaplandVibesiä. ${myyja('fi')}.`, `Saat meidät kiinni sähköpostilla ${MYYJA.sahkoposti} ja puhelimella ${MYYJA.puhelin}. Nämä ehdot koskevat vain LaplandVibesin omia tuotteita. Kumppanien tuotteissa myyjä on kumppanin kauppa, ja siellä ovat voimassa sen omat ehdot.`] },
       { id: 'tilaus', otsikko: 'Hinta, tilaus ja maksu', kappaleet: [
         ASETUKSET.alvProsentti ? 'Hinnat ovat euroina ja sisältävät arvonlisäveron. Toimituskulu näkyy ennen tilaamista.' : 'Hinnat ovat euroina. Toimituskulu näkyy ennen tilaamista.',
-        'Tilaus syntyy, kun painat Tilaa ja maksa ja maksu menee läpi. Maksun välittää Stripe. Emme näe emmekä tallenna korttisi numeroa. Jos maksu ei onnistu, tilausta ei tehdä eikä sinulta veloiteta mitään.',
+        'Tilaus syntyy, kun maksat sen maksusivulla ja maksu menee läpi. Maksun välittää Stripe. Emme näe emmekä tallenna korttisi numeroa. Jos maksu ei onnistu, tilausta ei tehdä eikä sinulta veloiteta mitään.',
         'Saat sähköpostiisi vahvistuksen, jossa ovat tilauksen tiedot, nämä ehdot, peruutusohje ja peruutuslomake.'] },
       { id: 'toimitus', otsikko: 'Toimitus', kappaleet: [
         `Toimitamme nyt vain Suomeen. Tuote tehdään tilauksestasi painotalossa Latviassa ja lähtee sieltä suoraan sinulle. Paketti on perillä arviolta ${A}–${B} arkipäivässä ja viimeistään 30 päivän kuluttua tilauksesta.`,
@@ -32,11 +32,11 @@ export function ehdot(k: Kieli): Osio[] {
         `Palautamme koko maksamasi summan, myös edullisimman toimituksen hinnan, viimeistään ${P} päivän kuluttua peruutuksesta samalla maksutavalla. Voimme odottaa, että paketti on palannut tai olet näyttänyt kuitin sen lähettämisestä.`,
         'Saat kokeilla tuotetta niin kuin kaupassa. Jos olet käyttänyt sitä enemmän, voimme vähentää palautuksesta arvon alenemisen.'] },
       { id: 'palautus', otsikko: 'Näin palautat', kappaleet: [
-        `Lähetä tuote ${P} päivän kuluessa peruutuksesta osoitteeseen ${palautusosoite('fi')}. Kirjoita pakettiin tilausnumero.`,
+        `Lähetä tuote ${P} päivän kuluessa peruutuksesta osoitteeseen ${palautusosoite('fi')}. Jos peruit ennen kuin paketti tuli, aika alkaa vasta siitä, kun saat paketin. Kirjoita pakettiin tilausnumero.`,
         'Maksat palautuslähetyksen itse. Älä palauta pakettia painotaloon Latviaan, koska se ei löydä sieltä meille.'] },
       { id: 'virhe', otsikko: 'Jos tuotteessa on vikaa', kappaleet: [
         `Kerro viasta osoitteeseen ${MYYJA.sahkoposti} mahdollisimman pian. Kahden kuukauden kuluessa vian huomaamisesta tehty ilmoitus on aina ajoissa. Liitä mukaan kuva ja tilausnumero.`,
-        'Voit valita, haluatko korjauksen vai uuden tuotteen. Jos kumpikaan ei onnistu kohtuullisessa ajassa, saat alennusta tai rahat takaisin. Viallisen tuotteen palautus ei maksa sinulle mitään.',
+        'Lähetämme yleensä uuden tuotteen. Voit myös pyytää korjausta. Jos kumpikaan ei onnistu kohtuullisessa ajassa, saat alennusta tai rahat takaisin. Viallisen tuotteen palautus ei maksa sinulle mitään.',
         'Jos vika näkyy vuoden kuluessa, sen katsotaan olleen tuotteessa jo sen saapuessa, ellei toisin osoiteta. Vastuumme voi jatkua tätä pidempään. Alla on EU:n virallinen ilmoitus oikeuksistasi.'] },
       { id: 'riidat', otsikko: 'Jos emme pääse sopuun', kappaleet: ['Ota ensin yhteyttä meihin. Jos asia ei ratkea, voit kysyä neuvoa kuluttajaneuvonnasta (kkv.fi) ja viedä asian kuluttajariitalautakuntaan (kuluttajariita.fi). Kauppaan sovelletaan Suomen lakia.'] },
       { id: 'tietosuoja', otsikko: 'Tietosuoja', kappaleet: [
@@ -50,7 +50,7 @@ export function ehdot(k: Kieli): Osio[] {
     { id: 'myyja', otsikko: 'Seller', kappaleet: [`You buy from LaPeso Oy, the company behind LaplandVibes. ${myyja('en')}.`, `Reach us by email at ${MYYJA.sahkoposti} or by phone on ${MYYJA.puhelin}. These terms cover LaplandVibes’ own products only. Partner products are sold by the partner’s shop on its own terms.`] },
     { id: 'tilaus', otsikko: 'Price, order and payment', kappaleet: [
       ASETUKSET.alvProsentti ? 'Prices are in euros and include VAT. The delivery cost is shown before you order.' : 'Prices are in euros. The delivery cost is shown before you order.',
-      'The order is placed when you press Order and pay and the payment goes through. Stripe handles the payment. We never see or store your card number. If the payment fails, no order is placed and you are not charged.',
+      'The order is placed when you pay on the payment page and the payment goes through. Stripe handles the payment. We never see or store your card number. If the payment fails, no order is placed and you are not charged.',
       'You get a confirmation by email with the order details, these terms, the withdrawal instructions and the withdrawal form.'] },
     { id: 'toimitus', otsikko: 'Delivery', kappaleet: [
       `For now we deliver to Finland only. Your item is made to order at a print house in Latvia and sent straight to you. It should arrive in ${A}–${B} working days and no later than 30 days after you order.`,
@@ -62,11 +62,11 @@ export function ehdot(k: Kieli): Osio[] {
       `We refund the full amount you paid, including the cheapest delivery, within ${P} days of your withdrawal and to the same payment method. We may wait until the parcel is back or you have shown us the posting receipt.`,
       'You may try the item as you would in a shop. If you have used it more than that, we can deduct the loss in value from the refund.'] },
     { id: 'palautus', otsikko: 'How to return', kappaleet: [
-      `Post the item within ${P} days of withdrawing to ${palautusosoite('en')}. Write the order number on the parcel.`,
+      `Post the item within ${P} days of withdrawing to ${palautusosoite('en')}. If you withdrew before the parcel arrived, the time starts when you receive it. Write the order number on the parcel.`,
       'You pay for the return parcel. Please do not send it to the print house in Latvia, because it will not reach us from there.'] },
     { id: 'virhe', otsikko: 'If something is wrong', kappaleet: [
       `Tell us at ${MYYJA.sahkoposti} as soon as you can. A message sent within two months of noticing the fault is always in time. Add a photo and your order number.`,
-      'You can choose between a repair and a new item. If neither works out within a reasonable time, you get a price reduction or your money back. Returning a faulty item costs you nothing.',
+      'We usually send a new item. You can also ask for a repair. If neither works out within a reasonable time, you get a price reduction or your money back. Returning a faulty item costs you nothing.',
       'If the fault shows within a year, it is taken to have been there on arrival unless shown otherwise. Our responsibility can last longer than that. The official EU notice on your rights is below.'] },
     { id: 'riidat', otsikko: 'If we cannot agree', kappaleet: ['Contact us first. If that does not settle it, you can ask the Finnish Consumer Advisory Services (kkv.fi) and take the matter to the Consumer Disputes Board (kuluttajariita.fi). Finnish law applies.'] },
     { id: 'tietosuoja', otsikko: 'Privacy', kappaleet: [

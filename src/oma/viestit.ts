@@ -53,8 +53,8 @@ export function viesti(id: ViestiId, t: Tilaus): Viesti {
         : koko('The payment did not go through', `The payment for order ${t.numero} failed, so you have not been charged and no order was placed.`, 'You can try again on the product page with another card or payment method.')
     case 'lahetys':
       return fi
-        ? koko(`Tilauksesi ${t.numero} on matkalla`, 'Paketti on lähtenyt kohti sinua.', ...rivit, t.seuranta ? `Voit seurata matkaa osoitteessa ${t.seuranta}` : '', 'Jos tuotteessa on vikaa, lähetä meille kuva ja tilausnumero. Saat uuden tuotteen tai rahat takaisin, eikä viallista tarvitse palauttaa ennen kuin pyydämme.')
-        : koko(`Your order ${t.numero} is on its way`, 'Your parcel has left and is heading to you.', ...rivit, t.seuranta ? `Follow it at ${t.seuranta}` : '', 'If something is wrong with the item, send us a photo and your order number. You get a new one or your money back, and there is no need to return the faulty item unless we ask.')
+        ? koko(`Tilauksesi ${t.numero} on matkalla`, 'Paketti on lähtenyt kohti sinua.', ...rivit, t.seuranta ? `Voit seurata matkaa osoitteessa ${t.seuranta}` : '', 'Jos tuotteessa on vikaa, lähetä meille kuva ja tilausnumero. Saat uuden tuotteen, ja jos se ei onnistu, rahat takaisin. Viallista ei tarvitse palauttaa ennen kuin pyydämme.')
+        : koko(`Your order ${t.numero} is on its way`, 'Your parcel has left and is heading to you.', ...rivit, t.seuranta ? `Follow it at ${t.seuranta}` : '', 'If something is wrong with the item, send us a photo and your order number. You get a new one, or your money back if that does not work out. There is no need to return the faulty item unless we ask.')
     case 'peruutuskuittaus':
       return fi
         ? koko(`Peruutus vastaanotettu, tilaus ${t.numero}`, `Saimme peruutuksesi ${aikaleima(t.peruutettu ?? t.luotu, 'fi')}. Peruutus koskee koko tilausta.`, ...rivit,
@@ -63,8 +63,8 @@ export function viesti(id: ViestiId, t: Tilaus): Viesti {
             `We will refund ${euro(s.loppusumma, t.kieli)} to the same payment method within ${ASETUKSET.peruutusPaivat} days. If the parcel is already on its way, we wait until it is back with us or you show us the return receipt.`, 'Keep this email. It is your proof of cancellation.')
     case 'palautusohje':
       return fi
-        ? koko(`Näin palautat tilauksen ${t.numero}`, 'Tuote on jo matkalla sinulle, joten palauta se, kun se on perillä.', `Lähetä paketti ${ASETUKSET.peruutusPaivat} päivän kuluessa peruutuksesta osoitteeseen ${palautusosoite('fi')}. Kirjoita pakettiin tilausnumero ${t.numero}.`, 'Maksat palautuslähetyksen itse. Pidä kuitti tallessa, kunnes rahat ovat tililläsi.')
-        : koko(`How to return order ${t.numero}`, 'The item is already on its way to you, so please send it back once it arrives.', `Post it within ${ASETUKSET.peruutusPaivat} days of cancelling to ${palautusosoite('en')}. Write the order number ${t.numero} on the parcel.`, 'You pay for the return parcel. Keep the receipt until the money is back in your account.')
+        ? koko(`Näin palautat tilauksen ${t.numero}`, 'Tuote on jo matkalla sinulle, joten palauta se, kun se on perillä.', `Lähetä paketti ${ASETUKSET.peruutusPaivat} päivän kuluessa siitä, kun olet saanut sen, osoitteeseen ${palautusosoite('fi')}. Kirjoita pakettiin tilausnumero ${t.numero}.`, 'Maksat palautuslähetyksen itse. Pidä kuitti tallessa, kunnes rahat ovat tililläsi.')
+        : koko(`How to return order ${t.numero}`, 'The item is already on its way to you, so please send it back once it arrives.', `Post it within ${ASETUKSET.peruutusPaivat} days of receiving it to ${palautusosoite('en')}. Write the order number ${t.numero} on the parcel.`, 'You pay for the return parcel. Keep the receipt until the money is back in your account.')
     case 'hyvitys':
       return fi
         ? koko(`Rahat palautettu, tilaus ${t.numero}`, `Palautimme ${euro(s.loppusumma, t.kieli)} samalle maksutavalle, jolla maksoit. Raha näkyy tililläsi pankista riippuen muutaman päivän kuluessa.`)

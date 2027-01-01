@@ -18,6 +18,7 @@ export default function TilausSivu() {
   const t = OMAT_TEKSTIT[kieli]
   const [haku] = useSearchParams()
   const [hyvaksytty, setHyvaksytty] = useState(false)
+  const [puuttuu, setPuuttuu] = useState(false)
   const [tila, setTila] = useState<'valmis' | 'odota' | 'virhe'>('valmis')
   const pyynto = { slug: haku.get('t'), vaihto: haku.get('v'), maara: haku.get('n') ?? 1, kieli }
   const avain = JSON.stringify(pyynto)
@@ -63,9 +64,10 @@ export default function TilausSivu() {
           <div><dt>{t.tuote.maksu}</dt><dd>{maksutavat(kieli)}</dd></div>
         </dl>
         <label className="oma-ruutu">
-          <input type="checkbox" required checked={hyvaksytty} onChange={(e) => setHyvaksytty(e.target.checked)} />
+          <input type="checkbox" required checked={hyvaksytty} onInvalid={() => setPuuttuu(true)} onChange={(e) => { setHyvaksytty(e.target.checked); setPuuttuu(false) }} />
           <span>{t.tilaus.hyvaksyn} <Link to={to(EHDOT)} target="_blank">{t.tilaus.ehdot}</Link></span>
         </label>
+        {puuttuu && <p className="oma-virhe" role="alert">{t.tilaus.hyvaksyEnsin}</p>}
         <button type="submit" className="ev-nappi ev-nappi--teko oma-leveanappi" disabled={tila === 'odota' || ASETUKSET.myynti === 'kiinni'}>
           {ASETUKSET.myynti === 'kiinni' ? t.tilaus.kiinni : tila === 'odota' ? t.tilaus.odota : t.tilaus.nappi(euro(s.loppusumma, kieli))}
         </button>

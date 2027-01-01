@@ -9,6 +9,7 @@ import { arvioituSaapuminen } from '../../oma/hinta'
 import { KIITOS, OMA, PERUUTUS } from '../../oma/polut'
 import { OMAT_TEKSTIT } from '../../oma/tekstit'
 import type { Tapahtuma } from '../../oma/tilaus'
+import { palautusosoite } from '../../oma/viestit'
 
 export default function Kiitos() {
   const to = useLocalePath()
@@ -42,7 +43,7 @@ export default function Kiitos() {
   const tekeilla = x.tila === 'valmistuksessa' || x.tila === 'maksettu'
   const peruttu = x.tila === 'peruutus_vireilla' || x.tila === 'hyvitetty'
   return (
-    <Kehys otsikko={t.kiitos.otsikko} polku={KIITOS} piilossa>
+    <Kehys otsikko={peruttu ? t.kiitos.peruttu : t.kiitos.otsikko} polku={KIITOS} piilossa>
       <div className="oma-kiitos">
         <section className="oma-laatikko">
           <h1>{peruttu ? t.kiitos.peruttu : t.kiitos.otsikko}</h1>
@@ -52,7 +53,7 @@ export default function Kiitos() {
             <div><dt>{t.kiitos.tila}</dt><dd>{t.kiitos.tilat[x.tila]}</dd></div>
             {!peruttu && <div><dt>{t.kiitos.perilla}</dt><dd>{arvioituSaapuminen(new Date(x.luotu), kieli)}</dd></div>}
             <div><dt>{t.kiitos.osoite}</dt><dd>{x.osoite?.nimi}<br />{x.osoite?.katu}<br />{x.osoite?.postinumero} {x.osoite?.kaupunki}</dd></div>
-            {!peruttu && <div><dt>{t.tuote.palautus}</dt><dd>{t.tilaus.peruutus}</dd></div>}
+            {!peruttu && <div><dt>{t.tuote.palautus}</dt><dd>{t.tilaus.peruutus} {t.peruutus.minne} {palautusosoite(kieli)}.</dd></div>}
           </dl>
           <TilausRivit tilaus={x} kieli={kieli} yhteensa={t.kiitos.summa} />
           {!peruttu && <Link to={`${to(PERUUTUS)}?n=${x.numero}`} className="ev-nappi ev-nappi--toinen">{t.kiitos.peru}</Link>}
@@ -65,7 +66,7 @@ export default function Kiitos() {
             <button type="button" className="ev-nappi ev-nappi--toinen" disabled={!tekeilla} onClick={() => tee('valmistaja_virhe')}>{t.kiitos.virhe}</button>
             {x.tila === 'peruutus_vireilla' && <button type="button" className="ev-nappi ev-nappi--toinen" onClick={() => tee('palautus_saapui')}>{t.kiitos.palautui}</button>}
           </div>
-          {e.meille.length > 0 && <p className="asa-vinkki oma-vinkki"><strong>{t.kiitos.meille}.</strong> {e.meille.at(-1)}</p>}
+          {e.meille.length > 0 && <p className="asa-vinkki oma-vinkki"><strong>{t.kiitos.meille}.</strong> {e.meille.at(-1)}.</p>}
           <h2>{t.kiitos.viestit}</h2>
           {[...e.viestit].reverse().map((v, i) => (
             <details key={e.viestit.length - i} className="oma-viesti" open={i === 0}>

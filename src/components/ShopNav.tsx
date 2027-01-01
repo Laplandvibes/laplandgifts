@@ -143,6 +143,8 @@ export default function ShopNav() {
     </label>
   )
 
+  // Omat tuotteet lähtevät vain Suomeen, joten toimitusmaan valinta ei koske niitä.
+  const omaSivu = here === OMA || here.startsWith(`${OMA}/`)
   const omat = OMAT_TEKSTIT[kaupanKieli(lang)]
   const categories = [
     // Omat tuotteet ensin niillä kielillä, joille kauppa on kirjoitettu (fi ja en).
@@ -230,7 +232,7 @@ export default function ShopNav() {
             {/* Toimitusmaa on sisältönsä levyinen (Vesa 28.9.2026: "toimitusmaa osio on aika leveä"). Alle 768 px:n
                 se on omalla nauhallaan palkin alla (ks. alla), koska ylärivillä ei ole sille tilaa. */}
             {/* max-w 13rem: 11rem katkaisi tabletilla "Toimitusm…" (7.11.2026); pisin nimi on saksan "Lieferung nach". */}
-            {countrySelect('hidden md:flex md:flex-none', 'h-11 w-auto max-w-[13rem] text-base lg:h-9')}
+            {!omaSivu && countrySelect('hidden md:flex md:flex-none', 'h-11 w-auto max-w-[13rem] text-base lg:h-9')}
             <LangSwitcher tone="light" />
             {/* 🔴 Napissa lukee "Valikko". Pelkkä hampurilaisikoni ei kerro, että sen takana ovat kategoriat ja
                 oppaat. Näkyy xl:ään asti: 1024–1279 pikselissä toissijaiset linkit eivät mahdu kategoriariville. */}
@@ -255,7 +257,7 @@ export default function ShopNav() {
             Ennen se oli nimetön pilleri vasemmassa reunassa ja kieli oikeassa ("outo ja epäselvä"); nyt
             lukija näkee mitä valitsee: "Toimitusmaa  [Kaikki maat ▾]" keskellä. */}
         {/* Etusivulla sama valinta on heti alla lahjahaussa, joten nauhaa ei toisteta. */}
-        {here !== '/' && countrySelect(
+        {here !== '/' && !omaSivu && countrySelect(
           'flex justify-center border-t border-[#D5E2F0] px-4 py-1.5 md:hidden',
           'h-11 w-auto max-w-[13rem] text-base',
           true,
@@ -269,7 +271,7 @@ export default function ShopNav() {
           <div className="mx-auto flex max-w-screen-2xl items-center justify-center gap-x-6 px-4 lg:justify-start xl:px-8">
             <nav
               aria-label={n.shopNavLabel}
-              className={`flex min-w-0 items-center gap-x-4 lg:gap-x-6 ${categories.length > CATEGORIES.length ? 'max-lg:gap-x-3 xl:gap-x-[18px] min-[1440px]:gap-x-8' : 'xl:gap-x-8'}`}
+              className={`flex min-w-0 items-center gap-x-4 lg:gap-x-6 ${categories.length > CATEGORIES.length ? 'max-lg:gap-x-3 xl:gap-x-[18px] 2xl:gap-x-8' : 'xl:gap-x-8'}`}
             >
             {categories.map((c) => {
               const active = here === c.slug

@@ -55,8 +55,9 @@ export default function PeruutusSivu() {
           <div role="status" className="oma-pino">
             <h1>{t.valmis}</h1>
             <p>{t.valmisTeksti(aikaleima(aika, kieli), o.sahkoposti)}</p>
+            <p>{t.rahat}</p>
             <p>{t.mita}</p>
-            <p><strong>{palautusosoite(kieli)}</strong></p>
+            <p>{t.minne}<br /><strong>{palautusosoite(kieli)}</strong></p>
             {testi && <Link to={to(KIITOS)} className="ev-nappi ev-nappi--toinen">{OMAT_TEKSTIT[kieli].kiitos.viestit}</Link>}
           </div>
         ) : vaihe === 'tiedot' ? (

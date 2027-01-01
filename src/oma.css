@@ -37,7 +37,7 @@
 .oma-kortti:hover .oma-kortti-nappi svg { transform: translateX(3px); }
 .oma-kortti--leve { grid-column: span 2; }
 /* Kuvien valkoinen reuna saa mennä päällekkäin, jolloin mukit näkyvät isompina. */
-.oma-kortti--leve .oma-kortti-kuva img { scale: 1.32; mix-blend-mode: multiply; }
+.oma-kortti--leve .oma-kortti-kuva img { scale: 1.26; translate: -4% 0; mix-blend-mode: multiply; }
 .oma-kortti--leve .oma-kortti-kuva { aspect-ratio: 5 / 2; }
 @media (min-width: 640px) {
   .oma-kortti-teksti { gap: 6px; padding: 16px 18px 18px; }
@@ -182,6 +182,7 @@
 .oma-vaihdot label:has(:checked) { border-color: var(--ev-sini); background: #EAF2FB; }
 .oma-vaihdot input { width: 20px; height: 20px; accent-color: var(--ev-sini); }
 .oma-ansa { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.oma-kiitos > * { min-width: 0; }
 .oma-kiitos { display: grid; gap: var(--ev-rako); align-items: start; }
 @media (min-width: 1024px) { .oma-kiitos { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
 .oma-numero { white-space: nowrap; }
@@ -191,7 +192,7 @@
 .oma-viesti { border: 1px solid #B4C7DD; border-radius: 14px; background: #fff; }
 .oma-viesti summary { min-height: 48px; padding: 12px 14px; font-size: 16px; font-weight: 700; line-height: 1.4; cursor: pointer; }
 .oma-viesti summary:hover { color: #BE185D; }
-.oma-viesti p { padding: 0 14px 12px; }
+.oma-viesti p { padding: 0 14px 12px; overflow-wrap: anywhere; }
 
 /* ── Ehdot ── */
 .oma-ehtosivu { gap: 26px; }
