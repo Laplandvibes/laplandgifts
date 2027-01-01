@@ -68,6 +68,7 @@
 .oma-nostokortti-kuva--foto img { padding: 0; object-fit: cover; }
 .oma-nostokortti > div:last-child { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 10px; padding: 18px 16px; }
 .oma-nostokortti h2 { font-size: clamp(20px, 18px + .6vw, 27px); line-height: 1.15; }
+@media (min-width: 1024px) and (max-width: 1279.98px) { .oma-nostokortti h2 { font-size: 20px; letter-spacing: -.025em; } .oma-nostokortti > div:last-child { padding-inline: 20px; } }
 .oma-nostokortti p { font-size: 16px; line-height: 1.5; text-wrap: pretty; }
 .oma-nostokortti .ev-nappi { padding-inline: 20px; }
 @media (min-width: 640px) { .oma-nostokortti > div:last-child { gap: 14px; padding: 28px; } .oma-nostokortti-kuva { min-height: 290px; } }
