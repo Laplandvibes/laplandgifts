@@ -2,14 +2,15 @@
  * Oman kaupan asetukset. Arvot ovat tiedostossa asetusarvot.ts, ja sekä sivu että palvelin lukevat saman tiedoston,
  * joten näytetty ja veloitettu hinta eivät voi erota toisistaan.
  *
- *   myynti          "esikatselu" = testikassa ilman maksua, "auki" = Stripe, "kiinni" = kauppaa ei näy missään, vain verkkarien ilmoituslista
+ *   myynti          "esikatselu" = testikassa ilman maksua, "auki" = Stripe, "kiinni" = kauppaa ei näy missään, vain verkkarien ilmoituslista,
+ *                   "tulossa" = hylly ilman hintoja ja ostamista, joka tuotteessa Ilmoita minulle
  *   alvProsentti    25.5 tai 0. Kuluttajan hinta ei muutu, vain vero eritellään (ks. hinta.ts)
  *   valmistajalle   "luonnos" = tilaus odottaa meidän hyväksyntäämme valmistajalla, "heti" = suoraan tuotantoon
  *   ilmoitus        "esikatselu" = lomake ei tallenna mitään, "auki" = lähetys merch-waitlist-funktioon
  */
 import tiedot from './asetusarvot.ts'
 
-export type Myynti = 'esikatselu' | 'auki' | 'kiinni'
+export type Myynti = 'esikatselu' | 'auki' | 'kiinni' | 'tulossa'
 export type Maksutapa = 'card' | 'mobilepay' | 'applepay' | 'googlepay' | 'klarna'
 
 export interface Asetukset {
@@ -27,7 +28,10 @@ export interface Asetukset {
 export const ASETUKSET = tiedot as unknown as Asetukset
 
 /** Kun kauppa on kiinni, hylly, tuotteet, ehdot ja etusivun nosto puuttuvat kokonaan. Verkkarien sivu toimii silti. */
-export const kauppaNakyy = (a: Pick<Asetukset, 'myynti'> = ASETUKSET) => a.myynti !== 'kiinni'
+export const hyllyNakyy = (a: Pick<Asetukset, 'myynti'> = ASETUKSET) => a.myynti !== 'kiinni'
+
+/** Hinnat, tilaus, ehdot ja peruutus ovat olemassa vain, kun tuotteen voi ostaa (tai kokeilla ostamista). */
+export const kauppaToimii = (a: Pick<Asetukset, 'myynti'> = ASETUKSET) => a.myynti === 'esikatselu' || a.myynti === 'auki'
 
 /** Myyjän tiedot samassa muodossa sivuilla, ehdoissa ja viesteissä. */
 export const MYYJA = {

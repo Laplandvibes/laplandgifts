@@ -4,7 +4,7 @@ import { ArrowLeft } from 'lucide-react'
 import ShopNav from '../ShopNav'
 import Footer from '../Footer'
 import { LANG_PREFIX, useLang, useLocalePath } from '../../i18n/useLang'
-import { ASETUKSET, kaupanKieli, kauppaNakyy, MYYJA } from '../../oma/asetukset'
+import { ASETUKSET, kaupanKieli, kauppaToimii, MYYJA } from '../../oma/asetukset'
 import { EHDOT, PERUUTUS } from '../../oma/polut'
 import { OMAT_TEKSTIT } from '../../oma/tekstit'
 import '../../oma.css'
@@ -35,6 +35,7 @@ export default function Kehys({ otsikko, kuvaus, polku, piilossa = false, takais
       <meta name="robots" content={piilossa ? 'noindex, follow' : 'index, follow, max-image-preview:large'} />
       <ShopNav />
       {ASETUKSET.myynti === 'esikatselu' && <p className="oma-esikatselu">{t.esikatselu}</p>}
+      {!kauppaToimii() && ASETUKSET.ilmoitus === 'esikatselu' && <p className="oma-esikatselu">{t.tulossa.esikatselu}</p>}
       <main className="alasivu oma" id="main-content" tabIndex={-1}>
         <div className="ev-sisus oma-sisus">
           {takaisin && (
@@ -44,9 +45,9 @@ export default function Kehys({ otsikko, kuvaus, polku, piilossa = false, takais
             </Link>
           )}
           {children}
-          <nav className="oma-linkit" aria-label={t.linkit.ehdot}>
-            {kauppaNakyy() && <Link to={to(EHDOT)}>{t.linkit.ehdot}</Link>}
-            {kauppaNakyy() && <Link to={to(PERUUTUS)}>{t.linkit.peruuta}</Link>}
+          <nav className="oma-linkit" aria-label={t.linkit.yhteys}>
+            {kauppaToimii() && <Link to={to(EHDOT)}>{t.linkit.ehdot}</Link>}
+            {kauppaToimii() && <Link to={to(PERUUTUS)}>{t.linkit.peruuta}</Link>}
             <a href={`mailto:${MYYJA.sahkoposti}`}>{t.linkit.yhteys}</a>
           </nav>
         </div>

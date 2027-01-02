@@ -35,6 +35,9 @@
 .oma-kortti-nappi svg { width: 16px; height: 16px; flex: none; transition: transform .2s ease; }
 .oma-kortti:hover .oma-kortti-nappi { background: #BE185D; }
 .oma-kortti:hover .oma-kortti-nappi svg { transform: translateX(3px); }
+.oma-kortti-nappi:only-child { flex: 1; }
+.oma-kortti-kuva--asu { background: #DCE9F7; }
+.oma-kortti-kuva--asu img { padding: 10px; }
 .oma-kortti--leve { grid-column: span 2; }
 /* Kuvien valkoinen reuna saa mennä päällekkäin, jolloin mukit näkyvät isompina. */
 .oma-kortti--leve .oma-kortti-kuva img { scale: 1.26; translate: -4% 0; mix-blend-mode: multiply; }
@@ -61,7 +64,7 @@
 .oma-faktat dd { margin-top: 2px; font-size: clamp(15.5px, 4.2vw, 19px); font-weight: 740; line-height: 1.25; letter-spacing: -.01em; color: var(--ev-sini); }
 @media (min-width: 1024px) { .oma-faktat { grid-template-columns: repeat(4, minmax(0, 1fr)); } .oma-faktat > div { padding-block: 18px; } .oma-faktat > div:nth-child(n + 2) { border-top: 0; border-left: 1px solid #B4C7DD; } }
 .oma-parit { display: grid; gap: var(--ev-rako); margin-top: calc(var(--ev-vali) / 2); }
-@media (min-width: 1024px) { .oma-parit { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .oma-parit:not(.oma-parit--yksi) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .oma-nostokortti { display: grid; grid-template-columns: 38% minmax(0, 1fr); overflow: hidden; border: 1px solid #9DB4D2; border-radius: 20px; background: #fff; box-shadow: var(--ev-varjo); }
 .oma-nostokortti-kuva { position: relative; min-height: 220px; background: #DCE9F7; }
 .oma-nostokortti-kuva img { position: absolute; inset: 0; width: 100%; height: 100%; padding: 12px 8px; object-fit: contain; }

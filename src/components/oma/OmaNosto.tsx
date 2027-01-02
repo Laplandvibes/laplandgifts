@@ -1,9 +1,9 @@
 import { Link } from 'react-router-dom'
 import { useLang, useLocalePath } from '../../i18n/useLang'
-import { ASETUKSET, kaupanKieli, kauppaNakyy } from '../../oma/asetukset'
+import { ASETUKSET, kaupanKieli, hyllyNakyy, kauppaToimii } from '../../oma/asetukset'
 import { OMA, VERKKARIT } from '../../oma/polut'
 import { OMAT_TEKSTIT } from '../../oma/tekstit'
-import { OMAT } from '../../oma/tuotteet'
+import { hyllynKortit, VERKKARIKORTTI } from '../../oma/tuotteet'
 import { Nuoli, OsionOtsikko, taustat } from '../evOsat'
 import OmaKortti from './OmaKortti'
 import OmaKuva from './OmaKuva'
@@ -17,7 +17,7 @@ export default function OmaNosto() {
   const kieli = kaupanKieli(lang)
   const t = OMAT_TEKSTIT[kieli]
   // Ennen kaupan avaamista etusivulla on vain verkkarien ilmoituslista, jotta sivulle on linkki.
-  if (!kauppaNakyy())
+  if (!hyllyNakyy())
     return ASETUKSET.ilmoitus === 'auki' ? (
       <section className="ev-osio oma oma-nosto" style={taustat('jaa', 'jaa')} aria-labelledby="oma-verkkarit">
         <div className="ev-sisus">
@@ -26,22 +26,25 @@ export default function OmaNosto() {
             <div>
               <h2 id="oma-verkkarit">{t.verkkarit.otsikko}</h2>
               <p>{t.verkkarit.johdanto}</p>
-              <Link to={to(VERKKARIT)} className="ev-nappi ev-nappi--teko">{t.verkkarit.nappi}</Link>
-              <p className="oma-pieni">{t.verkkarit.mallikuva}</p>
+              <Link to={to(VERKKARIT)} className="ev-nappi ev-nappi--teko">{t.ilmoitus.nappi}</Link>
+              <p className="oma-pieni">{t.ilmoitus.mallikuva}</p>
             </div>
           </div>
         </div>
       </section>
     ) : null
+  const kortit = kauppaToimii() ? hyllynKortit().slice(0, 4) : [...hyllynKortit().slice(0, 3), VERKKARIKORTTI]
+  const o = kauppaToimii() ? t.nosto : t.tulossa
   return (
     <section className="ev-osio oma oma-nosto" style={taustat('jaa', 'jaa')} aria-labelledby="oma-nosto">
       <div className="ev-sisus">
-        <OsionOtsikko id="oma-nosto" otsikko={t.nosto.otsikko} johdanto={t.nosto.johdanto}>
+        <OsionOtsikko id="oma-nosto" otsikko={o.otsikko} johdanto={o.johdanto}>
           <Link to={to(OMA)} className="ev-linkki min-h-11">{t.nosto.kaikki} <Nuoli /></Link>
         </OsionOtsikko>
         <div className="oma-nelikko">
-          {OMAT.slice(0, 4).map((x) => <OmaKortti key={x.slug} tuote={x} kieli={kieli} />)}
+          {kortit.map((x) => <OmaKortti key={x.slug} tuote={x} kieli={kieli} />)}
         </div>
+        {!kauppaToimii() && <p className="oma-huom">{t.ilmoitus.mallikuvat}</p>}
       </div>
     </section>
   )

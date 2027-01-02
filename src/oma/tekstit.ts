@@ -1,4 +1,4 @@
-import { ASETUKSET, type Kieli, type Maksutapa } from './asetukset.ts'
+import { ASETUKSET, kauppaToimii, type Asetukset, type Kieli, type Maksutapa } from './asetukset.ts'
 
 export const MAKSUTAVAT: Record<Maksutapa, string> = { card: 'kortti', mobilepay: 'MobilePay', applepay: 'Apple Pay', googlepay: 'Google Pay', klarna: 'Klarna' }
 export const maksutavat = (kieli: Kieli) => {
@@ -12,7 +12,14 @@ const fi = {
   nav: 'Omat tuotteet',
   merkki: 'LaplandVibesin oma',
   esikatselu: 'Esikatselu. Voit kokeilla ostamista alusta loppuun. Mitään ei veloiteta eikä tilata.',
-  esimerkkikuva: 'Esimerkkikuva. Lopullisessa mukissa ei ole hahmon nimeä logon yllä.',
+  /** Hylly ennen myynnin alkua: ei hintaa, ei toimitusaikaa, ei ostamista. */
+  tulossa: {
+    esikatselu: 'Esikatselu. Voit kokeilla lomaketta. Osoitetta ei tallenneta eikä viestiä lähetetä.',
+    otsikko: 'Omat Lappi-tuotteemme tulevat',
+    johdanto: 'Suunnittelimme nämä itse. Valitse tuote ja jätä sähköpostisi, niin saat yhden viestin, kun juuri se tulee myyntiin.',
+    metaOtsikko: 'Lappi-mukit, pipo, julisteet ja verkkarit tulossa',
+    metaKuvaus: 'LaplandVibesin omat Lappi-mukit, pipo, julisteet ja tunturiverkkarit ovat tulossa. Jätä sähköpostisi, niin saat viestin, kun valitsemasi tuote tulee myyntiin.',
+  },
   nosto: { otsikko: 'Omat Lappi-tuotteemme', johdanto: 'Suunnittelimme nämä itse, ja ostat ne suoraan meiltä. Toimitus Suomeen sisältyy hintaan.', kaikki: 'Kaikki omat tuotteet' },
   kortti: 'Katso ja osta',
   hylly: {
@@ -135,14 +142,18 @@ const fi = {
     otsikko: 'Tunturiverkkarit tulevat',
     johdanto: 'Pinkki taivas, valkoinen tunturi ja #LaplandVibes hihoissa. Takki, housut ja huivi samaa sarjaa.',
     tilauksesta: 'Tehdään tilauksesta. Emme ole avanneet myyntiä vielä. Jätä sähköpostisi, niin saat viestin, kun verkkarit tulevat myyntiin.',
+    alt: ['Pinkki ja valkoinen tunturiverkkariasu edestä', 'Pinkki ja valkoinen tunturiverkkariasu takaa', 'Takin hiha, jossa lukee #LaplandVibes', '#LaplandVibes-huivi'],
+  },
+  ilmoitus: {
+    merkki: 'Tulossa',
+    eiViela: 'Emme ole avanneet myyntiä vielä. Jätä sähköpostisi, niin saat viestin, kun tämä tulee myyntiin.',
     sahkoposti: 'Sähköpostiosoite',
-    suostumus: 'Lähettäkää minulle yksi viesti, kun tunturiverkkarit tulevat myyntiin.',
     vainTahan: 'Käytämme osoitettasi vain tähän ilmoitukseen. Et liity uutiskirjeen tilaajaksi.',
     tietosuoja: 'Tietosuojaseloste',
     mitaTapahtuu: 'Mitä osoitteellesi tapahtuu',
     tiedot: [
-      'LaPeso Oy säilyttää osoitteen, koska pyysit ilmoitusta ja annoit siihen luvan. Lista on tietokannassa Supabasessa, ja viesti lähtee Resendin kautta.',
-      'Poistamme osoitteen kolmen päivän kuluessa siitä, kun olemme kertoneet myynnin alkamisesta. Jos et vahvista ilmoittautumista, poistamme sen 30 päivän kuluttua.',
+      'LaPeso Oy säilyttää osoitteesi ja tiedon siitä, mitä tuotetta odotat, koska pyysit ilmoitusta ja annoit siihen luvan. Lista on tietokannassa Supabasessa, ja viesti lähtee Resendin kautta.',
+      'Poistamme osoitteen kolmen päivän kuluessa siitä, kun olemme kertoneet myynnin alkamisesta. Jos myynti ei ala vuoden kuluessa, poistamme sen silloin. Jos et vahvista ilmoittautumista, poistamme sen 30 päivän kuluttua.',
       'Pääset listalta viestissä olevasta linkistä tai kirjoittamalla osoitteeseen info@laplandvibes.com. Samasta osoitteesta voit kysyä, mitä tietoja meillä on sinusta. Valittaa voit tietosuojavaltuutetulle (tietosuoja.fi).',
     ],
     nappi: 'Ilmoita minulle',
@@ -152,11 +163,10 @@ const fi = {
     valmisEsikatselu: 'Näin sivu vastaa kävijälle. Esikatselussa osoitetta ei tallennettu eikä viestiä lähetetty.',
     virhe: 'Osoitteen tallennus ei onnistunut. Yritä uudelleen.',
     vahvistettu: 'Kiitos! Lähetämme viestin, kun myynti alkaa.',
-    peruttu: 'Osoitteesi on poistettu, etkä saa meiltä viestiä verkkareista.',
+    peruttu: 'Osoitteesi on poistettu, etkä saa meiltä viestiä tästä tuotteesta.',
     vanha: 'Linkki ei enää toimi. Ilmoittaudu uudelleen, niin saat uuden.',
     mallikuva: 'Mallikuva, ei valokuva.',
-    alt: ['Pinkki ja valkoinen tunturiverkkariasu edestä', 'Pinkki ja valkoinen tunturiverkkariasu takaa', 'Takin hiha, jossa lukee #LaplandVibes', '#LaplandVibes-huivi'],
-    sillavalin: 'Mukit ja pipo saa jo nyt',
+    mallikuvat: 'Kuvat ovat mallikuvia, eivät valokuvia.',
   },
   linkit: { ehdot: 'Tilausehdot ja palautus', peruuta: 'Peruuta sopimus tästä', yhteys: 'Kysy meiltä' },
 }
@@ -167,7 +177,13 @@ const en: OmatTekstit = {
   nav: 'Our own',
   merkki: 'By LaplandVibes',
   esikatselu: 'Preview. You can try buying from start to finish. Nothing is charged or ordered.',
-  esimerkkikuva: 'Example photo. The finished mug does not have the character’s name above the logo.',
+  tulossa: {
+    esikatselu: 'Preview. You can try the form. No address is saved and no email is sent.',
+    otsikko: 'Our own Lapland range is coming',
+    johdanto: 'We designed these ourselves. Pick a product and leave your email, and you get one message when that product goes on sale.',
+    metaOtsikko: 'Lapland mugs, hats, posters and a tracksuit, coming soon',
+    metaKuvaus: 'Lapland mugs, a hat, posters and a fell tracksuit designed by LaplandVibes are coming. Leave your email and we tell you when the one you want goes on sale.',
+  },
   nosto: { otsikko: 'Our own Lapland range', johdanto: 'We designed these ourselves and you buy them straight from us. Delivery in Finland is included.', kaikki: 'See the whole range' },
   kortti: 'View and buy',
   hylly: {
@@ -290,14 +306,18 @@ const en: OmatTekstit = {
     otsikko: 'The fell tracksuit is coming',
     johdanto: 'A pink sky, a white fell and #LaplandVibes down the sleeves. Jacket, joggers and scarf in one set.',
     tilauksesta: 'Made to order. Sales are not open yet. Leave your email and we’ll tell you when you can buy it.',
+    alt: ['Pink and white fell tracksuit, front', 'Pink and white fell tracksuit, back', 'Jacket sleeve reading #LaplandVibes', '#LaplandVibes scarf'],
+  },
+  ilmoitus: {
+    merkki: 'Coming soon',
+    eiViela: 'Sales are not open yet. Leave your email and we’ll tell you when you can buy it.',
     sahkoposti: 'Email address',
-    suostumus: 'Send me one email when the tracksuit goes on sale.',
     vainTahan: 'We use your address for this notice only. You are not added to the newsletter.',
     tietosuoja: 'Privacy policy',
     mitaTapahtuu: 'What happens to your address',
     tiedot: [
-      'LaPeso Oy keeps the address because you asked for the notice and gave your consent. The list is stored in a database in Supabase, and the email is sent through Resend.',
-      'We delete the address within three days of telling you that sales are open. If you do not confirm, we delete it after 30 days.',
+      'LaPeso Oy keeps your address and the product you are waiting for because you asked for the notice and gave your consent. The list is stored in a database in Supabase, and the email is sent through Resend.',
+      'We delete the address within three days of telling you that sales are open. If sales do not open within a year, we delete it then. If you do not confirm, we delete it after 30 days.',
       'You can take yourself off the list with the link in the email or by writing to info@laplandvibes.com. There you can also ask what we hold about you. Complaints go to the Data Protection Ombudsman (tietosuoja.fi).',
     ],
     nappi: 'Notify me',
@@ -307,13 +327,15 @@ const en: OmatTekstit = {
     valmisEsikatselu: 'This is what a visitor sees. In the preview no address was saved and no email was sent.',
     virhe: 'We couldn’t save your address. Please try again.',
     vahvistettu: 'Thank you! We’ll email you when sales open.',
-    peruttu: 'Your address is deleted and you will not hear from us about the tracksuit.',
+    peruttu: 'Your address is deleted and you will not hear from us about this product.',
     vanha: 'This link no longer works. Sign up again to get a new one.',
     mallikuva: 'Product render, not a photo.',
-    alt: ['Pink and white fell tracksuit, front', 'Pink and white fell tracksuit, back', 'Jacket sleeve reading #LaplandVibes', '#LaplandVibes scarf'],
-    sillavalin: 'Mugs and a hat you can get now',
+    mallikuvat: 'The pictures are product renders, not photos.',
   },
   linkit: { ehdot: 'Terms and returns', peruuta: 'Withdraw from contract here', yhteys: 'Ask us' },
 }
 
 export const OMAT_TEKSTIT: Record<Kieli, OmatTekstit> = { fi, en }
+
+/** Hyllyn otsikko, johdanto ja hakutuloksen tekstit sen mukaan, voiko tuotteita jo ostaa. */
+export const hyllynTekstit = (kieli: Kieli, a: Pick<Asetukset, 'myynti'> = ASETUKSET) => (kauppaToimii(a) ? OMAT_TEKSTIT[kieli].hylly : OMAT_TEKSTIT[kieli].tulossa)

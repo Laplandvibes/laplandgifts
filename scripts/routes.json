@@ -14895,7 +14895,7 @@
     "fallbackDescription": "A 350 ml enamel mug with a pink Lapland sky and a snowy fell. Delivery in Finland is included, it arrives in 6–8 working days and you have 14 days to return it.",
     "fallbackTitleByLang": {
       "en": "Lapland enamel mug with a pink sky",
-      "fi": "Emalimuki Tunturi, pinkki Lapin taivas",
+      "fi": "Tunturimuki, emalimuki ja pinkki Lapin taivas",
       "de": "Lapland enamel mug with a pink sky",
       "ja": "Lapland enamel mug with a pink sky",
       "es": "Lapland enamel mug with a pink sky",
@@ -14922,18 +14922,18 @@
       "sv": "A 350 ml enamel mug with a pink Lapland sky and a snowy fell. Delivery in Finland is included, it arrives in 6–8 working days and you have 14 days to return it."
     },
     "fallbackH1ByLang": {
-      "en": "Fell enamel mug",
-      "fi": "Emalimuki Tunturi",
-      "de": "Fell enamel mug",
-      "ja": "Fell enamel mug",
-      "es": "Fell enamel mug",
-      "pt-BR": "Fell enamel mug",
-      "zh-CN": "Fell enamel mug",
-      "ko": "Fell enamel mug",
-      "fr": "Fell enamel mug",
-      "it": "Fell enamel mug",
-      "nl": "Fell enamel mug",
-      "sv": "Fell enamel mug"
+      "en": "Fell mug",
+      "fi": "Tunturimuki",
+      "de": "Fell mug",
+      "ja": "Fell mug",
+      "es": "Fell mug",
+      "pt-BR": "Fell mug",
+      "zh-CN": "Fell mug",
+      "ko": "Fell mug",
+      "fr": "Fell mug",
+      "it": "Fell mug",
+      "nl": "Fell mug",
+      "sv": "Fell mug"
     },
     "nativeLocales": [
       "en",

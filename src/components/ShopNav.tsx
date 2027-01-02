@@ -17,7 +17,7 @@ import { useShippingCountry } from '../context/ShippingCountry'
 import { stripLocale, useLang, useLocalePath } from '../i18n/useLang'
 import { SHOP_COPY } from '../locales/shopCopy'
 import { NAV_COPY } from '../locales/navCopy'
-import { kaupanKieli, kauppaNakyy } from '../oma/asetukset'
+import { kaupanKieli, hyllyNakyy } from '../oma/asetukset'
 import { OMA } from '../oma/polut'
 import { OMAT_TEKSTIT } from '../oma/tekstit'
 
@@ -148,7 +148,7 @@ export default function ShopNav() {
   const omat = OMAT_TEKSTIT[kaupanKieli(lang)]
   const categories = [
     // Omat tuotteet ensin niillä kielillä, joille kauppa on kirjoitettu (fi ja en).
-    ...(kauppaNakyy() && (lang === 'fi' || lang === 'en') ? [{ key: 'omat', to: to(OMA), slug: OMA, short: omat.nav, full: omat.nosto.otsikko }] : []),
+    ...(hyllyNakyy() && (lang === 'fi' || lang === 'en') ? [{ key: 'omat', to: to(OMA), slug: OMA, short: omat.nav, full: omat.nosto.otsikko }] : []),
     ...CATEGORIES.map((c) => ({
       key: c.id as string,
       to: to(c.slug),

@@ -10,8 +10,9 @@ import { allekirjoitusKelpaa, hmac, istunnonTiedot, lomake } from '../palvelin/s
 import { MuistiVarasto } from '../palvelin/varasto'
 import { omatSivut, omatVaiheet } from '../reitit'
 import { luoTilaus, siirra, summa, tilausnumero, type Tilaus } from '../tilaus'
-import { OMAT_TEKSTIT } from '../tekstit'
-import { OMAT } from '../tuotteet'
+import { ilmoittautuminen, SUOSTUMUS } from '../ilmoitus'
+import { hyllynTekstit, OMAT_TEKSTIT } from '../tekstit'
+import { hyllynKortit, hyllynTuotteet, metaKuvaus, OMAT } from '../tuotteet'
 import { viesti, type Viesti } from '../viestit'
 
 const NYT = new Date('2027-01-04T10:00:00Z')
@@ -74,12 +75,45 @@ describe('tuotteet', () => {
   it('tekstiilin kuitu kerrotaan ennen ostoa', () => expect(OMAT.find((t) => t.slug === 'beanie')!.tiedot[0].arvo.fi).toContain('akryyli'))
 })
 
-describe('verkkarien ilmoituslista', () => {
-  it('suostumus on sama lause kuin palvelin hyväksyy (merch-waitlist logic.ts)', () => {
-    expect(OMAT_TEKSTIT.fi.verkkarit.suostumus).toBe('Lähettäkää minulle yksi viesti, kun tunturiverkkarit tulevat myyntiin.')
-    expect(OMAT_TEKSTIT.en.verkkarit.suostumus).toBe('Send me one email when the tracksuit goes on sale.')
+describe('ilmoita minulle', () => {
+  // Samat lauseet ovat palvelimella (merch-waitlist logic.ts ja sen testi). Palvelin hylkää muun tekstin.
+  it('suostumukset ovat samat kuin palvelimella', () => {
+    expect(SUOSTUMUS).toEqual({
+      tunturiverkkarit: { fi: 'Lähettäkää minulle yksi viesti, kun tunturiverkkarit tulevat myyntiin.', en: 'Send me one email when the tracksuit goes on sale.' },
+      hahmomuki: { fi: 'Lähettäkää minulle yksi viesti, kun hahmomuki tulee myyntiin.', en: 'Send me one email when the character mug goes on sale.' },
+      tunturimuki: { fi: 'Lähettäkää minulle yksi viesti, kun tunturimuki tulee myyntiin.', en: 'Send me one email when the fell mug goes on sale.' },
+      pipo: { fi: 'Lähettäkää minulle yksi viesti, kun valkoinen pipo tulee myyntiin.', en: 'Send me one email when the white beanie goes on sale.' },
+      juliste: { fi: 'Lähettäkää minulle yksi viesti, kun Lappi-juliste tulee myyntiin.', en: 'Send me one email when the Lapland poster goes on sale.' },
+    })
   })
-  it('sivulla ei ole hintaa', () => expect(JSON.stringify([OMAT_TEKSTIT.fi.verkkarit, OMAT_TEKSTIT.en.verkkarit])).not.toMatch(/€|\d+ euro/))
+  it('lähettää tuotteen ja valitun hahmon', () => {
+    const p = { sahkoposti: 'a@b.fi', kieli: 'fi', lupa: true, kanava: 'suora', ansa: '' } as const
+    expect(ilmoittautuminen({ ...p, tuote: 'hahmomuki', vaihto: 'tuisku' })).toMatchObject({ product: 'hahmomuki', variant: 'tuisku', consentText: SUOSTUMUS.hahmomuki.fi })
+    expect(ilmoittautuminen({ ...p, tuote: 'pipo' })).not.toHaveProperty('variant')
+  })
+})
+
+describe('hylly ennen myynnin alkua', () => {
+  const a = { myynti: 'tulossa' } as const
+  it('tilaus, ehdot ja peruutus puuttuvat, tuotteet ja verkkarit ovat mukana', () => {
+    expect(omatSivut(a)).toEqual(['', '/character-mug', '/enamel-mug', '/beanie', '/poster', '/tracksuit'].map((p) => `/laplandvibes${p}`))
+    expect(omatVaiheet(a)).toEqual([])
+    expect(hyllynKortit(a).map((t) => t.slug)).toEqual(['character-mug', 'enamel-mug', 'beanie', 'poster', 'tracksuit'])
+  })
+  it('teksteissä ei ole hintaa, toimitusta eikä ostamista', () => {
+    for (const l of ['fi', 'en'] as const) {
+      const t = OMAT_TEKSTIT[l]
+      const teksti = JSON.stringify([t.tulossa, t.ilmoitus, t.verkkarit, hyllynTuotteet(a).map((x) => [x.nimi[l], x.lyhyt[l], x.kuvaus[l], x.tiedot, x.turvallisuus, metaKuvaus(x, a)[l]])])
+      expect(teksti).not.toMatch(/€|\d+ euro|hinta|hintaan|toimitu|arkipäiv|palautusaika|\bosta\b|price|deliver|working days|return it|\bbuy now/i)
+    }
+  })
+  it('hakutuloksen tekstit mahtuvat', () => {
+    for (const l of ['fi', 'en'] as const) {
+      const o = hyllynTekstit(l, a)
+      expect(o.metaOtsikko.length).toBeLessThanOrEqual(60)
+      for (const k of [o.metaKuvaus, ...hyllynTuotteet(a).map((x) => metaKuvaus(x, a)[l])]) { expect(k.length, k).toBeLessThanOrEqual(160); expect(k.length, k).toBeGreaterThanOrEqual(120) }
+    }
+  })
 })
 
 describe('mitkä sivut ovat olemassa', () => {
