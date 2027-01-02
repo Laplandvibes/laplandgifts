@@ -194,7 +194,7 @@ const fi: ChromeCopy = {
       { name: 'LaplandActivities', href: 'https://laplandactivities.fi' },
     ],
     editorialNote: 'LaPeso Oy (Y-tunnus 3309136-7) ylläpitää sivustoa itsenäisesti ja tekee yhteistyötä valittujen käsityöläisten ja kauppojen kanssa, ja yhteistyöstä kerrotaan jokaisella tuotesivulla.',
-    extraLegalUnsub: 'Peruuta tilaus',
+    extraLegalUnsub: 'Peruuta uutiskirje',
   },
   notFound: {
     h1: 'Sivua ei löytynyt',

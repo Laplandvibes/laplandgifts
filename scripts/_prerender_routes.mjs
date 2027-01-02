@@ -1976,6 +1976,8 @@ if (args.crawlableBody) {
       ? LOCALE_LIST.filter((l) => route.locales.includes(l.lang))
       : LOCALE_LIST;
     for (const loc of localesPre) {
+      // Sivu, jonka kieliversio viittaa toiseen kieleen (nativeLocales), ei kuulu tämän kielen linkkeihin (Hero 2.1.2027).
+      if (Array.isArray(route.nativeLocales) && !route.nativeLocales.includes(loc.lang)) continue;
       const { meta } = resolveLocaleMeta(route, loc, enMetaPre);
       // Anchor text is the page's own localized title minus the " | SiteName"
       // tail — the brand repeated 20× in one list is noise, not information.

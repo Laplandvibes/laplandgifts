@@ -12,7 +12,8 @@ import { trackPageView } from './lib/analytics'
 import LocaleAutoRedirect from './i18n/LocaleAutoRedirect'
 import Hreflang from './i18n/Hreflang'
 import StructuredData from './i18n/StructuredData'
-import { useHtmlLang, useLang } from './i18n/useLang'
+import { stripLocale, useHtmlLang, useLang } from './i18n/useLang'
+import { OMA } from './oma/polut'
 import { COPY, loadCopy } from './locales/copy'
 
 /**
@@ -40,6 +41,19 @@ function ScrollToTop() {
     trackPageView(pathname)
   }, [pathname])
   return null
+}
+
+/** Uutiskirje- ja sovellusikkuna eivät keskeytä oman kaupan tilaamista, peruutusta eikä verkkarien ilmoittautumista. */
+function Ponnahdukset() {
+  const { pathname } = useLocation()
+  const polku = stripLocale(pathname)
+  if (polku === OMA || polku.startsWith(`${OMA}/`)) return null
+  return (
+    <>
+      <NewsletterPopup />
+      <AppPromoNudge />
+    </>
+  )
 }
 
 function LocaleSync() {
@@ -83,8 +97,7 @@ function App() {
         </CopyGate>
       </ShippingCountryProvider>
       <Evastelippu asetukset={EVASTEET} />
-      <NewsletterPopup />
-    <AppPromoNudge />
+      <Ponnahdukset />
     </BrowserRouter>
   )
 }

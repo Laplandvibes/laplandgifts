@@ -17,6 +17,9 @@ import { useShippingCountry } from '../context/ShippingCountry'
 import { stripLocale, useLang, useLocalePath } from '../i18n/useLang'
 import { SHOP_COPY } from '../locales/shopCopy'
 import { NAV_COPY } from '../locales/navCopy'
+import { kaupanKieli, hyllyNakyy } from '../oma/asetukset'
+import { OMA } from '../oma/polut'
+import { OMAT_TEKSTIT } from '../oma/tekstit'
 
 /**
  * Kaupan yläosa. YKSI header, jossa on kaksi riviä samalla vaalealla pinnalla,
@@ -140,13 +143,20 @@ export default function ShopNav() {
     </label>
   )
 
-  const categories = CATEGORIES.map((c) => ({
-    key: c.id,
-    to: to(c.slug),
-    slug: c.slug,
-    short: n.catShort[c.id],
-    full: t.category.names[c.id],
-  }))
+  // Omat tuotteet lähtevät vain Suomeen, joten toimitusmaan valinta ei koske niitä.
+  const omaSivu = here === OMA || here.startsWith(`${OMA}/`)
+  const omat = OMAT_TEKSTIT[kaupanKieli(lang)]
+  const categories = [
+    // Omat tuotteet ensin niillä kielillä, joille kauppa on kirjoitettu (fi ja en).
+    ...(hyllyNakyy() && (lang === 'fi' || lang === 'en') ? [{ key: 'omat', to: to(OMA), slug: OMA, short: omat.nav, full: omat.nosto.otsikko }] : []),
+    ...CATEGORIES.map((c) => ({
+      key: c.id as string,
+      to: to(c.slug),
+      slug: c.slug,
+      short: n.catShort[c.id],
+      full: t.category.names[c.id],
+    })),
+  ]
 
   // Toimitussivulle ei pääse mistään muualta: kortin toimitusmerkintä kertoo
   // alueen, mutta vientirajoitteet ja kumppanitaulukko asuvat vain siellä.
@@ -218,11 +228,11 @@ export default function ShopNav() {
               Ennen toimitusmaa ja kieli olivat alle 1024 px:n omalla toisella rivillään eri reunoissa, ja palkki
               oli 121 px korkea. Nyt sama rakenne kuin hubissa: [verkosto] [sanamerkki keskellä] [ohjaimet] [Valikko].
               Ryhmällä on oma gap, koska .lv-navrivi nollaa sarakevälin alle 1024 px:n (LV-NAV-SANAMERKKI). */}
-          <div className="flex shrink-0 items-center gap-2 lg:ml-auto lg:gap-3">
+          <div className={`flex shrink-0 items-center gap-2 lg:ml-auto lg:gap-3 ${omaSivu ? 'md:ml-auto' : ''}`}>
             {/* Toimitusmaa on sisältönsä levyinen (Vesa 28.9.2026: "toimitusmaa osio on aika leveä"). Alle 768 px:n
                 se on omalla nauhallaan palkin alla (ks. alla), koska ylärivillä ei ole sille tilaa. */}
             {/* max-w 13rem: 11rem katkaisi tabletilla "Toimitusm…" (7.11.2026); pisin nimi on saksan "Lieferung nach". */}
-            {countrySelect('hidden md:flex md:flex-none', 'h-11 w-auto max-w-[13rem] text-base lg:h-9')}
+            {!omaSivu && countrySelect('hidden md:flex md:flex-none', 'h-11 w-auto max-w-[13rem] text-base lg:h-9')}
             <LangSwitcher tone="light" />
             {/* 🔴 Napissa lukee "Valikko". Pelkkä hampurilaisikoni ei kerro, että sen takana ovat kategoriat ja
                 oppaat. Näkyy xl:ään asti: 1024–1279 pikselissä toissijaiset linkit eivät mahdu kategoriariville. */}
@@ -247,7 +257,7 @@ export default function ShopNav() {
             Ennen se oli nimetön pilleri vasemmassa reunassa ja kieli oikeassa ("outo ja epäselvä"); nyt
             lukija näkee mitä valitsee: "Toimitusmaa  [Kaikki maat ▾]" keskellä. */}
         {/* Etusivulla sama valinta on heti alla lahjahaussa, joten nauhaa ei toisteta. */}
-        {here !== '/' && countrySelect(
+        {here !== '/' && !omaSivu && countrySelect(
           'flex justify-center border-t border-[#D5E2F0] px-4 py-1.5 md:hidden',
           'h-11 w-auto max-w-[13rem] text-base',
           true,
@@ -261,7 +271,7 @@ export default function ShopNav() {
           <div className="mx-auto flex max-w-screen-2xl items-center justify-center gap-x-6 px-4 lg:justify-start xl:px-8">
             <nav
               aria-label={n.shopNavLabel}
-              className="flex min-w-0 items-center gap-x-4 lg:gap-x-6 xl:gap-x-8"
+              className={`flex min-w-0 items-center gap-x-4 lg:gap-x-6 ${categories.length > CATEGORIES.length ? 'max-lg:gap-x-3 xl:gap-x-[18px] 2xl:gap-x-8' : 'xl:gap-x-8'}`}
             >
             {categories.map((c) => {
               const active = here === c.slug

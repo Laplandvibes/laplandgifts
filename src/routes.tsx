@@ -5,6 +5,9 @@ import { CATEGORIES } from './data/categories'
 import { THEMES } from './data/themes'
 import { BRANDS } from './data/brands'
 import { boutiqueTownPaths } from './data/boutiques'
+import { EHDOT, KIITOS, OMA, PERUUTUS, TESTIKASSA, TILAUS, VERKKARIT } from './oma/polut'
+import { omatSivut, omatVaiheet } from './oma/reitit'
+import { LUETTELO, omaPolku } from './oma/tuotteet'
 
 const Home = lazy(() => import('./pages/Home'))
 const Category = lazy(() => import('./pages/Category'))
@@ -25,6 +28,15 @@ const Privacy = lazy(() => import('./pages/Privacy'))
 const Terms = lazy(() => import('./pages/Terms'))
 const CookiePolicy = lazy(() => import('./pages/CookiePolicy'))
 const Unsubscribe = lazy(() => import('./pages/Unsubscribe'))
+const OmaHylly = lazy(() => import('./pages/oma/Hylly'))
+const OmaTuoteSivu = lazy(() => import('./pages/oma/OmaTuoteSivu'))
+const OmaTilaus = lazy(() => import('./pages/oma/TilausSivu'))
+const OmaTestikassa = lazy(() => import('./pages/oma/Testikassa'))
+const OmaKiitos = lazy(() => import('./pages/oma/Kiitos'))
+const OmaPeruutus = lazy(() => import('./pages/oma/PeruutusSivu'))
+const OmaEhdot = lazy(() => import('./pages/oma/EhdotSivu'))
+const OmaKysely = lazy(() => import('./pages/oma/Kysely'))
+const OmaVerkkarit = lazy(() => import('./pages/oma/Verkkarit'))
 const NotFound = lazy(() => import('./pages/NotFound'))
 
 /**
@@ -61,10 +73,15 @@ export const CONTENT_PATHS: string[] = [
   // Paikkakuntapolut tulevat datasta: kynnyksen ylittävä paikkakunta saa
   // reitin, prerenderin ja sitemap-rivin ilman käsityötä.
   ...boutiqueTownPaths(),
+  // LaplandVibesin omat tuotteet: hylly, tuotteet, ilmoituslista ja tilausehdot.
+  ...omatSivut(),
 ]
 
 /** Lakisivut. Ei sitemapiin eikä murupolkuun, mutta reitit tarvitaan. */
 export const LEGAL_PATHS: string[] = ['/privacy', '/terms', '/cookie-policy', '/unsubscribe']
+
+/** Oman kaupan tilauksen vaiheet: 200-vastaus, mutta ei hakutuloksiin eikä sivukarttaan (scripts/noindex-routes.mjs). */
+export const OMA_VAIHEET: string[] = omatVaiheet()
 
 /**
  * Polku → sivu. Mikä tahansa polku, jota tässä ei ole, on kategoriasivu:
@@ -86,6 +103,14 @@ const ELEMENTS: Record<string, ReactElement> = {
   // kategoriasivun, joka ei löydä kategoriaa ja palauttaisi NotFoundin.
   // Vika näkyisi vasta selaimessa, ei buildissa.
   ...Object.fromEntries(boutiqueTownPaths().map((p) => [p, <BoutiqueTown />])),
+  [OMA]: <OmaHylly />,
+  ...Object.fromEntries(LUETTELO.map((t) => [omaPolku(t), t.kysely ? <OmaKysely slug={t.slug} /> : <OmaTuoteSivu />])),
+  [VERKKARIT]: <OmaVerkkarit />,
+  [EHDOT]: <OmaEhdot />,
+  [TILAUS]: <OmaTilaus />,
+  [TESTIKASSA]: <OmaTestikassa />,
+  [KIITOS]: <OmaKiitos />,
+  [PERUUTUS]: <OmaPeruutus />,
   '/privacy': <Privacy />,
   '/terms': <Terms />,
   '/cookie-policy': <CookiePolicy />,
@@ -98,7 +123,7 @@ export default function AppRoutes() {
     <Routes>
       {prefixes.map((prefix) => (
         <Fragment key={prefix || 'en'}>
-          {[...CONTENT_PATHS, ...LEGAL_PATHS].map((path) => {
+          {[...CONTENT_PATHS, ...LEGAL_PATHS, ...OMA_VAIHEET].map((path) => {
             const full = prefix + (path === '/' ? '' : path)
             const element = ELEMENTS[path] ?? <Category />
             return <Route key={full || '/'} path={full || '/'} element={element} />
