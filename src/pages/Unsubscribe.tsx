@@ -1,4 +1,5 @@
 import { useState, useRef } from 'react'
+import { SUPABASE_URL, SUPABASE_ANON_KEY } from '../lib/supabase';
 import { Link } from 'react-router-dom'
 import { CheckCircle, AlertCircle, Loader2 } from 'lucide-react'
 import ShopNav from '../components/ShopNav'
@@ -13,8 +14,6 @@ function track(event: string, data?: Record<string, unknown>) {
   } catch { /* ignore */ }
 }
 
-const SUPABASE_URL = import.meta.env.VITE_SUPABASE_URL
-const SUPABASE_ANON_KEY = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY
 
 export default function Unsubscribe() {
   const lang = useLang()

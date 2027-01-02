@@ -463,7 +463,7 @@ const fi: ShopCopy = {
       sub: '',
       items: [
         { title: 'Mainoslinkit', description: 'Sivustolla on mainoksia ja mainoslinkkejä.' },
-        { title: 'Emme myy saamelaiskäsitöitä', description: 'Osta ne suoraan tekijältä tai valtuutetulta myyjältä ja etsi Sámi Duodji -merkki.' },
+        { title: 'Emme myy saamelaiskäsitöitä', description: 'Osta ne suoraan tekijältä tai valtuutetulta myyjältä ja etsi Sámi\u00a0Duodji\u00a0-\u2060merkki.' },
       ],
     },
   },
@@ -525,7 +525,7 @@ const fi: ShopCopy = {
     detailsSource: (partner, date) => `Tuotetiedot: ${partner}, luettu ${date}`,
   },
   faqAnswerFixes: {
-    1: 'Kyllä. Duodji on saamenkielinen sana perinteiselle käsityölle, ja pyöreä Sámi Duodji -tavaramerkki on aitoustakuu, joka myönnetään saamelaisten tekijöiden perinteisin menetelmin ja materiaalein valmistamille tuotteille. Kun valitset merkillä varustetun tuotteen tai ostat suoraan nimetyltä saamelaiselta käsityöläiseltä tai valtuutetulta myyjältä, tuki menee yhteisölle ja työ on aitoa, ei tehtaassa jäljiteltyä. LaplandGiftsin valikoimassa ei ole yhtään saamelaiskäsityötä. Ohjaamme mieluummin duodji-myyjän luo kuin myymme jäljitelmän.',
+    1: 'Kyllä. Duodji on saamenkielinen sana perinteiselle käsityölle, ja pyöreä Sámi\u00a0Duodji\u00a0-\u2060tavaramerkki on aitoustakuu, joka myönnetään saamelaisten tekijöiden perinteisin menetelmin ja materiaalein valmistamille tuotteille. Kun valitset merkillä varustetun tuotteen tai ostat suoraan nimetyltä saamelaiselta käsityöläiseltä tai valtuutetulta myyjältä, tuki menee yhteisölle ja työ on aitoa, ei tehtaassa jäljiteltyä. LaplandGiftsin valikoimassa ei ole yhtään saamelaiskäsityötä. Ohjaamme mieluummin duodji-myyjän luo kuin myymme jäljitelmän.',
     2: 'Osa lähettää, osa ei. Jokaisessa kortissa lukee, mihin maihin kauppa toimittaa. Ruoassa säännöt ovat tiukemmat, esimerkiksi poron kuivalihaa ei saa postittaa Britanniaan, Yhdysvaltoihin eikä Japaniin.',
     5: 'Tilaa ulkomaille viimeistään marraskuussa. Tarkka viimeinen tilauspäivä lukee kaupan omilla sivuilla.',
   },

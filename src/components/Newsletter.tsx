@@ -1,4 +1,5 @@
 import { useLang, type Lang } from '../i18n/useLang'
+import { SUPABASE_URL, SUPABASE_ANON_KEY } from '../lib/supabase';
 import { trackNewsletterSignup } from '../lib/analytics'
 import { COPY } from '../locales/copy'
 import UutiskirjeKortti from '../shared/uutiskirje/UutiskirjeKortti'
@@ -32,8 +33,8 @@ export default function Newsletter() {
         { href: '/guides/7-Days-of-Lapland-Magic-2026a.pdf', label: t.btnSeven },
       ]}
       guidesNote={OPPAIDEN_KIELI[lang]}
-      supabaseUrl={import.meta.env.VITE_SUPABASE_URL}
-      supabaseAnonKey={import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY}
+      supabaseUrl={SUPABASE_URL}
+      supabaseAnonKey={SUPABASE_ANON_KEY}
       onSubscribed={() => trackNewsletterSignup('laplandgifts-guides')}
     />
   )
