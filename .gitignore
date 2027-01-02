@@ -26,3 +26,4 @@ dist-ssr
 # Kumppanien alkuperäiset tuotekuvat (lataus- ja muunnostyöhakemisto).
 # Julkaistavat tiedostot ovat public/images/prod-*.webp|avif.
 raw
+.env

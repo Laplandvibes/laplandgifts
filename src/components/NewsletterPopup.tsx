@@ -1,10 +1,9 @@
 import SharedNewsletterPopup from '../shared/NewsletterPopup';
+import { SUPABASE_URL, SUPABASE_ANON_KEY } from '../lib/supabase';
 import { asetaOstosivut } from '../shared/nostot';
 import { useLang } from '../i18n/useLang';
 import { POPUP_LETTER } from './newsletterPopupSite';
 
-const SUPABASE_URL = import.meta.env.VITE_SUPABASE_URL as string | undefined;
-const SUPABASE_ANON_KEY = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY as string | undefined;
 
 // Tuotesivulla ei nouse kirjettä eikä sovelluskorttia (sääntö 148 d).
 asetaOstosivut(/^\/product\//);
