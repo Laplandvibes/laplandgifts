@@ -13,3 +13,9 @@ export const ilmoittautuminen = (p: { tuote: IlmoitusTuote; vaihto?: string; sah
   channel: p.kanava,
   website: p.ansa,
 })
+
+/**
+ * Sähköpostin linkki epäonnistui. Vain palvelimen INVALID_TOKEN kertoo, ettei linkki enää toimi. Pyyntöraja, katko ja
+ * tietokantavirhe ovat ohimeneviä, joten kävijä saa yrittää samalla linkillä uudelleen eikä luule olevansa poissa listalta.
+ */
+export const linkkiVirhe = (koodi: string): 'vanha' | 'yhteys' => (koodi === 'INVALID_TOKEN' ? 'vanha' : 'yhteys')

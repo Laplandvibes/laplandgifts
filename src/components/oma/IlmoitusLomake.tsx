@@ -2,12 +2,12 @@ import { useEffect, useRef, useState } from 'react'
 import { useLocation } from 'react-router-dom'
 import { SUPABASE_URL } from '../../lib/supabase'
 import { ASETUKSET, type Kieli } from '../../oma/asetukset'
-import { ilmoittautuminen } from '../../oma/ilmoitus'
+import { ilmoittautuminen, linkkiVirhe } from '../../oma/ilmoitus'
 import { suostumus, type IlmoitusTuote } from '../../oma/odotetut'
 import { OMAT_TEKSTIT } from '../../oma/tekstit'
 
 const OSOITE = `${SUPABASE_URL}/functions/v1/merch-waitlist`
-type Tila = 'auki' | 'odota' | 'valmis' | 'virhe' | 'vahvistettu' | 'peruttu' | 'vanha'
+type Tila = 'auki' | 'odota' | 'valmis' | 'virhe' | 'vahvistettu' | 'peruttu' | 'vanha' | 'yhteys'
 
 const laheta = async (runko: object) => {
   const r = await fetch(OSOITE, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(runko) })
@@ -28,6 +28,7 @@ export default function IlmoitusLomake({ tuote, vaihto, kieli }: { tuote: Ilmoit
   const [lupa, setLupa] = useState(false)
   const [ansa, setAnsa] = useState('')
   const [tila, setTila] = useState<Tila>('auki')
+  const [yritys, setYritys] = useState(0)
   // Suostumus koskee yhtä tuotetta. Kun kävijä vaihtaa tuotetta, hän hyväksyy uuden lauseen ja voi ilmoittautua molempiin.
   const [edellinen, setEdellinen] = useState(tuote)
   if (tuote !== edellinen) { setEdellinen(tuote); setLupa(false); setTila('auki') }
@@ -38,9 +39,9 @@ export default function IlmoitusLomake({ tuote, vaihto, kieli }: { tuote: Ilmoit
     let elossa = true
     laheta({ action: m[1] === 'peru' ? 'unsubscribe' : 'confirm', token: m[2] })
       .then((v) => { if (elossa) setTila(v.state === 'unsubscribed' ? 'peruttu' : 'vahvistettu') })
-      .catch(() => { if (elossa) setTila('vanha') })
+      .catch((e: Error) => { if (elossa) setTila(linkkiVirhe(e.message)) })
     return () => { elossa = false }
-  }, [hash])
+  }, [hash, yritys])
 
   // Vastaus tulee lomakkeen tilalle. Puhelimella se jäisi muuten kuvan alle piiloon, kun kävijä tulee sähköpostista.
   const valmis = tila !== 'auki' && tila !== 'odota' && tila !== 'virhe'
@@ -63,7 +64,9 @@ export default function IlmoitusLomake({ tuote, vaihto, kieli }: { tuote: Ilmoit
       <div className="oma-laatikko oma-pino" role="status" ref={vastaus}>
         {tila === 'valmis'
           ? <><h2>{t.valmis}</h2><p>{t.valmisTeksti}</p>{ASETUKSET.ilmoitus !== 'auki' && <p className="asa-vinkki oma-vinkki">{t.valmisEsikatselu}</p>}</>
-          : <h2>{t[tila as 'vahvistettu' | 'peruttu' | 'vanha']}</h2>}
+          : tila === 'yhteys'
+            ? <><h2>{t.yhteys}</h2><p>{t.yhteysTeksti}</p><button type="button" className="ev-nappi ev-nappi--teko" onClick={() => setYritys(yritys + 1)}>{t.yritaUudelleen}</button></>
+            : <h2>{t[tila as 'vahvistettu' | 'peruttu' | 'vanha']}</h2>}
       </div>
     )
   return (

@@ -10,7 +10,7 @@ import { allekirjoitusKelpaa, hmac, istunnonTiedot, lomake } from '../palvelin/s
 import { MuistiVarasto } from '../palvelin/varasto'
 import { omatSivut, omatVaiheet } from '../reitit'
 import { luoTilaus, siirra, summa, tilausnumero, type Tilaus } from '../tilaus'
-import { ilmoittautuminen } from '../ilmoitus'
+import { ilmoittautuminen, linkkiVirhe } from '../ilmoitus'
 import { ODOTETUT, suostumus, type IlmoitusTuote } from '../odotetut'
 import { hyllynTekstit, OMAT_TEKSTIT } from '../tekstit'
 import { hyllynKortit, hyllynRyhmat, hyllynTuotteet, LUETTELO, metaKuvaus, nostot, OMAT } from '../tuotteet'
@@ -82,6 +82,10 @@ describe('ilmoita minulle', () => {
     expect(suostumus('tunturiverkkarit', 'fi')).toBe('Lähettäkää minulle yksi viesti, kun tunturiverkkarit tulevat myyntiin.')
     expect(suostumus('tunturiverkkarit', 'en')).toBe('Send me one email when the tracksuit goes on sale.')
     expect(suostumus('hanskat', 'en')).toBe('Send me one email when the gloves go on sale.')
+  })
+  it('vain vanhentunut linkki sanotaan vanhentuneeksi', () => {
+    expect(linkkiVirhe('INVALID_TOKEN')).toBe('vanha')
+    for (const k of ['RATE_LIMIT', 'DB', '502', 'Failed to fetch']) expect(linkkiVirhe(k)).toBe('yhteys')
   })
   it('luettelon tuote vie samalle sivulle kuin palvelimen viesti', () => {
     for (const t of LUETTELO) if (t.ilmoitus) expect(ODOTETUT[t.ilmoitus as IlmoitusTuote].slug).toBe(t.slug)
