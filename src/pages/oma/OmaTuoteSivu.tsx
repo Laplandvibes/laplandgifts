@@ -10,6 +10,7 @@ import { useLocation } from 'react-router-dom'
 import { ASETUKSET, kaupanKieli, kauppaToimii, MYYJA } from '../../oma/asetukset'
 import { arvioituSaapuminen, euro, veroteksti } from '../../oma/hinta'
 import { EHDOT, OMA, TILAUS } from '../../oma/polut'
+import { sido } from '../../oma/sido'
 import { maksutavat, OMAT_TEKSTIT } from '../../oma/tekstit'
 import { ENINTAAN } from '../../oma/tilaus'
 import { metaKuvaus, nostot, omaPolku, omaTuote, tuotekoodi, vaihto } from '../../oma/tuotteet'
@@ -37,7 +38,7 @@ function Sivu({ slug }: { slug: string }) {
   const valittu = vaihto(tuote, haku.get('v')) ?? tuote.valinta?.vaihdot[0]
   const kuvat = valittu?.kuvat ?? tuote.kuvat
   const nimi = tuote.nimi[kieli]
-  const valitse = (id: string) => { setHaku({ v: id }, { replace: true }); setKuva(0) }
+  const valitse = (id: string) => { setHaku((h) => { h.set('v', id); return h }, { replace: true }); setKuva(0) }
   const osta = () => siirry(`${to(TILAUS)}?${new URLSearchParams({ t: tuote.slug, ...(valittu ? { v: valittu.id } : {}), n: String(maara) })}`)
   const alt = valittu?.kuvat ? `${tuote.kuvaAlt[kieli]}, ${valittu.nimi[kieli]}` : tuote.kuvaAlt[kieli]
 
@@ -107,7 +108,7 @@ function Sivu({ slug }: { slug: string }) {
         <section>
           <h2>{t.tuote.tiedot}</h2>
           <dl className="oma-ehdot">
-            {tuote.tiedot.map((x) => <div key={x.nimi.fi}><dt>{x.nimi[kieli]}</dt><dd>{x.arvo[kieli]}</dd></div>)}
+            {tuote.tiedot.map((x) => <div key={x.nimi.fi}><dt>{x.nimi[kieli]}</dt><dd>{sido(x.arvo[kieli])}</dd></div>)}
             {!tulossa && <div><dt>{t.tuote.tuotekoodi}</dt><dd>{tuotekoodi(tuote, valittu?.id)}</dd></div>}
           </dl>
         </section>

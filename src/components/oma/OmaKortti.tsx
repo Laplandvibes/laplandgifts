@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
 import { useLocalePath } from '../../i18n/useLang'
 import { kauppaToimii, type Kieli } from '../../oma/asetukset'
@@ -11,9 +11,11 @@ import OmaKuva from './OmaKuva'
 export default function OmaKortti({ tuote, kieli, leve = false, yksin = false }: { tuote: Korttituote; kieli: Kieli; leve?: boolean; /** Puhelimessa koko rivin levyinen, kuva tekstin vieressä. */ yksin?: boolean }) {
   const to = useLocalePath()
   const t = OMAT_TEKSTIT[kieli]
+  // Lähde (esimerkiksi video) säilyy hyllystä tuotteen lomakkeelle asti.
+  const lahde = useSearchParams()[0].get('utm_source')
   const kuvat = leve ? vaihtokuvat(tuote) : [tuote.kuvat[0]]
   return (
-    <Link to={to(omaPolku(tuote))} className={`oma-kortti${leve ? ' oma-kortti--leve' : ''}${yksin ? ' oma-kortti--yksin' : ''}`}>
+    <Link to={`${to(omaPolku(tuote))}${lahde ? `?utm_source=${encodeURIComponent(lahde)}` : ''}`} className={`oma-kortti${leve ? ' oma-kortti--leve' : ''}${yksin ? ' oma-kortti--yksin' : ''}`}>
       <div className={`oma-kortti-kuva${tuote.slug === 'tracksuit' ? ' oma-kortti-kuva--asu' : ''}`}>
         {kuvat.map((k, i) => (
           <OmaKuva key={k} nimi={k} alt={i === 0 ? tuote.kuvaAlt[kieli] : ''} koko="(min-width: 1024px) 460px, 46vw" />
