@@ -1,11 +1,12 @@
 import { useEffect, useRef, useState } from 'react'
 import { useLocation } from 'react-router-dom'
+import { SUPABASE_URL } from '../../lib/supabase'
 import { ASETUKSET, type Kieli } from '../../oma/asetukset'
 import { ilmoittautuminen } from '../../oma/ilmoitus'
 import { suostumus, type IlmoitusTuote } from '../../oma/odotetut'
 import { OMAT_TEKSTIT } from '../../oma/tekstit'
 
-const OSOITE = `${import.meta.env.VITE_SUPABASE_URL}/functions/v1/merch-waitlist`
+const OSOITE = `${SUPABASE_URL}/functions/v1/merch-waitlist`
 type Tila = 'auki' | 'odota' | 'valmis' | 'virhe' | 'vahvistettu' | 'peruttu' | 'vanha'
 
 const laheta = async (runko: object) => {

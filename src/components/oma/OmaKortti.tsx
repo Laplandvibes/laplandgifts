@@ -15,14 +15,14 @@ export default function OmaKortti({ tuote, kieli, leve = false, yksin = false }:
   const lahde = useSearchParams()[0].get('utm_source')
   const kuvat = leve ? vaihtokuvat(tuote) : [tuote.kuvat[0]]
   return (
-    <Link to={`${to(omaPolku(tuote))}${lahde ? `?utm_source=${encodeURIComponent(lahde)}` : ''}`} className={`oma-kortti${leve ? ' oma-kortti--leve' : ''}${yksin ? ' oma-kortti--yksin' : ''}${tuote.kysely ? ' oma-kortti--kysely' : ''}`}>
-      {!tuote.kysely && <div className={`oma-kortti-kuva${tuote.slug === 'tracksuit' ? ' oma-kortti-kuva--asu' : ''}`}>
+    <Link to={`${to(omaPolku(tuote))}${lahde ? `?utm_source=${encodeURIComponent(lahde)}` : ''}`} className={`oma-kortti${leve ? ' oma-kortti--leve' : ''}${yksin ? ' oma-kortti--yksin' : ''}`}>
+      <div className={`oma-kortti-kuva${tuote.slug === 'tracksuit' ? ' oma-kortti-kuva--asu' : ''}`}>
         {kuvat.map((k, i) => (
           <OmaKuva key={k} nimi={k} alt={i === 0 ? tuote.kuvaAlt[kieli] : ''} koko="(min-width: 1024px) 460px, 46vw" />
         ))}
-      </div>}
+      </div>
       <div className="oma-kortti-teksti">
-        <span className="oma-merkki">{kauppaToimii() ? t.merkki : tuote.kysely ? t.ilmoitus.kysymys : t.ilmoitus.merkki}</span>
+        <span className="oma-merkki">{kauppaToimii() ? t.merkki : t.ilmoitus.merkki}</span>
         <h3>{tuote.nimi[kieli]}</h3>
         <span className="oma-kortti-lyhyt">{tuote.lyhyt[kieli]}</span>
         <div className="oma-kortti-ala">

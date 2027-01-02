@@ -32,7 +32,7 @@ export interface OmaTuote {
   slug: string
   koodi: string
   ryhma: Ryhma
-  /** Tuotetta ei vielä ole. Kortissa ei ole kuvaa, ja sivulla kysytään, haluaisiko kävijä sellaisen (pages/oma/Kysely). */
+  /** Tuotetta ei vielä ole. Hyllyn lopun kysymys (components/oma/Toive) vie sivulle, jolla voi pyytää viestin (pages/oma/Kysely). Korttia ei ole. */
   kysely?: boolean
   /** Päivä, jona Hero kuittasi tuotteen kuvan. Ilman sitä tuote ei näy. */
   kuitattu?: string
@@ -356,7 +356,7 @@ export const OMAT = LUETTELO.filter((t): t is Myytava => t.hintaSentit !== undef
 
 export const omaTuote = (slug: string | undefined) => LUETTELO.find((t) => t.slug === slug)
 /** Mitä kortti tarvitsee. Verkkarit ovat hyllyssä ennen myynnin alkua, vaikka niillä ei ole vielä hintaa. */
-export type Korttituote = Pick<OmaTuote, 'slug' | 'ryhma' | 'nimi' | 'lyhyt' | 'kuvat' | 'kuvaAlt' | 'valinta' | 'kysely'> & { hintaSentit?: number }
+export type Korttituote = Pick<OmaTuote, 'slug' | 'ryhma' | 'nimi' | 'lyhyt' | 'kuvat' | 'kuvaAlt' | 'valinta'> & { hintaSentit?: number }
 export const VERKKARIKORTTI: Korttituote = {
   slug: 'tracksuit',
   ryhma: 'verkkarit',
@@ -369,7 +369,7 @@ export const VERKKARIKORTTI: Korttituote = {
 export const hyllynTuotteet = (a: Pick<Asetukset, 'myynti'> = ASETUKSET, kaikki: OmaTuote[] = LUETTELO): OmaTuote[] =>
   kaikki.filter((t) => t.kuitattu && (kauppaToimii(a) ? t.hintaSentit !== undefined : t.ilmoitus))
 export const hyllynKortit = (a: Pick<Asetukset, 'myynti'> = ASETUKSET, kaikki: OmaTuote[] = LUETTELO): Korttituote[] =>
-  kauppaToimii(a) ? hyllynTuotteet(a, kaikki) : [...hyllynTuotteet(a, kaikki), VERKKARIKORTTI]
+  kauppaToimii(a) ? hyllynTuotteet(a, kaikki) : [...hyllynTuotteet(a, kaikki).filter((t) => !t.kysely), VERKKARIKORTTI]
 
 /** Kolme kuvaa vierekkäin, kun vaihdoilla on omat kuvat (hahmot, värit, paikat). */
 export const vaihtokuvat = (t: Korttituote) => [...new Set(t.valinta?.vaihdot.flatMap((v) => v.kuvat?.slice(0, 1) ?? []))].slice(0, 3)
@@ -382,18 +382,18 @@ export const hyllynRyhmat = (a: Pick<Asetukset, 'myynti'> = ASETUKSET, kaikki: O
   RYHMAT.map((id) => {
     const tuotteet = hyllynKortit(a, kaikki).filter((t) => t.ryhma === id)
     const leve = tuotteet.map((t) => vaihtokuvat(t).length === 3)
-    const kapeita = leve.filter((x, i) => !x && !tuotteet[i].kysely).length
+    const kapeita = leve.filter((x) => !x).length
     return {
       id,
-      leveys: Math.min(3, leve.reduce((n, x, i) => n + (tuotteet[i].kysely ? 3 : x ? 2 : 1), 0)),
-      kortit: tuotteet.map((tuote, i) => ({ tuote, leve: leve[i], yksin: !tuote.kysely && !leve[i] && kapeita % 2 === 1 && i === leve.lastIndexOf(false) })),
+      leveys: Math.min(3, leve.reduce((n, x) => n + (x ? 2 : 1), 0)),
+      kortit: tuotteet.map((tuote, i) => ({ tuote, leve: leve[i], yksin: !leve[i] && kapeita % 2 === 1 && i === leve.lastIndexOf(false) })),
     }
   }).filter((r) => r.kortit.length)
 
 /** Etusivun nosto ja "Muut omat tuotteemme" alkavat näistä. */
 const KARKI = ['character-mug', 'fell-beanie', 'tracksuit', 'poster']
 export const nostot = (a: Pick<Asetukset, 'myynti'> = ASETUKSET, ilman?: string): Korttituote[] => {
-  const k = hyllynKortit(a).filter((t) => t.slug !== ilman && !t.kysely)
+  const k = hyllynKortit(a).filter((t) => t.slug !== ilman)
   return (kauppaToimii(a) ? k : [...KARKI.flatMap((s) => k.filter((t) => t.slug === s)), ...k.filter((t) => !KARKI.includes(t.slug))]).slice(0, 4)
 }
 /** Hakutuloksen kuvaus. Ennen myynnin alkua siinä ei luvata toimitusta. */
