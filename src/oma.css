@@ -60,7 +60,7 @@
 .oma-hylly--ryhmat { grid-auto-flow: dense; row-gap: clamp(28px, 3vw, 40px); }
 .oma-ryhma { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; grid-template-rows: auto; gap: var(--ev-rako); align-content: stretch; }
 .oma-ryhma > h2 { grid-column: 1 / -1; margin-bottom: -6px; font-size: clamp(21px, 19px + .6vw, 28px); line-height: 1.15; }
-@media (min-width: 1024px) { .oma-ryhma { grid-column: span var(--n); grid-template-rows: auto 1fr; } .oma-ryhma .oma-kortti--leve .oma-kortti-kuva { min-height: 300px; } .oma-ryhma .oma-kortti--leve .oma-kortti-kuva img:not([src*="hahmo-"]) { scale: 1.2; } }
+@media (min-width: 1024px) { .oma-ryhma { grid-column: span var(--n); grid-template-rows: auto 1fr; } .oma-ryhma .oma-kortti--leve .oma-kortti-kuva { min-height: 300px; } .oma-ryhma .oma-kortti--leve .oma-kortti-kuva img:not([src*="hahmo-"]) { scale: 1.2; mix-blend-mode: multiply; } }
 @media (max-width: 1023.98px) { .oma-ryhma > h2 { margin-bottom: 0; } }
 @media (max-width: 1023.98px) {
   .oma-kortti--yksin { grid-column: 1 / -1; flex-direction: row; }
