@@ -36,7 +36,8 @@
 .oma-kortti:hover .oma-kortti-nappi { background: #BE185D; }
 .oma-kortti:hover .oma-kortti-nappi svg { transform: translateX(3px); }
 .oma-kortti-nappi:only-child { flex: 1; }
-.oma-kortti-kuva--asu { background: #DCE9F7; }
+/* Valkoiset hihat ja housut erottuvat vasta tummemmasta sinisestä (Hero 2.1.2027). */
+.oma-kortti-kuva--asu { background: linear-gradient(180deg, #AEC3DE, #8AA4C8); }
 .oma-kortti-kuva--asu img { padding: 10px; }
 .oma-kortti--leve { grid-column: span 2; }
 /* Kuvien valkoinen reuna saa mennä päällekkäin, jolloin mukit näkyvät isompina. */
@@ -78,7 +79,7 @@
 .oma-parit { display: grid; gap: var(--ev-rako); margin-top: calc(var(--ev-vali) / 2); }
 @media (min-width: 1024px) { .oma-parit:not(.oma-parit--yksi) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .oma-nostokortti { display: grid; grid-template-columns: 38% minmax(0, 1fr); overflow: hidden; border: 1px solid #9DB4D2; border-radius: 20px; background: #fff; box-shadow: var(--ev-varjo); }
-.oma-nostokortti-kuva { position: relative; min-height: 220px; background: #DCE9F7; }
+.oma-nostokortti-kuva { position: relative; min-height: 220px; background: linear-gradient(180deg, #AEC3DE, #8AA4C8); }
 .oma-nostokortti-kuva img { position: absolute; inset: 0; width: 100%; height: 100%; padding: 12px 8px; object-fit: contain; }
 .oma-nostokortti-kuva--foto img { padding: 0; object-fit: cover; }
 .oma-nostokortti > div:last-child { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 10px; padding: 18px 16px; }
@@ -102,7 +103,7 @@
 .oma-pikkukuvat img { width: 100%; height: 100%; object-fit: contain; }
 /* Verkkarien mallikuvat: jokaisen kuvan alla lukee, ettei se ole valokuva. */
 .oma-mallikuva { min-width: 0; margin: 0; }
-.oma-mallikuva > div { overflow: hidden; height: clamp(250px, 36svh, 340px); border: 1px solid #9DB4D2; border-radius: 22px; background: #DCE9F7; box-shadow: var(--ev-varjo); }
+.oma-mallikuva > div { overflow: hidden; height: clamp(250px, 36svh, 340px); border: 1px solid #7F9ABF; border-radius: 22px; background: linear-gradient(180deg, #AEC3DE, #8AA4C8); box-shadow: var(--ev-varjo); }
 .oma-mallikuva img { width: 100%; height: 100%; padding: 14px; object-fit: contain; }
 .oma-mallikuva figcaption { margin-top: 8px; font-size: 14px; line-height: 1.45; color: var(--ev-sivu); }
 .oma-mallikuvat { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px var(--ev-rako); margin-top: 24px; }

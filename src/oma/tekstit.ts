@@ -143,7 +143,7 @@ const fi = {
     otsikko: 'Tunturiverkkarit tulevat',
     johdanto: 'Pinkki taivas, valkoinen tunturi ja #LaplandVibes hihoissa. Takki, housut ja huivi samaa sarjaa.',
     tilauksesta: 'Tehdään tilauksesta. Emme ole avanneet myyntiä vielä. Jätä sähköpostisi, niin saat viestin, kun verkkarit tulevat myyntiin.',
-    alt: ['Pinkki ja valkoinen tunturiverkkariasu edestä', 'Pinkki ja valkoinen tunturiverkkariasu takaa', 'Takin hiha, jossa lukee #LaplandVibes', '#LaplandVibes-huivi'],
+    alt: ['Pinkki ja valkoinen tunturiverkkariasu edestä', 'Tunturiverkkarien takki takaa, selässä #LaplandVibes', 'Takin hiha, jossa lukee #LaplandVibes', '#LaplandVibes-huivi'],
   },
   ilmoitus: {
     merkki: 'Tulossa',
@@ -308,7 +308,7 @@ const en: OmatTekstit = {
     otsikko: 'The fell tracksuit is coming',
     johdanto: 'A pink sky, a white fell and #LaplandVibes down the sleeves. Jacket, joggers and scarf in one set.',
     tilauksesta: 'Made to order. Sales are not open yet. Leave your email and we’ll tell you when you can buy it.',
-    alt: ['Pink and white fell tracksuit, front', 'Pink and white fell tracksuit, back', 'Jacket sleeve reading #LaplandVibes', '#LaplandVibes scarf'],
+    alt: ['Pink and white fell tracksuit, front', 'Fell tracksuit jacket from behind, #LaplandVibes on the back', 'Jacket sleeve reading #LaplandVibes', '#LaplandVibes scarf'],
   },
   ilmoitus: {
     merkki: 'Coming soon',
