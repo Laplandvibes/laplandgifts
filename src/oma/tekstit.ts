@@ -15,12 +15,12 @@ const fi = {
   /** Hylly ennen myynnin alkua: ei hintaa, ei toimitusaikaa, ei ostamista. */
   tulossa: {
     esikatselu: 'Esikatselu. Voit kokeilla lomaketta. Osoitetta ei tallenneta eikä viestiä lähetetä.',
-    otsikko: 'Omat Lappi-tuotteemme tulevat',
+    otsikko: 'Omat Lappi-\u2060tuotteemme tulevat',
     johdanto: 'Suunnittelimme nämä itse. Valitse tuote ja jätä sähköpostisi, niin saat yhden viestin, kun juuri se tulee myyntiin.',
     metaOtsikko: 'Lappi-mukit, pipo, julisteet ja verkkarit tulossa',
     metaKuvaus: 'LaplandVibesin omat Lappi-mukit, pipo, julisteet ja tunturiverkkarit ovat tulossa. Jätä sähköpostisi, niin saat viestin, kun valitsemasi tuote tulee myyntiin.',
   },
-  nosto: { otsikko: 'Omat Lappi-tuotteemme', johdanto: 'Suunnittelimme nämä itse, ja ostat ne suoraan meiltä. Toimitus Suomeen sisältyy hintaan.', kaikki: 'Kaikki omat tuotteet' },
+  nosto: { otsikko: 'Omat Lappi-\u2060tuotteemme', johdanto: 'Suunnittelimme nämä itse, ja ostat ne suoraan meiltä. Toimitus Suomeen sisältyy hintaan.', kaikki: 'Kaikki omat tuotteet' },
   kortti: 'Katso ja osta',
   hylly: {
     otsikko: 'Lappi-mukit, pipo ja julisteet',
