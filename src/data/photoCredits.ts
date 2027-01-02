@@ -223,6 +223,14 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     shows: "A snowy path between pole fences leading to the log buildings of Santa Claus Village, Rovaniemi",
     changes: "resized 1920x1280 to 1600x1067; no crop (ShareAlike)", checks: CHECKS,
   },
+  "exp-husky-reindeer": {
+    source: "Wikimedia Commons", title: "ReindeerRanua.jpg", author: "EfAston",
+    license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:ReindeerRanua.jpg", sourceId: "ReindeerRanua.jpg",
+    taken: "2009-10-11", retrieved: "2027-01-02",
+    shows: "A reindeer lying on the snow, Ranua",
+    changes: "resized 3968x2976 to 1600x1200; no crop (ShareAlike)", checks: CHECKS,
+  },
   "exp-kids-snowpark": {
     source: "Flickr", title: "Lapland 2021, Snowman World, Santa Claus Village", author: "John Dickinson",
     license: "Public Domain Mark 1.0", licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",

@@ -129,6 +129,13 @@ export const IMAGE_VARIANTS: Record<string, ImageVariant> = {
       800
     ]
   },
+  "exp-husky-reindeer": {
+    "full": 1600,
+    "w": [
+      480,
+      800
+    ]
+  },
   "exp-husky-selfdrive": {
     "full": 1600,
     "w": [

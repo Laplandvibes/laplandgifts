@@ -136,6 +136,7 @@ const SELECTION: Row[] = [
   // ── Joulupukki ────────────────────────────────────────────────────────
   [pick(CHRISTMAS_PICKS, 'Santa Claus Village'), 'exp-santavillage', 'santa', 'Santa Claus Village visit', 'Vierailu Joulupukin Pajakylässä'],
   [pick(HUSKY_PICKS, 'Santa Claus Village Husky Ride'), 'exp-santa-reindeer', 'santa', 'Husky ride at Santa Claus Village', 'Huskyajelu Joulupukin Pajakylässä'],
+  [pick(ACTIVITIES_PICKS, 'Husky & Reindeer Experience'), 'exp-husky-reindeer', 'santa', 'Huskies, reindeer and a snowmobile ride', 'Huskyt, porot ja kelkka-ajelu'],
 
   // ── Lapsille ──────────────────────────────────────────────────────────
   [pick(KIDS_PICKS, 'Snowman World'), 'exp-kids-snowpark', 'kids', 'Snowman World entry ticket', 'Snowman Worldin pääsylippu'],
