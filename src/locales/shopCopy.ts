@@ -297,7 +297,7 @@ const en: ShopCopy = {
       h2: 'Before you buy',
       sub: '',
       items: [
-        { title: 'We earn a commission', description: 'The shop pays it to us.' },
+        { title: 'Advertising links', description: 'This site contains ads and advertising links.' },
         { title: 'We don’t sell Sámi crafts', description: 'Buy them from the maker or an authorised seller, and look for the Sámi Duodji mark.' },
       ],
     },
@@ -462,8 +462,8 @@ const fi: ShopCopy = {
       h2: 'Hyvä tietää ennen ostoa',
       sub: '',
       items: [
-        { title: 'Saamme ostosta palkkion', description: 'Kauppa maksaa sen meille.' },
-        { title: 'Emme myy saamelaiskäsitöitä', description: 'Osta ne suoraan tekijältä tai valtuutetulta myyjältä ja etsi Sámi Duodji -merkki.' },
+        { title: 'Mainoslinkit', description: 'Sivustolla on mainoksia ja mainoslinkkejä.' },
+        { title: 'Emme myy saamelaiskäsitöitä', description: 'Osta ne suoraan tekijältä tai valtuutetulta myyjältä ja etsi Sámi\u00a0Duodji\u00a0-\u2060merkki.' },
       ],
     },
   },
@@ -525,7 +525,7 @@ const fi: ShopCopy = {
     detailsSource: (partner, date) => `Tuotetiedot: ${partner}, luettu ${date}`,
   },
   faqAnswerFixes: {
-    1: 'Kyllä. Duodji on saamenkielinen sana perinteiselle käsityölle, ja pyöreä Sámi Duodji -tavaramerkki on aitoustakuu, joka myönnetään saamelaisten tekijöiden perinteisin menetelmin ja materiaalein valmistamille tuotteille. Kun valitset merkillä varustetun tuotteen tai ostat suoraan nimetyltä saamelaiselta käsityöläiseltä tai valtuutetulta myyjältä, tuki menee yhteisölle ja työ on aitoa, ei tehtaassa jäljiteltyä. LaplandGiftsin valikoimassa ei ole yhtään saamelaiskäsityötä. Ohjaamme mieluummin duodji-myyjän luo kuin myymme jäljitelmän.',
+    1: 'Kyllä. Duodji on saamenkielinen sana perinteiselle käsityölle, ja pyöreä Sámi\u00a0Duodji\u00a0-\u2060tavaramerkki on aitoustakuu, joka myönnetään saamelaisten tekijöiden perinteisin menetelmin ja materiaalein valmistamille tuotteille. Kun valitset merkillä varustetun tuotteen tai ostat suoraan nimetyltä saamelaiselta käsityöläiseltä tai valtuutetulta myyjältä, tuki menee yhteisölle ja työ on aitoa, ei tehtaassa jäljiteltyä. LaplandGiftsin valikoimassa ei ole yhtään saamelaiskäsityötä. Ohjaamme mieluummin duodji-myyjän luo kuin myymme jäljitelmän.',
     2: 'Osa lähettää, osa ei. Jokaisessa kortissa lukee, mihin maihin kauppa toimittaa. Ruoassa säännöt ovat tiukemmat, esimerkiksi poron kuivalihaa ei saa postittaa Britanniaan, Yhdysvaltoihin eikä Japaniin.',
     5: 'Tilaa ulkomaille viimeistään marraskuussa. Tarkka viimeinen tilauspäivä lukee kaupan omilla sivuilla.',
   },
@@ -660,7 +660,7 @@ const de: ShopCopy = over({
       h2: 'Gut zu wissen vor dem Kauf',
       sub: '',
       items: [
-        { title: 'Wir erhalten eine Provision', description: 'Der Shop zahlt sie an uns.' },
+        { title: 'Werbelinks', description: 'Diese Website enthält Anzeigen und Werbelinks.' },
         { title: 'Wir verkaufen kein samisches Handwerk', description: 'Kaufen Sie es direkt in der Werkstatt oder bei autorisierten Händlern, und achten Sie auf das Zeichen Sámi Duodji.' },
       ],
     },
@@ -825,7 +825,7 @@ const sv: ShopCopy = over({
       h2: 'Bra att veta före köpet',
       sub: '',
       items: [
-        { title: 'Vi får provision på köpet', description: 'Butiken betalar den till oss.' },
+        { title: 'Annonslänkar', description: 'Webbplatsen innehåller annonser och annonslänkar.' },
         { title: 'Vi säljer inte samiskt hantverk', description: 'Köp det direkt av hantverkaren eller en auktoriserad säljare och leta efter märket Sámi Duodji.' },
       ],
     },
@@ -991,7 +991,7 @@ const fr: ShopCopy = over({
       h2: 'À savoir avant d’acheter',
       sub: '',
       items: [
-        { title: 'Nous touchons une commission', description: 'C’est la boutique qui nous la verse.' },
+        { title: 'Liens publicitaires', description: 'Ce site contient des publicités et des liens publicitaires.' },
         { title: 'Nous ne vendons pas d’artisanat sami', description: 'Achetez-le directement à l’artisan ou chez un vendeur agréé, et cherchez la marque Sámi Duodji.' },
       ],
     },
@@ -1156,7 +1156,7 @@ const es: ShopCopy = over({
       h2: 'Antes de comprar',
       sub: '',
       items: [
-        { title: 'Recibimos una comisión', description: 'La tienda nos la paga a nosotros.' },
+        { title: 'Enlaces publicitarios', description: 'Este sitio contiene anuncios y enlaces publicitarios.' },
         { title: 'No vendemos artesanía sami', description: 'Cómprela directamente al artesano o a un vendedor autorizado, y busque la marca Sámi Duodji.' },
       ],
     },
@@ -1321,7 +1321,7 @@ const it: ShopCopy = over({
       h2: 'Da sapere prima dell’acquisto',
       sub: '',
       items: [
-        { title: 'Riceviamo una commissione', description: 'Ce la paga il negozio.' },
+        { title: 'Link pubblicitari', description: 'Questo sito contiene annunci e link pubblicitari.' },
         { title: 'Non vendiamo artigianato sami', description: 'Lo compri direttamente dall’artigiano o da un rivenditore autorizzato e cerchi il marchio Sámi Duodji.' },
       ],
     },
@@ -1486,7 +1486,7 @@ const nl: ShopCopy = over({
       h2: 'Goed om te weten',
       sub: '',
       items: [
-        { title: 'Wij krijgen commissie', description: 'De winkel betaalt die aan ons.' },
+        { title: 'Advertentielinks', description: 'Deze site bevat advertenties en advertentielinks.' },
         { title: 'Wij verkopen geen Samisch ambacht', description: 'Koop het bij de maker of een erkende verkoper en let op het merk Sámi Duodji.' },
       ],
     },
@@ -1651,7 +1651,7 @@ const ptBR: ShopCopy = over({
       h2: 'Bom saber antes de comprar',
       sub: '',
       items: [
-        { title: 'Recebemos uma comissão', description: 'Quem paga é a loja.' },
+        { title: 'Links publicitários', description: 'Este site contém anúncios e links publicitários.' },
         { title: 'Não vendemos artesanato sámi', description: 'Compre direto de quem faz ou de um vendedor autorizado e procure a marca Sámi Duodji.' },
       ],
     },
@@ -1816,7 +1816,7 @@ const ja: ShopCopy = over({
       h2: '購入前に知っておきたいこと',
       sub: '',
       items: [
-        { title: '購入ごとに手数料を受け取っています', description: '手数料はショップが私たちに支払います。' },
+        { title: '広告リンクについて', description: 'このサイトには広告と広告リンクが含まれます。' },
         { title: 'サーミの手工芸品は販売していません', description: '作り手本人か正規の販売者から購入し、Sámi Duodjiのマークをご確認ください。' },
       ],
     },
@@ -1981,7 +1981,7 @@ const zhCN: ShopCopy = over({
       h2: '购买前须知',
       sub: '',
       items: [
-        { title: '我们会获得佣金', description: '由商店支付给我们。' },
+        { title: '广告链接', description: '本网站包含广告和广告链接。' },
         { title: '我们不销售萨米手工艺品', description: '请直接向制作者或授权卖家购买，并认准 Sámi Duodji 标志。' },
       ],
     },
@@ -2146,7 +2146,7 @@ const ko: ShopCopy = over({
       h2: '구매 전에 알아 두세요',
       sub: '',
       items: [
-        { title: '저희는 수수료를 받습니다', description: '수수료는 상점이 저희에게 지급합니다.' },
+        { title: '광고 링크 안내', description: '이 사이트에는 광고와 광고 링크가 있습니다.' },
         { title: '사미 수공예품은 판매하지 않습니다', description: '만든 사람이나 공인 판매처에서 직접 구매하고 Sámi Duodji 마크를 확인하세요.' },
       ],
     },

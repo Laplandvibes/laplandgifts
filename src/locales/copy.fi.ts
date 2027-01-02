@@ -153,8 +153,8 @@ const fi: ChromeCopy = {
         a: 'Aidoimmat Lapin matkamuistot ovat paikallisten käsialaa: puukko, kuksa (visakoivun pahkasta veistetty juomakuppi), poronnahkatuotteet, villatekstiilit sekä luonnonantimet kuten lakkahillo, puolukkasäilyke ja koivunmahlatuotteet. Saamelainen duodji-käsityö, hopeakorut, sarvityöt ja punotut vyönauhat on arvostetuinta. Etsi tekijän nimeä tai alkuperätodistusta.',
       },
       {
-        q: 'Voinko ostaa saamelaista käsityötä eettisesti, ja mikä on Sámi Duodji -merkki?',
-        a: 'Kyllä. Duodji on saamenkielinen sana perinteiselle käsityölle, ja pyöreä Sámi Duodji -tavaramerkki on aitoustakuu, joka myönnetään saamelaisten tekijöiden perinteisin menetelmin ja materiaalein valmistamille tuotteille. Kun valitset merkillä varustetun tuotteen tai ostat suoraan nimetyltä saamelaiselta käsityöläiseltä tai valtuutetulta myyjältä, tuki menee yhteisölle ja työ on aitoa, ei tehtaassa jäljiteltyä. LaplandGiftsin valikoimassa ei ole yhtään saamelaiskäsityötä. Ohjaamme mieluummin duodji-myyjän luo kuin myymme jäljitelmän.',
+        q: 'Voinko ostaa saamelaista käsityötä eettisesti, ja mikä on Sámi\u00a0Duodji\u00a0-\u2060merkki?',
+        a: 'Kyllä. Duodji on saamenkielinen sana perinteiselle käsityölle, ja pyöreä Sámi\u00a0Duodji\u00a0-\u2060tavaramerkki on aitoustakuu, joka myönnetään saamelaisten tekijöiden perinteisin menetelmin ja materiaalein valmistamille tuotteille. Kun valitset merkillä varustetun tuotteen tai ostat suoraan nimetyltä saamelaiselta käsityöläiseltä tai valtuutetulta myyjältä, tuki menee yhteisölle ja työ on aitoa, ei tehtaassa jäljiteltyä. LaplandGiftsin valikoimassa ei ole yhtään saamelaiskäsityötä. Ohjaamme mieluummin duodji-myyjän luo kuin myymme jäljitelmän.',
       },
       {
         q: 'Lähettävätkö Lapin kaupat lahjoja ulkomaille?',
