@@ -1,17 +1,27 @@
 import { ASETUKSET, kauppaToimii, type Asetukset, type Kaksi } from './asetukset.ts'
-import type { IlmoitusTuote } from './ilmoitus.ts'
+import type { IlmoitusTuote } from './odotetut.ts'
 import { OMA } from './polut.ts'
 
 /**
  * Omat tuotteet. Nimet, mitat, hoito-ohjeet ja hinnat ovat Vaatesuunnittelijan tuotetiedoista (1.1.2027).
  * `hintaSentit` on kuluttajan lopullinen hinta, johon kuuluu myös toimitus Suomeen.
- * `ilmoitus` = tunnus ilmoituslistalla. Ilman sitä tuotetta ei näytetä ennen myynnin alkua.
+ *
+ * UUDEN TUOTTEEN LISÄYS, yksi kohta tähän luetteloon:
+ *   1. kuvat kansioon public/omat (nimi.webp ja nimi-320.webp)
+ *   2. `ryhma`, `ilmoitus` (tunnus tiedostossa odotetut.ts) ja tekstit
+ *   3. `kuitattu` = päivä, jona Hero kuittasi kuvan. Ilman sitä tuote, sen sivu ja tyhjä ryhmä eivät näy missään.
+ * Ilman `hintaSentit`-tietoa tuotetta ei voi ostaa, mutta siitä voi pyytää ilmoituksen.
  * Tilauksessa käytetään tuotekoodia, jonka valmistajan kauppa tuntee samalla nimellä.
  */
+/** Hyllyn ryhmät näkyvät tässä järjestyksessä. */
+export const RYHMAT = ['mukit', 'pipot', 'kadet', 'julisteet', 'verkkarit'] as const
+export type Ryhma = (typeof RYHMAT)[number]
+
 export interface Vaihto {
   id: string
   nimi: Kaksi
-  kuvat: string[]
+  /** Ilman omia kuvia näytetään tuotteen kuvat. */
+  kuvat?: string[]
   /** Yksi lause valitusta vaihdosta, esimerkiksi mukin toisen puolen teksti. */
   lause?: Kaksi
 }
@@ -19,12 +29,16 @@ export interface Vaihto {
 export interface OmaTuote {
   slug: string
   koodi: string
+  ryhma: Ryhma
+  /** Päivä, jona Hero kuittasi tuotteen kuvan. Ilman sitä tuote ei näy. */
+  kuitattu?: string
   nimi: Kaksi
   lyhyt: Kaksi
   kuvaus: Kaksi
-  hintaSentit: number
+  hintaSentit?: number
   kuvat: string[]
   kuvaAlt: Kaksi
+  /** Tunnus ilmoituslistalla. Ilman sitä tuotetta ei näytetä ennen myynnin alkua. */
   ilmoitus?: IlmoitusTuote
   valinta?: { otsikko: Kaksi; laji: 'kuva' | 'nimi'; vaihdot: Vaihto[] }
   tiedot: { nimi: Kaksi; arvo: Kaksi }[]
@@ -48,10 +62,12 @@ const EMALI_TURVA = [
   k('Tarkoitettu aikuisille.', 'Made for adults.'),
 ]
 
-export const OMAT: OmaTuote[] = [
+export const LUETTELO: OmaTuote[] = [
   {
     slug: 'character-mug',
     koodi: 'LV-HAHMO',
+    ryhma: 'mukit',
+    kuitattu: '2027-01-01',
     nimi: k('Hahmomuki', 'Character mug'),
     lyhyt: k('Viisitoista Lapin hahmoa. Valitse omasi.', 'Fifteen Lapland characters. Pick yours.'),
     kuvaus: k(
@@ -106,6 +122,8 @@ export const OMAT: OmaTuote[] = [
   {
     slug: 'enamel-mug',
     koodi: 'LV-EMALI-TUNTURI',
+    ryhma: 'mukit',
+    kuitattu: '2027-01-01',
     ilmoitus: 'tunturimuki',
     nimi: k('Tunturimuki', 'Fell mug'),
     lyhyt: k('Pinkki taivas ja luminen tunturi.', 'Pink sky over a snowy fell.'),
@@ -138,17 +156,28 @@ export const OMAT: OmaTuote[] = [
   },
   {
     slug: 'beanie',
-    koodi: 'LV-PIPO-VALKOINEN',
-    ilmoitus: 'pipo',
-    nimi: k('Valkoinen pipo', 'White beanie'),
-    lyhyt: k('Logo on kirjottu reunaan.', 'Logo embroidered on the cuff.'),
+    koodi: 'LV-PIPO',
+    ryhma: 'pipot',
+    kuitattu: '2027-01-01',
+    ilmoitus: 'logopipo',
+    nimi: k('Logopipo', 'Logo beanie'),
+    lyhyt: k('Valkoinen, tummansininen tai harmaa.', 'White, navy or grey.'),
     kuvaus: k(
-      'Valkoinen pipo, jonka käännettyyn reunaan logomme on kirjottu. Yksi koko, joka joustaa useimpiin päihin.',
-      'A white beanie with our logo embroidered on the cuff. One size that stretches to fit most heads.',
+      'Pipo, jonka käännettyyn reunaan logomme on kirjottu. Yksi koko, joka joustaa useimpiin päihin.',
+      'A beanie with our logo embroidered on the cuff. One size that stretches to fit most heads.',
     ),
     hintaSentit: 3490,
     kuvat: ['pipo-laplandvibes', 'pipo-laplandvibes-2'],
-    kuvaAlt: k('Valkoinen pipo, jonka reunassa on kirjottu LaplandVibesin logo', 'White beanie with the LaplandVibes logo embroidered on the cuff'),
+    kuvaAlt: k('Pipo, jonka reunassa on kirjottu LaplandVibesin logo', 'Beanie with the LaplandVibes logo embroidered on the cuff'),
+    valinta: {
+      otsikko: k('Valitse väri', 'Pick a colour'),
+      laji: 'kuva',
+      vaihdot: [
+        { id: 'valkoinen', nimi: k('Valkoinen', 'White'), kuvat: ['pipo-laplandvibes', 'pipo-laplandvibes-2'] },
+        { id: 'tummansininen', nimi: k('Tummansininen', 'Navy'), kuvat: ['pipo-tummansininen'] },
+        { id: 'harmaa', nimi: k('Harmaa', 'Grey'), kuvat: ['pipo-harmaa'] },
+      ],
+    },
     tiedot: [
       { nimi: k('Kuitu', 'Fibre'), arvo: k('100 % akryyli', '100% acrylic') },
       { nimi: k('Koko', 'Size'), arvo: k('Yksi koko', 'One size') },
@@ -157,20 +186,60 @@ export const OMAT: OmaTuote[] = [
     ],
     turvallisuus: [k('Pidä pipo loitolla nuotiosta ja liekistä. Akryyli sulaa kuumassa.', 'Keep away from campfires and open flames. Acrylic melts in heat.')],
     meta: {
-      otsikko: k('Valkoinen pipo kirjotulla Lappi-logolla', 'White Lapland hat with embroidered logo'),
+      otsikko: k('Lappi-pipo kirjotulla logolla, kolme väriä', 'Lapland hat with embroidered logo, three colours'),
       kuvaus: k(
-        'Valkoinen pipo, jonka reunaan LaplandVibesin logo on kirjottu. Yksi koko. Toimitus Suomeen sisältyy hintaan, ja palautusaika on 14 päivää paketin saapumisesta.',
-        'White beanie with the LaplandVibes logo embroidered on the cuff. One size. Delivery in Finland is included, and you have 14 days to return it after it arrives.',
+        'Lappi-pipo, jonka reunaan LaplandVibesin logo on kirjottu. Kolme väriä, yksi koko. Toimitus Suomeen sisältyy hintaan, ja palautusaika on 14 päivää.',
+        'Lapland hat with the LaplandVibes logo embroidered on the cuff. Three colours, one size. Delivery in Finland is included, with 14 days to return it.',
       ),
       tulossa: k(
-        'Valkoinen pipo, jonka reunaan LaplandVibesin logo on kirjottu. Yksi koko, joustaa useimpiin päihin. Jätä sähköpostisi, niin kerromme, kun myynti alkaa.',
-        'White beanie with the LaplandVibes logo embroidered on the cuff. One size fits most. Coming soon. Leave your email and we tell you when it goes on sale.',
+        'Lappi-pipo, jonka reunaan logomme on kirjottu. Valkoinen, tummansininen tai harmaa, yksi koko. Jätä sähköpostisi, niin kerromme sinulle, kun myynti alkaa.',
+        'Lapland hat with our logo embroidered on the cuff. White, navy or grey, one size fits most. Leave your email and we will tell you when it goes on sale.',
+      ),
+    },
+  },
+  {
+    slug: 'fell-beanie',
+    koodi: 'LV-TUNTURIPIPO',
+    ryhma: 'pipot',
+    kuitattu: '2027-01-01',
+    ilmoitus: 'tunturipipo',
+    nimi: k('Tunturipipo', 'Fell beanie'),
+    lyhyt: k('Aikuisille ja lapsille.', 'For adults and children.'),
+    kuvaus: k(
+      'Pipossa on sama pinkki taivas ja valkoinen tunturi kuin tunturiverkkareissa. Kuva kiertää pään ympäri.',
+      'The same pink sky and white fell as on our tracksuit, all the way around your head.',
+    ),
+    kuvat: ['tunturipipo', 'tunturipipo-2'],
+    kuvaAlt: k('Pipo, jossa on pinkki taivas, valkoinen tunturi ja LaplandVibesin logo', 'Beanie with a pink sky, a white fell and the LaplandVibes logo'),
+    valinta: {
+      otsikko: k('Kenelle pipo tulee', 'Who is it for'),
+      laji: 'nimi',
+      vaihdot: [
+        { id: 'aikuiselle', nimi: k('Aikuiselle', 'An adult') },
+        { id: 'lapselle', nimi: k('Lapselle', 'A child') },
+      ],
+    },
+    tiedot: [
+      { nimi: k('Kuitu', 'Fibre'), arvo: k('93 % polyesteri, 7 % elastaani', '93% polyester, 7% elastane') },
+      { nimi: k('Aikuiset M', 'Adult M'), arvo: k('Pään ympärys 56–59 cm', 'Head 56–59 cm') },
+      { nimi: k('Aikuiset L', 'Adult L'), arvo: k('Pään ympärys 59–62 cm', 'Head 59–62 cm') },
+      { nimi: k('Lapset S', 'Child S'), arvo: k('Pään ympärys 53–56 cm', 'Head 53–56 cm') },
+    ],
+    turvallisuus: [k('Pidä pipo loitolla nuotiosta ja liekistä. Polyesteri sulaa kuumassa.', 'Keep away from campfires and open flames. Polyester melts in heat.')],
+    meta: {
+      otsikko: k('Tunturipipo, pinkki Lappi-pipo koko perheelle', 'Pink Lapland beanie for adults and children'),
+      kuvaus: k('Tunturipipo aikuisille ja lapsille.', 'Fell beanie for adults and children.'),
+      tulossa: k(
+        'Tunturipipossa on pinkki taivas ja valkoinen tunturi, samat kuin verkkareissa. Aikuisille ja lapsille. Jätä sähköpostisi, niin kerromme, kun myynti alkaa.',
+        'A beanie with a pink sky and a white fell all the way around, to match our tracksuit. For adults and children. Leave your email and we tell you when it is out.',
       ),
     },
   },
   {
     slug: 'poster',
     koodi: 'LV-JULISTE-30X40',
+    ryhma: 'julisteet',
+    kuitattu: '2027-01-01',
     ilmoitus: 'juliste',
     nimi: k('Lappi-juliste', 'Lapland poster'),
     lyhyt: k('Rovaniemi, Levi tai Saariselkä.', 'Rovaniemi, Levi or Saariselkä.'),
@@ -211,6 +280,8 @@ export const OMAT: OmaTuote[] = [
   {
     slug: 'mug',
     koodi: 'LV-MUKI-LOGO',
+    ryhma: 'mukit',
+    kuitattu: '2027-01-01',
     nimi: k('Lappi-muki', 'Lapland mug'),
     lyhyt: k('Arjen kahvimuki, käy koneeseen.', 'Everyday mug, dishwasher safe.'),
     kuvaus: k(
@@ -238,19 +309,52 @@ export const OMAT: OmaTuote[] = [
   },
 ]
 
-export const omaTuote = (slug: string | undefined) => OMAT.find((t) => t.slug === slug)
+/** Tuotteet, jotka voi ostaa, kun kauppa aukeaa. */
+export type Myytava = OmaTuote & { hintaSentit: number }
+export const OMAT = LUETTELO.filter((t): t is Myytava => t.hintaSentit !== undefined)
+
+export const omaTuote = (slug: string | undefined) => LUETTELO.find((t) => t.slug === slug)
 /** Mitä kortti tarvitsee. Verkkarit ovat hyllyssä ennen myynnin alkua, vaikka niillä ei ole vielä hintaa. */
-export type Korttituote = Pick<OmaTuote, 'slug' | 'nimi' | 'lyhyt' | 'kuvat' | 'kuvaAlt' | 'valinta'> & { hintaSentit?: number }
+export type Korttituote = Pick<OmaTuote, 'slug' | 'ryhma' | 'nimi' | 'lyhyt' | 'kuvat' | 'kuvaAlt' | 'valinta'> & { hintaSentit?: number }
 export const VERKKARIKORTTI: Korttituote = {
   slug: 'tracksuit',
+  ryhma: 'verkkarit',
   nimi: k('Tunturiverkkarit', 'Fell tracksuit'),
   lyhyt: k('Takki, housut ja huivi.', 'Jacket, joggers and scarf.'),
   kuvat: ['verkkarit-edesta'],
   kuvaAlt: k('Pinkki ja valkoinen tunturiverkkariasu edestä', 'Pink and white fell tracksuit, front'),
 }
-/** Hyllyssä näkyvät tuotteet. Ennen myynnin alkua vain ne, joista voi pyytää ilmoituksen. */
-export const hyllynTuotteet = (a: Pick<Asetukset, 'myynti'> = ASETUKSET) => (kauppaToimii(a) ? OMAT : OMAT.filter((t) => t.ilmoitus))
-export const hyllynKortit = (a: Pick<Asetukset, 'myynti'> = ASETUKSET): Korttituote[] => (kauppaToimii(a) ? OMAT : [...hyllynTuotteet(a), VERKKARIKORTTI])
+/** Hyllyssä näkyvät tuotteet. Ennen myynnin alkua vain ne, joiden kuva on kuitattu ja joista voi pyytää ilmoituksen. */
+export const hyllynTuotteet = (a: Pick<Asetukset, 'myynti'> = ASETUKSET, kaikki: OmaTuote[] = LUETTELO): OmaTuote[] =>
+  kaikki.filter((t) => t.kuitattu && (kauppaToimii(a) ? t.hintaSentit !== undefined : t.ilmoitus))
+export const hyllynKortit = (a: Pick<Asetukset, 'myynti'> = ASETUKSET, kaikki: OmaTuote[] = LUETTELO): Korttituote[] =>
+  kauppaToimii(a) ? hyllynTuotteet(a, kaikki) : [...hyllynTuotteet(a, kaikki), VERKKARIKORTTI]
+
+/** Kolme kuvaa vierekkäin, kun vaihdoilla on omat kuvat (hahmot, värit, paikat). */
+export const vaihtokuvat = (t: Korttituote) => [...new Set(t.valinta?.vaihdot.flatMap((v) => v.kuvat?.slice(0, 1) ?? []))].slice(0, 3)
+
+/**
+ * Hylly ryhmittäin ennen myynnin alkua. Tyhjää ryhmää ei ole. Leveä kortti vie kaksi palstaa, ja `leveys` on ryhmän palstat
+ * tietokoneella (kolme riviä kohden). `yksin` = kortti jäisi puhelimessa yksin puolikkaalle riville, joten se on koko rivin levyinen.
+ */
+export const hyllynRyhmat = (a: Pick<Asetukset, 'myynti'> = ASETUKSET, kaikki: OmaTuote[] = LUETTELO) =>
+  RYHMAT.map((id) => {
+    const tuotteet = hyllynKortit(a, kaikki).filter((t) => t.ryhma === id)
+    const leve = tuotteet.map((t) => vaihtokuvat(t).length === 3)
+    const kapeita = leve.filter((x) => !x).length
+    return {
+      id,
+      leveys: Math.min(3, leve.reduce((n, x) => n + (x ? 2 : 1), 0)),
+      kortit: tuotteet.map((tuote, i) => ({ tuote, leve: leve[i], yksin: !leve[i] && kapeita % 2 === 1 && i === leve.lastIndexOf(false) })),
+    }
+  }).filter((r) => r.kortit.length)
+
+/** Etusivun nosto ja "Muut omat tuotteemme" alkavat näistä. */
+const KARKI = ['character-mug', 'fell-beanie', 'tracksuit', 'poster']
+export const nostot = (a: Pick<Asetukset, 'myynti'> = ASETUKSET, ilman?: string): Korttituote[] => {
+  const k = hyllynKortit(a).filter((t) => t.slug !== ilman)
+  return (kauppaToimii(a) ? k : [...KARKI.flatMap((s) => k.filter((t) => t.slug === s)), ...k.filter((t) => !KARKI.includes(t.slug))]).slice(0, 4)
+}
 /** Hakutuloksen kuvaus. Ennen myynnin alkua siinä ei luvata toimitusta. */
 export const metaKuvaus = (t: OmaTuote, a: Pick<Asetukset, 'myynti'> = ASETUKSET) => (kauppaToimii(a) ? t.meta.kuvaus : (t.meta.tulossa ?? t.meta.kuvaus))
 export const omaPolku = (t: Pick<OmaTuote, 'slug'>) => `${OMA}/${t.slug}`

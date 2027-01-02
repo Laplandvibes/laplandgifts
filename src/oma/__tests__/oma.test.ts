@@ -10,9 +10,10 @@ import { allekirjoitusKelpaa, hmac, istunnonTiedot, lomake } from '../palvelin/s
 import { MuistiVarasto } from '../palvelin/varasto'
 import { omatSivut, omatVaiheet } from '../reitit'
 import { luoTilaus, siirra, summa, tilausnumero, type Tilaus } from '../tilaus'
-import { ilmoittautuminen, SUOSTUMUS } from '../ilmoitus'
+import { ilmoittautuminen } from '../ilmoitus'
+import { ODOTETUT, suostumus, type IlmoitusTuote } from '../odotetut'
 import { hyllynTekstit, OMAT_TEKSTIT } from '../tekstit'
-import { hyllynKortit, hyllynTuotteet, metaKuvaus, OMAT } from '../tuotteet'
+import { hyllynKortit, hyllynRyhmat, hyllynTuotteet, LUETTELO, metaKuvaus, nostot, OMAT } from '../tuotteet'
 import { viesti, type Viesti } from '../viestit'
 
 const NYT = new Date('2027-01-04T10:00:00Z')
@@ -62,8 +63,8 @@ describe('hinta ja vero', () => {
 
 describe('tuotteet', () => {
   it('kuvat ovat olemassa ja nimi mahtuu riville', () => {
-    for (const t of OMAT) {
-      const kuvat = [...t.kuvat, ...(t.valinta?.vaihdot.flatMap((v) => v.kuvat) ?? [])]
+    for (const t of LUETTELO.filter((x) => x.kuitattu)) {
+      const kuvat = [...t.kuvat, ...(t.valinta?.vaihdot.flatMap((v) => v.kuvat ?? []) ?? [])]
       for (const k of kuvat) expect(existsSync(join(__dirname, '../../../public/omat', `${k}.webp`)), k).toBe(true)
       for (const l of ['fi', 'en'] as const) {
         expect(t.nimi[l].length, t.slug).toBeLessThanOrEqual(22)
@@ -76,29 +77,41 @@ describe('tuotteet', () => {
 })
 
 describe('ilmoita minulle', () => {
-  // Samat lauseet ovat palvelimella (merch-waitlist logic.ts ja sen testi). Palvelin hylkää muun tekstin.
-  it('suostumukset ovat samat kuin palvelimella', () => {
-    expect(SUOSTUMUS).toEqual({
-      tunturiverkkarit: { fi: 'Lähettäkää minulle yksi viesti, kun tunturiverkkarit tulevat myyntiin.', en: 'Send me one email when the tracksuit goes on sale.' },
-      hahmomuki: { fi: 'Lähettäkää minulle yksi viesti, kun hahmomuki tulee myyntiin.', en: 'Send me one email when the character mug goes on sale.' },
-      tunturimuki: { fi: 'Lähettäkää minulle yksi viesti, kun tunturimuki tulee myyntiin.', en: 'Send me one email when the fell mug goes on sale.' },
-      pipo: { fi: 'Lähettäkää minulle yksi viesti, kun valkoinen pipo tulee myyntiin.', en: 'Send me one email when the white beanie goes on sale.' },
-      juliste: { fi: 'Lähettäkää minulle yksi viesti, kun Lappi-juliste tulee myyntiin.', en: 'Send me one email when the Lapland poster goes on sale.' },
-    })
+  // Palvelimella on sama tiedosto (merch-waitlist/odotetut.ts). Hyväksytty lause ei saa muuttua huomaamatta.
+  it('suostumuslause on kokonainen virke', () => {
+    expect(suostumus('tunturiverkkarit', 'fi')).toBe('Lähettäkää minulle yksi viesti, kun tunturiverkkarit tulevat myyntiin.')
+    expect(suostumus('tunturiverkkarit', 'en')).toBe('Send me one email when the tracksuit goes on sale.')
+    expect(suostumus('hanskat', 'en')).toBe('Send me one email when the gloves go on sale.')
+  })
+  it('luettelon tuote vie samalle sivulle kuin palvelimen viesti', () => {
+    for (const t of LUETTELO) if (t.ilmoitus) expect(ODOTETUT[t.ilmoitus as IlmoitusTuote].slug).toBe(t.slug)
   })
   it('lähettää tuotteen ja valitun hahmon', () => {
     const p = { sahkoposti: 'a@b.fi', kieli: 'fi', lupa: true, kanava: 'suora', ansa: '' } as const
-    expect(ilmoittautuminen({ ...p, tuote: 'hahmomuki', vaihto: 'tuisku' })).toMatchObject({ product: 'hahmomuki', variant: 'tuisku', consentText: SUOSTUMUS.hahmomuki.fi })
-    expect(ilmoittautuminen({ ...p, tuote: 'pipo' })).not.toHaveProperty('variant')
+    expect(ilmoittautuminen({ ...p, tuote: 'hahmomuki', vaihto: 'tuisku' })).toMatchObject({ product: 'hahmomuki', variant: 'tuisku', consentText: suostumus('hahmomuki', 'fi') })
+    expect(ilmoittautuminen({ ...p, tuote: 'logopipo' })).not.toHaveProperty('variant')
   })
 })
 
 describe('hylly ennen myynnin alkua', () => {
   const a = { myynti: 'tulossa' } as const
   it('tilaus, ehdot ja peruutus puuttuvat, tuotteet ja verkkarit ovat mukana', () => {
-    expect(omatSivut(a)).toEqual(['', '/character-mug', '/enamel-mug', '/beanie', '/poster', '/tracksuit'].map((p) => `/laplandvibes${p}`))
+    expect(omatSivut(a)).toEqual(['', '/character-mug', '/enamel-mug', '/beanie', '/fell-beanie', '/poster', '/tracksuit'].map((p) => `/laplandvibes${p}`))
     expect(omatVaiheet(a)).toEqual([])
-    expect(hyllynKortit(a).map((t) => t.slug)).toEqual(['character-mug', 'enamel-mug', 'beanie', 'poster', 'tracksuit'])
+    expect(hyllynKortit(a).map((t) => t.slug)).toEqual(['character-mug', 'enamel-mug', 'beanie', 'fell-beanie', 'poster', 'tracksuit'])
+  })
+  it('ryhmät ovat järjestyksessä, tyhjää ryhmää ei ole', () => {
+    expect(hyllynRyhmat(a).map((r) => [r.id, r.leveys, r.kortit.length])).toEqual([['mukit', 3, 2], ['pipot', 3, 2], ['julisteet', 2, 1], ['verkkarit', 1, 1]])
+    expect(nostot(a).map((t) => t.slug)).toEqual(['character-mug', 'fell-beanie', 'tracksuit', 'poster'])
+  })
+  it('uusi tuote näkyy vasta, kun Hero on kuitannut kuvan', () => {
+    const hanskat = { ...LUETTELO[2], slug: 'gloves', ryhma: 'kadet' as const, ilmoitus: 'hanskat' as const, hintaSentit: undefined, kuitattu: undefined }
+    expect(hyllynRyhmat(a, [...LUETTELO, hanskat]).map((r) => r.id)).not.toContain('kadet')
+    expect(hyllynRyhmat(a, [...LUETTELO, { ...hanskat, kuitattu: '2027-01-04' }]).map((r) => r.id)).toEqual(['mukit', 'pipot', 'kadet', 'julisteet', 'verkkarit'])
+  })
+  it('ostettavissa on vain hinnoiteltu tuote', () => {
+    expect(OMAT.map((t) => t.slug)).not.toContain('fell-beanie')
+    expect(() => luoTilaus({ slug: 'fell-beanie', vaihto: 'lapselle', maara: 1, kieli: 'fi' }, 'LV-1', NYT)).toThrow()
   })
   it('teksteissä ei ole hintaa, toimitusta eikä ostamista', () => {
     for (const l of ['fi', 'en'] as const) {

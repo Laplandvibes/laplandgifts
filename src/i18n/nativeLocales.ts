@@ -13,5 +13,5 @@
  */
 export const NATIVE_LOCALES: Readonly<Record<string, readonly string[]>> = Object.fromEntries(
   // LaplandVibesin oma kauppa on toistaiseksi suomeksi ja englanniksi (esikatselu 1.1.2027).
-  ['', '/character-mug', '/enamel-mug', '/beanie', '/poster', '/mug', '/tracksuit', '/terms', '/order', '/test-checkout', '/thank-you', '/cancel'].map((p) => [`/laplandvibes${p}`, ['en', 'fi']]),
+  ['', '/character-mug', '/enamel-mug', '/beanie', '/fell-beanie', '/pom-beanie', '/gloves', '/mittens', '/poster', '/mug', '/tracksuit', '/terms', '/order', '/test-checkout', '/thank-you', '/cancel'].map((p) => [`/laplandvibes${p}`, ['en', 'fi']]),
 )

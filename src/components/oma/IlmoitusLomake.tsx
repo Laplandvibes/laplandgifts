@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { useLocation } from 'react-router-dom'
 import { ASETUKSET, type Kieli } from '../../oma/asetukset'
-import { ilmoittautuminen, SUOSTUMUS, type IlmoitusTuote } from '../../oma/ilmoitus'
+import { ilmoittautuminen } from '../../oma/ilmoitus'
+import { suostumus, type IlmoitusTuote } from '../../oma/odotetut'
 import { OMAT_TEKSTIT } from '../../oma/tekstit'
 
 const OSOITE = `${import.meta.env.VITE_SUPABASE_URL}/functions/v1/merch-waitlist`
@@ -65,7 +66,7 @@ export default function IlmoitusLomake({ tuote, vaihto, kieli }: { tuote: Ilmoit
     <form className="oma-laatikko oma-pino" onSubmit={ilmoita}>
       <label className="oma-kentta">{t.sahkoposti}<input type="email" required autoComplete="email" value={sahkoposti} onChange={(e) => setSahkoposti(e.target.value)} /></label>
       <input className="oma-ansa" type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" value={ansa} onChange={(e) => setAnsa(e.target.value)} />
-      <label className="oma-ruutu"><input type="checkbox" required checked={lupa} onChange={(e) => setLupa(e.target.checked)} /><span>{SUOSTUMUS[tuote][kieli]}</span></label>
+      <label className="oma-ruutu"><input type="checkbox" required checked={lupa} onChange={(e) => setLupa(e.target.checked)} /><span>{suostumus(tuote, kieli)}</span></label>
       <button type="submit" className="ev-nappi ev-nappi--teko oma-leveanappi" disabled={tila === 'odota'}>{tila === 'odota' ? t.odota : t.nappi}</button>
       {tila === 'virhe' && <p className="oma-virhe" role="alert">{t.virhe}</p>}
       {/* Muunkielisille sivu on englanniksi, ja listaa koskeva kohta on selosteessa suomeksi ja englanniksi. */}

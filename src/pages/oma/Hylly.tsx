@@ -6,7 +6,7 @@ import { useLang, useLocalePath } from '../../i18n/useLang'
 import { kaupanKieli, kauppaToimii } from '../../oma/asetukset'
 import { OMA, VERKKARIT } from '../../oma/polut'
 import { hyllynTekstit, OMAT_TEKSTIT } from '../../oma/tekstit'
-import { hyllynKortit } from '../../oma/tuotteet'
+import { hyllynKortit, hyllynRyhmat } from '../../oma/tuotteet'
 
 export default function Hylly() {
   const to = useLocalePath()
@@ -20,14 +20,28 @@ export default function Hylly() {
         <h1>{o.otsikko}</h1>
         <p>{o.johdanto}</p>
       </header>
-      <div className="oma-hylly">
-        {hyllynKortit().map((x, i) => <OmaKortti key={x.slug} tuote={x} kieli={kieli} leve={i === 0} />)}
-      </div>
       {myynnissa ? (
-        <dl className="oma-faktat">
-          {t.faktat.map(([nimi, arvo]) => <div key={nimi}><dt>{nimi}</dt><dd>{arvo}</dd></div>)}
-        </dl>
-      ) : <p className="oma-huom">{OMAT_TEKSTIT[kieli].ilmoitus.mallikuvat}</p>}
+        <>
+          <div className="oma-hylly">
+            {hyllynKortit().map((x, i) => <OmaKortti key={x.slug} tuote={x} kieli={kieli} leve={i === 0} />)}
+          </div>
+          <dl className="oma-faktat">
+            {t.faktat.map(([nimi, arvo]) => <div key={nimi}><dt>{nimi}</dt><dd>{arvo}</dd></div>)}
+          </dl>
+        </>
+      ) : (
+        <>
+          <div className="oma-hylly oma-hylly--ryhmat">
+            {hyllynRyhmat().map((r) => (
+              <section key={r.id} className="oma-ryhma" style={{ '--n': r.leveys } as React.CSSProperties} aria-labelledby={`oma-${r.id}`}>
+                <h2 id={`oma-${r.id}`}>{OMAT_TEKSTIT[kieli].ryhmat[r.id]}</h2>
+                {r.kortit.map((x) => <OmaKortti key={x.tuote.slug} tuote={x.tuote} kieli={kieli} leve={x.leve} yksin={x.yksin} />)}
+              </section>
+            ))}
+          </div>
+          <p className="oma-huom">{OMAT_TEKSTIT[kieli].ilmoitus.mallikuvat}</p>
+        </>
+      )}
       <div className={`oma-parit${myynnissa ? '' : ' oma-parit--yksi'}`}>
         {myynnissa && <section className="oma-nostokortti">
           <div className="oma-nostokortti-kuva"><OmaKuva nimi="verkkarit-edesta" alt="" koko="300px" /></div>

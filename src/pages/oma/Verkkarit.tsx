@@ -5,7 +5,7 @@ import { useLang } from '../../i18n/useLang'
 import { hyllyNakyy, kaupanKieli } from '../../oma/asetukset'
 import { OMA, VERKKARIT } from '../../oma/polut'
 import { OMAT_TEKSTIT } from '../../oma/tekstit'
-import { hyllynTuotteet } from '../../oma/tuotteet'
+import { nostot } from '../../oma/tuotteet'
 
 const KUVAT = ['verkkarit-edesta', 'verkkarit-takaa', 'verkkarit-hiha', 'huivi']
 
@@ -41,7 +41,7 @@ export default function Verkkarit() {
       {hyllyNakyy() && (
         <>
           <h2 className="asa-h2 oma-muut">{OMAT_TEKSTIT[kieli].tuote.muut}</h2>
-          <div className="oma-nelikko">{hyllynTuotteet().slice(0, 4).map((x) => <OmaKortti key={x.slug} tuote={x} kieli={kieli} />)}</div>
+          <div className="oma-nelikko">{nostot(undefined, 'tracksuit').map((x) => <OmaKortti key={x.slug} tuote={x} kieli={kieli} />)}</div>
         </>
       )}
     </Kehys>

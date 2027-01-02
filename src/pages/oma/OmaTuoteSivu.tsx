@@ -12,7 +12,7 @@ import { arvioituSaapuminen, euro, veroteksti } from '../../oma/hinta'
 import { EHDOT, OMA, TILAUS } from '../../oma/polut'
 import { maksutavat, OMAT_TEKSTIT } from '../../oma/tekstit'
 import { ENINTAAN } from '../../oma/tilaus'
-import { hyllynKortit, metaKuvaus, omaPolku, omaTuote, tuotekoodi, vaihto } from '../../oma/tuotteet'
+import { metaKuvaus, nostot, omaPolku, omaTuote, tuotekoodi, vaihto } from '../../oma/tuotteet'
 import NotFound from '../NotFound'
 
 export default function OmaTuoteSivu() {
@@ -29,6 +29,7 @@ function Sivu({ slug }: { slug: string }) {
   const kieli = kaupanKieli(useLang())
   const t = OMAT_TEKSTIT[kieli]
   const tulossa = !kauppaToimii()
+  const hinta = tuote.hintaSentit ?? 0
   const [haku, setHaku] = useSearchParams()
   const [kuva, setKuva] = useState(0)
   const [maara, setMaara] = useState(1)
@@ -38,7 +39,7 @@ function Sivu({ slug }: { slug: string }) {
   const nimi = tuote.nimi[kieli]
   const valitse = (id: string) => { setHaku({ v: id }, { replace: true }); setKuva(0) }
   const osta = () => siirry(`${to(TILAUS)}?${new URLSearchParams({ t: tuote.slug, ...(valittu ? { v: valittu.id } : {}), n: String(maara) })}`)
-  const alt = valittu ? `${tuote.kuvaAlt[kieli]}, ${valittu.nimi[kieli]}` : tuote.kuvaAlt[kieli]
+  const alt = valittu?.kuvat ? `${tuote.kuvaAlt[kieli]}, ${valittu.nimi[kieli]}` : tuote.kuvaAlt[kieli]
 
   return (
     <Kehys otsikko={tuote.meta.otsikko[kieli]} kuvaus={metaKuvaus(tuote)[kieli]} polku={omaPolku(tuote)} takaisin={{ polku: OMA, nimi: t.tuote.takaisin }}>
@@ -59,17 +60,17 @@ function Sivu({ slug }: { slug: string }) {
           <p className="oma-merkki">{tulossa ? t.ilmoitus.merkki : t.merkki}</p>
           <h1>{nimi}</h1>
           <p className="oma-kuvaus">{tuote.kuvaus[kieli]}</p>
-          {!tulossa && <p className="oma-hintarivi"><span className="oma-hinta">{euro(tuote.hintaSentit, kieli)}</span>{veroteksti(kieli) && <span>{veroteksti(kieli)}</span>}</p>}
+          {!tulossa && <p className="oma-hintarivi"><span className="oma-hinta">{euro(hinta, kieli)}</span>{veroteksti(kieli) && <span>{veroteksti(kieli)}</span>}</p>}
 
           {tuote.valinta && valittu && (
-            <fieldset className={`oma-valinta oma-valinta--${tuote.valinta.vaihdot.length > 5 ? 'monta' : 'muutama'}`}>
+            <fieldset className={`oma-valinta oma-valinta--${tuote.valinta.laji === 'nimi' ? 'nimi' : tuote.valinta.vaihdot.length > 5 ? 'monta' : 'muutama'}`}>
               <legend>{tuote.valinta.otsikko[kieli]}</legend>
-              <p aria-live="polite"><span>{t.tuote.valittu}</span> <strong>{valittu.nimi[kieli]}</strong></p>
+              {tuote.valinta.laji === 'kuva' && <p aria-live="polite"><span>{t.tuote.valittu}</span> <strong>{valittu.nimi[kieli]}</strong></p>}
               <div>
                 {tuote.valinta.vaihdot.map((v) => (
-                  <label key={v.id} title={v.nimi[kieli]}>
+                  <label key={v.id} title={v.kuvat ? v.nimi[kieli] : undefined}>
                     <input type="radio" name="v" value={v.id} checked={v.id === valittu.id} onChange={() => valitse(v.id)} />
-                    <OmaKuva nimi={v.kuvat[0]} alt={v.nimi[kieli]} koko="100px" />
+                    {v.kuvat ? <OmaKuva nimi={v.kuvat[0]} alt={v.nimi[kieli]} koko="100px" /> : <span>{v.nimi[kieli]}</span>}
                   </label>
                 ))}
               </div>
@@ -85,7 +86,7 @@ function Sivu({ slug }: { slug: string }) {
               <button type="button" aria-label={t.tuote.lisaa} disabled={maara === ENINTAAN} onClick={() => setMaara(maara + 1)}><Plus aria-hidden="true" /></button>
             </div>
             <button type="button" className="ev-nappi ev-nappi--teko" onClick={osta} >
-              {`${t.tuote.osta} ${euro(maara * tuote.hintaSentit + ASETUKSET.toimituskuluSentit, kieli)}`}
+              {`${t.tuote.osta} ${euro(maara * hinta + ASETUKSET.toimituskuluSentit, kieli)}`}
             </button>
           </div>
 
@@ -130,7 +131,7 @@ function Sivu({ slug }: { slug: string }) {
       </div>
 
       <h2 className="asa-h2 oma-muut">{t.tuote.muut}</h2>
-      <div className="oma-nelikko">{hyllynKortit().filter((x) => x.slug !== tuote.slug).slice(0, 4).map((x) => <OmaKortti key={x.slug} tuote={x} kieli={kieli} />)}</div>
+      <div className="oma-nelikko">{nostot(undefined, tuote.slug).map((x) => <OmaKortti key={x.slug} tuote={x} kieli={kieli} />)}</div>
     </Kehys>
   )
 }

@@ -69,7 +69,7 @@ import { BOUTIQUES, LISTED_BOUTIQUES, TOWN_IDS, boutiquesByTown, townsWithPages 
 import { BOUTIQUE_COPY } from '../src/locales/boutiqueCopy/index.ts'
 import { HOME_META } from '../src/locales/homeMeta.ts'
 import { SIVUSTON_META } from '../src/locales/sivustonMetat.ts'
-import { metaKuvaus, OMAT, omaPolku } from '../src/oma/tuotteet.ts'
+import { LUETTELO, metaKuvaus, omaPolku } from '../src/oma/tuotteet.ts'
 import { hyllynTekstit, OMAT_TEKSTIT } from '../src/oma/tekstit.ts'
 import { EHDOT, KIITOS, OMA, PERUUTUS, TESTIKASSA, TILAUS, VERKKARIT } from '../src/oma/polut.ts'
 import { omatSivut, omatVaiheet } from '../src/oma/reitit.ts'
@@ -784,7 +784,7 @@ const omaMeta = (f) => ({ fi: f(OMAT_TEKSTIT.fi), en: f(OMAT_TEKSTIT.en) })
 const omaVaihe = (path, valitse) => omaReitti(path, omaMeta((t) => ({ title: valitse(t), description: t.hylly.metaKuvaus })), omaMeta(valitse), { ohjausreitti: true })
 const omatReitit = [
   omaReitti(OMA, { fi: { title: hyllynTekstit('fi').metaOtsikko, description: hyllynTekstit('fi').metaKuvaus }, en: { title: hyllynTekstit('en').metaOtsikko, description: hyllynTekstit('en').metaKuvaus } }, { fi: hyllynTekstit('fi').otsikko, en: hyllynTekstit('en').otsikko }),
-  ...OMAT.map((t) => omaReitti(omaPolku(t), { fi: { title: t.meta.otsikko.fi, description: metaKuvaus(t).fi }, en: { title: t.meta.otsikko.en, description: metaKuvaus(t).en } }, t.nimi)),
+  ...LUETTELO.map((t) => omaReitti(omaPolku(t), { fi: { title: t.meta.otsikko.fi, description: metaKuvaus(t).fi }, en: { title: t.meta.otsikko.en, description: metaKuvaus(t).en } }, t.nimi)),
   omaReitti(VERKKARIT, omaMeta((t) => ({ title: t.verkkarit.metaOtsikko, description: t.verkkarit.metaKuvaus })), omaMeta((t) => t.verkkarit.otsikko)),
   omaReitti(EHDOT, {
     fi: { title: 'Omien tuotteiden tilausehdot', description: 'LaplandVibesin omien tuotteiden tilausehdot. Toimitus, 14 päivän peruutusoikeus, palautus, virheen hyvitys ja tietosuoja selkeästi yhdellä sivulla.' },

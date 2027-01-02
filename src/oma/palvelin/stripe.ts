@@ -53,7 +53,7 @@ export function istunnonTiedot(t: Tilaus, sivu: string) {
 
 const kuva = (slug: string, v?: string) => {
   const t = omaTuote(slug)
-  return t?.valinta?.vaihdot.find((x) => x.id === v)?.kuvat[0] ?? t?.kuvat[0] ?? ''
+  return t?.valinta?.vaihdot.find((x) => x.id === v)?.kuvat?.[0] ?? t?.kuvat?.[0] ?? ''
 }
 
 export interface Stripe {

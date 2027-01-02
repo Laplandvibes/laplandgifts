@@ -1,6 +1,6 @@
 import { ASETUKSET, type Kieli } from './asetukset.ts'
 import { erittele } from './hinta.ts'
-import { omaTuote, tuotekoodi, vaihto } from './tuotteet.ts'
+import { OMAT, tuotekoodi, vaihto } from './tuotteet.ts'
 
 /**
  * Tilauksen kulku yhdessä paikassa. Puhdas laskenta ilman verkkoa: sama koodi ajaa esikatselun testikassaa selaimessa ja
@@ -63,7 +63,7 @@ export class TilausVirhe extends Error {}
 
 /** Tarkistaa valinnat ja ottaa hinnan aina omasta tuotetiedosta, ei koskaan selaimen lähettämästä pyynnöstä. */
 export function luoTilaus(pyynto: { slug: unknown; vaihto?: unknown; maara: unknown; kieli: unknown }, numero: string, nyt: Date): Tilaus {
-  const t = typeof pyynto.slug === 'string' ? omaTuote(pyynto.slug) : undefined
+  const t = typeof pyynto.slug === 'string' ? OMAT.find((x) => x.slug === pyynto.slug) : undefined
   if (!t) throw new TilausVirhe('tuote')
   const maara = Number(pyynto.maara)
   if (!Number.isInteger(maara) || maara < 1 || maara > ENINTAAN) throw new TilausVirhe('maara')

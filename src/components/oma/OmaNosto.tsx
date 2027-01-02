@@ -3,7 +3,7 @@ import { useLang, useLocalePath } from '../../i18n/useLang'
 import { ASETUKSET, kaupanKieli, hyllyNakyy, kauppaToimii } from '../../oma/asetukset'
 import { OMA, VERKKARIT } from '../../oma/polut'
 import { OMAT_TEKSTIT } from '../../oma/tekstit'
-import { hyllynKortit, VERKKARIKORTTI } from '../../oma/tuotteet'
+import { nostot } from '../../oma/tuotteet'
 import { Nuoli, OsionOtsikko, taustat } from '../evOsat'
 import OmaKortti from './OmaKortti'
 import OmaKuva from './OmaKuva'
@@ -33,7 +33,6 @@ export default function OmaNosto() {
         </div>
       </section>
     ) : null
-  const kortit = kauppaToimii() ? hyllynKortit().slice(0, 4) : [...hyllynKortit().slice(0, 3), VERKKARIKORTTI]
   const o = kauppaToimii() ? t.nosto : t.tulossa
   return (
     <section className="ev-osio oma oma-nosto" style={taustat('jaa', 'jaa')} aria-labelledby="oma-nosto">
@@ -42,7 +41,7 @@ export default function OmaNosto() {
           <Link to={to(OMA)} className="ev-linkki min-h-11">{t.nosto.kaikki} <Nuoli /></Link>
         </OsionOtsikko>
         <div className="oma-nelikko">
-          {kortit.map((x) => <OmaKortti key={x.slug} tuote={x} kieli={kieli} />)}
+          {nostot().map((x) => <OmaKortti key={x.slug} tuote={x} kieli={kieli} />)}
         </div>
         {!kauppaToimii() && <p className="oma-huom">{t.ilmoitus.mallikuvat}</p>}
       </div>

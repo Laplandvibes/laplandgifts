@@ -16,7 +16,7 @@ export default function TilausRivit({ tilaus, kieli, yhteensa }: { tilaus: Tilau
         const v = x && vaihto(x, r.vaihto)
         return (
           <div key={r.koodi} className="oma-rivi">
-            <OmaKuva nimi={v?.kuvat[0] ?? x?.kuvat[0] ?? ''} alt="" koko="76px" />
+            <OmaKuva nimi={v?.kuvat?.[0] ?? x?.kuvat[0] ?? ''} alt="" koko="76px" />
             <span><strong>{x?.nimi[kieli]}</strong>{v && <span>{v.nimi[kieli]}</span>}<span>{r.maara} × {euro(r.kplSentit, kieli)}</span></span>
             <span className="oma-luku">{euro(r.maara * r.kplSentit, kieli)}</span>
           </div>

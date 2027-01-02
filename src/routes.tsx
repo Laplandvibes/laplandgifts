@@ -7,7 +7,7 @@ import { BRANDS } from './data/brands'
 import { boutiqueTownPaths } from './data/boutiques'
 import { EHDOT, KIITOS, OMA, PERUUTUS, TESTIKASSA, TILAUS, VERKKARIT } from './oma/polut'
 import { omatSivut, omatVaiheet } from './oma/reitit'
-import { OMAT, omaPolku } from './oma/tuotteet'
+import { LUETTELO, omaPolku } from './oma/tuotteet'
 
 const Home = lazy(() => import('./pages/Home'))
 const Category = lazy(() => import('./pages/Category'))
@@ -103,7 +103,7 @@ const ELEMENTS: Record<string, ReactElement> = {
   // Vika näkyisi vasta selaimessa, ei buildissa.
   ...Object.fromEntries(boutiqueTownPaths().map((p) => [p, <BoutiqueTown />])),
   [OMA]: <OmaHylly />,
-  ...Object.fromEntries(OMAT.map((t) => [omaPolku(t), <OmaTuoteSivu />])),
+  ...Object.fromEntries(LUETTELO.map((t) => [omaPolku(t), <OmaTuoteSivu />])),
   [VERKKARIT]: <OmaVerkkarit />,
   [EHDOT]: <OmaEhdot />,
   [TILAUS]: <OmaTilaus />,

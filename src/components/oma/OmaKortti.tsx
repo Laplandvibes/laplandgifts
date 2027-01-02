@@ -4,16 +4,16 @@ import { useLocalePath } from '../../i18n/useLang'
 import { kauppaToimii, type Kieli } from '../../oma/asetukset'
 import { euro } from '../../oma/hinta'
 import { OMAT_TEKSTIT } from '../../oma/tekstit'
-import { omaPolku, type Korttituote } from '../../oma/tuotteet'
+import { omaPolku, vaihtokuvat, type Korttituote } from '../../oma/tuotteet'
 import OmaKuva from './OmaKuva'
 
 /** Oman tuotteen kortti. Koko kortti on yksi linkki. Ennen myynnin alkua kortissa ei ole hintaa, ja nappi vie ilmoituslomakkeelle. Leveässä kortissa näkyy kolme vaihtoa vierekkäin. */
-export default function OmaKortti({ tuote, kieli, leve = false }: { tuote: Korttituote; kieli: Kieli; leve?: boolean }) {
+export default function OmaKortti({ tuote, kieli, leve = false, yksin = false }: { tuote: Korttituote; kieli: Kieli; leve?: boolean; /** Puhelimessa koko rivin levyinen, kuva tekstin vieressä. */ yksin?: boolean }) {
   const to = useLocalePath()
   const t = OMAT_TEKSTIT[kieli]
-  const kuvat = leve && tuote.valinta ? tuote.valinta.vaihdot.slice(0, 3).map((v) => v.kuvat[0]) : [tuote.kuvat[0]]
+  const kuvat = leve ? vaihtokuvat(tuote) : [tuote.kuvat[0]]
   return (
-    <Link to={to(omaPolku(tuote))} className={`oma-kortti${leve ? ' oma-kortti--leve' : ''}`}>
+    <Link to={to(omaPolku(tuote))} className={`oma-kortti${leve ? ' oma-kortti--leve' : ''}${yksin ? ' oma-kortti--yksin' : ''}`}>
       <div className={`oma-kortti-kuva${tuote.slug === 'tracksuit' ? ' oma-kortti-kuva--asu' : ''}`}>
         {kuvat.map((k, i) => (
           <OmaKuva key={k} nimi={k} alt={i === 0 ? tuote.kuvaAlt[kieli] : ''} koko="(min-width: 1024px) 460px, 46vw" />
