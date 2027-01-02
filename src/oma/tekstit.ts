@@ -12,14 +12,6 @@ const fi = {
   nav: 'Omat tuotteet',
   merkki: 'LaplandVibesin oma',
   esikatselu: 'Esikatselu. Voit kokeilla ostamista alusta loppuun. Mitään ei veloiteta eikä tilata.',
-  /** Kysymys hyllyn lopussa (components/oma/Toive). */
-  toive: {
-    otsikko: 'Mitä muuta haluaisit?',
-    teksti: 'Hanskoja ja rukkasia meillä ei vielä ole. Teetämme niitä, jos tarpeeksi moni haluaa.',
-    vastaukset: { hanskat: 'Hanskat', rukkaset: 'Rukkaset', muu: 'Jotain muuta' },
-    kiitos: 'Kiitos vastauksesta!',
-    viesti: 'Haluatko viestin, jos niitä tulee myyntiin?',
-  },
   ryhmat: { mukit: 'Mukit', pipot: 'Pipot', kadet: 'Hanskat ja rukkaset', julisteet: 'Julisteet', verkkarit: 'Verkkarit' },
   /** Hylly ennen myynnin alkua: ei hintaa, ei toimitusaikaa, ei ostamista. */
   tulossa: {
@@ -155,6 +147,7 @@ const fi = {
   },
   ilmoitus: {
     merkki: 'Tulossa',
+    kysymys: 'Kysymys sinulle',
     eiViela: 'Emme ole avanneet myyntiä vielä. Jätä sähköpostisi, niin saat viestin, kun tämä tulee myyntiin.',
     sahkoposti: 'Sähköpostiosoite',
     vainTahan: 'Käytämme osoitettasi vain tähän ilmoitukseen. Et liity uutiskirjeen tilaajaksi.',
@@ -172,6 +165,9 @@ const fi = {
     valmisEsikatselu: 'Näin sivu vastaa kävijälle. Esikatselussa osoitetta ei tallennettu eikä viestiä lähetetty.',
     virhe: 'Osoitteen tallennus ei onnistunut. Yritä uudelleen.',
     vahvistettu: 'Kiitos! Lähetämme viestin, kun myynti alkaa.',
+    /** Hanskat ja rukkaset: tuotetta ei luvata (odotetut.ts, `ehto`). */
+    valmisTekstiJos: 'Lähetimme sinulle viestin, jossa on yksi nappi. Kun painat sitä, saat viestin, jos myynti alkaa.',
+    vahvistettuJos: 'Kiitos! Lähetämme viestin, jos myynti alkaa.',
     peruttu: 'Osoitteesi on poistettu, etkä saa meiltä viestiä tästä tuotteesta.',
     vanha: 'Linkki ei enää toimi. Ilmoittaudu uudelleen, niin saat uuden.',
     yhteys: 'Emme saaneet vielä vastausta',
@@ -189,13 +185,6 @@ const en: OmatTekstit = {
   nav: 'Our own',
   merkki: 'By LaplandVibes',
   esikatselu: 'Preview. You can try buying from start to finish. Nothing is charged or ordered.',
-  toive: {
-    otsikko: 'What else would you like?',
-    teksti: 'We do not have gloves or mittens yet. We will have them made if enough people want them.',
-    vastaukset: { hanskat: 'Gloves', rukkaset: 'Mittens', muu: 'Something else' },
-    kiitos: 'Thank you for your answer!',
-    viesti: 'Would you like a message if they go on sale?',
-  },
   ryhmat: { mukit: 'Mugs', pipot: 'Beanies', kadet: 'Gloves and mittens', julisteet: 'Posters', verkkarit: 'Tracksuit' },
   tulossa: {
     esikatselu: 'Preview. You can try the form. No address is saved and no email is sent.',
@@ -330,6 +319,7 @@ const en: OmatTekstit = {
   },
   ilmoitus: {
     merkki: 'Coming soon',
+    kysymys: 'A question for you',
     eiViela: 'Sales are not open yet. Leave your email and we’ll tell you when you can buy it.',
     sahkoposti: 'Email address',
     vainTahan: 'We use your address for this notice only. You are not added to the newsletter.',
@@ -347,6 +337,8 @@ const en: OmatTekstit = {
     valmisEsikatselu: 'This is what a visitor sees. In the preview no address was saved and no email was sent.',
     virhe: 'We couldn’t save your address. Please try again.',
     vahvistettu: 'Thank you! We’ll email you when sales open.',
+    valmisTekstiJos: 'We sent you an email with one button. Press it and we’ll email you if sales open.',
+    vahvistettuJos: 'Thank you! We’ll email you if sales open.',
     peruttu: 'Your address is deleted and you will not hear from us about this product.',
     vanha: 'This link no longer works. Sign up again to get a new one.',
     yhteys: 'We have not had an answer yet',

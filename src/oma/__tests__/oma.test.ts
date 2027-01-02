@@ -81,7 +81,12 @@ describe('ilmoita minulle', () => {
   it('suostumuslause on kokonainen virke', () => {
     expect(suostumus('tunturiverkkarit', 'fi')).toBe('Lähettäkää minulle yksi viesti, kun tunturiverkkarit tulevat myyntiin.')
     expect(suostumus('tunturiverkkarit', 'en')).toBe('Send me one email when the tracksuit goes on sale.')
-    expect(suostumus('hanskat', 'en')).toBe('Send me one email when the gloves go on sale.')
+    // Näitä ei luvata, joten lause on ehdollinen.
+    expect(suostumus('hanskat', 'fi')).toBe('Lähettäkää minulle yksi viesti, jos sormikkaat tulevat myyntiin.')
+    expect(suostumus('rukkaset', 'fi')).toBe('Lähettäkää minulle yksi viesti, jos rukkaset tulevat myyntiin.')
+    expect(suostumus('hanskat', 'en')).toBe('Send me one email if the gloves go on sale.')
+    expect(suostumus('rukkaset', 'en')).toBe('Send me one email if the mittens go on sale.')
+    expect(JSON.stringify(LUETTELO.find((t) => t.kysely))).not.toMatch(/Teetämme|We will have/)
   })
   it('vain vanhentunut linkki sanotaan vanhentuneeksi', () => {
     expect(linkkiVirhe('INVALID_TOKEN')).toBe('vanha')
@@ -102,10 +107,10 @@ describe('hylly ennen myynnin alkua', () => {
   it('tilaus, ehdot ja peruutus puuttuvat, tuotteet ja verkkarit ovat mukana', () => {
     expect(omatSivut(a)).toEqual(['', '/character-mug', '/enamel-mug', '/beanie', '/fell-beanie', '/gloves', '/poster', '/tracksuit'].map((p) => `/laplandvibes${p}`))
     expect(omatVaiheet(a)).toEqual([])
-    expect(hyllynKortit(a).map((t) => t.slug)).toEqual(['character-mug', 'enamel-mug', 'beanie', 'fell-beanie', 'poster', 'tracksuit'])
+    expect(hyllynKortit(a).map((t) => t.slug)).toEqual(['character-mug', 'enamel-mug', 'beanie', 'fell-beanie', 'gloves', 'poster', 'tracksuit'])
   })
   it('ryhmät ovat järjestyksessä, tyhjää ryhmää ei ole', () => {
-    expect(hyllynRyhmat(a).map((r) => [r.id, r.leveys, r.kortit.length])).toEqual([['mukit', 3, 2], ['pipot', 3, 2], ['julisteet', 2, 1], ['verkkarit', 1, 1]])
+    expect(hyllynRyhmat(a).map((r) => [r.id, r.leveys, r.kortit.length])).toEqual([['mukit', 3, 2], ['pipot', 3, 2], ['kadet', 3, 1], ['julisteet', 2, 1], ['verkkarit', 1, 1]])
     expect(nostot(a).map((t) => t.slug)).toEqual(['character-mug', 'fell-beanie', 'tracksuit', 'poster'])
   })
   it('uusi tuote näkyy vasta, kun Hero on kuitannut kuvan', () => {
@@ -118,7 +123,7 @@ describe('hylly ennen myynnin alkua', () => {
     const t = LUETTELO.find((x) => x.kysely)!
     expect(t.kuvat).toEqual([])
     expect(t.valinta!.vaihdot.map((v) => v.ilmoitus)).toEqual(['hanskat', 'rukkaset'])
-    expect(hyllynKortit(a).some((x) => x.slug === t.slug)).toBe(false)
+    expect(nostot(a).some((x) => x.kysely)).toBe(false)
   })
   it('ostettavissa on vain hinnoiteltu tuote', () => {
     expect(OMAT.map((t) => t.slug)).not.toContain('fell-beanie')
@@ -127,7 +132,7 @@ describe('hylly ennen myynnin alkua', () => {
   it('teksteissä ei ole hintaa, toimitusta eikä ostamista', () => {
     for (const l of ['fi', 'en'] as const) {
       const t = OMAT_TEKSTIT[l]
-      const teksti = JSON.stringify([t.tulossa, t.toive, t.ilmoitus, t.verkkarit, hyllynTuotteet(a).map((x) => [x.nimi[l], x.lyhyt[l], x.kuvaus[l], x.tiedot, x.turvallisuus, metaKuvaus(x, a)[l]])])
+      const teksti = JSON.stringify([t.tulossa, t.ilmoitus, t.verkkarit, hyllynTuotteet(a).map((x) => [x.nimi[l], x.lyhyt[l], x.kuvaus[l], x.tiedot, x.turvallisuus, metaKuvaus(x, a)[l]])])
       expect(teksti).not.toMatch(/€|\d+ euro|hinta|hintaan|toimitu|arkipäiv|palautusaika|\bosta\b|price|deliver|working days|return it|\bbuy now/i)
     }
   })

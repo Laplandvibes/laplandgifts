@@ -3,7 +3,7 @@ import { useLocation } from 'react-router-dom'
 import { SUPABASE_URL } from '../../lib/supabase'
 import { ASETUKSET, type Kieli } from '../../oma/asetukset'
 import { ilmoittautuminen, linkkiVirhe } from '../../oma/ilmoitus'
-import { suostumus, type IlmoitusTuote } from '../../oma/odotetut'
+import { onEhto, suostumus, type IlmoitusTuote } from '../../oma/odotetut'
 import { OMAT_TEKSTIT } from '../../oma/tekstit'
 
 const OSOITE = `${SUPABASE_URL}/functions/v1/merch-waitlist`
@@ -63,10 +63,10 @@ export default function IlmoitusLomake({ tuote, vaihto, kieli }: { tuote: Ilmoit
     return (
       <div className="oma-laatikko oma-pino" role="status" ref={vastaus}>
         {tila === 'valmis'
-          ? <><h2>{t.valmis}</h2><p>{t.valmisTeksti}</p>{ASETUKSET.ilmoitus !== 'auki' && <p className="asa-vinkki oma-vinkki">{t.valmisEsikatselu}</p>}</>
+          ? <><h2>{t.valmis}</h2><p>{onEhto(tuote) ? t.valmisTekstiJos : t.valmisTeksti}</p>{ASETUKSET.ilmoitus !== 'auki' && <p className="asa-vinkki oma-vinkki">{t.valmisEsikatselu}</p>}</>
           : tila === 'yhteys'
             ? <><h2>{t.yhteys}</h2><p>{t.yhteysTeksti}</p><button type="button" className="ev-nappi ev-nappi--teko" onClick={() => setYritys(yritys + 1)}>{t.yritaUudelleen}</button></>
-            : <h2>{t[tila as 'vahvistettu' | 'peruttu' | 'vanha']}</h2>}
+            : <h2>{t[tila === 'vahvistettu' && onEhto(tuote) ? 'vahvistettuJos' : tila as 'vahvistettu' | 'peruttu' | 'vanha']}</h2>}
       </div>
     )
   return (

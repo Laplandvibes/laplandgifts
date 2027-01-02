@@ -58,17 +58,15 @@
 
 /* ── Faktat ja nostot hyllyn alla ── */
 /* Hylly ryhmittäin ennen myynnin alkua. Ryhmän palstat tulevat luettelosta (--n), joten vajaat ryhmät asettuvat vierekkäin. */
-/* Kysymys hyllyn lopussa: teksti vasemmalla, vastaukset oikealla */
-.oma-toive { display: grid; gap: 16px; margin-top: clamp(28px, 3vw, 40px); padding: 22px 18px; border: 1px solid #9DB4D2; border-radius: 20px; background: #E4EDF8; }
-.oma-toive h2 { font-size: clamp(21px, 19px + .6vw, 28px); line-height: 1.15; }
-.oma-toive p { margin-top: 6px; font-size: 16px; line-height: 1.5; text-wrap: pretty; }
-.oma-toive-napit { display: grid; gap: 10px; }
-.oma-toive .ev-nappi { min-height: 48px; padding-inline: 20px; }
-.oma-toive .ev-nappi--toinen { background: #fff; }
-.oma-toive-kiitos { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
-.oma-toive-kiitos p { margin: 0; }
-@media (min-width: 480px) { .oma-toive-napit { grid-template-columns: repeat(3, auto); justify-content: start; } }
-@media (min-width: 1024px) { .oma-toive { grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: 40px; min-height: 132px; padding: 26px 28px; } .oma-toive-kiitos { max-width: 430px; } }
+/* Kysely: ei kuvaa, teksti vasemmalla ja nappi oikealla */
+.oma-kortti--kysely { grid-column: 1 / -1; border-style: dashed; border-width: 2px; background: #F8FBFF; }
+.oma-kortti--kysely .oma-kortti-teksti { border-top: 0; }
+@media (min-width: 1024px) {
+  .oma-kortti--kysely .oma-kortti-teksti { display: grid; grid-template-columns: minmax(0, 1fr) 300px; column-gap: 40px; align-items: center; padding: 26px 28px; }
+  .oma-kortti--kysely .oma-kortti-teksti > :not(.oma-kortti-ala) { grid-column: 1; }
+  .oma-kortti--kysely .oma-kortti-ala { grid-column: 2; grid-row: 1 / 4; margin: 0; padding: 0; }
+  .oma .oma-kortti--kysely h3 { font-size: 24px; }
+}
 .oma-kysymys { margin-top: -6px; font-size: 22px; font-weight: 740; line-height: 1.3; letter-spacing: -.015em; color: var(--ev-pinkki); }
 .oma-osto.oma-kapea { gap: 18px; }
 @media (max-width: 479.98px) { .oma-kapea .oma-valinta--nimi > div { grid-template-columns: 1fr; max-width: none; } }

@@ -2,7 +2,6 @@ import { Link } from 'react-router-dom'
 import Kehys from '../../components/oma/Kehys'
 import OmaKortti from '../../components/oma/OmaKortti'
 import OmaKuva from '../../components/oma/OmaKuva'
-import Toive from '../../components/oma/Toive'
 import { useLang, useLocalePath } from '../../i18n/useLang'
 import { kaupanKieli, kauppaToimii } from '../../oma/asetukset'
 import { OMA, VERKKARIT } from '../../oma/polut'
@@ -41,7 +40,6 @@ export default function Hylly() {
             ))}
           </div>
           <p className="oma-huom">{OMAT_TEKSTIT[kieli].ilmoitus.mallikuvat}</p>
-          <Toive kieli={kieli} />
         </>
       )}
       <div className={`oma-parit${myynnissa ? '' : ' oma-parit--yksi'}`}>
