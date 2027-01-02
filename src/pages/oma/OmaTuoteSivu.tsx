@@ -42,7 +42,7 @@ function Sivu({ slug }: { slug: string }) {
 
   return (
     <Kehys otsikko={tuote.meta.otsikko[kieli]} kuvaus={metaKuvaus(tuote)[kieli]} polku={omaPolku(tuote)} takaisin={{ polku: OMA, nimi: t.tuote.takaisin }}>
-      <div className="oma-tuote">
+      <div className={`oma-tuote${tulossa ? ' oma-tuote--tulossa' : ''}`}>
         <div className="oma-galleria">
           <div className="oma-isokuva"><OmaKuva nimi={kuvat[kuva] ?? kuvat[0]} alt={alt} koko="(min-width: 1024px) 640px, 94vw" heti /></div>
           {kuvat.length > 1 && (
@@ -101,7 +101,7 @@ function Sivu({ slug }: { slug: string }) {
         </div>
       </div>
 
-      <div className="oma-lisatiedot">
+      <div className={`oma-lisatiedot${tulossa ? ' oma-lisatiedot--yksi' : ''}`}>
         <div>
         <section>
           <h2>{t.tuote.tiedot}</h2>

@@ -22,7 +22,7 @@
 .oma-kortti:hover { transform: translateY(-3px); border-color: var(--ev-pinkki); box-shadow: var(--ev-varjo-iso); }
 .oma-kortti:active { transform: translateY(0); }
 .oma-kortti:focus-visible { outline: 3px solid var(--ev-pinkki); outline-offset: 3px; }
-.oma-kortti-kuva { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); aspect-ratio: 1; overflow: hidden; background: #fff; }
+.oma-kortti-kuva { display: grid; grid-template-rows: minmax(0, 1fr); grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); aspect-ratio: 1; overflow: hidden; background: #fff; }
 .oma-kortti-kuva img { width: 100%; height: 100%; object-fit: contain; transition: transform .5s ease; }
 .oma-kortti:hover .oma-kortti-kuva img { transform: scale(1.03); }
 .oma-kortti-teksti { display: flex; flex: 1; flex-direction: column; gap: 4px; padding: 12px 12px 14px; border-top: 1px solid #DCE7F5; }
@@ -53,7 +53,7 @@
   .oma-kortti-nappi { padding-inline: 18px; }
 }
 @media (max-width: 1023.98px) { .oma-kortti--leve .oma-kortti-kuva img { scale: 1.14; translate: -5% 0; } }
-@media (min-width: 1024px) { .oma-kortti--leve .oma-kortti-kuva { aspect-ratio: auto; flex: 1; min-height: 0; padding: 12px 20px; } .oma-kortti--leve .oma-kortti-teksti { flex: none; } }
+@media (min-width: 1024px) { .oma-kortti--leve .oma-kortti-kuva { aspect-ratio: auto; flex: 1; min-height: 0; padding: 12px 20px; } .oma-kortti--leve .oma-kortti-teksti { flex: none; } .oma-kortti--leve .oma-kortti-nappi:only-child { flex: none; min-width: 260px; } }
 
 /* ── Faktat ja nostot hyllyn alla ── */
 .oma-faktat { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: var(--ev-rako); overflow: hidden; border: 1px solid #9DB4D2; border-radius: 20px; background: #E4EDF8; }
@@ -128,7 +128,7 @@
 .oma-valinta input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
 .oma-valinta img { width: 100%; height: 100%; object-fit: contain; }
 /* Viidentoista mukin rivissä näytetään hahmo läheltä, koko muki näkyy isossa kuvassa. */
-.oma-valinta--monta img { scale: 2.15; transform-origin: 41% 51%; translate: 9% -3%; }
+.oma-valinta--monta img { scale: 2.15; transform-origin: 41% 51%; translate: -3% -5%; }
 .oma-lause { margin-top: 10px; font-size: 16px; line-height: 1.5; }
 
 /* Selite vasemmalla, tieto oikealla, samat palstat joka rivillä (säännöt 45 ja 107) */
@@ -159,6 +159,10 @@
 .oma :is(.oma-lisatiedot, .oma-ehtosivu, .oma-ruutu, .oma-pieni) a { font-weight: 650; color: var(--ev-sini); text-decoration: underline; text-decoration-color: #9DB4D2; text-underline-offset: 3px; }
 .oma :is(.oma-lisatiedot, .oma-ehtosivu, .oma-ruutu, .oma-pieni) a:hover { color: #BE185D; text-decoration-color: currentColor; }
 @media (min-width: 1024px) { .oma-lisatiedot { grid-template-columns: repeat(2, minmax(0, 1fr)); } .oma-lisatiedot section { padding: 26px 28px; } }
+/* Ennen myynnin alkua tietoja on vain kaksi osaa, joten ne ovat samassa kortissa. */
+.oma-lisatiedot--yksi { overflow: hidden; border: 1px solid #9DB4D2; border-radius: 20px; background: #fff; box-shadow: var(--ev-varjo); gap: 0; }
+.oma-lisatiedot--yksi section { border: 0; border-radius: 0; box-shadow: none; }
+@media (max-width: 1023.98px) { .oma-lisatiedot--yksi section { padding-block: 18px; } .oma-tuote--tulossa .oma-isokuva { aspect-ratio: auto; height: clamp(250px, 36svh, 340px); } }
 .oma-muut { margin: calc(var(--ev-vali) / 2) 0 20px; }
 
 .oma-linkit { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 26px; margin-top: 34px; padding-top: 14px; border-top: 1px solid #C6D8EC; }
