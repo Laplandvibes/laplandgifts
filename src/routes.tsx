@@ -35,6 +35,7 @@ const OmaTestikassa = lazy(() => import('./pages/oma/Testikassa'))
 const OmaKiitos = lazy(() => import('./pages/oma/Kiitos'))
 const OmaPeruutus = lazy(() => import('./pages/oma/PeruutusSivu'))
 const OmaEhdot = lazy(() => import('./pages/oma/EhdotSivu'))
+const OmaKysely = lazy(() => import('./pages/oma/Kysely'))
 const OmaVerkkarit = lazy(() => import('./pages/oma/Verkkarit'))
 const NotFound = lazy(() => import('./pages/NotFound'))
 
@@ -103,7 +104,7 @@ const ELEMENTS: Record<string, ReactElement> = {
   // Vika näkyisi vasta selaimessa, ei buildissa.
   ...Object.fromEntries(boutiqueTownPaths().map((p) => [p, <BoutiqueTown />])),
   [OMA]: <OmaHylly />,
-  ...Object.fromEntries(LUETTELO.map((t) => [omaPolku(t), <OmaTuoteSivu />])),
+  ...Object.fromEntries(LUETTELO.map((t) => [omaPolku(t), t.kysely ? <OmaKysely slug={t.slug} /> : <OmaTuoteSivu />])),
   [VERKKARIT]: <OmaVerkkarit />,
   [EHDOT]: <OmaEhdot />,
   [TILAUS]: <OmaTilaus />,

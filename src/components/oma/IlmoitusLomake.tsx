@@ -27,6 +27,9 @@ export default function IlmoitusLomake({ tuote, vaihto, kieli }: { tuote: Ilmoit
   const [lupa, setLupa] = useState(false)
   const [ansa, setAnsa] = useState('')
   const [tila, setTila] = useState<Tila>('auki')
+  // Suostumus koskee yhtä tuotetta. Kun kävijä vaihtaa tuotetta, hän hyväksyy uuden lauseen ja voi ilmoittautua molempiin.
+  const [edellinen, setEdellinen] = useState(tuote)
+  if (tuote !== edellinen) { setEdellinen(tuote); setLupa(false); setTila('auki') }
 
   useEffect(() => {
     const m = /^#(vahvista|peru)=([0-9a-f-]{36})$/.exec(hash)

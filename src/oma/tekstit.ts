@@ -147,6 +147,7 @@ const fi = {
   },
   ilmoitus: {
     merkki: 'Tulossa',
+    kysymys: 'Kysymys sinulle',
     eiViela: 'Emme ole avanneet myyntiä vielä. Jätä sähköpostisi, niin saat viestin, kun tämä tulee myyntiin.',
     sahkoposti: 'Sähköpostiosoite',
     vainTahan: 'Käytämme osoitettasi vain tähän ilmoitukseen. Et liity uutiskirjeen tilaajaksi.',
@@ -312,6 +313,7 @@ const en: OmatTekstit = {
   },
   ilmoitus: {
     merkki: 'Coming soon',
+    kysymys: 'A question for you',
     eiViela: 'Sales are not open yet. Leave your email and we’ll tell you when you can buy it.',
     sahkoposti: 'Email address',
     vainTahan: 'We use your address for this notice only. You are not added to the newsletter.',

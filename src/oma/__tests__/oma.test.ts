@@ -96,18 +96,25 @@ describe('ilmoita minulle', () => {
 describe('hylly ennen myynnin alkua', () => {
   const a = { myynti: 'tulossa' } as const
   it('tilaus, ehdot ja peruutus puuttuvat, tuotteet ja verkkarit ovat mukana', () => {
-    expect(omatSivut(a)).toEqual(['', '/character-mug', '/enamel-mug', '/beanie', '/fell-beanie', '/poster', '/tracksuit'].map((p) => `/laplandvibes${p}`))
+    expect(omatSivut(a)).toEqual(['', '/character-mug', '/enamel-mug', '/beanie', '/fell-beanie', '/gloves', '/poster', '/tracksuit'].map((p) => `/laplandvibes${p}`))
     expect(omatVaiheet(a)).toEqual([])
-    expect(hyllynKortit(a).map((t) => t.slug)).toEqual(['character-mug', 'enamel-mug', 'beanie', 'fell-beanie', 'poster', 'tracksuit'])
+    expect(hyllynKortit(a).map((t) => t.slug)).toEqual(['character-mug', 'enamel-mug', 'beanie', 'fell-beanie', 'gloves', 'poster', 'tracksuit'])
   })
   it('ryhmät ovat järjestyksessä, tyhjää ryhmää ei ole', () => {
-    expect(hyllynRyhmat(a).map((r) => [r.id, r.leveys, r.kortit.length])).toEqual([['mukit', 3, 2], ['pipot', 3, 2], ['julisteet', 2, 1], ['verkkarit', 1, 1]])
+    expect(hyllynRyhmat(a).map((r) => [r.id, r.leveys, r.kortit.length])).toEqual([['mukit', 3, 2], ['pipot', 3, 2], ['kadet', 3, 1], ['julisteet', 2, 1], ['verkkarit', 1, 1]])
     expect(nostot(a).map((t) => t.slug)).toEqual(['character-mug', 'fell-beanie', 'tracksuit', 'poster'])
   })
   it('uusi tuote näkyy vasta, kun Hero on kuitannut kuvan', () => {
-    const hanskat = { ...LUETTELO[2], slug: 'gloves', ryhma: 'kadet' as const, ilmoitus: 'hanskat' as const, hintaSentit: undefined, kuitattu: undefined }
-    expect(hyllynRyhmat(a, [...LUETTELO, hanskat]).map((r) => r.id)).not.toContain('kadet')
-    expect(hyllynRyhmat(a, [...LUETTELO, { ...hanskat, kuitattu: '2027-01-04' }]).map((r) => r.id)).toEqual(['mukit', 'pipot', 'kadet', 'julisteet', 'verkkarit'])
+    const ilman = LUETTELO.filter((t) => t.ryhma !== 'kadet')
+    const uusi = { ...LUETTELO[0], slug: 'mittens', ryhma: 'kadet' as const, kuitattu: undefined }
+    expect(hyllynRyhmat(a, [...ilman, uusi]).map((r) => r.id)).not.toContain('kadet')
+    expect(hyllynRyhmat(a, [...ilman, { ...uusi, kuitattu: '2027-01-04' }]).map((r) => r.id)).toEqual(['mukit', 'pipot', 'kadet', 'julisteet', 'verkkarit'])
+  })
+  it('kyselyssä ei ole kuvaa, ja molemmat vaihdot ovat omia tuotteitaan listalla', () => {
+    const t = LUETTELO.find((x) => x.kysely)!
+    expect(t.kuvat).toEqual([])
+    expect(t.valinta!.vaihdot.map((v) => v.ilmoitus)).toEqual(['hanskat', 'rukkaset'])
+    expect(nostot(a).some((x) => x.kysely)).toBe(false)
   })
   it('ostettavissa on vain hinnoiteltu tuote', () => {
     expect(OMAT.map((t) => t.slug)).not.toContain('fell-beanie')

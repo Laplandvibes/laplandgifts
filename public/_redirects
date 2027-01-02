@@ -30,6 +30,10 @@
 # :slugin, /unsubscriben, admin-sivun — se alkaa 404:ätä. Aja portti uudelleen:
 #   node scripts/audit_catchall_safety.mjs <tämä-hakemisto>
 
+# 2.1.2027: hanskoilla ja rukkasilla on yhteinen kyselysivu. Ilmoituslistan viesti rukkasista linkittää omaan osoitteeseensa.
+/laplandvibes/mittens/* /laplandvibes/gloves/?v=rukkaset 302
+/fi/laplandvibes/mittens/* /fi/laplandvibes/gloves/?v=rukkaset 302
+
 # 6.11.2026: Marimekko Unikko -käsipyyhe poistui Suomikaupasta (404). Tilalle saman
 # hyllyn Marimekko Pieni Unikko -esiliina; vanha tuotesivu ohjataan sille pysyvästi.
 /product/sk-marimekko-unikko-hand-towel/ /product/sk-marimekko-pieni-unikko-apron/ 301
