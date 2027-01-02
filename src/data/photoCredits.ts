@@ -223,15 +223,6 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     shows: "A snowy path between pole fences leading to the log buildings of Santa Claus Village, Rovaniemi",
     changes: "resized 1920x1280 to 1600x1067; no crop (ShareAlike)", checks: CHECKS,
   },
-  "exp-snowhotel": {
-    source: "Flickr", title: "Lapland 2021, Snowman World, Santa Claus Village", author: "John Dickinson",
-    license: "Public Domain Mark 1.0", licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",
-    sourceUrl: "https://www.flickr.com/photos/chorley-photos/52122098311/", sourceId: "52122098311",
-    taken: "2021-12-17", retrieved: WHEN,
-    cropped: true,
-    shows: "An ice-bear sculpture glowing in violet light beside a reindeer-fur bench in a snow hotel (Snowman World, Santa Claus Village)",
-    changes: "rotated upright (EXIF) 4000x6000, cropped to 4:3 and resized to 1600x1200", checks: CHECKS,
-  },
   "exp-kids-snowpark": {
     source: "Flickr", title: "Lapland 2021, Snowman World, Santa Claus Village", author: "John Dickinson",
     license: "Public Domain Mark 1.0", licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/",

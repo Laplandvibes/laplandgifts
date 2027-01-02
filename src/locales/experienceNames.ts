@@ -14,7 +14,7 @@ import { PLACE_NAMES, gygDuration, type GygLocale } from '../shared/gyg/picks'
  * kuin picks.ts:n 26.9. natiivikatselmoiduissa otsikoissa ja GLOSSARY-TIER3:ssa
  * (Polarlichter, aurores boréales, 오로라, 北极光; jääkellunta de "Treiben im
  * Eiswasser", sv "flyter bland isflaken"). Brändi- ja paikannimet (Arctic
- * SnowHotel, Snowman World, Sampo) pysyvät omassa asussaan.
+ * Snowman World, Sampo) pysyvät omassa asussaan.
  */
 type OtherLang = Exclude<Lang, 'en' | 'fi'>
 
@@ -43,7 +43,6 @@ export const EXPERIENCE_NAMES: Record<OtherLang, Record<string, string>> = {
     'exp-sauna-smoke': 'Rökbastu och isbastu sida vid sida',
     'exp-sauna-jacuzzi': 'Bastu, badtunna och lägereld under norrskenet',
     'exp-santavillage': 'Besök i Jultomtens by',
-    'exp-snowhotel': 'Besök på Arctic SnowHotel',
     'exp-santa-reindeer': 'Hundspannstur i Jultomtens by',
     'exp-kids-snowpark': 'Inträdesbiljett till Snowman World',
     'exp-kids-husky-short': 'Renar, huskyer och Jultomten på samma tur',
@@ -73,7 +72,6 @@ export const EXPERIENCE_NAMES: Record<OtherLang, Record<string, string>> = {
     'exp-sauna-smoke': 'Rauchsauna und Eissauna nebeneinander',
     'exp-sauna-jacuzzi': 'Sauna, Whirlpool und Lagerfeuer unter den Polarlichtern',
     'exp-santavillage': 'Besuch im Weihnachtsmanndorf',
-    'exp-snowhotel': 'Besuch im Arctic SnowHotel',
     'exp-santa-reindeer': 'Husky-Schlittenfahrt im Weihnachtsmanndorf',
     'exp-kids-snowpark': 'Eintrittskarte für Snowman World',
     'exp-kids-husky-short': 'Rentiere, Huskys und der Weihnachtsmann bei einem Ausflug',
@@ -103,7 +101,6 @@ export const EXPERIENCE_NAMES: Record<OtherLang, Record<string, string>> = {
     'exp-sauna-smoke': 'Sauna à fumée et sauna de glace, côte à côte',
     'exp-sauna-jacuzzi': 'Sauna, jacuzzi et feu de camp sous les aurores boréales',
     'exp-santavillage': 'Visite du Village du Père Noël',
-    'exp-snowhotel': 'Visite de l’Arctic SnowHotel',
     'exp-santa-reindeer': 'Balade en traîneau à huskies au Village du Père Noël',
     'exp-kids-snowpark': 'Billet d’entrée pour Snowman World',
     'exp-kids-husky-short': 'Rennes, huskies et Père Noël en une seule sortie',
@@ -133,7 +130,6 @@ export const EXPERIENCE_NAMES: Record<OtherLang, Record<string, string>> = {
     'exp-sauna-smoke': 'Sauna a fumo e sauna di ghiaccio, una accanto all’altra',
     'exp-sauna-jacuzzi': 'Sauna, jacuzzi e falò sotto l’aurora boreale',
     'exp-santavillage': 'Visita al Villaggio di Babbo Natale',
-    'exp-snowhotel': 'Visita all’Arctic SnowHotel',
     'exp-santa-reindeer': 'Giro in slitta con gli husky al Villaggio di Babbo Natale',
     'exp-kids-snowpark': 'Biglietto d’ingresso per Snowman World',
     'exp-kids-husky-short': 'Renne, husky e Babbo Natale in un’unica escursione',
@@ -163,7 +159,6 @@ export const EXPERIENCE_NAMES: Record<OtherLang, Record<string, string>> = {
     'exp-sauna-smoke': 'Sauna de humo y sauna de hielo, una junto a otra',
     'exp-sauna-jacuzzi': 'Sauna, jacuzzi y fogata bajo la aurora boreal',
     'exp-santavillage': 'Visita al Pueblo de Papá Noel',
-    'exp-snowhotel': 'Visita al Arctic SnowHotel',
     'exp-santa-reindeer': 'Paseo en trineo de huskies en el Pueblo de Papá Noel',
     'exp-kids-snowpark': 'Entrada a Snowman World',
     'exp-kids-husky-short': 'Renos, huskies y Papá Noel en una sola excursión',
@@ -193,7 +188,6 @@ export const EXPERIENCE_NAMES: Record<OtherLang, Record<string, string>> = {
     'exp-sauna-smoke': 'Sauna de fumaça e sauna de gelo, lado a lado',
     'exp-sauna-jacuzzi': 'Sauna, jacuzzi e fogueira sob a aurora boreal',
     'exp-santavillage': 'Visita à Vila do Papai Noel',
-    'exp-snowhotel': 'Visita ao Arctic SnowHotel',
     'exp-santa-reindeer': 'Passeio de trenó com huskies na Vila do Papai Noel',
     'exp-kids-snowpark': 'Ingresso para o Snowman World',
     'exp-kids-husky-short': 'Renas, huskies e Papai Noel no mesmo passeio',
@@ -223,7 +217,6 @@ export const EXPERIENCE_NAMES: Record<OtherLang, Record<string, string>> = {
     'exp-sauna-smoke': 'Rooksauna en ijssauna naast elkaar',
     'exp-sauna-jacuzzi': 'Sauna, hottub en kampvuur onder het noorderlicht',
     'exp-santavillage': 'Bezoek aan het Kerstmandorp',
-    'exp-snowhotel': 'Bezoek aan het Arctic SnowHotel',
     'exp-santa-reindeer': 'Huskysledetocht in het Kerstmandorp',
     'exp-kids-snowpark': 'Toegangsticket voor Snowman World',
     'exp-kids-husky-short': 'Rendieren, husky’s en de Kerstman in één uitje',
@@ -253,7 +246,6 @@ export const EXPERIENCE_NAMES: Record<OtherLang, Record<string, string>> = {
     'exp-sauna-smoke': '隣り合うスモークサウナとアイスサウナ',
     'exp-sauna-jacuzzi': 'オーロラの下でサウナ、ジャグジー、焚き火',
     'exp-santavillage': 'サンタクロース村訪問',
-    'exp-snowhotel': 'Arctic SnowHotel（雪のホテル）見学',
     'exp-santa-reindeer': 'サンタクロース村でのハスキーそり',
     'exp-kids-snowpark': 'Snowman World入場券',
     'exp-kids-husky-short': 'トナカイ、ハスキー、サンタクロースに一度に会えるツアー',
@@ -283,7 +275,6 @@ export const EXPERIENCE_NAMES: Record<OtherLang, Record<string, string>> = {
     'exp-sauna-smoke': '나란히 있는 스모크 사우나와 아이스 사우나',
     'exp-sauna-jacuzzi': '오로라 아래 사우나, 자쿠지, 모닥불',
     'exp-santavillage': '산타클로스 마을 방문',
-    'exp-snowhotel': 'Arctic SnowHotel(스노호텔) 방문',
     'exp-santa-reindeer': '산타클로스 마을 허스키 썰매',
     'exp-kids-snowpark': 'Snowman World 입장권',
     'exp-kids-husky-short': '순록, 허스키, 산타클로스를 한 번에',
@@ -313,7 +304,6 @@ export const EXPERIENCE_NAMES: Record<OtherLang, Record<string, string>> = {
     'exp-sauna-smoke': '并排的烟熏桑拿与冰桑拿',
     'exp-sauna-jacuzzi': '北极光下的桑拿、按摩浴缸与篝火',
     'exp-santavillage': '参观圣诞老人村',
-    'exp-snowhotel': '参观 Arctic SnowHotel 冰雪酒店',
     'exp-santa-reindeer': '圣诞老人村哈士奇雪橇体验',
     'exp-kids-snowpark': 'Snowman World 门票',
     'exp-kids-husky-short': '一次行程见到驯鹿、哈士奇和圣诞老人',

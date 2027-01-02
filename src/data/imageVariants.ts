@@ -248,13 +248,6 @@ export const IMAGE_VARIANTS: Record<string, ImageVariant> = {
       800
     ]
   },
-  "exp-snowhotel": {
-    "full": 1600,
-    "w": [
-      480,
-      800
-    ]
-  },
   "exp-snowmobile-night": {
     "full": 1600,
     "w": [

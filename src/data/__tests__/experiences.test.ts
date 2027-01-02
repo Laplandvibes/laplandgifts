@@ -118,7 +118,7 @@ describe('elämyslahjat', () => {
 
   /**
    * 🔴 "A night in a snow hotel" / "Yö lumihotellissa" oli 37 euron, 3,5 tunnin
-   * Arctic SnowHotel -kierroksen nimi (GYG-polku `…-arctic-snowhotel-tour-…`).
+   * kierroksen nimi.
    * Lyhyt kierros ei lupaa yöpymistä millään kielellä.
    */
   it('alle vuorokauden kierros ei lupaa yöpymistä', () => {
