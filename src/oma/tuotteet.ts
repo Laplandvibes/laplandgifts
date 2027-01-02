@@ -165,7 +165,7 @@ export const LUETTELO: OmaTuote[] = [
     kuitattu: '2027-01-01',
     ilmoitus: 'logopipo',
     nimi: k('Logopipo', 'Logo beanie'),
-    lyhyt: k('Valkoinen, tummansininen tai harmaa.', 'White, navy or grey.'),
+    lyhyt: k('Valkoinen, mustansininen tai harmaa.', 'White, dark navy or grey.'),
     kuvaus: k(
       'Pipo, jonka käännettyyn reunaan logomme on kirjottu. Yksi koko, joka joustaa useimpiin päihin.',
       'A beanie with our logo embroidered on the cuff. One size that stretches to fit most heads.',
@@ -178,7 +178,8 @@ export const LUETTELO: OmaTuote[] = [
       laji: 'kuva',
       vaihdot: [
         { id: 'valkoinen', nimi: k('Valkoinen', 'White'), kuvat: ['pipo-laplandvibes', 'pipo-laplandvibes-2'] },
-        { id: 'tummansininen', nimi: k('Tummansininen', 'Navy'), kuvat: ['pipo-tummansininen'] },
+        // Printfulin Navy on #141323, eli kuva on oikean värinen eikä sitä vaalenneta (Hero 2.1.2027).
+        { id: 'tummansininen', nimi: k('Mustansininen', 'Dark navy'), kuvat: ['pipo-tummansininen'], lause: k('Väri on hyvin tumma sininen. Se näyttää helposti mustalta.', 'This is a very dark navy. It can easily look black.') },
         { id: 'harmaa', nimi: k('Harmaa', 'Grey'), kuvat: ['pipo-harmaa'] },
       ],
     },
@@ -196,8 +197,8 @@ export const LUETTELO: OmaTuote[] = [
         'Lapland hat with the LaplandVibes logo embroidered on the cuff. Three colours, one size. Delivery in Finland is included, with 14 days to return it.',
       ),
       tulossa: k(
-        'Lappi-pipo, jonka reunaan logomme on kirjottu. Valkoinen, tummansininen tai harmaa, yksi koko. Jätä sähköpostisi, niin kerromme sinulle, kun myynti alkaa.',
-        'Lapland hat with our logo embroidered on the cuff. White, navy or grey, one size fits most. Leave your email and we will tell you when it goes on sale.',
+        'Lappi-pipo, jonka reunaan logomme on kirjottu. Valkoinen, mustansininen tai harmaa, yksi koko. Jätä sähköpostisi, niin kerromme sinulle, kun myynti alkaa.',
+        'Lapland hat with our logo embroidered on the cuff. White, dark navy or grey, one size fits most. Leave your email and we will tell you when it goes on sale.',
       ),
     },
   },
